@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:22:25.209708+00:00",
+ "updated": "2026-11-28T18:12:50.821607+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -796,6 +796,34 @@
    "saving": 59.5,
    "saving_eur": 71.04,
    "first_seen": "2026-11-26T15:43:09.671733+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/miles-silber-pass-1-jahr-fur-2999-eur-statt-9999-eur-mit-10-eur-guthaben-pro-monat-2884915",
+   "title": "MILES Silber Pass 1 Jahr für 29,99 € statt 99,99 €, mit 10 € Guthaben pro Monat (Black Friday)",
+   "link": "https://www.mydealz.de/deals/miles-silber-pass-1-jahr-fur-2999-eur-statt-9999-eur-mit-10-eur-guthaben-pro-monat-2884915",
+   "price": "29,99€",
+   "currency": "€",
+   "merchant": "MILES",
+   "image": "https://static.mydealz.de/threads/raw/I2lK1/2884915_1/re/150x150/qt/55/2884915_1.jpg",
+   "category": "Dienstleistungen & Verträge",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 29.99,
+   "was_price": 99.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-28T17:23:15+00:00",
+   "snippet": "29,99€ - MILES Bei den MILES Black Deals gibt es den Silber Pass für ein Jahr für 29,99 € statt regulär 99,99 € (70 % Rabatt). Die Aktion läuft laut App bis zum 30.11. Das ist drin: • 10 € Fahrguthaben pro Monat, also bi",
+   "currency_code": "EUR",
+   "saving": 70.0,
+   "saving_eur": 70.0,
+   "first_seen": "2026-11-28T18:12:50.821607+00:00",
    "alerted": false
   },
   {
