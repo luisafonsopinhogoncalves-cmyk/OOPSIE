@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:47:02.305066+00:00",
+ "updated": "2026-11-28T15:40:18.881233+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -500,7 +500,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 342,
+   "temperature": 385,
    "discount": 95,
    "price_value": 35.0,
    "was_price": 700.0,
@@ -508,7 +508,7 @@
    "watchlist": false,
    "reasons": [
     "95% off",
-    "342° hot"
+    "385° hot"
    ],
    "posted": "2026-11-28T13:46:12+00:00",
    "snippet": "35zł - Limango Materiał: - 95% wiskoza - 5% elastan W z...",
@@ -712,6 +712,34 @@
    "saving": 83.88,
    "saving_eur": 83.88,
    "first_seen": "2026-11-26T15:43:09.671733+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/nettoyeur-haute-pression-parkside-phd-135-h7-3473804",
+   "title": "[Lidl+] Nettoyeur haute pression Parkside PHD 13 H7- Rezé (44)",
+   "link": "https://www.dealabs.com/bons-plans/nettoyeur-haute-pression-parkside-phd-135-h7-3473804",
+   "price": "12,25€",
+   "currency": "€",
+   "merchant": "Lidl",
+   "image": "https://static-pepper.dealabs.com/threads/raw/oHhJ8/3473804_1/re/150x150/qt/55/3473804_1.jpg",
+   "category": "Jardin & Bricolage",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 12.25,
+   "was_price": 89.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-11-28T15:09:20+00:00",
+   "snippet": "12,25€ - Lidl Bonjour les Nantais Ça semble national, mais pas vu sur catalogue Lidl. Mais grosse Promo Lidl de Rezé sur le nettoyeur haute pression Parkside PHD 135 H7 135bars 1800W Sur le site il est à 69.99€ au lieu d",
+   "currency_code": "EUR",
+   "saving": 77.74,
+   "saving_eur": 77.74,
+   "first_seen": "2026-11-28T15:40:18.881233+00:00",
    "alerted": false
   },
   {
@@ -923,14 +951,15 @@
    "category": "Gaming",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 272,
+   "temperature": 300,
    "discount": 90,
    "price_value": 26.9,
    "was_price": 269.0,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "90% off"
+    "90% off",
+    "300° hot"
    ],
    "posted": "2026-11-28T13:40:47+00:00",
    "snippet": "26,90zł - Steam Z DLC wychodzi 30.9 zł Opis steam: Dziedzictwo Hogwartu” to wciągająca fabularna gra akcji z otwartym światem. Przejmij kontrolę i bądź w ...",
@@ -1022,6 +1051,34 @@
    "saving": 51.0,
    "saving_eur": 51.0,
    "first_seen": "2026-11-25T16:45:35.714086+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/icrush-black-week-sale-mit-bis-zu-70-rabatt-z-b-armband-2881442",
+   "title": "ICRUSH: Black Week Sale | Schmuck mit bis zu 70 % Rabatt, z. B. Armband | Ringe, Ohrringe, Armbänder, Halsketten",
+   "link": "https://www.mydealz.de/deals/icrush-black-week-sale-mit-bis-zu-70-rabatt-z-b-armband-2881442",
+   "price": "",
+   "currency": "€",
+   "merchant": "ICRUSH",
+   "image": "https://static.mydealz.de/threads/raw/xRq8I/2881442_1/re/150x150/qt/55/2881442_1.jpg",
+   "category": "Fashion & Accessoires",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 113,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-28T15:12:14+00:00",
+   "snippet": "ICRUSH \"Halskette, Goldschlappen, Reebok\" ( SSIO – hör nicht dieses lied ...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-28T15:40:18.881233+00:00",
    "alerted": false
   },
   {
@@ -2228,34 +2285,6 @@
    "saving_eur": null,
    "first_seen": "2026-11-25T16:45:35.714086+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.mydealz.de/deals/esn-black-week-gestartet-bis-zu-70-mit-code-esn-2878594",
-   "title": "ESN Black Week gestartet – bis zu -70% mit Code ESN",
-   "link": "https://www.mydealz.de/deals/esn-black-week-gestartet-bis-zu-70-mit-code-esn-2878594",
-   "price": "",
-   "currency": "€",
-   "merchant": "ESN",
-   "image": "https://static.mydealz.de/threads/raw/r0ix5/2878594_1/re/150x150/qt/55/2878594_1.jpg",
-   "category": "Sport & Outdoor",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 109,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-25T15:21:32+00:00",
-   "snippet": "ESN ESN Black Week ist seit heute 12 Uhr live. Zeitraum: 22.11.2026 (12 Uhr) bis 02.12.2026 (17 Uhr) Rabatte: Daily Deals bis zu -70% (jeden Ta...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-25T15:37:35.062440+00:00",
-   "alerted": false
   }
  ]
 }
