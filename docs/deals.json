@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:40:18.881233+00:00",
+ "updated": "2026-11-28T16:29:34.571313+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1064,7 +1064,7 @@
    "category": "Fashion & Accessoires",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 113,
+   "temperature": 120,
    "discount": 70,
    "price_value": null,
    "was_price": null,
