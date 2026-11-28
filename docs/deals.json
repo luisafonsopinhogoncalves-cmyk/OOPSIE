@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:58:20.244885+00:00",
+ "updated": "2026-11-28T21:44:03.133807+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -405,34 +405,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.mydealz.de/deals/mini-a-ture-matwang-kinder-winterjacke-mit-fleecefutter-fur-6899-eur-zzgl-versand-2881926",
-   "title": "MINI A TURE MATWANG Kinder-Winterjacke mit Fleecefutter für 68,99 € zzgl. Versand",
-   "link": "https://www.mydealz.de/deals/mini-a-ture-matwang-kinder-winterjacke-mit-fleecefutter-fur-6899-eur-zzgl-versand-2881926",
-   "price": "78,99€",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.mydealz.de/threads/raw/vTA2w/2881926_1/re/150x150/qt/55/2881926_1.jpg",
-   "category": "Fashion & Accessoires",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 78.99,
-   "was_price": 263.3,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-25T21:25:53+00:00",
-   "snippet": "78,99€ Bei MINI A TURE habe ich die MATWANG in Aloegrün für 68,99 € entdeckt. Der Shop gibt als regulären Preis 229,95 € an – das sind rund 70 % Rabatt. Für nasse Kita-Tage finde ich die 12.000 mm Wassersäule und die ver",
-   "currency_code": "EUR",
-   "saving": 184.31,
-   "saving_eur": 184.31,
-   "first_seen": "2026-11-25T21:41:31.585754+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-tretorn-leia-coat-21985",
    "title": "70% rabatt på Tretorn Leia Coat",
    "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-tretorn-leia-coat-21985",
@@ -628,6 +600,34 @@
    "saving": 115.2,
    "saving_eur": 115.2,
    "first_seen": "2026-11-26T23:47:52.633383+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/sleeves-ultimate-guard-katana-lot-de-100-pochettes-tcg-couleur-obsidian-shard-3474051",
+   "title": "Lot de 100 pochettes TCG Sleeves Ultimate Guard Katana Couleur Obsidian Shard",
+   "link": "https://www.dealabs.com/bons-plans/sleeves-ultimate-guard-katana-lot-de-100-pochettes-tcg-couleur-obsidian-shard-3474051",
+   "price": "6,50€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static-pepper.dealabs.com/threads/raw/yOKaB/3474051_1/re/150x150/qt/55/3474051_1.jpg",
+   "category": "Culture & Divertissement",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 94,
+   "price_value": 6.5,
+   "was_price": 115.42,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"erreur de prix\""
+   ],
+   "posted": "2026-11-28T20:53:35+00:00",
+   "snippet": "6,50€ - Amazon Je ne sais pas si c'est une erreur de prix ou quoi mais normalement c'est 2x plus cher elles sont vraiment de bonne qualité je les utilises pour Cyberpunk tcg, ça facilite bien le melange de deck Ultimate ",
+   "currency_code": "EUR",
+   "saving": 108.92,
+   "saving_eur": 108.92,
+   "first_seen": "2026-11-28T21:44:03.133807+00:00",
    "alerted": false
   },
   {
@@ -938,6 +938,34 @@
    "saving": 279.3,
    "saving_eur": 62.51,
    "first_seen": "2026-11-27T14:04:05.041096+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/the-red-zone-40-80-off-clearance-eg-merino-gloves-fjern-fleece-ps1999-hoka-nike-rab-the-north-face-etc-examples-in-description-5048642",
+   "title": "The Red Zone: 40-80% Off Clearance e.g Merino Gloves | Fjern Fleece £19.99 | Hoka, Nike, Rab, The North Face etc (Examples in Description)",
+   "link": "https://www.hotukdeals.com/deals/the-red-zone-40-80-off-clearance-eg-merino-gloves-fjern-fleece-ps1999-hoka-nike-rab-the-north-face-etc-examples-in-description-5048642",
+   "price": "£12.99",
+   "currency": "£",
+   "merchant": "SportPursuit",
+   "image": "https://images.hotukdeals.com/threads/raw/lnGY3/5048642_1/re/150x150/qt/55/5048642_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 101,
+   "discount": 80,
+   "price_value": 12.99,
+   "was_price": 64.95,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-11-28T21:38:33+00:00",
+   "snippet": "£12.99 - SportPursuit The Red Zone: 40-80% Off Clearance. Examples Below. <a href=\"https://www.sportpursuit.com/catalog/product/view/id/3544042/?_gl=1*dgi...",
+   "currency_code": "GBP",
+   "saving": 51.96,
+   "saving_eur": 62.22,
+   "first_seen": "2026-11-28T21:44:03.133807+00:00",
    "alerted": false
   },
   {
