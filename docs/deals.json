@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:03:54.084099+00:00",
+ "updated": "2026-11-28T20:58:20.244885+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -262,6 +262,34 @@
    "saving": 297.5,
    "saving_eur": 297.5,
    "first_seen": "2026-11-26T22:49:36.380522+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/rabanne-1-million-elixir-100-ml-voor-maar-6791-en-meer-korting-in-de-app-430127",
+   "title": "Rabanne 1 Million Elixir 100 ML voor maar 67,91 (en meer korting in de app)",
+   "link": "https://nl.pepper.com/aanbiedingen/rabanne-1-million-elixir-100-ml-voor-maar-6791-en-meer-korting-in-de-app-430127",
+   "price": "€67,91",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static.pepper.com/threads/raw/uXwWs/430127_1/re/150x150/qt/55/430127_1.jpg",
+   "category": "Beauty & Gezondheid",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 81,
+   "price_value": 67.91,
+   "was_price": 359.0,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"prijsfout\""
+   ],
+   "posted": "2026-11-28T20:28:03+00:00",
+   "snippet": "€67,91 Volgens mij is dit 1 van de laagste prijzen ooit voor 100 ml 1 million Elixir. De prijs was gisteren nog wat lager (rond de 64 euro, maar kan ook een prijsfout zijn geweest). In de app krijg je nog iets meer korti",
+   "currency_code": "EUR",
+   "saving": 291.09,
+   "saving_eur": 291.09,
+   "first_seen": "2026-11-28T20:58:20.244885+00:00",
    "alerted": false
   },
   {
@@ -855,34 +883,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/isolat-de-proteine-de-soja-hsn-2kg-76-de-proteines-3469454",
-   "title": "Isolat de Protéine de Soja HSN - 2 Kg - 76% de protéines",
-   "link": "https://www.dealabs.com/bons-plans/isolat-de-proteine-de-soja-hsn-2kg-76-de-proteines-3469454",
-   "price": "20,30€",
-   "currency": "€",
-   "merchant": "HSN Store",
-   "image": "https://static-pepper.dealabs.com/threads/raw/PRH4u/3469454_1/re/150x150/qt/55/3469454_1.jpg",
-   "category": "Sports & Plein air",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 76,
-   "price_value": 20.3,
-   "was_price": 84.58,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "76% off"
-   ],
-   "posted": "2026-11-25T20:18:03+00:00",
-   "snippet": "20,30€ - HSN Store Livraison gratuite à partir de 60€ N'hsitez pas à me demander un code parrain pour économiser 5 € dès 50 € d'achat • Isolat de protéine de soja • Profil complet en acides aminés • Teneur élevée en prot",
-   "currency_code": "EUR",
-   "saving": 64.28,
-   "saving_eur": 64.28,
-   "first_seen": "2026-11-25T20:36:49.596568+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/black-friday-na-oficjalnej-stronie-lee-jeansy-po-11970-do-70-na-wszystko-okazja-zbiorcza-jeansy-1403042",
    "title": "Black Friday na oficjalnej stronie Lee - Jeansy po 119,70 / do -70% na wszystko / okazja zbiorcza Jeansy",
    "link": "https://www.pepper.pl/promocje/black-friday-na-oficjalnej-stronie-lee-jeansy-po-11970-do-70-na-wszystko-okazja-zbiorcza-jeansy-1403042",
@@ -1051,6 +1051,34 @@
    "saving": 231.0,
    "saving_eur": 51.52,
    "first_seen": "2026-11-27T09:41:25.849648+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/solo-stove-sammeldeal-bis-zu-82-rabatt-auf-die-uvp-2885016",
+   "title": "Solo Stove Sammeldeal - bis zu 82% Rabatt auf die UVP",
+   "link": "https://www.mydealz.de/deals/solo-stove-sammeldeal-bis-zu-82-rabatt-auf-die-uvp-2885016",
+   "price": "",
+   "currency": "€",
+   "merchant": "kamdi24",
+   "image": "https://static.mydealz.de/threads/raw/9sF46/2885016_1/re/150x150/qt/55/2885016_1.jpg",
+   "category": "Home & Living",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 82,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "82% off"
+   ],
+   "posted": "2026-11-28T20:55:48+00:00",
+   "snippet": "kamdi24 Auf der verlinkten Black-Friday-Aktionsseite von kamdi24 lassen sich die Solo-Stove-Angebote über die Suche oder Markenauswahl filtern. Im Sortiment finden sich reduzierte Feuerstellen, Campingkocher, Töpfe und w",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-28T20:58:20.244885+00:00",
    "alerted": false
   },
   {
