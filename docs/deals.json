@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:27:22.243693+00:00",
+ "updated": "2026-11-28T23:15:25.280939+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -179,34 +179,6 @@
    "saving_eur": 579.64,
    "first_seen": "2026-11-27T09:41:25.849648+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/hifiman-black-friday-tot-77-korting-15-extra-op-open-boxrefurbished-gratis-cadeau-429377",
-   "title": "HIFIMAN Black Friday – Tot 77% korting + 15% extra op open-box/refurbished + gratis cadeau",
-   "link": "https://nl.pepper.com/aanbiedingen/hifiman-black-friday-tot-77-korting-15-extra-op-open-boxrefurbished-gratis-cadeau-429377",
-   "price": "€169",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.pepper.com/threads/raw/ipOGf/429377_1/re/150x150/qt/55/429377_1.jpg",
-   "category": "Elektronica",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 142,
-   "discount": 77,
-   "price_value": 169.0,
-   "was_price": 734.78,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "77% off"
-   ],
-   "posted": "2026-11-26T08:12:06+00:00",
-   "snippet": "€169 Bij de officiële Europese webshop van HIFIMAN loopt momenteel een Black Friday-actie met flinke kortingen op planaire hoofdtelefoons, DAC's en versterkers.</...",
-   "currency_code": "EUR",
-   "saving": 565.78,
-   "saving_eur": 565.78,
-   "first_seen": "2026-11-25T22:38:11.865422+00:00",
-   "alerted": false
   },
   {
    "id": "https://www.dealabs.com/bons-plans/barbecue-gaz-weber-traveler-3470387",
@@ -1007,7 +979,7 @@
    "category": "Fashion & Accessories",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 114,
+   "temperature": 116,
    "discount": 80,
    "price_value": 12.99,
    "was_price": 64.95,
