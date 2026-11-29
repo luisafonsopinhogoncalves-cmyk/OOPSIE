@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:59:52.250128+00:00",
+ "updated": "2026-11-29T21:48:03.845841+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -64,6 +64,34 @@
    "saving": 3959.92,
    "saving_eur": 4727.98,
    "first_seen": "2026-11-27T00:59:51.025772+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/sony-a7r-v-alpha-7r-v-2885651",
+   "title": "Sony a7R V Alpha 7R V",
+   "link": "https://www.mydealz.de/deals/sony-a7r-v-alpha-7r-v-2885651",
+   "price": "2.591,32€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.mydealz.de/threads/raw/16Dk6/2885651_1/re/150x150/qt/55/2885651_1.jpg",
+   "category": "Elektronik",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 32,
+   "price_value": 2591.32,
+   "was_price": 3788.0,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-11-29T21:27:52+00:00",
+   "snippet": "2.591,32€ - Amazon Von unterweg reingestellt Bei Amazon gibt es aktuell die Sony Alpha 7R V zum außergewöhnlich günstigen Preis von 2.591,32 €. 61 MP Vollformatsensor KI-gestützter Autofokus 9,44 Millionen Bildpunkte im ",
+   "currency_code": "EUR",
+   "saving": 1196.68,
+   "saving_eur": 1196.68,
+   "first_seen": "2026-11-29T21:48:03.845841+00:00",
    "alerted": false
   },
   {
