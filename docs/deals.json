@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:40:24.848909+00:00",
+ "updated": "2026-11-29T23:28:13.381123+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -178,34 +178,6 @@
    "saving_eur": 579.64,
    "first_seen": "2026-11-27T09:41:25.849648+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/amazon-exemple-carte-cadeau-zalando-de-150-eur-a-12750-eur-15-cumulable-avec-les-promos-en-cours-3470982",
-   "title": "Carte cadeau Zalando de 150€",
-   "link": "https://www.dealabs.com/bons-plans/amazon-exemple-carte-cadeau-zalando-de-150-eur-a-12750-eur-15-cumulable-avec-les-promos-en-cours-3470982",
-   "price": "127,50€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/1dHmh/3470982_1/re/150x150/qt/55/3470982_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 152,
-   "discount": 70,
-   "price_value": 127.5,
-   "was_price": 425.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-27T08:03:06+00:00",
-   "snippet": "127,50€ - Amazon En ce moment, Zalando propose ses offres Black Friday avec des réductions annoncées jusqu’à -70 % sur une large sélection. En parallèle, Amazon...",
-   "currency_code": "EUR",
-   "saving": 297.5,
-   "saving_eur": 297.5,
-   "first_seen": "2026-11-26T22:49:36.380522+00:00",
-   "alerted": false
   },
   {
    "id": "https://nl.pepper.com/aanbiedingen/rabanne-1-million-elixir-100-ml-voor-maar-6791-en-meer-korting-in-de-app-430127",
@@ -572,6 +544,34 @@
    "saving_eur": 120.44,
    "first_seen": "2026-11-28T19:10:57.232625+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/zwilling-standmixer-schwarz-1200-watt-14-l-2885689",
+   "title": "ZWILLING Standmixer Schwarz (1200 Watt, 1.4 l) - Preisfehler",
+   "link": "https://www.mydealz.de/deals/zwilling-standmixer-schwarz-1200-watt-14-l-2885689",
+   "price": "42,98€",
+   "currency": "€",
+   "merchant": "MediaMarkt",
+   "image": "https://static.mydealz.de/threads/raw/2QE89/2885689_1/re/150x150/qt/55/2885689_1.jpg",
+   "category": "Home & Living",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 207,
+   "discount": 73,
+   "price_value": 42.98,
+   "was_price": 159.99,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-11-29T23:08:35+00:00",
+   "snippet": "42,98€ - MediaMarkt ZWILLING 1008861 Standmixer Schwarz (1200 Watt, 1.4 l) Produktbeschreibung • Kraftvoller 1200-Watt-Hochleistungsmotor für Mixen ohne Le...",
+   "currency_code": "EUR",
+   "saving": 117.01,
+   "saving_eur": 117.01,
+   "first_seen": "2026-11-29T23:28:13.381123+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.dealabs.com/bons-plans/jusqua-80-sur-une-selection-darticles-ex-maquette-rafale-c-echelle-172-eme-a-2880-eur-3471121",
@@ -1025,6 +1025,62 @@
    "alerted": false
   },
   {
+   "id": "https://www.preispirat.ch/?p=779359",
+   "title": "Bis zu 70% Rabatt auf Sextoys & Dessous",
+   "link": "https://www.preispirat.ch/bis-zu-70-rabatt-auf-sextoys-dessous-16/",
+   "price": "",
+   "currency": "CHF",
+   "merchant": "",
+   "image": "",
+   "category": "Verschiedenes",
+   "source": "Preispirat",
+   "country": "Switzerland",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-29T22:45:00+00:00",
+   "snippet": "Profitiere von bis zu 70% Rabatt zur Cyber Week 2026 bei Amorana. Jetzt beim Loveshop Nr. 1 der Schweiz bestellen. Denn mit den Produkten von Amorana sorgst du garantiert für lustvolle Momente - alleine und auch zu zweit",
+   "currency_code": "CHF",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T23:28:13.381123+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.preispirat.ch/?p=782456",
+   "title": "Bis zu 80% Rabatt + Gutscheincodes",
+   "link": "https://www.preispirat.ch/bis-zu-80-rabatt-gutscheincodes-10/",
+   "price": "",
+   "currency": "CHF",
+   "merchant": "",
+   "image": "",
+   "category": "Home Entertainment & Foto",
+   "source": "Preispirat",
+   "country": "Switzerland",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-11-29T22:45:00+00:00",
+   "snippet": "Profitiert bis zum 03.12. mit folgenden Gutscheincodes von zusätzlichem Rabatt: OTSBFCH03: CHF 3.- Rabatt ab CHF 18.-Bestellwert OTSBFCH07: CHF 5.- Rabatt ab CHF 28.-Bestellwert OTSBFCH13: CHF 11.- Rabatt ab CHF 67.- Bes",
+   "currency_code": "CHF",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T23:28:13.381123+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.mydealz.de/deals/hm-cyber-monday-bis-zu-75-auf-ausgewahlte-artikel-2885681",
    "title": "H&M Cyber Monday: Bis zu -75 % auf ausgewählte Artikel!",
    "link": "https://www.mydealz.de/deals/hm-cyber-monday-bis-zu-75-auf-ausgewahlte-artikel-2885681",
@@ -1063,7 +1119,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 148,
+   "temperature": 208,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2088,62 +2144,6 @@
    "saving_eur": null,
    "first_seen": "2026-11-27T02:22:38.473548+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.preispirat.ch/?p=779355",
-   "title": "Bis zu 70% Rabatt auf Sextoys & Dessous",
-   "link": "https://www.preispirat.ch/bis-zu-70-rabatt-auf-sextoys-dessous-14/",
-   "price": "",
-   "currency": "CHF",
-   "merchant": "",
-   "image": "",
-   "category": "Verschiedenes",
-   "source": "Preispirat",
-   "country": "Switzerland",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-26T22:45:00+00:00",
-   "snippet": "Profitiere von bis zu 70% Rabatt zu Black Friday 2026 bei Amorana. Jetzt beim Loveshop Nr. 1 der Schweiz bestellen. Denn mit den Produkten von Amorana sorgst du garantiert für lustvolle Momente - alleine und auch zu zwei",
-   "currency_code": "CHF",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-26T22:49:36.380522+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.preispirat.ch/?p=779981",
-   "title": "Jetzt Deals mit bis zu 70% sichern",
-   "link": "https://www.preispirat.ch/jetzt-deals-mit-bis-zu-70-sichern/",
-   "price": "",
-   "currency": "CHF",
-   "merchant": "",
-   "image": "",
-   "category": "Fashion & Schmuck",
-   "source": "Preispirat",
-   "country": "Switzerland",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-26T22:45:00+00:00",
-   "snippet": "Jetzt wird abgeräumt: Entdecke Deals bei EMP mit bis zu 70% Rabatt und hol dir deine liebsten Bandshirts, Accessoires und Styles zum Hammerpreis",
-   "currency_code": "CHF",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-26T22:49:36.380522+00:00",
-   "alerted": false
   }
  ]
 }
