@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:48:03.845841+00:00",
+ "updated": "2026-11-29T22:40:24.848909+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1025,6 +1025,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/hm-cyber-monday-bis-zu-75-auf-ausgewahlte-artikel-2885681",
+   "title": "H&M Cyber Monday: Bis zu -75 % auf ausgewählte Artikel!",
+   "link": "https://www.mydealz.de/deals/hm-cyber-monday-bis-zu-75-auf-ausgewahlte-artikel-2885681",
+   "price": "",
+   "currency": "€",
+   "merchant": "H&amp;M",
+   "image": "https://static.mydealz.de/threads/raw/RzsdB/2885681_1/re/150x150/qt/55/2885681_1.jpg",
+   "category": "Fashion & Accessoires",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-11-29T22:25:44+00:00",
+   "snippet": "H&M Zum Cyber Monday gibt es bei H&M aktuell bis zu 75 % Rabatt auf ausgewählte Artikel. Ideal für Wintermode, Basics, Party-Outfits oder Geschenke. Damen Männer Neugeborene Mädchen 2-8 Jahre Mädchen 9-14 Jahre Jungen 2-",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T22:40:24.848909+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/hm-cyber-monday-tot-70-korting-op-geselecteerde-items-430236",
    "title": "[H&M] Cyber monday tot -70% korting op geselecteerde items",
    "link": "https://nl.pepper.com/aanbiedingen/hm-cyber-monday-tot-70-korting-op-geselecteerde-items-430236",
@@ -1035,7 +1063,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 148,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1044,7 +1072,7 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-11-29T20:37:05+00:00",
+   "posted": "2026-11-29T21:54:33+00:00",
    "snippet": "H&M Link werkt nog niet. Geldig t/m 30-11-2026 in de H&M app en op HM.com zolang de voorraad strekt.",
    "currency_code": "EUR",
    "saving": null,
