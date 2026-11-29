@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:15:25.280939+00:00",
+ "updated": "2026-11-29T00:00:16.582548+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -428,7 +428,7 @@
    "snippet": "749,70kr - Booztlet Just nu är det 70% rabatt på Tretorn Leia Coat i färgen Jet Black. Dunkappan kostar nu 749,70 kr istället för 2 499 kr, vilket innebär en besparing på 1 749,...",
    "currency_code": "SEK",
    "saving": 1749.3,
-   "saving_eur": 156.08,
+   "saving_eur": 152.19,
    "first_seen": "2026-11-26T11:08:09.306122+00:00",
    "alerted": false
   },
@@ -969,34 +969,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/the-red-zone-40-80-off-clearance-eg-merino-gloves-fjern-fleece-ps1999-hoka-nike-rab-the-north-face-etc-examples-in-description-5048642",
-   "title": "The Red Zone: 40-80% Off Clearance e.g Merino Gloves | Fjern Fleece £19.99 | Hoka, Nike, Rab, The North Face etc (Examples in Description)",
-   "link": "https://www.hotukdeals.com/deals/the-red-zone-40-80-off-clearance-eg-merino-gloves-fjern-fleece-ps1999-hoka-nike-rab-the-north-face-etc-examples-in-description-5048642",
-   "price": "£12.99",
-   "currency": "£",
-   "merchant": "SportPursuit",
-   "image": "https://images.hotukdeals.com/threads/raw/lnGY3/5048642_1/re/150x150/qt/55/5048642_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 116,
-   "discount": 80,
-   "price_value": 12.99,
-   "was_price": 64.95,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-11-28T21:38:33+00:00",
-   "snippet": "£12.99 - SportPursuit The Red Zone: 40-80% Off Clearance. Examples Below. <a href=\"https://www.sportpursuit.com/catalog/product/view/id/3544042/?_gl=1*dgi...",
-   "currency_code": "GBP",
-   "saving": 51.96,
-   "saving_eur": 62.22,
-   "first_seen": "2026-11-28T21:44:03.133807+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/the-north-face-up-to-70-off-clothing-footwear-sale-eg-jersey-top-tetsu-jacket-ps5399-mens-siurana-insulated-jacket-ps6799-5048915",
    "title": "The North Face up to 70% off Clothing & Footwear Sale eg Jersey top / Tetsu Jacket £53.99 / Men's Siurana Insulated Jacket £67.99",
    "link": "https://www.hotukdeals.com/deals/the-north-face-up-to-70-off-clothing-footwear-sale-eg-jersey-top-tetsu-jacket-ps5399-mens-siurana-insulated-jacket-ps6799-5048915",
@@ -1022,6 +994,34 @@
    "saving": 51.31,
    "saving_eur": 61.26,
    "first_seen": "2026-11-27T12:45:28.996629+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/the-red-zone-40-80-off-clearance-eg-merino-gloves-fjern-fleece-ps1999-hoka-nike-rab-the-north-face-etc-examples-in-description-5048642",
+   "title": "The Red Zone: 40-80% Off Clearance e.g Merino Gloves | Fjern Fleece £19.99 | Hoka, Nike, Rab, The North Face etc (Examples in Description)",
+   "link": "https://www.hotukdeals.com/deals/the-red-zone-40-80-off-clearance-eg-merino-gloves-fjern-fleece-ps1999-hoka-nike-rab-the-north-face-etc-examples-in-description-5048642",
+   "price": "£12.99",
+   "currency": "£",
+   "merchant": "SportPursuit",
+   "image": "https://images.hotukdeals.com/threads/raw/lnGY3/5048642_1/re/150x150/qt/55/5048642_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 127,
+   "discount": 80,
+   "price_value": 12.99,
+   "was_price": 64.95,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-11-28T21:38:33+00:00",
+   "snippet": "£12.99 - SportPursuit The Red Zone: 40-80% Off Clearance. Examples Below. <a href=\"https://www.sportpursuit.com/catalog/product/view/id/3544042/?_gl=1*dgi...",
+   "currency_code": "GBP",
+   "saving": 51.96,
+   "saving_eur": 60.79,
+   "first_seen": "2026-11-28T21:44:03.133807+00:00",
    "alerted": false
   },
   {
@@ -2312,34 +2312,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-26T11:08:09.306122+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/recopilacion-black-friday-primor-olaplex-cerave-neutrogena-lancome-clarins-hasta-un-77-desde-965-eur-2090166",
-   "title": "Recopilación Black Friday Primor: Olaplex, CeraVe, Neutrogena, Lancôme, Clarins… hasta un -77 % (desde 9,65 €)",
-   "link": "https://www.chollometro.com/ofertas/recopilacion-black-friday-primor-olaplex-cerave-neutrogena-lancome-clarins-hasta-un-77-desde-965-eur-2090166",
-   "price": "",
-   "currency": "€",
-   "merchant": "Primor",
-   "image": "https://static.chollometro.com/threads/raw/ZiLGj/2090166_1/re/150x150/qt/55/2090166_1.jpg",
-   "category": "Salud y belleza",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 197,
-   "discount": 77,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "77% off"
-   ],
-   "posted": "2026-11-25T23:08:04+00:00",
-   "snippet": "Primor Lo que te recomienda tu influencer favorita, pero sin pagar el precio de la influencer. CUIDADO FACIAL • Elizabeth Arden Visible Differe...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-25T23:32:42.893426+00:00",
    "alerted": false
   }
  ]
