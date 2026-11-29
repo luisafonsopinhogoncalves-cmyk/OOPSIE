@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:48:05.338238+00:00",
+ "updated": "2026-11-29T11:44:27.674714+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -345,34 +345,6 @@
    "saving": 131.63,
    "saving_eur": 157.63,
    "first_seen": "2026-11-28T22:27:22.243693+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-tretorn-leia-coat-21985",
-   "title": "70% rabatt på Tretorn Leia Coat",
-   "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-tretorn-leia-coat-21985",
-   "price": "749,70kr",
-   "currency": "kr",
-   "merchant": "Booztlet",
-   "image": "https://static.pepperdeals.se/threads/raw/rxDur/21985_1/re/150x150/qt/55/21985_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 151,
-   "discount": 70,
-   "price_value": 749.7,
-   "was_price": 2499.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-27T10:21:25+00:00",
-   "snippet": "749,70kr - Booztlet Just nu är det 70% rabatt på Tretorn Leia Coat i färgen Jet Black. Dunkappan kostar nu 749,70 kr istället för 2 499 kr, vilket innebär en besparing på 1 749,...",
-   "currency_code": "SEK",
-   "saving": 1749.3,
-   "saving_eur": 156.08,
-   "first_seen": "2026-11-26T11:08:09.306122+00:00",
    "alerted": false
   },
   {
@@ -2311,62 +2283,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-26T12:13:08.094128+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/dungeons-dragons-forgotten-realms-heroes-of-faerun-adventures-in-faerun-laagste-prijs-ooit-ongeveer-75-korting-per-boek-429462",
-   "title": "Dungeons & Dragons Forgotten Realms: Heroes of Faerun & Adventures in Faerun laagste prijs ooit (ongeveer 75-80% korting per boek)",
-   "link": "https://nl.pepper.com/aanbiedingen/dungeons-dragons-forgotten-realms-heroes-of-faerun-adventures-in-faerun-laagste-prijs-ooit-ongeveer-75-korting-per-boek-429462",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon.es",
-   "image": "https://static.pepper.com/threads/raw/aU2sz/429462_1/re/150x150/qt/55/429462_1.jpg",
-   "category": "Familie & Kinderen",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 81,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "81% off"
-   ],
-   "posted": "2026-11-26T11:05:57+00:00",
-   "snippet": "Amazon.es Via de Spaanse Amazon. Ik kan helaas de preciese prijzen niet meer zien, maar dit is echt een ultiem koopje als je D&D avonturen in the Forgotten Realms wil spelen. Boek voor spelers : ongeveer 9,50, zo'n 81% k",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-26T11:08:09.306122+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/tot-77-korting-levis-dames-jeans-oa-ribcage-superlow-retro-high-429413",
-   "title": "Tot 77% korting Levi's dames jeans (o.a. Ribcage, Superlow & Retro High)",
-   "link": "https://nl.pepper.com/aanbiedingen/tot-77-korting-levis-dames-jeans-oa-ribcage-superlow-retro-high-429413",
-   "price": "",
-   "currency": "€",
-   "merchant": "Lounge by Zalando",
-   "image": "https://static.pepper.com/threads/raw/tCTU3/429413_1/re/150x150/qt/55/429413_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 77,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "77% off"
-   ],
-   "posted": "2026-11-26T10:02:02+00:00",
-   "snippet": "Lounge by Zalando Bij Lounge by Zalando loopt een Levi's-actie voor dames met tot 77% korting op jeans, van skinny tot wide leg en loose fit. Je moet ingelogd zijn als (gratis) Lounge-lid. Zolang de voorraad strekt. Voor",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-26T11:08:09.306122+00:00",
    "alerted": false
   }
  ]
