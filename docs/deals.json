@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:44:27.674714+00:00",
+ "updated": "2026-11-29T12:41:14.971146+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -345,6 +345,34 @@
    "saving": 131.63,
    "saving_eur": 157.63,
    "first_seen": "2026-11-28T22:27:22.243693+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-tretorn-leia-coat-21985",
+   "title": "70% rabatt på Tretorn Leia Coat",
+   "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-tretorn-leia-coat-21985",
+   "price": "749,70kr",
+   "currency": "kr",
+   "merchant": "Booztlet",
+   "image": "https://static.pepperdeals.se/threads/raw/rxDur/21985_1/re/150x150/qt/55/21985_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 151,
+   "discount": 70,
+   "price_value": 749.7,
+   "was_price": 2499.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-27T10:21:25+00:00",
+   "snippet": "749,70kr - Booztlet Just nu är det 70% rabatt på Tretorn Leia Coat i färgen Jet Black. Dunkappan kostar nu 749,70 kr istället för 2 499 kr, vilket innebär en besparing på 1 749,...",
+   "currency_code": "SEK",
+   "saving": 1749.3,
+   "saving_eur": 156.08,
+   "first_seen": "2026-11-29T12:41:14.971146+00:00",
    "alerted": false
   },
   {
@@ -2255,34 +2283,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-26T13:39:23.478500+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/70-korting-bij-parra-429471",
-   "title": "tot 70% korting Byparra.com",
-   "link": "https://nl.pepper.com/aanbiedingen/70-korting-bij-parra-429471",
-   "price": "",
-   "currency": "€",
-   "merchant": "Byparra.com",
-   "image": "https://static.pepper.com/threads/raw/F4mxe/429471_1/re/150x150/qt/55/429471_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-26T11:53:59+00:00",
-   "snippet": "Byparra.com https://www.byparra.com/collections/sale tot 70% korting",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-26T12:13:08.094128+00:00",
    "alerted": false
   }
  ]
