@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:13:20.291886+00:00",
+ "updated": "2026-11-29T20:09:20.207224+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -92,34 +92,6 @@
    "saving": 1179.1,
    "saving_eur": 1179.1,
    "first_seen": "2026-11-27T00:59:51.025772+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/tradingview-premium-13-meses-por-252-70-black-friday-hasta-80-en-todos-los-planes-1-mes-gratis-2092066",
-   "title": "TradingView Premium 13 meses por 252$ (-70%) – Black Friday, hasta -80% en todos los planes + 1 mes gratis",
-   "link": "https://www.chollometro.com/ofertas/tradingview-premium-13-meses-por-252-70-black-friday-hasta-80-en-todos-los-planes-1-mes-gratis-2092066",
-   "price": "252€",
-   "currency": "€",
-   "merchant": "TradingView",
-   "image": "https://static.chollometro.com/threads/raw/Ch792/2092066_1/re/150x150/qt/55/2092066_1.jpg",
-   "category": "Finanzas y seguros",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 198,
-   "discount": 80,
-   "price_value": 252.0,
-   "was_price": 1260.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-11-27T09:59:48+00:00",
-   "snippet": "252€ - TradingView Vuelve el Black Friday de TradingView con descuentos de hasta el 80% y un mes extra gratis (13 meses por el precio de 12): • Essential: 126$ (-30%) → 9...",
-   "currency_code": "EUR",
-   "saving": 1008.0,
-   "saving_eur": 1008.0,
-   "first_seen": "2026-11-26T19:57:33.798899+00:00",
    "alerted": false
   },
   {
@@ -826,6 +798,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-sur-xbox-series-xs-et-pc-dematerialise-3474776",
+   "title": "Hogwarts Legacy: L'Héritage de Poudlard sur Xbox Series X|S et PC (Dématérialisé)",
+   "link": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-sur-xbox-series-xs-et-pc-dematerialise-3474776",
+   "price": "7,49€",
+   "currency": "€",
+   "merchant": "Xbox Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/MfC0Z/3474776_1/re/150x150/qt/55/3474776_1.jpg",
+   "category": "Consoles & Jeux vidéo",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 7.49,
+   "was_price": 74.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-11-29T19:49:02+00:00",
+   "snippet": "7,49€ - Xbox Store Prix : 7,49 € au lieu de 74,99 € (-90 %) Offre valable jusqu'au 03/12/2026 Hogwarts Legacy : L'Héritage de Poudlard est un RPG d'action-aventure immersif en monde ouvert. Lien direct : https://www.xbox",
+   "currency_code": "EUR",
+   "saving": 67.5,
+   "saving_eur": 67.5,
+   "first_seen": "2026-11-29T20:09:20.207224+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepper.pl/promocje/black-friday-na-oficjalnej-stronie-lee-jeansy-po-11970-do-70-na-wszystko-okazja-zbiorcza-jeansy-1403042",
    "title": "Black Friday na oficjalnej stronie Lee - Jeansy po 119,70 / do -70% na wszystko / okazja zbiorcza Jeansy",
    "link": "https://www.pepper.pl/promocje/black-friday-na-oficjalnej-stronie-lee-jeansy-po-11970-do-70-na-wszystko-okazja-zbiorcza-jeansy-1403042",
@@ -1022,6 +1022,34 @@
    "saving": 231.0,
    "saving_eur": 51.52,
    "first_seen": "2026-11-27T09:41:25.849648+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-24-descuentos-del-88-al-50-como-nuevo-y-muy-bueno-2096737",
+   "title": "Selección Cazachollos Amazon Segunda Mano 24 (Descuentos del 88% al 50% · Como Nuevo y Muy Bueno)",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-24-descuentos-del-88-al-50-como-nuevo-y-muy-bueno-2096737",
+   "price": "",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/xO1h0/2096737_1/re/150x150/qt/55/2096737_1.jpg",
+   "category": "Hogar, vivienda y oficina",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 88,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "88% off"
+   ],
+   "posted": "2026-11-29T19:46:17+00:00",
+   "snippet": "Amazon ¡Nueva entrega #24 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -88% hasta el -50%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T20:09:20.207224+00:00",
    "alerted": false
   },
   {
