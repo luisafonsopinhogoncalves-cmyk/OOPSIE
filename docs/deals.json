@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:20:20.976253+00:00",
+ "updated": "2026-11-29T17:16:54.814780+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -966,34 +966,6 @@
    "saving": 242.1,
    "saving_eur": 54.19,
    "first_seen": "2026-11-28T13:57:45.287309+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/digimon-story-cyber-sleuth-complete-edition-sur-nintendo-switch-dematerialise-3468974",
-   "title": "Digimon Story Cyber Sleuth: Complete Edition sur Nintendo Switch (Dématérialisé)",
-   "link": "https://www.dealabs.com/bons-plans/digimon-story-cyber-sleuth-complete-edition-sur-nintendo-switch-dematerialise-3468974",
-   "price": "5,99€",
-   "currency": "€",
-   "merchant": "Nintendo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Nq7ZO/3468974_1/re/150x150/qt/55/3468974_1.jpg",
-   "category": "Consoles & Jeux vidéo",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 123,
-   "discount": 90,
-   "price_value": 5.99,
-   "was_price": 59.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-11-26T16:14:53+00:00",
-   "snippet": "5,99€ - Nintendo Digimon Story Cyber Sleuth: Complete Edition passe à 5,99 € sur Nintendo eShop au lieu de 59,99 €, soit -90 %. Plateforme : Nintendo Switch.",
-   "currency_code": "EUR",
-   "saving": 54.0,
-   "saving_eur": 54.0,
-   "first_seen": "2026-11-26T16:48:16.545010+00:00",
    "alerted": false
   },
   {
@@ -2059,90 +2031,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-26T22:49:36.380522+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/up-to-85-off-the-sale-extra-10-off-ps50-send-using-code-5047703",
-   "title": "Up to 85% off the Sale + Extra 10% off £50 Send Using Code",
-   "link": "https://www.hotukdeals.com/deals/up-to-85-off-the-sale-extra-10-off-ps50-send-using-code-5047703",
-   "price": "",
-   "currency": "£",
-   "merchant": "Mango Outlet",
-   "image": "https://images.hotukdeals.com/threads/raw/QL6hD/5047703_1/re/150x150/qt/55/5047703_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 109,
-   "discount": 85,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-11-26T16:39:34+00:00",
-   "snippet": "Mango Outlet Use the Code BLACK10 when you Send £50 Women (...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-26T16:48:16.545010+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/wyprzedaz-do-85-i-dodatkowe-10-od-200-zl-z-kodem-w-outlecie-mango-at-putlet-mango-1400387",
-   "title": "Wyprzedaż do -85% i dodatkowe -10% od 200 zł z kodem w outlecie Mango @Mango Outlet",
-   "link": "https://www.pepper.pl/promocje/wyprzedaz-do-85-i-dodatkowe-10-od-200-zl-z-kodem-w-outlecie-mango-at-putlet-mango-1400387",
-   "price": "",
-   "currency": "zł",
-   "merchant": "Mango Outlet",
-   "image": "https://static.pepper.pl/threads/raw/4dKaE/1400387_1/re/150x150/qt/55/1400387_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 247,
-   "discount": 85,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-11-26T15:51:53+00:00",
-   "snippet": "Mango Outlet Wyprzedaż do -85% i dodatkowe -10% z kodem w outlecie Mango . Kod zniżkowy do wpisania i zatwierdzenia w koszyku: 10BLACK ...",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-26T16:48:16.545010+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.preisjaeger.at/gutschein/rapid-wien-1899-rabatt-im-fanshop-und-online-373504",
-   "title": "Rapid Wien: 18,99% Rabatt im Fanshop und online und 50% auf bis zu 4 Tickets gegen SV Ried am 12.12",
-   "link": "https://www.preisjaeger.at/gutschein/rapid-wien-1899-rabatt-im-fanshop-und-online-373504",
-   "price": "",
-   "currency": "€",
-   "merchant": "SK Rapid Wien",
-   "image": "https://www.preisjaeger.at/assets/img/default-merchant.svg",
-   "category": "Sport & Outdoor",
-   "source": "Preisjaeger",
-   "country": "Austria",
-   "temperature": 273,
-   "discount": 99,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "99% off"
-   ],
-   "posted": "2026-11-26T16:47:50+00:00",
-   "snippet": "SK Rapid Wien Hey PJ Rapid Wien macht den Black Friday auch dieses Jahr wieder zum Green Friday mit 18,99% Rabatt im Fanshop. Ausgenommen sind Gutscheine, Aberverkau...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-26T16:48:16.545010+00:00",
    "alerted": false
   }
  ]
