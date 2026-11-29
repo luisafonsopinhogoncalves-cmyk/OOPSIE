@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:52:07.497946+00:00",
+ "updated": "2026-11-29T14:41:53.860702+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -234,6 +234,34 @@
    "saving_eur": 291.09,
    "first_seen": "2026-11-28T20:58:20.244885+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/dysk-ssd-kingston-kc600-256-gb-25-sata-iii-blad-cenowy-1404697",
+   "title": "Dysk SSD Kingston KC600 256 GB 2.5\" SATA III - Błąd cenowy",
+   "link": "https://www.pepper.pl/promocje/dysk-ssd-kingston-kc600-256-gb-25-sata-iii-blad-cenowy-1404697",
+   "price": "175,22zł",
+   "currency": "zł",
+   "merchant": "",
+   "image": "https://static.pepper.pl/threads/raw/Bgf0S/1404697_1/re/150x150/qt/55/1404697_1.jpg",
+   "category": "Elektronika",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 87,
+   "price_value": 175.22,
+   "was_price": 1300.0,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\""
+   ],
+   "posted": "2026-11-29T13:55:39+00:00",
+   "snippet": "175,22zł Wygląda to na błąd cenowy. Czas dostawy: 2–14 dni Kingston KC600 to wydajny dysk SSD w formacie 2,5\", zaprojektowany z myślą o zapewnieniu maksymalnej responsywności systemu, szybkiego uruchamiania aplikacji ora",
+   "currency_code": "PLN",
+   "saving": 1124.78,
+   "saving_eur": 251.75,
+   "first_seen": "2026-11-29T14:41:53.860702+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.dealabs.com/bons-plans/black-friday-75-expedia-exemple-bordeaux-samedi-19-decembre-au-dimanche-20-decembre-3471976",
@@ -968,6 +996,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.dealabs.com/bons-plans/manchette-orient-les-georgettes-3474569",
+   "title": "Manchette Orient \"Les Georgettes\" - Taille M",
+   "link": "https://www.dealabs.com/bons-plans/manchette-orient-les-georgettes-3474569",
+   "price": "23,70€",
+   "currency": "€",
+   "merchant": "Les Georgettes",
+   "image": "https://static-pepper.dealabs.com/threads/raw/6qqYE/3474569_1/re/150x150/qt/55/3474569_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 23.7,
+   "was_price": 79.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-29T14:09:13+00:00",
+   "snippet": "23,70€ - Les Georgettes • Manchette personnalisable • Cuir réversible Terre cuite/ Bronze -70% durant 48h",
+   "currency_code": "EUR",
+   "saving": 55.3,
+   "saving_eur": 55.3,
+   "first_seen": "2026-11-29T14:41:53.860702+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepper.pl/promocje/hogwarts-legacy-90-na-steam-1398807",
    "title": "Hogwart's Legacy -90% na steam",
    "link": "https://www.pepper.pl/promocje/hogwarts-legacy-90-na-steam-1398807",
@@ -1050,6 +1106,62 @@
    "saving": 231.0,
    "saving_eur": 51.52,
    "first_seen": "2026-11-27T09:41:25.849648+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/new-yorker-spara-upp-till-70-rabatt-under-black-week-for-herr-22001",
+   "title": "New Yorker - Spara upp till 70% rabatt under Black Week för herr",
+   "link": "https://www.pepperdeals.se/deals/new-yorker-spara-upp-till-70-rabatt-under-black-week-for-herr-22001",
+   "price": "",
+   "currency": "kr",
+   "merchant": "New Yorker",
+   "image": "https://static.pepperdeals.se/threads/raw/1geSm/22001_1/re/150x150/qt/55/22001_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 147,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-27T10:21:37+00:00",
+   "snippet": "New Yorker BLACK WEEK hos NEW YORKER med upp till 70 % rabatt på herr! Dags att uppdatera garderoben? Nu kan du fynda massor av snygga herrkläd...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T14:41:53.860702+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/bik-bok-spara-upp-till-80-under-black-week-fran-99kr-22002",
+   "title": "Bik Bok - Spara upp till 80% under Black Week, från 99kr",
+   "link": "https://www.pepperdeals.se/deals/bik-bok-spara-upp-till-80-under-black-week-fran-99kr-22002",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Bik Bok",
+   "image": "https://static.pepperdeals.se/threads/raw/1h8ge/22002_1/re/150x150/qt/55/22002_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 143,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-11-27T10:21:31+00:00",
+   "snippet": "Bik Bok Nu kan du fynda massor av snygga plagg till riktigt fantastiska priser! Missa inte Black Week erbjudanden upp till 80% rabatt med priser från 99kr. </st...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T14:41:53.860702+00:00",
    "alerted": false
   },
   {
