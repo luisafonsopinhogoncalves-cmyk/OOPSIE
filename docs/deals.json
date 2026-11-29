@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:47:58.536669+00:00",
+ "updated": "2026-11-29T10:48:05.338238+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1050,6 +1050,62 @@
    "saving": 231.0,
    "saving_eur": 51.52,
    "first_seen": "2026-11-27T09:41:25.849648+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/coccodrillo-odziez-dziecieca-do-95-dodatkowe-30-na-wszystko-od-070-zl-fikolki-wroclavia-1404533",
+   "title": "Coccodrillo – odzież dziecięca do -95% + dodatkowe -30% na wszystko! Od 0,70 zł | Fikołki Wroclavia",
+   "link": "https://www.pepper.pl/promocje/coccodrillo-odziez-dziecieca-do-95-dodatkowe-30-na-wszystko-od-070-zl-fikolki-wroclavia-1404533",
+   "price": "",
+   "currency": "zł",
+   "merchant": "",
+   "image": "https://static.pepper.pl/threads/raw/ZJDD0/1404533_1/re/150x150/qt/55/1404533_1.jpg",
+   "category": "Rodzina i dzieci",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 95,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "95% off"
+   ],
+   "posted": "2026-11-29T10:26:18+00:00",
+   "snippet": "Świetna okazja dla rodziców! W sali zabaw Fikołki w CH Wroclavia we Wrocławiu trwa wyprzedaż odzieży dziecięcej marek Coccodrillo, Lemon Explore oraz Mokida z rabatami sięgającymi nawet 95%. Przykładowe przeceny: Rajstop",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T10:48:05.338238+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/cyber-monday-hos-hm-upp-till-70-rabatt-1000-stilar-22131",
+   "title": "Cyber Monday hos H&M - upp till 70% rabatt 1000+ stilar",
+   "link": "https://www.pepperdeals.se/deals/cyber-monday-hos-hm-upp-till-70-rabatt-1000-stilar-22131",
+   "price": "",
+   "currency": "kr",
+   "merchant": "",
+   "image": "https://static.pepperdeals.se/threads/raw/2YFp2/22131_1/re/150x150/qt/55/22131_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-29T10:18:35+00:00",
+   "snippet": "Nu börjar H&M deras Cyber Monday rea med upp till 70% rabatt på 1000+ stilar Dam - herr - barn - home - beauty",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T10:48:05.338238+00:00",
    "alerted": false
   },
   {
