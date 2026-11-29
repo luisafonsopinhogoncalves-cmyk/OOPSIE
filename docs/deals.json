@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:16:54.814780+00:00",
+ "updated": "2026-11-29T18:12:56.858050+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1119,7 +1119,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 100,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1128,7 +1128,7 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-11-29T10:18:35+00:00",
+   "posted": "2026-11-29T17:31:33+00:00",
    "snippet": "Nu börjar H&M deras Cyber Monday rea med upp till 70% rabatt på 1000+ stilar Dam - herr - barn - home - beauty",
    "currency_code": "SEK",
    "saving": null,
