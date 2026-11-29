@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:57:07.987508+00:00",
+ "updated": "2026-11-29T08:47:29.395856+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1050,6 +1050,34 @@
    "saving": 231.0,
    "saving_eur": 51.52,
    "first_seen": "2026-11-27T09:41:25.849648+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/top-games-unter-5eur-xbox-gog-nintendo-switch-2-playstation-45-steam-digital-sammeldeal-2885202",
+   "title": "Top Games unter 5€ - Xbox, GOG, Nintendo Switch, Playstation 4/5, Steam - Digital - Sammeldeal",
+   "link": "https://www.mydealz.de/deals/top-games-unter-5eur-xbox-gog-nintendo-switch-2-playstation-45-steam-digital-sammeldeal-2885202",
+   "price": "",
+   "currency": "€",
+   "merchant": "GOG",
+   "image": "https://static.mydealz.de/threads/raw/ocQAZ/2885202_1/re/150x150/qt/55/2885202_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-11-29T08:31:46+00:00",
+   "snippet": "GOG Darksiders Genesis Preis: 39,99€ → 3,99€ (-90%) Spielbeschreibung: Darksiders Genesis ist ein Action-Adventure mit Hack-and-Slash- und Rollenspielelementen. Die Geschichte spielt vor den Ereignissen des ersten Darksi",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T08:47:29.395856+00:00",
    "alerted": false
   },
   {
