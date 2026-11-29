@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:32:35.914981+00:00",
+ "updated": "2026-11-29T05:39:26.240302+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1110,6 +1110,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.preispirat.ch/?p=789584",
+   "title": "Bis zu 70% Rabatt auf Sextoys & Dessous",
+   "link": "https://www.preispirat.ch/bis-zu-70-rabatt-auf-sextoys-dessous-18/",
+   "price": "",
+   "currency": "CHF",
+   "merchant": "",
+   "image": "",
+   "category": "Verschiedenes",
+   "source": "Preispirat",
+   "country": "Switzerland",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-29T05:00:00+00:00",
+   "snippet": "Profitiere von bis zu 70% Rabatt zu Black Friday 2026 bei Amorana. Jetzt beim Loveshop Nr. 1 der Schweiz bestellen. Denn mit den Produkten von Amorana sorgst du garantiert für lustvolle Momente - alleine und auch zu zwei",
+   "currency_code": "CHF",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T05:39:26.240302+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepper.pl/promocje/dysk-twardy-seagate-exos-x18-st18000nm000j-18tb-sata-iii-35-1404259",
    "title": "Dysk twardy Seagate Exos X18 ST18000NM000J 18TB SATA III 3,5\"",
    "link": "https://www.pepper.pl/promocje/dysk-twardy-seagate-exos-x18-st18000nm000j-18tb-sata-iii-35-1404259",
@@ -1540,7 +1568,7 @@
    "category": "Electronics",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 109,
    "discount": null,
    "price_value": 899.0,
    "was_price": null,
@@ -1549,8 +1577,8 @@
    "reasons": [
     "mentions \"misprice\""
    ],
-   "posted": "2026-11-27T19:10:56+00:00",
-   "snippet": "£899 - Panasonic Great price for arguably the best lens to go with the S9 - £764.15 with BLC Possibly a misprice as the email says £999 High Image Quality with 24.2MP Full-frame Sensor Fast Autofocus and Steady Shot in A",
+   "posted": "2026-11-29T04:45:39+00:00",
+   "snippet": "£899 - Panasonic Great price for arguably the best lens to go with the S9 - £764.15 with BLC Possibly a misprice as the email says £999 High Image Q...",
    "currency_code": "GBP",
    "saving": null,
    "saving_eur": null,
