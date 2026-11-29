@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:09:20.207224+00:00",
+ "updated": "2026-11-29T20:59:52.250128+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -714,34 +714,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/reebok-60-70-selected-mens-trainers-16-styles-sizes-35-12-nfx-ps22-relora-ps22-r400-ps24-ultra-7-ps24-hypnotica-ps27-more-5048607",
-   "title": "60-70% Off Selected Mens Trainers (16 Styles / Sizes 3.5-12) - NFX £22 / Relora £22 / R400 £24 / Ultra 7 £24 / Hypnotica £27 & More",
-   "link": "https://www.hotukdeals.com/deals/reebok-60-70-selected-mens-trainers-16-styles-sizes-35-12-nfx-ps22-relora-ps22-r400-ps24-ultra-7-ps24-hypnotica-ps27-more-5048607",
-   "price": "£22",
-   "currency": "£",
-   "merchant": "Reebok",
-   "image": "https://images.hotukdeals.com/threads/raw/roDOt/5048607_1/re/150x150/qt/55/5048607_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 71,
-   "price_value": 22.0,
-   "was_price": 83.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "71% off"
-   ],
-   "posted": "2026-11-26T20:36:02+00:00",
-   "snippet": "£22 - Reebok 60-70% off selected men’s trainers as part of their Black Friday sale. Details NFX Trainer 2 Men's Training Shoes (Sizes 5.5-12) - Was £55. / Now £22 (60% Off) Energen Tech Plus 3 Running Shoes (Sizes 6-9.5)",
-   "currency_code": "GBP",
-   "saving": 61.0,
-   "saving_eur": 72.83,
-   "first_seen": "2026-11-26T20:51:23.586556+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/castelli-anima-3-womens-short-sleeve-cycling-jersey-light-black-red-l-xl-5007280",
    "title": "Castelli Anima 3 Women's Short Sleeve Cycling Jersey - Light Black/ Red (L, XL)",
    "link": "https://www.hotukdeals.com/deals/castelli-anima-3-womens-short-sleeve-cycling-jersey-light-black-red-l-xl-5007280",
@@ -1025,6 +997,34 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/hm-cyber-monday-tot-70-korting-op-geselecteerde-items-430236",
+   "title": "[H&M] Cyber monday tot -70% korting op geselecteerde items",
+   "link": "https://nl.pepper.com/aanbiedingen/hm-cyber-monday-tot-70-korting-op-geselecteerde-items-430236",
+   "price": "",
+   "currency": "€",
+   "merchant": "H&amp;M",
+   "image": "https://static.pepper.com/threads/raw/UeFX8/430236_1/re/150x150/qt/55/430236_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-29T20:37:05+00:00",
+   "snippet": "H&M Link werkt nog niet. Geldig t/m 30-11-2026 in de H&M app en op HM.com zolang de voorraad strekt.",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-29T20:59:52.250128+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-24-descuentos-del-88-al-50-como-nuevo-y-muy-bueno-2096737",
    "title": "Selección Cazachollos Amazon Segunda Mano 24 (Descuentos del 88% al 50% · Como Nuevo y Muy Bueno)",
    "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-24-descuentos-del-88-al-50-como-nuevo-y-muy-bueno-2096737",
@@ -1035,7 +1035,7 @@
    "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 237,
    "discount": 88,
    "price_value": null,
    "was_price": null,
@@ -1044,8 +1044,8 @@
    "reasons": [
     "88% off"
    ],
-   "posted": "2026-11-29T19:46:17+00:00",
-   "snippet": "Amazon ¡Nueva entrega #24 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -88% hasta el -50%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "posted": "2026-11-29T20:12:27+00:00",
+   "snippet": "Amazon ¡Nueva entrega #24 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -88% hasta el -50%! Guía rápida de comp...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
