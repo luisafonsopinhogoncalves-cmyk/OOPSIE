@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:12:56.858050+00:00",
+ "updated": "2026-11-29T19:13:20.291886+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -120,6 +120,34 @@
    "saving": 1008.0,
    "saving_eur": 1008.0,
    "first_seen": "2026-11-26T19:57:33.798899+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/zasilacz-smx-okame-g3-650w-atx-31-1404870",
+   "title": "Zasilacz SMX Okame G3 650W ATX 3.1",
+   "link": "https://www.pepper.pl/promocje/zasilacz-smx-okame-g3-650w-atx-31-1404870",
+   "price": "224,29zł",
+   "currency": "zł",
+   "merchant": "Allegro",
+   "image": "https://static.pepper.pl/threads/raw/3thHU/1404870_1/re/150x150/qt/55/1404870_1.jpg",
+   "category": "Elektronika",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 93,
+   "price_value": 224.29,
+   "was_price": 3204.14,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "93% off"
+   ],
+   "posted": "2026-11-29T18:11:54+00:00",
+   "snippet": "224,29zł - Allegro Zasilacz SMX Okame G3 650W ATX 3.1 Specyfikacja techniczna: Przeznaczenie produktu: Do gier Moc maksymalna: 650 W Standard: ATX 3.1 Wtyczki kabli zasilających: SATA - 6 szt.; PCI-E 2.0 6+2 ( 8) pin - 4",
+   "currency_code": "PLN",
+   "saving": 2979.85,
+   "saving_eur": 666.96,
+   "first_seen": "2026-11-29T19:13:20.291886+00:00",
    "alerted": false
   },
   {
