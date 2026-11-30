@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:15:43.954478+00:00",
+ "updated": "2026-11-30T19:36:09.778752+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -667,14 +667,15 @@
    "category": "Rodzina i dzieci",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 252,
+   "temperature": 373,
    "discount": 96,
    "price_value": 11.5,
    "was_price": 299.0,
-   "score": 70,
+   "score": 80,
    "watchlist": false,
    "reasons": [
-    "mentions \"błąd cenowy\""
+    "mentions \"błąd cenowy\"",
+    "373° hot"
    ],
    "posted": "2026-11-30T18:02:56+00:00",
    "snippet": "11,50zł - Kaufland Zazwyczaj taki zestaw kupowałem w Rossmannie za 40zł. Trafione w Kauflandzie w Głogowie, trzeba by było sprawdzić jak w innych Kauflandach.",
@@ -1945,90 +1946,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-27T22:28:20.279805+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/panasonic-s9-camera-with-40mm-f2-lens-ps899-or-ps76415-with-blc-5050178",
-   "title": "LUMIX S9 Full Frame Mirrorless Camera with 40mm Lens - Jet Black DC-S9CE-K (£764.15 with BLC)",
-   "link": "https://www.hotukdeals.com/deals/panasonic-s9-camera-with-40mm-f2-lens-ps899-or-ps76415-with-blc-5050178",
-   "price": "£899",
-   "currency": "£",
-   "merchant": "Panasonic",
-   "image": "https://images.hotukdeals.com/threads/raw/Y9ZRU/5050178_1/re/150x150/qt/55/5050178_1.jpg",
-   "category": "Electronics",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 114,
-   "discount": null,
-   "price_value": 899.0,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"misprice\""
-   ],
-   "posted": "2026-11-29T04:45:39+00:00",
-   "snippet": "£899 - Panasonic Great price for arguably the best lens to go with the S9 - £764.15 with BLC Possibly a misprice as the email says £999 High Image Q...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T19:29:22.270552+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/g-star-outlet-black-friday-tot-80-korting-30-extra-met-code-429784",
-   "title": "G-Star Outlet Black Friday: tot 80% korting + 30% extra met code",
-   "link": "https://nl.pepper.com/aanbiedingen/g-star-outlet-black-friday-tot-80-korting-30-extra-met-code-429784",
-   "price": "",
-   "currency": "€",
-   "merchant": "G-Star Outlet",
-   "image": "https://static.pepper.com/threads/raw/quWPE/429784_1/re/150x150/qt/55/429784_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-11-27T19:02:02+00:00",
-   "snippet": "G-Star Outlet Bij de G-Star Outlet krijg je met Black Friday tot 80% korting, en met code AFF30-BFPEPPEROUTLET gaat er nog eens 30% extra af op alle items. Dat geldt ook voor puffers, parka's en wollen jassen. De actie l",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T19:29:22.270552+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/xbox-black-friday-spara-upp-till-80-21868",
-   "title": "XBOX - Black Friday -Spara upp till 80%",
-   "link": "https://www.pepperdeals.se/deals/xbox-black-friday-spara-upp-till-80-21868",
-   "price": "",
-   "currency": "kr",
-   "merchant": "",
-   "image": "https://static.pepperdeals.se/threads/raw/aU6wR/21868_1/re/150x150/qt/55/21868_1.jpg",
-   "category": "Spel & Gaming",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 114,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-11-25T08:43:48+00:00",
-   "snippet": "Dags att fynda till riktigt bra priser! Just nu har Xbox Black Friday-rea med upp till 80 % rabatt på utvalda produkter och erbjudanden. ...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T18:20:07.057912+00:00",
    "alerted": false
   }
  ]
