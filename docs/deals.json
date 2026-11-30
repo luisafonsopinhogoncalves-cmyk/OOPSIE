@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:59:46.772529+00:00",
+ "updated": "2026-11-30T17:03:03.895164+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -517,34 +517,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.preisjaeger.at/deals/lenovo-thinkbook-plus-g7-auto-twist-luna-grey-core-ultra-x7-358h-32gb-ram-512gb-ssd-de-373614",
-   "title": "(Preisfehler?) Lenovo ThinkBook Plus G7 Auto Twist, Luna Grey, Core Ultra X7 358H, 32GB RAM, 512GB SSD, DE",
-   "link": "https://www.preisjaeger.at/deals/lenovo-thinkbook-plus-g7-auto-twist-luna-grey-core-ultra-x7-358h-32gb-ram-512gb-ssd-de-373614",
-   "price": "999€",
-   "currency": "€",
-   "merchant": "Lenovo",
-   "image": "https://static.preisjaeger.at/threads/raw/0sh30/373614_1/re/150x150/qt/55/373614_1.jpg",
-   "category": "Elektronik",
-   "source": "Preisjaeger",
-   "country": "Austria",
-   "temperature": 177,
-   "discount": 9,
-   "price_value": 999.0,
-   "was_price": 1099.0,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-11-27T15:43:44+00:00",
-   "snippet": "999€ - Lenovo Hey PJ Vielleicht ein Preisfehler? Bei Lenovo bekommt ihr gerade das Lenovo ThinkBook Plus G7 Auto Twist, Luna Grey, Core Ultra X7 358H, 32GB RAM, 512G...",
-   "currency_code": "EUR",
-   "saving": 100.0,
-   "saving_eur": 100.0,
-   "first_seen": "2026-11-27T16:16:47.469169+00:00",
-   "alerted": true
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/nicce-mens-charing-hooded-puffer-jacket-black-5051200",
    "title": "NICCE Men's Charing Hooded Puffer Jacket, Black",
    "link": "https://www.hotukdeals.com/deals/nicce-mens-charing-hooded-puffer-jacket-black-5051200",
@@ -883,6 +855,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/gutscheine/gigas-nutrition-black-week-bis-78-10-extra-mit-code-bestprice-zb-cordyceps-441eur-tongkat-ali-2394eur-kreatin-1341eur-2886315",
+   "title": "[Gigas Nutrition] Black Week bis -78% + 10% extra mit Code BESTPRICE (z.B. Cordyceps 4,41€, Tongkat Ali 23,94€, Kreatin 13,41€)",
+   "link": "https://www.mydealz.de/gutscheine/gigas-nutrition-black-week-bis-78-10-extra-mit-code-bestprice-zb-cordyceps-441eur-tongkat-ali-2394eur-kreatin-1341eur-2886315",
+   "price": "",
+   "currency": "€",
+   "merchant": "Gigas Nutrition",
+   "image": "https://static.mydealz.de/merchants/raw/avatar/12804_1/re/352x352/qt/60/12804_1.jpg",
+   "category": "Sport & Outdoor",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 78,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "78% off"
+   ],
+   "posted": "2026-11-30T16:40:38+00:00",
+   "snippet": "Gigas Nutrition Bei Gigas Nutrition läuft die Black Week: bis zu -78 % auf ausgewählte Supplements und Rabatt auf das gesamte Sortiment. Mit dem Code BESTPRICE gibt es im Warenkorb nochmal 10 % extra obendrauf, auch auf ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T17:03:03.895164+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-adidas-sneakers-kleding-oa-campus-00s-handball-spezial-430356",
    "title": "Tot 70% korting op adidas sneakers & kleding (o.a. Campus 00s, Handball Spezial)",
    "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-adidas-sneakers-kleding-oa-campus-00s-handball-spezial-430356",
@@ -977,7 +977,7 @@
    "category": "Fashion & Accessories",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 104,
+   "temperature": 122,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2001,34 +2001,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-27T18:20:07.057912+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/parfymklick-black-friday-upp-till-75-rabatt-21791",
-   "title": "ParfymKlick - Black Friday, upp till 75% rabatt",
-   "link": "https://www.pepperdeals.se/deals/parfymklick-black-friday-upp-till-75-rabatt-21791",
-   "price": "",
-   "currency": "kr",
-   "merchant": "",
-   "image": "https://static.pepperdeals.se/threads/raw/Ca93g/21791_1/re/150x150/qt/55/21791_1.jpg",
-   "category": "Hälsa & Skönhet",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 112,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-11-24T13:56:10+00:00",
-   "snippet": "Lyxiga Favoriter till Lägre Pris! Varumärkena högst upp på deras önskelista kan snart hamna i din varukorg. Vår stora märken Black...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T16:16:47.469169+00:00",
    "alerted": false
   }
  ]
