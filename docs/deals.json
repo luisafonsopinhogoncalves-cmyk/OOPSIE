@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:57:47.303578+00:00",
+ "updated": "2026-11-30T15:59:46.772529+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -314,7 +314,7 @@
    "snippet": "749,70kr - Booztlet Just nu är det 70% rabatt på Tretorn Leia Coat i färgen Jet Black. Dunkappan kostar nu 749,70 kr istället för 2 499 kr, vilket innebär en besparing på 1 749,...",
    "currency_code": "SEK",
    "saving": 1749.3,
-   "saving_eur": 156.08,
+   "saving_eur": 155.74,
    "first_seen": "2026-11-29T12:41:14.971146+00:00",
    "alerted": false
   },
@@ -977,17 +977,17 @@
    "category": "Fashion & Accessories",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
-   "discount": 73,
+   "temperature": 104,
+   "discount": 70,
    "price_value": null,
    "was_price": null,
    "score": 30,
    "watchlist": false,
    "reasons": [
-    "73% off"
+    "70% off"
    ],
-   "posted": "2026-11-30T12:06:36+00:00",
-   "snippet": "Secret Sales Extra 20% off Cyber Monday Deals hoka_one_one Hoka Project Clifton Mens White Trainers £219.99 £85.99 Now £68.79 -61% Narciso Rodriguez Cristal Edp Spray 50 ml £100.00 £30.96 Now £24.76 -69% Ted Baker Renika",
+   "posted": "2026-11-30T15:43:23+00:00",
+   "snippet": "Secret Sales Extra 20% off Cyber Monday Deals hoka_one_one Hoka Project Cl...",
    "currency_code": "GBP",
    "saving": null,
    "saving_eur": null,
@@ -2029,34 +2029,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-27T16:16:47.469169+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-22-descuentos-del-74-al-47-como-nuevo-y-muy-bueno-2093468",
-   "title": "Selección Cazachollos Amazon Segunda Mano 22 (Descuentos del 74% al 47% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-22-descuentos-del-74-al-47-como-nuevo-y-muy-bueno-2093468",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/tbtZi/2093468_1/re/150x150/qt/55/2093468_1.jpg",
-   "category": "Electrónica",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 249,
-   "discount": 74,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "74% off"
-   ],
-   "posted": "2026-11-27T14:29:03+00:00",
-   "snippet": "Amazon ¡Nueva entrega #22 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -74% hasta el -47%! Guía rápida de comp...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T15:10:05.932799+00:00",
    "alerted": false
   }
  ]
