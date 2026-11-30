@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:11:35.520864+00:00",
+ "updated": "2026-11-30T12:20:41.335134+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -177,34 +177,6 @@
    "saving_eur": 251.75,
    "first_seen": "2026-11-29T14:41:53.860702+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.mydealz.de/deals/g-star-outlet-black-friday-mit-extra-25-auf-sale-2875975",
-   "title": "G-STAR Outlet | BLACK FRIDAY mit extra 30 % auf SALE (bis zu 80 % Rabatt auf UVP), z. B. Dakota Jeans",
-   "link": "https://www.mydealz.de/deals/g-star-outlet-black-friday-mit-extra-25-auf-sale-2875975",
-   "price": "50,45€",
-   "currency": "€",
-   "merchant": "G-Star RAW Outlet",
-   "image": "https://static.mydealz.de/threads/raw/sKv1o/2875975_1/re/150x150/qt/55/2875975_1.jpg",
-   "category": "Fashion & Accessoires",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 237,
-   "discount": 80,
-   "price_value": 50.45,
-   "was_price": 252.25,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-11-27T10:42:14+00:00",
-   "snippet": "50,45€ - G-Star RAW Outlet GiG – G-STAR ist geil?! Seht ihr das genauso freut ihr euch bestimmt hier direkt loszustöbern. Meldet euch kostenlos (per ...",
-   "currency_code": "EUR",
-   "saving": 201.8,
-   "saving_eur": 201.8,
-   "first_seen": "2026-11-27T11:36:47.014431+00:00",
-   "alerted": false
   },
   {
    "id": "https://nl.pepper.com/aanbiedingen/tennis-point-black-friday-tot-70-korting-code-extra-10-430032",
@@ -629,6 +601,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.chollometro.com/ofertas/jordan-en-prive-by-zalando-recopilacion-de-zapatillas-chaquetas-y-ropa-hasta-73-desde-2790-eur-2097506",
+   "title": "Jordan en Privé by Zalando: recopilación de zapatillas, chaquetas y ropa hasta -73 % desde 27,90 €",
+   "link": "https://www.chollometro.com/ofertas/jordan-en-prive-by-zalando-recopilacion-de-zapatillas-chaquetas-y-ropa-hasta-73-desde-2790-eur-2097506",
+   "price": "27,90€",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/PNAgD/2097506_1/re/150x150/qt/55/2097506_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": 201,
+   "discount": 73,
+   "price_value": 27.9,
+   "was_price": 103.33,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "73% off"
+   ],
+   "posted": "2026-11-30T11:43:15+00:00",
+   "snippet": "27,90€ - Privé by Zalando Selección de Jordan en Privé by Zalando con descuentos de hasta el 73 % sobre el PVP recomendado, ordenada de menor a mayor precio. Los precios no incluyen g...",
+   "currency_code": "EUR",
+   "saving": 75.43,
+   "saving_eur": 75.43,
+   "first_seen": "2026-11-30T12:20:41.335134+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/castelli-anima-3-womens-short-sleeve-cycling-jersey-light-black-red-l-xl-5007280",
    "title": "Castelli Anima 3 Women's Short Sleeve Cycling Jersey - Light Black/ Red (L, XL)",
    "link": "https://www.hotukdeals.com/deals/castelli-anima-3-womens-short-sleeve-cycling-jersey-light-black-red-l-xl-5007280",
@@ -965,6 +965,62 @@
    "saving": 44.97,
    "saving_eur": 53.85,
    "first_seen": "2026-11-30T00:20:01.821800+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/up-to-70-off-extra-20-off-with-code-brands-include-ted-baker-the-north-face-under-armour-hunter-many-more-5052482",
+   "title": "Up to 70% off + Extra 20% off with Code Brands include Ted Baker, The North Face, Under Armour, Hunter + Many More",
+   "link": "https://www.hotukdeals.com/deals/up-to-70-off-extra-20-off-with-code-brands-include-ted-baker-the-north-face-under-armour-hunter-many-more-5052482",
+   "price": "",
+   "currency": "£",
+   "merchant": "Secret Sales",
+   "image": "https://images.hotukdeals.com/threads/raw/9pgZw/5052482_1/re/150x150/qt/55/5052482_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 73,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "73% off"
+   ],
+   "posted": "2026-11-30T12:06:36+00:00",
+   "snippet": "Secret Sales Extra 20% off Cyber Monday Deals hoka_one_one Hoka Project Clifton Mens White Trainers £219.99 £85.99 Now £68.79 -61% Narciso Rodriguez Cristal Edp Spray 50 ml £100.00 £30.96 Now £24.76 -69% Ted Baker Renika",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T12:20:41.335134+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/steam-black-friday-upp-till-90-rabatt-pa-tusentals-spel-22161",
+   "title": "Steam Black Friday - upp till 90% rabatt på tusentals spel",
+   "link": "https://www.pepperdeals.se/deals/steam-black-friday-upp-till-90-rabatt-pa-tusentals-spel-22161",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Steam",
+   "image": "https://static.pepperdeals.se/threads/raw/kIrPt/22161_1/re/150x150/qt/55/22161_1.jpg",
+   "category": "Spel & Gaming",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-11-30T11:31:13+00:00",
+   "snippet": "Steam Steam är i sluttampen av sin Black Friday-rea med tusentals rabatterade spel och rabatter på upp till 90% bland de utvalda titlarna. Det finns en bra blandning av relativt nya storspel, äldre klassiker och mindre i",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T12:20:41.335134+00:00",
    "alerted": false
   },
   {
@@ -2058,34 +2114,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-27T12:45:28.996629+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/g-star-outlet-herenjeans-tot-80-korting-30-extra-met-code-429755",
-   "title": "G-Star Outlet herenjeans tot 80% korting + 30% extra met code",
-   "link": "https://nl.pepper.com/aanbiedingen/g-star-outlet-herenjeans-tot-80-korting-30-extra-met-code-429755",
-   "price": "",
-   "currency": "€",
-   "merchant": "G-Star Outlet",
-   "image": "https://static.pepper.com/threads/raw/4StHt/429755_1/re/150x150/qt/55/429755_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-11-27T11:02:00+00:00",
-   "snippet": "G-Star Outlet Bij G-Star Outlet zijn de herenjeans tijdens Black Friday tot 80% afgeprijsd, en met de code AFF30-BFPEPPEROUTLET krijg je er nog 30% extra korting bovenop. Je vindt er o.a. de 3301, Mosa, Kitoh en verschil",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T11:36:47.014431+00:00",
    "alerted": false
   }
  ]
