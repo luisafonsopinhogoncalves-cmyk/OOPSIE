@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:20:41.335134+00:00",
+ "updated": "2026-11-30T13:53:17.518005+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -120,6 +120,34 @@
    "saving": 2979.85,
    "saving_eur": 666.96,
    "first_seen": "2026-11-29T19:13:20.291886+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/wago-klemmen-430355",
+   "title": "Wago klemmen",
+   "link": "https://nl.pepper.com/aanbiedingen/wago-klemmen-430355",
+   "price": "€1,10",
+   "currency": "€",
+   "merchant": "Amazon.nl",
+   "image": "https://static.pepper.com/threads/raw/36TvL/430355_1/re/150x150/qt/55/430355_1.jpg",
+   "category": "Tuin & Doe-het-zelf",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 100,
+   "price_value": 1.1,
+   "was_price": 419.88,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"prijsfout\""
+   ],
+   "posted": "2026-11-30T13:47:19+00:00",
+   "snippet": "€1,10 - Amazon.nl Daar zijn ze weer. Wago licht klemmen. Is een prijsfout dus zal niet zo lang beschikbaar zijn .",
+   "currency_code": "EUR",
+   "saving": 418.78,
+   "saving_eur": 418.78,
+   "first_seen": "2026-11-30T13:53:17.518005+00:00",
    "alerted": false
   },
   {
@@ -346,34 +374,6 @@
    "saving": 665.0,
    "saving_eur": 148.84,
    "first_seen": "2026-11-28T13:57:45.287309+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/black-friday-w-awaken-realms-etherfields-i-inne-gry-planszowe-nawet-70-taniej-1402474",
-   "title": "Black Friday w Awaken Realms (Etherfields i inne gry planszowe nawet 70% taniej)",
-   "link": "https://www.pepper.pl/promocje/black-friday-w-awaken-realms-etherfields-i-inne-gry-planszowe-nawet-70-taniej-1402474",
-   "price": "285zł",
-   "currency": "zł",
-   "merchant": "",
-   "image": "https://static.pepper.pl/threads/raw/8l8JG/1402474_1/re/150x150/qt/55/1402474_1.jpg",
-   "category": "Rodzina i dzieci",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 285.0,
-   "was_price": 950.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-27T12:34:08+00:00",
-   "snippet": "285zł W oficjalnym sklepie Awaken Realms ruszył Black Friday. W promocji duże gry podstawowe, lżejsze tytuły, jak i dodatki, Stretch Goale oraz zestawy figurek z rabatami od -25% do -70% . Ważne informacje: Darmowa dosta",
-   "currency_code": "PLN",
-   "saving": 665.0,
-   "saving_eur": 148.31,
-   "first_seen": "2026-11-27T12:45:28.996629+00:00",
    "alerted": false
   },
   {
@@ -629,34 +629,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/castelli-anima-3-womens-short-sleeve-cycling-jersey-light-black-red-l-xl-5007280",
-   "title": "Castelli Anima 3 Women's Short Sleeve Cycling Jersey - Light Black/ Red (L, XL)",
-   "link": "https://www.hotukdeals.com/deals/castelli-anima-3-womens-short-sleeve-cycling-jersey-light-black-red-l-xl-5007280",
-   "price": "£19.95",
-   "currency": "£",
-   "merchant": "Merlin Cycles",
-   "image": "https://images.hotukdeals.com/threads/raw/Dlb33/5007280_1/re/150x150/qt/55/5007280_1.jpg",
-   "category": "Sports & Outdoors",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 107,
-   "discount": 75,
-   "price_value": 19.95,
-   "was_price": 79.8,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-11-27T11:37:49+00:00",
-   "snippet": "£19.95 - Merlin Cycles 75% off reduced to £19.95. Normally selling price -£80 Castelli Anima 3 Women's Short Sleeve Cycling Jersey In bold yet simple block colours...",
-   "currency_code": "GBP",
-   "saving": 59.85,
-   "saving_eur": 71.46,
-   "first_seen": "2026-11-27T12:45:28.996629+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.mydealz.de/deals/miles-silber-pass-1-jahr-fur-2999-eur-statt-9999-eur-mit-10-eur-guthaben-pro-monat-2884915",
    "title": "MILES Silber Pass 1 Jahr für 29,99 € statt 99,99 €, mit 10 € Guthaben pro Monat (Black Friday)",
    "link": "https://www.mydealz.de/deals/miles-silber-pass-1-jahr-fur-2999-eur-statt-9999-eur-mit-10-eur-guthaben-pro-monat-2884915",
@@ -796,34 +768,6 @@
    "saving": 61.93,
    "saving_eur": 61.93,
    "first_seen": "2026-11-30T09:58:39.010112+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/the-north-face-up-to-70-off-clothing-footwear-sale-eg-jersey-top-tetsu-jacket-ps5399-mens-siurana-insulated-jacket-ps6799-5048915",
-   "title": "The North Face up to 70% off Clothing & Footwear Sale eg Jersey top / Tetsu Jacket £53.99 / Men's Siurana Insulated Jacket £67.99",
-   "link": "https://www.hotukdeals.com/deals/the-north-face-up-to-70-off-clothing-footwear-sale-eg-jersey-top-tetsu-jacket-ps5399-mens-siurana-insulated-jacket-ps6799-5048915",
-   "price": "£21.99",
-   "currency": "£",
-   "merchant": "SportPursuit",
-   "image": "https://images.hotukdeals.com/threads/raw/YzbEG/5048915_1/re/150x150/qt/55/5048915_1.jpg",
-   "category": "Sports & Outdoors",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 130,
-   "discount": 70,
-   "price_value": 21.99,
-   "was_price": 73.3,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-27T11:37:49+00:00",
-   "snippet": "£21.99 - SportPursuit Previous sale was up to 60% off Now up to 70% ( banner hasn't updated on site but sent via email) I have inc...",
-   "currency_code": "GBP",
-   "saving": 51.31,
-   "saving_eur": 61.26,
-   "first_seen": "2026-11-27T12:45:28.996629+00:00",
    "alerted": false
   },
   {
@@ -968,6 +912,62 @@
    "alerted": false
   },
   {
+   "id": "https://www.hotukdeals.com/deals/now-up-to-70-off-cyber-monday-sale-extra-20-off-with-code-including-nike-the-north-face-adidas-ralph-lauren-free-del-over-ps40-5052438",
+   "title": "Now Up to 70% Off Cyber Monday Sale + Extra 20% Off With Code (Including Nike, The North Face, Adidas, Ralph Lauren) + Free Del Over £40",
+   "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-cyber-monday-sale-extra-20-off-with-code-including-nike-the-north-face-adidas-ralph-lauren-free-del-over-ps40-5052438",
+   "price": "",
+   "currency": "£",
+   "merchant": "ASOS",
+   "image": "https://images.hotukdeals.com/threads/raw/E0qOl/5052438_1/re/150x150/qt/55/5052438_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 128,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-30T13:08:32+00:00",
+   "snippet": "ASOS Now Up to 70% Off Cyber Monday Sale + Extra 20% Off With Code CYBER (Including Nike, The North Face, Adidas, Ralph Lauren) + Free Del Over £...",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T13:53:17.518005+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-25-descuentos-del-84-al-47-como-nuevo-y-muy-bueno-2097797",
+   "title": "Selección Cazachollos Amazon Segunda Mano 25 (Descuentos del 84% al 47% · Como Nuevo y Muy Bueno)",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-25-descuentos-del-84-al-47-como-nuevo-y-muy-bueno-2097797",
+   "price": "",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/3zLue/2097797_1/re/150x150/qt/55/2097797_1.jpg",
+   "category": "Coches y motos",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": 266,
+   "discount": 84,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "84% off"
+   ],
+   "posted": "2026-11-30T13:28:10+00:00",
+   "snippet": "Amazon ¡Nueva entrega #25 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -84% hasta el -47%! Guía rápida d...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T13:53:17.518005+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/up-to-70-off-extra-20-off-with-code-brands-include-ted-baker-the-north-face-under-armour-hunter-many-more-5052482",
    "title": "Up to 70% off + Extra 20% off with Code Brands include Ted Baker, The North Face, Under Armour, Hunter + Many More",
    "link": "https://www.hotukdeals.com/deals/up-to-70-off-extra-20-off-with-code-brands-include-ted-baker-the-north-face-under-armour-hunter-many-more-5052482",
@@ -1090,7 +1090,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 143,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1099,7 +1099,7 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-11-30T06:01:19+00:00",
+   "posted": "2026-11-30T12:22:23+00:00",
    "snippet": "Vero Moda VERO MODA kör med upp till 70 % rabatt på utvalda kläder, jeans och accessoarer.",
    "currency_code": "SEK",
    "saving": null,
@@ -1427,7 +1427,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 101,
+   "temperature": 141,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2086,34 +2086,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-27T14:04:05.041096+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/upp-till-70-rabatt-pa-lauren-ralph-lauren-hos-boozt-idag-22063",
-   "title": "Upp till 70% rabatt på Lauren Ralph Lauren hos Boozt idag",
-   "link": "https://www.pepperdeals.se/deals/upp-till-70-rabatt-pa-lauren-ralph-lauren-hos-boozt-idag-22063",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Boozt.com",
-   "image": "https://static.pepperdeals.se/threads/raw/ZT8ln/22063_1/re/150x150/qt/55/22063_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-27T12:03:17+00:00",
-   "snippet": "Boozt.com Nu får vi upp till 70% rabatt på Lauren Ralph Lauren hos Boozt . Skynda och fynda ✨",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T12:45:28.996629+00:00",
    "alerted": false
   }
  ]
