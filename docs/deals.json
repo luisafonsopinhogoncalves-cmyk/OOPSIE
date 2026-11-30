@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:58:39.010112+00:00",
+ "updated": "2026-11-30T11:11:35.520864+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -177,34 +177,6 @@
    "saving_eur": 251.75,
    "first_seen": "2026-11-29T14:41:53.860702+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/black-friday-75-expedia-exemple-bordeaux-samedi-19-decembre-au-dimanche-20-decembre-3471976",
-   "title": "Black Friday 75% Expedia - Exemple : Bordeaux Samedi 19 Decembre au Dimanche 20 Decembre",
-   "link": "https://www.dealabs.com/bons-plans/black-friday-75-expedia-exemple-bordeaux-samedi-19-decembre-au-dimanche-20-decembre-3471976",
-   "price": "75€",
-   "currency": "€",
-   "merchant": "Expedia",
-   "image": "https://static-pepper.dealabs.com/threads/raw/3GhY2/3471976_1/re/150x150/qt/55/3471976_1.jpg",
-   "category": "Voyages",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 75,
-   "price_value": 75.0,
-   "was_price": 300.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-11-27T10:35:13+00:00",
-   "snippet": "75€ - Expedia Black Friday : jusqu’à 75% de réduction sur une sélection d’hôtels sur Expedia Profitez-en pour découvrir Bordeaux pendant les fêtes de Noël dans un établissement 5 étoiles, l’ Hôtel Burdigala , à partir de",
-   "currency_code": "EUR",
-   "saving": 225.0,
-   "saving_eur": 225.0,
-   "first_seen": "2026-11-27T10:37:41.121237+00:00",
-   "alerted": false
   },
   {
    "id": "https://www.mydealz.de/deals/g-star-outlet-black-friday-mit-extra-25-auf-sale-2875975",
@@ -993,6 +965,34 @@
    "saving": 44.97,
    "saving_eur": 53.85,
    "first_seen": "2026-11-30T00:20:01.821800+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/codes-promo/70-sur-tout-les-wet-liner-3475237",
+   "title": "70% de réduction sur tout les Wet Liners (glistencosmetics.com)",
+   "link": "https://www.dealabs.com/codes-promo/70-sur-tout-les-wet-liner-3475237",
+   "price": "",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://www.dealabs.com/assets/img/default-voucher_ee5e5.svg",
+   "category": "Mode & Accessoires",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-30T10:46:49+00:00",
+   "snippet": "- 70% sur l'ensemble de tout les liners graphiques de la marque glisten cosmétiques. - Disponible en plusieurs couleurs. - Frais de port à 10.95 € ! - Mettre le code promos WET70 Créez des looks éclatants grâce à nos « S",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T11:11:35.520864+00:00",
    "alerted": false
   },
   {
@@ -2086,62 +2086,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-27T11:36:47.014431+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/wru-wales-clearance-sale-up-to-90-off-5049400",
-   "title": "WRU Wales Clearance Sale - Up to 90% off (for members)",
-   "link": "https://www.hotukdeals.com/deals/wru-wales-clearance-sale-up-to-90-off-5049400",
-   "price": "",
-   "currency": "£",
-   "merchant": "Welsh Rugby Union",
-   "image": "https://images.hotukdeals.com/threads/raw/Op4SK/5049400_1/re/150x150/qt/55/5049400_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-11-27T10:20:30+00:00",
-   "snippet": "Welsh Rugby Union shared this earlier this year but seems like a good time to re-share with Christmas and black friday! loads of discounts on members products, just had the email through. have to be a member to access, f",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T10:37:41.121237+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/jotex-black-friday-upp-till-70-20-extra-med-koden-22055",
-   "title": "Jotex Black Friday: upp till 70% + 20% extra med koden",
-   "link": "https://www.pepperdeals.se/deals/jotex-black-friday-upp-till-70-20-extra-med-koden-22055",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Jotex",
-   "image": "https://static.pepperdeals.se/threads/raw/hI6Ec/22055_1/re/150x150/qt/55/22055_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-27T09:50:56+00:00",
-   "snippet": "Jotex Jotex har upp till 70% rabatt på bland annat gardiner, sängkläder, badtextilier och möbler. Med koden BLACKFRIDAY får du 20% extra på redan nedsatta priser när du handlar minst 2 varor. På outlet-märkta produkter b",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T10:37:41.121237+00:00",
    "alerted": false
   }
  ]
