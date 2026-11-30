@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:36:09.778752+00:00",
+ "updated": "2026-11-30T20:26:09.778124+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -881,6 +881,34 @@
    "saving": 44.97,
    "saving_eur": 53.85,
    "first_seen": "2026-11-30T00:20:01.821800+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/xbox-black-friday-spara-upp-till-80-21868",
+   "title": "XBOX - Black Friday -Spara upp till 80%",
+   "link": "https://www.pepperdeals.se/deals/xbox-black-friday-spara-upp-till-80-21868",
+   "price": "",
+   "currency": "kr",
+   "merchant": "",
+   "image": "https://static.pepperdeals.se/threads/raw/aU6wR/21868_1/re/150x150/qt/55/21868_1.jpg",
+   "category": "Spel & Gaming",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 114,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-11-25T08:43:48+00:00",
+   "snippet": "Dags att fynda till riktigt bra priser! Just nu har Xbox Black Friday-rea med upp till 80 % rabatt på utvalda produkter och erbjudanden. ...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T20:26:09.778124+00:00",
    "alerted": false
   },
   {
