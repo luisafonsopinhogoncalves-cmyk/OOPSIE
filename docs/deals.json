@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:28:13.381123+00:00",
+ "updated": "2026-11-30T00:20:01.821800+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -574,34 +574,6 @@
    "alerted": true
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/jusqua-80-sur-une-selection-darticles-ex-maquette-rafale-c-echelle-172-eme-a-2880-eur-3471121",
-   "title": "Sélection d'articles en Promotion - Ex : Maquette Rafale C - Échelle 1/72 ème (thestore-dassault-aviation.com)",
-   "link": "https://www.dealabs.com/bons-plans/jusqua-80-sur-une-selection-darticles-ex-maquette-rafale-c-echelle-172-eme-a-2880-eur-3471121",
-   "price": "28,80€",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static-pepper.dealabs.com/threads/raw/WovKE/3471121_1/re/150x150/qt/55/3471121_1.jpg",
-   "category": "Famille & Enfants",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 169,
-   "discount": 80,
-   "price_value": 28.8,
-   "was_price": 144.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-11-27T09:09:24+00:00",
-   "snippet": "28,80€ À l'occasion du Black Friday, Dassault Aviation The Store propose des réductions allant jusqu'à -80 % sur une sélection d'articles</...",
-   "currency_code": "EUR",
-   "saving": 115.2,
-   "saving_eur": 115.2,
-   "first_seen": "2026-11-26T23:47:52.633383+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.dealabs.com/bons-plans/sleeves-ultimate-guard-katana-lot-de-100-pochettes-tcg-couleur-obsidian-shard-3474051",
    "title": "Lot de 100 pochettes TCG Sleeves Ultimate Guard Katana Couleur Obsidian Shard",
    "link": "https://www.dealabs.com/bons-plans/sleeves-ultimate-guard-katana-lot-de-100-pochettes-tcg-couleur-obsidian-shard-3474051",
@@ -997,6 +969,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.hotukdeals.com/deals/xlmoto-slipstream-carbon-look-motorcycle-backpack-5051980",
+   "title": "XLMOTO Slipstream Carbon Look Motorcycle Backpack",
+   "link": "https://www.hotukdeals.com/deals/xlmoto-slipstream-carbon-look-motorcycle-backpack-5051980",
+   "price": "£14.99",
+   "currency": "£",
+   "merchant": "XL Moto",
+   "image": "https://images.hotukdeals.com/threads/raw/OxlvU/5051980_1/re/150x150/qt/55/5051980_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 14.99,
+   "was_price": 59.96,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-11-29T23:42:07+00:00",
+   "snippet": "£14.99 - XL Moto 75% OFF The XLMOTO Slipstream Motorcycle Backpack has a hard-shell, water-resistant and streamlined exterior that will not deform from high-speed wind gusts. The backpack is designed to fit your body per",
+   "currency_code": "GBP",
+   "saving": 44.97,
+   "saving_eur": 53.85,
+   "first_seen": "2026-11-30T00:20:01.821800+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepper.pl/promocje/podkaszarka-elektryczna-ryobi-rlt5127pk3-500-w-27-cm-3-szpule-z-zylka-1402506",
    "title": "Podkaszarka elektryczna Ryobi RLT5127PK3 (500 W, 27 cm) + 3 szpule z żyłką",
    "link": "https://www.pepper.pl/promocje/podkaszarka-elektryczna-ryobi-rlt5127pk3-500-w-27-cm-3-szpule-z-zylka-1402506",
@@ -1022,6 +1022,34 @@
    "saving": 231.0,
    "saving_eur": 51.52,
    "first_seen": "2026-11-27T09:41:25.849648+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/zalando-recopilacion-de-streetwear-zapatillas-y-ropa-hasta-70-desde-669-eur-2096760",
+   "title": "Zalando: recopilación de streetwear, zapatillas y ropa hasta -70 % desde 6,69 €",
+   "link": "https://www.chollometro.com/ofertas/zalando-recopilacion-de-streetwear-zapatillas-y-ropa-hasta-70-desde-669-eur-2096760",
+   "price": "",
+   "currency": "€",
+   "merchant": "Zalando",
+   "image": "https://static.chollometro.com/threads/raw/XOfnC/2096760_1/re/150x150/qt/55/2096760_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": 185,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-30T00:13:55+00:00",
+   "snippet": "Zalando Selección de artículos de Zalando con descuentos de hasta el 70 % sobre el PVPR, ordenados del más barato al más caro. Los precios indicados son los más bajo...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T00:20:01.821800+00:00",
    "alerted": false
   },
   {
@@ -1110,26 +1138,26 @@
   },
   {
    "id": "https://nl.pepper.com/aanbiedingen/hm-cyber-monday-tot-70-korting-op-geselecteerde-items-430236",
-   "title": "[H&M] Cyber monday tot -70% korting op geselecteerde items",
+   "title": "[H&M] Cyber monday tot -75% korting op geselecteerde items",
    "link": "https://nl.pepper.com/aanbiedingen/hm-cyber-monday-tot-70-korting-op-geselecteerde-items-430236",
    "price": "",
    "currency": "€",
    "merchant": "H&amp;M",
-   "image": "https://static.pepper.com/threads/raw/UeFX8/430236_1/re/150x150/qt/55/430236_1.jpg",
+   "image": "https://static.pepper.com/threads/raw/W9ha7/430236_1/re/150x150/qt/55/430236_1.jpg",
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 208,
-   "discount": 70,
+   "temperature": 277,
+   "discount": 75,
    "price_value": null,
    "was_price": null,
    "score": 30,
    "watchlist": false,
    "reasons": [
-    "70% off"
+    "75% off"
    ],
    "posted": "2026-11-29T21:54:33+00:00",
-   "snippet": "H&M Link werkt nog niet. Geldig t/m 30-11-2026 in de H&M app en op HM.com zolang de voorraad strekt.",
+   "snippet": "H&M Geldig t/m 30-11-2026 in de H&M app en op HM.com zolang de voorraad strekt. <br /...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1287,7 +1315,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 100,
+   "temperature": 101,
    "discount": 70,
    "price_value": null,
    "was_price": null,
