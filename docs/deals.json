@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:48:30.795180+00:00",
+ "updated": "2026-11-30T08:37:19.730822+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,6 +10,34 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/muchachomalo-tot-70-korting-10-extra-430275",
+   "title": "Muchachomalo tot 70% korting +10% extra",
+   "link": "https://nl.pepper.com/aanbiedingen/muchachomalo-tot-70-korting-10-extra-430275",
+   "price": "€14,85",
+   "currency": "€",
+   "merchant": "Muchachomalo",
+   "image": "https://static.pepper.com/threads/raw/UYvc1/430275_1/re/150x150/qt/55/430275_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 14.85,
+   "was_price": 16492.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-30T08:19:18+00:00",
+   "snippet": "€14,85 - Muchachomalo Prijzen bij Muchachomalo zijn voor Cyber Monday extra verlaagd. Nu tot 70% korting. Prijsvergelijking is op basis van een heren 3-pack. Goedkoopste combinatie voor gratis verzending vanaf €80 is: 4x",
+   "currency_code": "EUR",
+   "saving": 16477.15,
+   "saving_eur": 16477.15,
+   "first_seen": "2026-11-30T08:37:19.730822+00:00",
+   "alerted": false
+  },
   {
    "id": "https://www.dealabs.com/bons-plans/ecran-de-projection-100-sol-motorise-alr-85-pet-crystal-classic-videoprojecteur-ust-gain-085-3473528",
    "title": "Écran de Projection 100\" Sol Motorisé ALR - 85% PET Crystal Classic, Vidéoprojecteur UST, gain 0.85",
@@ -856,6 +884,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.dealabs.com/bons-plans/crossover-jeux-windows-sur-mac-3475060",
+   "title": "CrossOver+ sur Mac (Dématérialisé - codeweavers.com)",
+   "link": "https://www.dealabs.com/bons-plans/crossover-jeux-windows-sur-mac-3475060",
+   "price": "18,50€",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static-pepper.dealabs.com/threads/raw/F4pUi/3475060_1/re/150x150/qt/55/3475060_1.jpg",
+   "category": "High-Tech",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 18.5,
+   "was_price": 74.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-11-30T08:20:25+00:00",
+   "snippet": "18,50€ CrossOver+ pour Mac à -75% : vos apps et jeux Windows sur macOS sans installer Windows 8) La prochaine c’est cybermonday 2027, perso j’attendais celle-ci avec impatience et je me suis dit que ça pouvait intéresser",
+   "currency_code": "EUR",
+   "saving": 55.5,
+   "saving_eur": 55.5,
+   "first_seen": "2026-11-30T08:37:19.730822+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.dealabs.com/bons-plans/manchette-orient-les-georgettes-3474569",
    "title": "Manchette Orient \"Les Georgettes\" - Taille M",
    "link": "https://www.dealabs.com/bons-plans/manchette-orient-les-georgettes-3474569",
@@ -969,6 +1025,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.preisjaeger.at/deals/qwertee-cyber-monday-bis-88-gratis-versand-ab-6-shirts-373722",
+   "title": "[QWERTEE] Cyber Monday: bis -88% + gratis Versand ab 6 Shirts",
+   "link": "https://www.preisjaeger.at/deals/qwertee-cyber-monday-bis-88-gratis-versand-ab-6-shirts-373722",
+   "price": "",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static.preisjaeger.at/threads/raw/hqcQJ/373722_1/re/150x150/qt/55/373722_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "Preisjaeger",
+   "country": "Austria",
+   "temperature": 177,
+   "discount": 88,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "88% off"
+   ],
+   "posted": "2026-11-30T06:47:01+00:00",
+   "snippet": "Cyber Monday Sale bei Qwertee Shirts ab 2€ ; bisher nur eines, vlt. werdens noch 2-3 mehr. Ein paar um 3€, einige ab 4€ sowie ...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T08:37:19.730822+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/veromda-upp-till-70-rabatt-pa-klader-jeans-ytterplagg-stickat-22149",
    "title": "Vero Moda • Upp till 70 % rabatt på kläder, jeans, ytterplagg & stickat",
    "link": "https://www.pepperdeals.se/deals/veromda-upp-till-70-rabatt-pa-klader-jeans-ytterplagg-stickat-22149",
@@ -1007,7 +1091,7 @@
    "category": "Fashion & Accessories",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 164,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1016,8 +1100,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-11-30T01:08:36+00:00",
-   "snippet": "H&M Up to 70% off Cyber Monday sale - over 3,000+ items included. Departments WOMEN MEN BABY KIDS HOME BEAUTY Examples REGULAR FIT CORDUROY SHIRT - Was £22.99 / Now £10 REGULAR FIT PIMA COTTON T-SHIRT - Was £12.99 / Now ",
+   "posted": "2026-11-30T07:54:47+00:00",
+   "snippet": "H&M Up to 70% off Cyber Monday sale - over 3,000+ items included. Departments <a href=\"https://www2.hm.com/en_gb/ladies/deal...",
    "currency_code": "GBP",
    "saving": null,
    "saving_eur": null,
@@ -1147,7 +1231,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 396,
+   "temperature": 511,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1155,10 +1239,10 @@
    "watchlist": false,
    "reasons": [
     "75% off",
-    "396° hot"
+    "511° hot"
    ],
    "posted": "2026-11-29T21:54:33+00:00",
-   "snippet": "H&M Geldig t/m 30-11-2026 in de H&M app en op HM.com zolang de voorraad strekt. <br /...",
+   "snippet": "H&M Geldig t/m 30-11-2026 in de H&M-app en op hm.com, zolang de voorraad strekt. Niet geldig op items van geselecteerde (externe) merken, speciale collecties, v...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
