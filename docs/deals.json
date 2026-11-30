@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:18:29.722261+00:00",
+ "updated": "2026-11-30T06:48:30.795180+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -724,7 +724,7 @@
    "category": "Consoles & Jeux vidéo",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 157,
    "discount": 90,
    "price_value": 7.49,
    "was_price": 74.99,
@@ -733,8 +733,8 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-11-29T19:49:02+00:00",
-   "snippet": "7,49€ - Xbox Store Prix : 7,49 € au lieu de 74,99 € (-90 %) Offre valable jusqu'au 03/12/2026 Hogwarts Legacy : L'Héritage de Poudlard est un RPG d'action-aventure immersif en monde ouvert. Lien direct : https://www.xbox",
+   "posted": "2026-11-30T05:27:57+00:00",
+   "snippet": "7,49€ - Xbox Store Prix : 7,49 € au lieu de 74,99 € (-90 %) Offre valable jusqu'au 03/12/2026 Hogwarts Legacy : L'Héritage de Poudlard est un RPG d'action-aventure i...",
    "currency_code": "EUR",
    "saving": 67.5,
    "saving_eur": 67.5,
@@ -969,6 +969,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/veromda-upp-till-70-rabatt-pa-klader-jeans-ytterplagg-stickat-22149",
+   "title": "Vero Moda • Upp till 70 % rabatt på kläder, jeans, ytterplagg & stickat",
+   "link": "https://www.pepperdeals.se/deals/veromda-upp-till-70-rabatt-pa-klader-jeans-ytterplagg-stickat-22149",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Vero Moda",
+   "image": "https://static.pepperdeals.se/threads/raw/aPz2b/22149_1/re/150x150/qt/55/22149_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-30T06:01:19+00:00",
+   "snippet": "Vero Moda VERO MODA kör med upp till 70 % rabatt på utvalda kläder, jeans och accessoarer.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T06:48:30.795180+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/cyber-monday-uo-to-70-off-sale-3000-items-men-women-children-free-click-collect-5052040",
    "title": "H&M Cyber Monday - Uo to 70% Off Sale (3,000+ Items - Men / Women / Children) - Free Click & Collect",
    "link": "https://www.hotukdeals.com/deals/cyber-monday-uo-to-70-off-sale-3000-items-men-women-children-free-click-collect-5052040",
@@ -1007,7 +1035,7 @@
    "category": "Moda y accesorios",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 238,
+   "temperature": 252,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1119,7 +1147,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 334,
+   "temperature": 396,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1127,7 +1155,7 @@
    "watchlist": false,
    "reasons": [
     "75% off",
-    "334° hot"
+    "396° hot"
    ],
    "posted": "2026-11-29T21:54:33+00:00",
    "snippet": "H&M Geldig t/m 30-11-2026 in de H&M app en op HM.com zolang de voorraad strekt. <br /...",
