@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:54:52.827057+00:00",
+ "updated": "2026-11-30T03:59:59.358356+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1091,7 +1091,7 @@
    "category": "Fashion & Accessoires",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 106,
+   "temperature": 112,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1119,7 +1119,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 303,
+   "temperature": 311,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1127,7 +1127,7 @@
    "watchlist": false,
    "reasons": [
     "75% off",
-    "303° hot"
+    "311° hot"
    ],
    "posted": "2026-11-29T21:54:33+00:00",
    "snippet": "H&M Geldig t/m 30-11-2026 in de H&M app en op HM.com zolang de voorraad strekt. <br /...",
