@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:53:17.518005+00:00",
+ "updated": "2026-11-30T14:57:47.303578+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -143,7 +143,7 @@
     "mentions \"prijsfout\""
    ],
    "posted": "2026-11-30T13:47:19+00:00",
-   "snippet": "€1,10 - Amazon.nl Daar zijn ze weer. Wago licht klemmen. Is een prijsfout dus zal niet zo lang beschikbaar zijn .",
+   "snippet": "€1,10 - Amazon.nl Daar zijn ze weer. Wago licht klemmen. Is een prijsfout dus zal niet zo lang beschikbaar zijn . Over dit artikel Direct aansluiten van eendradige geleider aan de installatiezijde. Aansluiting van alle g",
    "currency_code": "EUR",
    "saving": 418.78,
    "saving_eur": 418.78,
@@ -714,35 +714,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepper.pl/promocje/wyprzedaz-do-70-na-oficjalnej-stronie-wrangler-jeansy-po-11970zl-sporo-modeli-okazja-zbiorcza-1402995",
-   "title": "Wyprzedaż do -70% na oficjalnej stronie Wrangler - Jeansy po 119,70zł - sporo modeli, okazja zbiorcza",
-   "link": "https://www.pepper.pl/promocje/wyprzedaz-do-70-na-oficjalnej-stronie-wrangler-jeansy-po-11970zl-sporo-modeli-okazja-zbiorcza-1402995",
-   "price": "119,70zł",
-   "currency": "zł",
-   "merchant": "Wrangler",
-   "image": "https://static.pepper.pl/threads/raw/Ou0FE/1402995_1/re/150x150/qt/55/1402995_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 564,
-   "discount": 70,
-   "price_value": 119.7,
-   "was_price": 399.0,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "70% off",
-    "564° hot"
-   ],
-   "posted": "2026-11-28T08:22:48+00:00",
-   "snippet": "119,70zł - Wrangler Sporo rozmiarów jeszcze dostępnych więc moża akurat ktoś się załapie: Tytułowe: <a href=\"https://eu.wrangler.com/pl-pl/shop/dzinsy/dzinsy-meskie-wg-sty...",
-   "currency_code": "PLN",
-   "saving": 279.3,
-   "saving_eur": 62.51,
-   "first_seen": "2026-11-27T14:04:05.041096+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.mydealz.de/deals/pegador-cyber-monday-bis-zu-70-rabatt-10-extra-winterjacken-hoodies-streetwear-z-b-hose-2885924",
    "title": "PEGADOR: Cyber Monday | Bis zu 70 % Rabatt + 10 % EXTRA | Winterjacken, Hoodies, Streetwear | z. B. Hose",
    "link": "https://www.mydealz.de/deals/pegador-cyber-monday-bis-zu-70-rabatt-10-extra-winterjacken-hoodies-streetwear-z-b-hose-2885924",
@@ -909,6 +880,34 @@
    "saving": 44.97,
    "saving_eur": 53.85,
    "first_seen": "2026-11-30T00:20:01.821800+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-adidas-sneakers-kleding-oa-campus-00s-handball-spezial-430356",
+   "title": "Tot 70% korting op adidas sneakers & kleding (o.a. Campus 00s, Handball Spezial)",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-adidas-sneakers-kleding-oa-campus-00s-handball-spezial-430356",
+   "price": "",
+   "currency": "€",
+   "merchant": "Lounge by Zalando",
+   "image": "https://static.pepper.com/threads/raw/NUPl7/430356_1/re/150x150/qt/55/430356_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-30T13:55:10+00:00",
+   "snippet": "Lounge by Zalando Bij Lounge by Zalando loopt een adidas Originals-campagne met honderden sneakers en kledingstukken tot 70% onder de adviesprijs. Je vindt er klassiekers als de Campus 00s, Handball Spezial, Gazelle en S",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-11-30T14:57:47.303578+00:00",
    "alerted": false
   },
   {
@@ -2058,34 +2057,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-27T15:10:05.932799+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/apple-macbook-pro-142-inch-m6-12-core-32gb-ram-429839",
-   "title": "Apple MacBook Pro 14,2-inch M6 12 core | 32GB RAM",
-   "link": "https://nl.pepper.com/aanbiedingen/apple-macbook-pro-142-inch-m6-12-core-32gb-ram-429839",
-   "price": "€2.329",
-   "currency": "€",
-   "merchant": "Amazon.nl",
-   "image": "https://static.pepper.com/threads/raw/QWBPG/429839_1/re/150x150/qt/55/429839_1.jpg",
-   "category": "Elektronica",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 223,
-   "discount": null,
-   "price_value": 2329.0,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"prijsfout\""
-   ],
-   "posted": "2026-11-27T13:49:14+00:00",
-   "snippet": "€2.329 - Amazon.nl Let op: mogelijk prijsfout. Goedkoopste prijs ooit volgens <a href=\"https://tweakers.net/pricewatch/2410810/apple-macbook-pro-2026-14-inch-standaardgla...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T14:04:05.041096+00:00",
    "alerted": false
   }
  ]
