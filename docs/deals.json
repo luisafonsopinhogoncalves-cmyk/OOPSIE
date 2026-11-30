@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:26:09.778124+00:00",
+ "updated": "2026-11-30T21:22:19.421626+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -950,7 +950,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 113,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -959,8 +959,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-11-30T13:55:10+00:00",
-   "snippet": "Lounge by Zalando Bij Lounge by Zalando loopt een adidas Originals-campagne met honderden sneakers en kledingstukken tot 70% onder de adviesprijs. Je vindt er klassiekers als de Campus 00s, Handball Spezial, Gazelle en S",
+   "posted": "2026-11-30T20:57:10+00:00",
+   "snippet": "Lounge by Zalando Bij Lounge by Zalando loopt een adidas Originals-campagne met honderden sneakers en kledingstukken tot 70% onder de adviesprijs. Je vindt er klassiekers als ...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
