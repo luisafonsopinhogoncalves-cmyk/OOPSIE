@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:54:57.077734+00:00",
+ "updated": "2026-11-30T02:54:52.827057+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1007,7 +1007,7 @@
    "category": "Moda y accesorios",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 209,
+   "temperature": 216,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1091,7 +1091,7 @@
    "category": "Fashion & Accessoires",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 107,
+   "temperature": 106,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1119,14 +1119,15 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 298,
+   "temperature": 303,
    "discount": 75,
    "price_value": null,
    "was_price": null,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "75% off"
+    "75% off",
+    "303° hot"
    ],
    "posted": "2026-11-29T21:54:33+00:00",
    "snippet": "H&M Geldig t/m 30-11-2026 in de H&M app en op HM.com zolang de voorraad strekt. <br /...",
@@ -2115,35 +2116,6 @@
    "saving_eur": null,
    "first_seen": "2026-11-27T09:41:25.849648+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-black-friday-rabattberechnung-jd-onlineshop-2883141",
-   "title": "[Preisfehler] Rabattberechnung Black Friday JD Onlineshop",
-   "link": "https://www.mydealz.de/deals/preisfehler-black-friday-rabattberechnung-jd-onlineshop-2883141",
-   "price": "",
-   "currency": "€",
-   "merchant": "JD Sports",
-   "image": "https://static.mydealz.de/threads/raw/liZQd/2883141_1/re/150x150/qt/55/2883141_1.jpg",
-   "category": "Fashion & Accessoires",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 344,
-   "discount": null,
-   "price_value": null,
-   "was_price": null,
-   "score": 80,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\"",
-    "344° hot"
-   ],
-   "posted": "2026-11-27T01:49:58+00:00",
-   "snippet": "JD Sports Aktuell Preisfehler bei Rabattberechnung im Warenkorb bei vielen, bereits reduzierten Produkten im JD Onlineshop ! Eigentlich sol...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-27T02:22:38.473548+00:00",
-   "alerted": true
   }
  ]
 }
