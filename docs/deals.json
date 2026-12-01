@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:07:59.272954+00:00",
+ "updated": "2026-12-01T09:55:05.288860+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -49,7 +49,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 129,
    "discount": 80,
    "price_value": 9.99,
    "was_price": 4999.8,
@@ -58,8 +58,8 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-01T00:18:44+00:00",
-   "snippet": "£9.99 - Playstation Store £9.99, was £49.99, 80% off All 3 games remastered definitive editions Includes main games and DLC releases. Mafia: Definitive Edition Re-made from the ground up, rise through the ranks of the ma",
+   "posted": "2026-12-01T08:35:59+00:00",
+   "snippet": "£9.99 - Playstation Store £9.99, was £49.99, 80% off All 3 games remastered definitive editions Includes main games and DLC releases. <b...",
    "currency_code": "GBP",
    "saving": 4989.81,
    "saving_eur": 5976.54,
@@ -233,34 +233,6 @@
    "saving_eur": 251.75,
    "first_seen": "2026-11-29T14:41:53.860702+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/tennis-point-black-friday-tot-70-korting-code-extra-10-430032",
-   "title": "Tennis Point Black Friday tot 70% korting + CODE extra 10%",
-   "link": "https://nl.pepper.com/aanbiedingen/tennis-point-black-friday-tot-70-korting-code-extra-10-430032",
-   "price": "€79,95",
-   "currency": "€",
-   "merchant": "Tennis-point",
-   "image": "https://static.pepper.com/threads/raw/aZmsn/430032_1/re/150x150/qt/55/430032_1.jpg",
-   "category": "Sport & Outdoor",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 79.95,
-   "was_price": 266.5,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-28T07:22:04+00:00",
-   "snippet": "€79,95 - Tennis-point Als vast klant heb ik een extra kortingscode gekregen, die ik met jullie kan delen ❤️ exclusieve code²: MATCHPOINT10 (y) Nu t/m maandag! Voordeliger wordt het bijna niet – tot 70% korting + 10% extr",
-   "currency_code": "EUR",
-   "saving": 186.55,
-   "saving_eur": 186.55,
-   "first_seen": "2026-11-28T08:14:43.048500+00:00",
-   "alerted": false
   },
   {
    "id": "https://www.hotukdeals.com/deals/french-connection-mens-hooded-puffer-jacket-blackkhakinavy-5051196",
@@ -610,7 +582,7 @@
    "category": "Gaming",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 192,
+   "temperature": 235,
    "discount": 95,
    "price_value": 3.49,
    "was_price": 69.99,
@@ -655,35 +627,6 @@
    "saving_eur": 64.26,
    "first_seen": "2026-11-30T18:15:43.954478+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/black-friday-na-oficjalnej-stronie-lee-jeansy-po-11970-do-70-na-wszystko-okazja-zbiorcza-jeansy-1403042",
-   "title": "Black Friday na oficjalnej stronie Lee - Jeansy po 119,70 / do -70% na wszystko / okazja zbiorcza Jeansy",
-   "link": "https://www.pepper.pl/promocje/black-friday-na-oficjalnej-stronie-lee-jeansy-po-11970-do-70-na-wszystko-okazja-zbiorcza-jeansy-1403042",
-   "price": "119,70zł",
-   "currency": "zł",
-   "merchant": "",
-   "image": "https://static.pepper.pl/threads/raw/AMhUD/1403042_1/re/150x150/qt/55/1403042_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 457,
-   "discount": 70,
-   "price_value": 119.7,
-   "was_price": 399.0,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "70% off",
-    "457° hot"
-   ],
-   "posted": "2026-11-28T07:15:50+00:00",
-   "snippet": "119,70zł Tytułowe: <a href=\"https://eu.lee.com/pl-pl/shop/black-friday/mezczyzni/dzinsy/daren-regular-medium-stretch-jean-in-ernie-112376416.html?merchCategory=c17000...",
-   "currency_code": "PLN",
-   "saving": 279.3,
-   "saving_eur": 62.51,
-   "first_seen": "2026-11-28T08:14:43.048500+00:00",
-   "alerted": false
   },
   {
    "id": "https://www.mydealz.de/deals/pegador-cyber-monday-bis-zu-70-rabatt-10-extra-winterjacken-hoodies-streetwear-z-b-hose-2885924",
@@ -1805,34 +1748,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-28T10:59:28.371576+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/coolstuff-black-friday-fynda-julklappar-prylar-upp-till-80-90-rabatt-fran-690-kr-21900",
-   "title": "Coolstuff Black Friday: Fynda julklappar & prylar upp till 80–90 % rabatt (från 6,90 kr)",
-   "link": "https://www.pepperdeals.se/deals/coolstuff-black-friday-fynda-julklappar-prylar-upp-till-80-90-rabatt-fran-690-kr-21900",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Coolstuff",
-   "image": "https://static.pepperdeals.se/threads/raw/p34HF/21900_1/re/150x150/qt/55/21900_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 139,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-11-26T08:34:50+00:00",
-   "snippet": "Coolstuff Coolstuff har dragit igång sin Black Week / Black Friday-rea med 480 rabatterade produkter och upp till 80–90 % rabatt på bl.a. julklappar, prylar, ljus, godis/...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-28T09:10:22.229302+00:00",
    "alerted": false
   }
  ]
