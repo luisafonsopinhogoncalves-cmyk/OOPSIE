@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:55:05.288860+00:00",
+ "updated": "2026-12-01T12:01:09.943197+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -64,34 +64,6 @@
    "saving": 4989.81,
    "saving_eur": 5976.54,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/ecran-de-projection-100-sol-motorise-alr-85-pet-crystal-classic-videoprojecteur-ust-gain-085-3473528",
-   "title": "Écran de Projection 100\" Sol Motorisé ALR - 85% PET Crystal Classic, Vidéoprojecteur UST, gain 0.85",
-   "link": "https://www.dealabs.com/bons-plans/ecran-de-projection-100-sol-motorise-alr-85-pet-crystal-classic-videoprojecteur-ust-gain-085-3473528",
-   "price": "899,10€",
-   "currency": "€",
-   "merchant": "NothingProjector",
-   "image": "https://static-pepper.dealabs.com/threads/raw/4BtWm/3473528_1/re/150x150/qt/55/3473528_1.jpg",
-   "category": "High-Tech",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 85,
-   "price_value": 899.1,
-   "was_price": 5994.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-11-28T09:47:18+00:00",
-   "snippet": "899,10€ - NothingProjector Promos Black Friday jusqu'à -65% et Garantie Prix 60 jours. -5% en payant par virement Voici un écran de projection motorisé au sol (Pull-Up) ALR 100\" en PET, un peu moins cher que les fameux B",
-   "currency_code": "EUR",
-   "saving": 5094.9,
-   "saving_eur": 5094.9,
-   "first_seen": "2026-11-28T10:00:48.634548+00:00",
    "alerted": false
   },
   {
@@ -176,6 +148,34 @@
    "saving": 418.78,
    "saving_eur": 418.78,
    "first_seen": "2026-11-30T13:53:17.518005+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/lot-de-3-boxers-calvin-klein-lv00nb4389-95-coton-5-elasthanne-du-xs-au-4xl-3476149",
+   "title": "Lot de 3 boxers Calvin Klein LV00NB4389 - 95 % coton, 5 % élasthanne, du XS au 4XL",
+   "link": "https://www.dealabs.com/bons-plans/lot-de-3-boxers-calvin-klein-lv00nb4389-95-coton-5-elasthanne-du-xs-au-4xl-3476149",
+   "price": "18,90€",
+   "currency": "€",
+   "merchant": "Dakonda",
+   "image": "https://static-pepper.dealabs.com/threads/raw/FnhO4/3476149_1/re/150x150/qt/55/3476149_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 95,
+   "price_value": 18.9,
+   "was_price": 378.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "95% off"
+   ],
+   "posted": "2026-12-01T11:58:33+00:00",
+   "snippet": "18,90€ - Dakonda Lot de 3 boxers Calvin Klein LV00NB4389 à 18,90 € chez Dakonda Le lot de 3 boxers Calvin Klein LV00NB4389 est à 18,90 € chez Dakonda, soit 6,30 € le boxer. Ce sont des boxers en coton stretch (95 % coton",
+   "currency_code": "EUR",
+   "saving": 359.1,
+   "saving_eur": 359.1,
+   "first_seen": "2026-12-01T12:01:09.943197+00:00",
    "alerted": false
   },
   {
@@ -457,6 +457,34 @@
    "saving": 72.97,
    "saving_eur": 87.39,
    "first_seen": "2026-11-28T22:27:22.243693+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/dublin-lansdowne-hotel-1-night-stay-for-2-people-from-ps2241-ps30-with-breakfast-jan-dates-5053452",
+   "title": "Dublin - Lansdowne Hotel 1 night stay for 2 people from £22.41 (£30 with breakfast) - Jan dates",
+   "link": "https://www.hotukdeals.com/deals/dublin-lansdowne-hotel-1-night-stay-for-2-people-from-ps2241-ps30-with-breakfast-jan-dates-5053452",
+   "price": "£22.41",
+   "currency": "£",
+   "merchant": "Hotels.com",
+   "image": "https://images.hotukdeals.com/threads/raw/saPEN/5053452_1/re/150x150/qt/55/5053452_1.jpg",
+   "category": "Travel",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 130,
+   "discount": 75,
+   "price_value": 22.41,
+   "was_price": 89.64,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-01T11:36:46+00:00",
+   "snippet": "£22.41 - Hotels.com 75% off flash sale on this Dublin hotel with rates of £22 for 1 night stay in Jan double room (£30 with breakfast) for two people. <a href=\"https://www...",
+   "currency_code": "GBP",
+   "saving": 67.23,
+   "saving_eur": 80.52,
+   "first_seen": "2026-12-01T12:01:09.943197+00:00",
    "alerted": false
   },
   {
@@ -823,6 +851,62 @@
    "saving": 50.0,
    "saving_eur": 50.0,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/playstation-store-wyprzedaz-okazja-zbiorcza-od-1140-zl-dying-light-hogwarts-legacy-need-for-speed-robocop-rogue-city-1406351",
+   "title": "PlayStation Store - Wyprzedaż - okazja zbiorcza od 11,40 zł (Dying Light/ Hogwarts Legacy/ Need for Speed/ RoboCop: Rogue City )",
+   "link": "https://www.pepper.pl/promocje/playstation-store-wyprzedaz-okazja-zbiorcza-od-1140-zl-dying-light-hogwarts-legacy-need-for-speed-robocop-rogue-city-1406351",
+   "price": "",
+   "currency": "zł",
+   "merchant": "PlayStation Store",
+   "image": "https://static.pepper.pl/threads/raw/BOMRp/1406351_1/re/150x150/qt/55/1406351_1.jpg",
+   "category": "Gaming",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-01T11:57:53+00:00",
+   "snippet": "PlayStation Store 1. Red Dead Redemption 2: Ultimate Edition Cena: 85,80 zł (było 429,00 zł) -80% Link: https://store.playstation.com/pl-pl/product/EP1004-CUSA08519_00-RDR2ULTMEDTNBUND Opis: Jedna z najlepszych gier open",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-01T12:01:09.943197+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/coolstuff-black-friday-fynda-julklappar-prylar-upp-till-80-90-rabatt-fran-690-kr-21900",
+   "title": "Coolstuff Black Friday: Fynda julklappar & prylar upp till 80–90 % rabatt (från 6,90 kr)",
+   "link": "https://www.pepperdeals.se/deals/coolstuff-black-friday-fynda-julklappar-prylar-upp-till-80-90-rabatt-fran-690-kr-21900",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Coolstuff",
+   "image": "https://static.pepperdeals.se/threads/raw/p34HF/21900_1/re/150x150/qt/55/21900_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 139,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-11-26T08:34:50+00:00",
+   "snippet": "Coolstuff Coolstuff har dragit igång sin Black Week / Black Friday-rea med 480 rabatterade produkter och upp till 80–90 % rabatt på bl.a. julklappar, prylar, ljus, godis/...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-01T12:01:09.943197+00:00",
    "alerted": false
   },
   {
@@ -1720,34 +1804,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-28T12:50:34.985170+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.preispirat.ch/?p=790175",
-   "title": "Black Friday bei WoG mit diversen Gaming-Angeboten, z.B. Ghost of Yotei Complete Edition für PS5",
-   "link": "https://www.preispirat.ch/black-friday-bei-wog-mit-diversen-gaming-angeboten-z-b-ghost-of-yotei-complete-edition-fuer-ps5/",
-   "price": "",
-   "currency": "CHF",
-   "merchant": "",
-   "image": "",
-   "category": "Gaming & Apps",
-   "source": "Preispirat",
-   "country": "Switzerland",
-   "temperature": null,
-   "discount": 74,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "74% off"
-   ],
-   "posted": "2026-11-28T11:30:18+00:00",
-   "snippet": "Bei WoG läuft aktuell die Black Friday Week mit diversen Angeboten auf Games, Filme, Figuren und vieles mehr. Unter anderem gibt es folgende Rabatte: Bis zu 74% Rabatt auf digitale Games 20% Rabatt auf Tabletop-Spiele un",
-   "currency_code": "CHF",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-28T10:59:28.371576+00:00",
    "alerted": false
   }
  ]
