@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:26:25.963366+00:00",
+ "updated": "2026-12-01T20:38:07.967113+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -403,34 +403,6 @@
    "alerted": false
   },
   {
-   "id": "https://nl.pepper.com/aanbiedingen/steam-thehunter-call-of-the-wild-ultimate-hunting-bundle-430128",
-   "title": "STEAM - theHunter: Call of the Wild - Ultimate Hunting Bundle",
-   "link": "https://nl.pepper.com/aanbiedingen/steam-thehunter-call-of-the-wild-ultimate-hunting-bundle-430128",
-   "price": "€30,11",
-   "currency": "€",
-   "merchant": "Steam",
-   "image": "https://static.pepper.com/threads/raw/EYvVW/430128_1/re/150x150/qt/55/430128_1.jpg",
-   "category": "Gaming",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 30.11,
-   "was_price": 150.55,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-11-28T18:33:28+00:00",
-   "snippet": "€30,11 - Steam Kneiter dikke aanbieding, slinger die oude game PC aan en knallen maar. Dit is de ultimate bundel met alle DLC’s, de game los (ook al een 100GB download oid) kost nu €2,92 (-80%) You've outgrown your home ",
-   "currency_code": "EUR",
-   "saving": 120.44,
-   "saving_eur": 120.44,
-   "first_seen": "2026-11-28T19:10:57.232625+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.mydealz.de/deals/zwilling-standmixer-schwarz-1200-watt-14-l-2885689",
    "title": "ZWILLING Standmixer Schwarz (1200 Watt, 1.4 l) - Preisfehler",
    "link": "https://www.mydealz.de/deals/zwilling-standmixer-schwarz-1200-watt-14-l-2885689",
@@ -722,7 +694,7 @@
    "category": "High-Tech",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 131,
    "discount": 75,
    "price_value": 18.5,
    "was_price": 74.0,
@@ -731,8 +703,8 @@
    "reasons": [
     "75% off"
    ],
-   "posted": "2026-11-30T08:20:25+00:00",
-   "snippet": "18,50€ CrossOver+ pour Mac à -75% : vos apps et jeux Windows sur macOS sans installer Windows 8) La prochaine c’est cybermonday 2027, perso j’attendais celle-ci avec impatience et je me suis dit que ça pouvait intéresser",
+   "posted": "2026-12-01T18:45:54+00:00",
+   "snippet": "18,50€ CrossOver+ pour Mac à -75% : vos apps et jeux Windows sur macOS sans installer Windows 8) La prochaine c’est cyber...",
    "currency_code": "EUR",
    "saving": 55.5,
    "saving_eur": 55.5,
@@ -918,7 +890,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 102,
+   "temperature": 141,
    "discount": 78,
    "price_value": null,
    "was_price": null,
@@ -1718,62 +1690,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-28T20:58:20.244885+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/nyx-lip-oil-ps199-originally-ps799-5051109",
-   "title": "Nyx Lip Oil - £1.99 (Originally £7.99)",
-   "link": "https://www.hotukdeals.com/deals/nyx-lip-oil-ps199-originally-ps799-5051109",
-   "price": "",
-   "currency": "£",
-   "merchant": "",
-   "image": "https://images.hotukdeals.com/threads/raw/Sh5yv/5051109_1/re/150x150/qt/55/5051109_1.jpg",
-   "category": "Health & Beauty",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-11-28T19:07:32+00:00",
-   "snippet": "[In-Store Deal] NYX Fat Oil Gloss – £1.99 @ Home Bargains Retail price - £7.99 Saving: £6.00 (75% off) Store: Home Bargains Details: Spotted in-store packaged in security bags. Great bargain compared to standard high str",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-28T19:10:57.232625+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.preispirat.ch/?p=790456",
-   "title": "Hostinger Unlimited Webhosting (unlimitierte Websites, 50 GB NVMe & tägliche Backups)",
-   "link": "https://www.preispirat.ch/hostinger-unlimited-webhosting-unlimitierte-websites-50-gb-nvme-taegliche-backups/",
-   "price": "",
-   "currency": "CHF",
-   "merchant": "",
-   "image": "",
-   "category": "Abonnemente & Karten",
-   "source": "Preispirat",
-   "country": "Switzerland",
-   "temperature": null,
-   "discount": 85,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-11-28T18:45:56+00:00",
-   "snippet": "Bei Hostinger gibt es aktuell das Unlimited-Webhosting-Paket mit 85% Rabatt zum Preis von umgerechnet ca. 2.33 Franken pro Monat. Folgende Leistungen sind unter anderem enthalten: Unlimitierte Anzahl an Websites 50 GB NV",
-   "currency_code": "CHF",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-28T19:10:57.232625+00:00",
    "alerted": false
   }
  ]
