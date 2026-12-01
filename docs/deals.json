@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:38:07.967113+00:00",
+ "updated": "2026-12-01T22:19:48.998998+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -179,6 +179,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepper.pl/promocje/blad-cenowy-komoda-z-przewijakiem-i-mata-gucio-szary-1406753",
+   "title": "Komoda z przewijakiem i matą Gucio szary | Blad cenowy @Allegro",
+   "link": "https://www.pepper.pl/promocje/blad-cenowy-komoda-z-przewijakiem-i-mata-gucio-szary-1406753",
+   "price": "29zł",
+   "currency": "zł",
+   "merchant": "Allegro",
+   "image": "https://static.pepper.pl/threads/raw/cSnGC/1406753_1/re/150x150/qt/55/1406753_1.jpg",
+   "category": "Dom i mieszkanie",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 98,
+   "price_value": 29.0,
+   "was_price": 1499.0,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"blad cenowy\""
+   ],
+   "posted": "2026-12-01T22:02:37+00:00",
+   "snippet": "29zł - Allegro Wymiary komody wys/szer/gł: 85cm x 80cm x 50cm Wymiary przewijaka wewnątrz wys/szer/gł: 8cm x 50cm x 70cm Wykonanie: płyta MDF",
+   "currency_code": "PLN",
+   "saving": 1470.0,
+   "saving_eur": 330.89,
+   "first_seen": "2026-12-01T22:19:48.998998+00:00",
+   "alerted": true
+  },
+  {
    "id": "https://www.mydealz.de/deals/preisfehler-master-lock-sentry-safe-hl100es-tresor-mit-kartenlesefunktion-fur-6999eur-statt-366eur-2887038",
    "title": "Preisfehler: Master Lock Sentry Safe Tresor mit Kartenlesefunktion für 69,99€ statt 366€",
    "link": "https://www.mydealz.de/deals/preisfehler-master-lock-sentry-safe-hl100es-tresor-mit-kartenlesefunktion-fur-6999eur-statt-366eur-2887038",
@@ -205,34 +233,6 @@
    "saving_eur": 296.01,
    "first_seen": "2026-12-01T16:28:22.909338+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/rabanne-1-million-elixir-100-ml-voor-maar-6791-en-meer-korting-in-de-app-430127",
-   "title": "Rabanne 1 Million Elixir 100 ML voor maar 67,91 (en meer korting in de app)",
-   "link": "https://nl.pepper.com/aanbiedingen/rabanne-1-million-elixir-100-ml-voor-maar-6791-en-meer-korting-in-de-app-430127",
-   "price": "€67,91",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.pepper.com/threads/raw/uXwWs/430127_1/re/150x150/qt/55/430127_1.jpg",
-   "category": "Beauty & Gezondheid",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 81,
-   "price_value": 67.91,
-   "was_price": 359.0,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"prijsfout\""
-   ],
-   "posted": "2026-11-28T20:28:03+00:00",
-   "snippet": "€67,91 Volgens mij is dit 1 van de laagste prijzen ooit voor 100 ml 1 million Elixir. De prijs was gisteren nog wat lager (rond de 64 euro, maar kan ook een prijsfout zijn geweest). In de app krijg je nog iets meer korti",
-   "currency_code": "EUR",
-   "saving": 291.09,
-   "saving_eur": 291.09,
-   "first_seen": "2026-11-28T20:58:20.244885+00:00",
-   "alerted": false
   },
   {
    "id": "https://www.pepperdeals.se/deals/dreame-dazzle-multistyler-till-75-rabatt-22218",
@@ -289,6 +289,34 @@
    "saving_eur": 251.75,
    "first_seen": "2026-11-29T14:41:53.860702+00:00",
    "alerted": true
+  },
+  {
+   "id": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
+   "title": "77 % Rabatt auf Gutscheinbuch.de Schlemmerblöcke, Freizeitblöcke 2026/2027, Ab 7 Blöcken nur 9,99 €/Stk. (statt 44,90 €)",
+   "link": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
+   "price": "69,93€",
+   "currency": "€",
+   "merchant": "Gutscheinbuch.de",
+   "image": "https://static.mydealz.de/threads/raw/b32qF/2887303_1/re/150x150/qt/55/2887303_1.jpg",
+   "category": "Dienstleistungen & Verträge",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 77,
+   "price_value": 69.93,
+   "was_price": 304.04,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-01T21:06:31+00:00",
+   "snippet": "69,93€ - Gutscheinbuch.de Bei Bestellung ab 7 Blöcken zahlt man keine Versandkosten und jeder Block kostet dann nur 9,99€. Aktionsbedingungen Vorteil: bis zu 77 % Rabatt auf die Gutscheinbuch.de Schlemmerblöcke, Freizeit",
+   "currency_code": "EUR",
+   "saving": 234.11,
+   "saving_eur": 234.11,
+   "first_seen": "2026-12-01T22:19:48.998998+00:00",
+   "alerted": false
   },
   {
    "id": "https://www.hotukdeals.com/deals/french-connection-mens-hooded-puffer-jacket-blackkhakinavy-5051196",
@@ -429,34 +457,6 @@
    "saving_eur": 117.01,
    "first_seen": "2026-11-29T23:28:13.381123+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/sleeves-ultimate-guard-katana-lot-de-100-pochettes-tcg-couleur-obsidian-shard-3474051",
-   "title": "Lot de 100 pochettes TCG Sleeves Ultimate Guard Katana Couleur Obsidian Shard",
-   "link": "https://www.dealabs.com/bons-plans/sleeves-ultimate-guard-katana-lot-de-100-pochettes-tcg-couleur-obsidian-shard-3474051",
-   "price": "6,50€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/yOKaB/3474051_1/re/150x150/qt/55/3474051_1.jpg",
-   "category": "Culture & Divertissement",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 94,
-   "price_value": 6.5,
-   "was_price": 115.42,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"erreur de prix\""
-   ],
-   "posted": "2026-11-28T20:53:35+00:00",
-   "snippet": "6,50€ - Amazon Je ne sais pas si c'est une erreur de prix ou quoi mais normalement c'est 2x plus cher elles sont vraiment de bonne qualité je les utilises pour Cyberpunk tcg, ça facilite bien le melange de deck Ultimate ",
-   "currency_code": "EUR",
-   "saving": 108.92,
-   "saving_eur": 108.92,
-   "first_seen": "2026-11-28T21:44:03.133807+00:00",
-   "alerted": false
   },
   {
    "id": "https://www.hotukdeals.com/deals/nicce-mens-charing-hooded-puffer-jacket-black-5051200",
@@ -656,34 +656,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/the-red-zone-40-80-off-clearance-eg-merino-gloves-fjern-fleece-ps1999-hoka-nike-rab-the-north-face-etc-examples-in-description-5048642",
-   "title": "The Red Zone: 40-80% Off Clearance e.g Merino Gloves | Fjern Fleece £19.99 | Hoka, Nike, Rab, The North Face etc (Examples in Description)",
-   "link": "https://www.hotukdeals.com/deals/the-red-zone-40-80-off-clearance-eg-merino-gloves-fjern-fleece-ps1999-hoka-nike-rab-the-north-face-etc-examples-in-description-5048642",
-   "price": "£12.99",
-   "currency": "£",
-   "merchant": "SportPursuit",
-   "image": "https://images.hotukdeals.com/threads/raw/lnGY3/5048642_1/re/150x150/qt/55/5048642_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 127,
-   "discount": 80,
-   "price_value": 12.99,
-   "was_price": 64.95,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-11-28T21:38:33+00:00",
-   "snippet": "£12.99 - SportPursuit The Red Zone: 40-80% Off Clearance. Examples Below. <a href=\"https://www.sportpursuit.com/catalog/product/view/id/3544042/?_gl=1*dgi...",
-   "currency_code": "GBP",
-   "saving": 51.96,
-   "saving_eur": 60.79,
-   "first_seen": "2026-11-28T21:44:03.133807+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.dealabs.com/bons-plans/crossover-jeux-windows-sur-mac-3475060",
    "title": "CrossOver+ sur Mac (Dématérialisé - codeweavers.com)",
    "link": "https://www.dealabs.com/bons-plans/crossover-jeux-windows-sur-mac-3475060",
@@ -824,6 +796,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/ikea-essen-bis-zu-70-rabatt-auf-vinterfint-strala-10-extra-mit-shop-go-weihnachtsdeko-ab-044-eur-2887128",
+   "title": "[IKEA Essen] Bis zu 70 % Rabatt auf VINTERFINT & STRÅLA + 10 % extra mit Shop & Go | Weihnachtsdeko ab 0,44 €",
+   "link": "https://www.mydealz.de/deals/ikea-essen-bis-zu-70-rabatt-auf-vinterfint-strala-10-extra-mit-shop-go-weihnachtsdeko-ab-044-eur-2887128",
+   "price": "",
+   "currency": "€",
+   "merchant": "IKEA",
+   "image": "https://static.mydealz.de/threads/raw/0KNoT/2887128_1/re/150x150/qt/55/2887128_1.jpg",
+   "category": "Home & Living",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 101,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-01T22:16:52+00:00",
+   "snippet": "IKEA Bei IKEA Essen bekommt ihr vom 01.12. bis 14.12.2026 auf dem Weihnachtsmarkt ausgewählte Einzelprodukte aus den Serien <str...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-01T22:19:48.998998+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/afound-black-friday-upp-till-85-rabatt-11-extra-med-koden-21930",
    "title": "Afound Black Friday: upp till 85% rabatt + 11% extra med koden",
    "link": "https://www.pepperdeals.se/deals/afound-black-friday-upp-till-85-rabatt-11-extra-med-koden-21930",
@@ -890,7 +890,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 141,
+   "temperature": 146,
    "discount": 78,
    "price_value": null,
    "was_price": null,
@@ -1662,34 +1662,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-28T22:27:22.243693+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/solo-stove-sammeldeal-bis-zu-82-rabatt-auf-die-uvp-2885016",
-   "title": "Solo Stove Sammeldeal - bis zu 82% Rabatt auf die UVP",
-   "link": "https://www.mydealz.de/deals/solo-stove-sammeldeal-bis-zu-82-rabatt-auf-die-uvp-2885016",
-   "price": "",
-   "currency": "€",
-   "merchant": "kamdi24",
-   "image": "https://static.mydealz.de/threads/raw/9sF46/2885016_1/re/150x150/qt/55/2885016_1.jpg",
-   "category": "Home & Living",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 82,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "82% off"
-   ],
-   "posted": "2026-11-28T20:55:48+00:00",
-   "snippet": "kamdi24 Auf der verlinkten Black-Friday-Aktionsseite von kamdi24 lassen sich die Solo-Stove-Angebote über die Suche oder Markenauswahl filtern. Im Sortiment finden sich reduzierte Feuerstellen, Campingkocher, Töpfe und w",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-28T20:58:20.244885+00:00",
    "alerted": false
   }
  ]
