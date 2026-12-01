@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:28:22.909338+00:00",
+ "updated": "2026-12-01T18:26:25.963366+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -375,6 +375,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/relode-winter-sale-upp-till-70-rabatt-pa-allt-22234",
+   "title": "Relode Winter Sale - Upp till 70% rabatt på allt",
+   "link": "https://www.pepperdeals.se/deals/relode-winter-sale-upp-till-70-rabatt-pa-allt-22234",
+   "price": "699kr",
+   "currency": "kr",
+   "merchant": "RELODE",
+   "image": "https://static.pepperdeals.se/threads/raw/O64yO/22234_1/re/150x150/qt/55/22234_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 699.0,
+   "was_price": 2330.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-01T17:11:02+00:00",
+   "snippet": "699kr - RELODE Dags att uppdatera träningsgarderoben? Relode har dragit igång sin Winter Sale med upp till 70% rabatt på allt! I rean hittar du träningskläder för både dam och herr, med allt från seamless-tights och trän",
+   "currency_code": "SEK",
+   "saving": 1631.0,
+   "saving_eur": 145.68,
+   "first_seen": "2026-12-01T18:26:25.963366+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/steam-thehunter-call-of-the-wild-ultimate-hunting-bundle-430128",
    "title": "STEAM - theHunter: Call of the Wild - Ultimate Hunting Bundle",
    "link": "https://nl.pepper.com/aanbiedingen/steam-thehunter-call-of-the-wild-ultimate-hunting-bundle-430128",
@@ -540,34 +568,6 @@
    "saving": 75.43,
    "saving_eur": 75.43,
    "first_seen": "2026-11-30T12:20:41.335134+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/miles-silber-pass-1-jahr-fur-2999-eur-statt-9999-eur-mit-10-eur-guthaben-pro-monat-2884915",
-   "title": "MILES Silber Pass 1 Jahr für 29,99 € statt 99,99 €, mit 10 € Guthaben pro Monat (Black Friday)",
-   "link": "https://www.mydealz.de/deals/miles-silber-pass-1-jahr-fur-2999-eur-statt-9999-eur-mit-10-eur-guthaben-pro-monat-2884915",
-   "price": "29,99€",
-   "currency": "€",
-   "merchant": "MILES",
-   "image": "https://static.mydealz.de/threads/raw/I2lK1/2884915_1/re/150x150/qt/55/2884915_1.jpg",
-   "category": "Dienstleistungen & Verträge",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 29.99,
-   "was_price": 99.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-28T17:23:15+00:00",
-   "snippet": "29,99€ - MILES Bei den MILES Black Deals gibt es den Silber Pass für ein Jahr für 29,99 € statt regulär 99,99 € (70 % Rabatt). Die Aktion läuft laut App bis zum 30.11. Das ist drin: • 10 € Fahrguthaben pro Monat, also bi",
-   "currency_code": "EUR",
-   "saving": 70.0,
-   "saving_eur": 70.0,
-   "first_seen": "2026-11-28T18:12:50.821607+00:00",
    "alerted": false
   },
   {
@@ -852,6 +852,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/afound-black-friday-upp-till-85-rabatt-11-extra-med-koden-21930",
+   "title": "Afound Black Friday: upp till 85% rabatt + 11% extra med koden",
+   "link": "https://www.pepperdeals.se/deals/afound-black-friday-upp-till-85-rabatt-11-extra-med-koden-21930",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Afound",
+   "image": "https://static.pepperdeals.se/threads/raw/uxPLp/21930_1/re/150x150/qt/55/21930_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 132,
+   "discount": 85,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-11-26T08:33:38+00:00",
+   "snippet": "Afound Afound kör Black Friday med upp till 85% rabatt på mode och accessoarer från internationella märken, bland annat jackor, jeans, sneakers, boots, klänningar, ...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-01T18:26:25.963366+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/vouchers/75-off-select-hotels-eg-edinburgh-dublin-tokyo-paris-london-december-2026-to-april-2027-booking-period-5053613",
    "title": "75% off select hotels e.g. Edinburgh, Dublin, Tokyo, Paris, London - December 2026 to April 2027 booking period",
    "link": "https://www.hotukdeals.com/vouchers/75-off-select-hotels-eg-edinburgh-dublin-tokyo-paris-london-december-2026-to-april-2027-booking-period-5053613",
@@ -890,7 +918,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 102,
    "discount": 78,
    "price_value": null,
    "was_price": null,
@@ -899,8 +927,8 @@
    "reasons": [
     "78% off"
    ],
-   "posted": "2026-12-01T15:24:10+00:00",
-   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je tot 78% korting op sneakers voor heren, dames en kids. Je vindt hier merken als Reebok, Vans, Nike en Puma. Bekijk hier het aanbod. Voorbeelden : Reebok Ultra Lo sneakers Lag",
+   "posted": "2026-12-01T18:05:05+00:00",
+   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je tot 78% korting op sneakers voor heren, dames en kids. Je vindt hier merken als Reebok, Vans, Nike en Puma. Bekijk <a href=\"https...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
