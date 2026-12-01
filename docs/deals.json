@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:19:03.941722+00:00",
+ "updated": "2026-12-01T16:28:22.909338+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -179,6 +179,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/preisfehler-master-lock-sentry-safe-hl100es-tresor-mit-kartenlesefunktion-fur-6999eur-statt-366eur-2887038",
+   "title": "Preisfehler: Master Lock Sentry Safe Tresor mit Kartenlesefunktion für 69,99€ statt 366€",
+   "link": "https://www.mydealz.de/deals/preisfehler-master-lock-sentry-safe-hl100es-tresor-mit-kartenlesefunktion-fur-6999eur-statt-366eur-2887038",
+   "price": "69,99€",
+   "currency": "€",
+   "merchant": "DealClub",
+   "image": "https://static.mydealz.de/threads/raw/veYn4/2887038_1/re/150x150/qt/55/2887038_1.jpg",
+   "category": "Home & Living",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 268,
+   "discount": 81,
+   "price_value": 69.99,
+   "was_price": 366.0,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-01T15:36:35+00:00",
+   "snippet": "69,99€ - DealClub Moin, müsste ein Preisfehler sein: Master Lock Sentry Safe HL100ES Tresor mit Kartenlesefunktion für 69,99€ statt 366€. <a href=\"https://www.idealo.de/...",
+   "currency_code": "EUR",
+   "saving": 296.01,
+   "saving_eur": 296.01,
+   "first_seen": "2026-12-01T16:28:22.909338+00:00",
+   "alerted": true
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/rabanne-1-million-elixir-100-ml-voor-maar-6791-en-meer-korting-in-de-app-430127",
    "title": "Rabanne 1 Million Elixir 100 ML voor maar 67,91 (en meer korting in de app)",
    "link": "https://nl.pepper.com/aanbiedingen/rabanne-1-million-elixir-100-ml-voor-maar-6791-en-meer-korting-in-de-app-430127",
@@ -230,7 +258,7 @@
    "snippet": "990kr - Tretti Just nu finns multistylern Dreame Dazzle för 990 kr istället för tidigare 3 990 kr hos Tretti.se, vilket motsvarar en rabatt på 75%. Ett riktigt bra pris för den som har funderat på att skaffa en multistyl",
    "currency_code": "SEK",
    "saving": 2970.0,
-   "saving_eur": 264.42,
+   "saving_eur": 265.27,
    "first_seen": "2026-12-01T14:19:03.941722+00:00",
    "alerted": false
   },
@@ -342,7 +370,7 @@
    "snippet": "749,70kr - Booztlet Just nu är det 70% rabatt på Tretorn Leia Coat i färgen Jet Black. Dunkappan kostar nu 749,70 kr istället för 2 499 kr, vilket innebär en besparing på 1 749,...",
    "currency_code": "SEK",
    "saving": 1749.3,
-   "saving_eur": 155.74,
+   "saving_eur": 156.24,
    "first_seen": "2026-11-29T12:41:14.971146+00:00",
    "alerted": false
   },
@@ -484,34 +512,6 @@
    "saving": 67.23,
    "saving_eur": 80.52,
    "first_seen": "2026-12-01T12:01:09.943197+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/nettoyeur-haute-pression-parkside-phd-135-h7-3473804",
-   "title": "[Lidl+] Nettoyeur haute pression Parkside PHD 13 H7- Rezé (44)",
-   "link": "https://www.dealabs.com/bons-plans/nettoyeur-haute-pression-parkside-phd-135-h7-3473804",
-   "price": "12,25€",
-   "currency": "€",
-   "merchant": "Lidl",
-   "image": "https://static-pepper.dealabs.com/threads/raw/oHhJ8/3473804_1/re/150x150/qt/55/3473804_1.jpg",
-   "category": "Jardin & Bricolage",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 75,
-   "price_value": 12.25,
-   "was_price": 89.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-11-28T15:09:20+00:00",
-   "snippet": "12,25€ - Lidl Bonjour les Nantais Ça semble national, mais pas vu sur catalogue Lidl. Mais grosse Promo Lidl de Rezé sur le nettoyeur haute pression Parkside PHD 135 H7 135bars 1800W Sur le site il est à 69.99€ au lieu d",
-   "currency_code": "EUR",
-   "saving": 77.74,
-   "saving_eur": 77.74,
-   "first_seen": "2026-11-28T15:40:18.881233+00:00",
    "alerted": false
   },
   {
@@ -819,7 +819,7 @@
    "snippet": "127kr - Afound Hos ASOS hittar du just nu ASOS DESIGN Cecilia, ett par svarta, platta knähöga boots med grov sula, för endast 143,28 kr. Tidigare pris var 689 kr, vilket innebär en rabatt på hela 79 %. Dessutom får du 11",
    "currency_code": "SEK",
    "saving": 578.56,
-   "saving_eur": 51.51,
+   "saving_eur": 51.68,
    "first_seen": "2026-12-01T14:19:03.941722+00:00",
    "alerted": false
   },
@@ -849,6 +849,62 @@
    "saving": 50.0,
    "saving_eur": 50.0,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/vouchers/75-off-select-hotels-eg-edinburgh-dublin-tokyo-paris-london-december-2026-to-april-2027-booking-period-5053613",
+   "title": "75% off select hotels e.g. Edinburgh, Dublin, Tokyo, Paris, London - December 2026 to April 2027 booking period",
+   "link": "https://www.hotukdeals.com/vouchers/75-off-select-hotels-eg-edinburgh-dublin-tokyo-paris-london-december-2026-to-april-2027-booking-period-5053613",
+   "price": "",
+   "currency": "£",
+   "merchant": "Hotels.com",
+   "image": "https://images.hotukdeals.com/merchants/raw/avatar/9210_2/re/352x352/qt/60/9210_2.jpg",
+   "category": "Travel",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 225,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-01T14:17:06+00:00",
+   "snippet": "Hotels.com Travel Tuesday offer, 75% off select hotels via deal link (no code needed), some genuine bargains. Booking period is 1st December to 30th April 2027. Offer e...",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-01T16:28:22.909338+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-78-korting-op-sneakers-voor-dames-heren-en-kids-oa-reebok-vans-nike-en-puma-430543",
+   "title": "Zalando Lounge | Tot 78% korting op sneakers voor dames, heren en kids (o.a. Reebok, Vans, Nike en Puma)",
+   "link": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-78-korting-op-sneakers-voor-dames-heren-en-kids-oa-reebok-vans-nike-en-puma-430543",
+   "price": "",
+   "currency": "€",
+   "merchant": "Lounge by Zalando",
+   "image": "https://static.pepper.com/threads/raw/rY02L/430543_1/re/150x150/qt/55/430543_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 78,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "78% off"
+   ],
+   "posted": "2026-12-01T15:24:10+00:00",
+   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je tot 78% korting op sneakers voor heren, dames en kids. Je vindt hier merken als Reebok, Vans, Nike en Puma. Bekijk hier het aanbod. Voorbeelden : Reebok Ultra Lo sneakers Lag",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-01T16:28:22.909338+00:00",
    "alerted": false
   },
   {
@@ -1690,62 +1746,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-28T19:10:57.232625+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/icrush-black-week-sale-mit-bis-zu-70-rabatt-z-b-armband-2881442",
-   "title": "ICRUSH: Black Week Sale | Schmuck mit bis zu 70 % Rabatt, z. B. Armband | Ringe, Ohrringe, Armbänder, Halsketten",
-   "link": "https://www.mydealz.de/deals/icrush-black-week-sale-mit-bis-zu-70-rabatt-z-b-armband-2881442",
-   "price": "",
-   "currency": "€",
-   "merchant": "ICRUSH",
-   "image": "https://static.mydealz.de/threads/raw/xRq8I/2881442_1/re/150x150/qt/55/2881442_1.jpg",
-   "category": "Fashion & Accessoires",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 120,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-28T15:12:14+00:00",
-   "snippet": "ICRUSH \"Halskette, Goldschlappen, Reebok\" ( SSIO – hör nicht dieses lied ...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-28T15:40:18.881233+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/afound-black-friday-upp-till-85-rabatt-11-extra-med-koden-21930",
-   "title": "Afound Black Friday: upp till 85% rabatt + 11% extra med koden",
-   "link": "https://www.pepperdeals.se/deals/afound-black-friday-upp-till-85-rabatt-11-extra-med-koden-21930",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Afound",
-   "image": "https://static.pepperdeals.se/threads/raw/uxPLp/21930_1/re/150x150/qt/55/21930_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 132,
-   "discount": 85,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-11-26T08:33:38+00:00",
-   "snippet": "Afound Afound kör Black Friday med upp till 85% rabatt på mode och accessoarer från internationella märken, bland annat jackor, jeans, sneakers, boots, klänningar, ...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-28T14:47:02.305066+00:00",
    "alerted": false
   }
  ]
