@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:05:52.132410+00:00",
+ "updated": "2026-12-02T20:06:57.796599+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -120,34 +120,6 @@
    "saving": 1196.68,
    "saving_eur": 1196.68,
    "first_seen": "2026-11-29T21:48:03.845841+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/zasilacz-smx-okame-g3-650w-atx-31-1404870",
-   "title": "Zasilacz SMX Okame G3 650W ATX 3.1",
-   "link": "https://www.pepper.pl/promocje/zasilacz-smx-okame-g3-650w-atx-31-1404870",
-   "price": "224,29zł",
-   "currency": "zł",
-   "merchant": "Allegro",
-   "image": "https://static.pepper.pl/threads/raw/3thHU/1404870_1/re/150x150/qt/55/1404870_1.jpg",
-   "category": "Elektronika",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 93,
-   "price_value": 224.29,
-   "was_price": 3204.14,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "93% off"
-   ],
-   "posted": "2026-11-29T18:11:54+00:00",
-   "snippet": "224,29zł - Allegro Zasilacz SMX Okame G3 650W ATX 3.1 Specyfikacja techniczna: Przeznaczenie produktu: Do gier Moc maksymalna: 650 W Standard: ATX 3.1 Wtyczki kabli zasilających: SATA - 6 szt.; PCI-E 2.0 6+2 ( 8) pin - 4",
-   "currency_code": "PLN",
-   "saving": 2979.85,
-   "saving_eur": 666.96,
-   "first_seen": "2026-11-29T19:13:20.291886+00:00",
    "alerted": false
   },
   {
@@ -600,6 +572,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepper.pl/promocje/meska-kurtka-softhshell-endurance-leander-pelna-rozmiarowka-1407464",
+   "title": "Męska kurtka softhshell Endurance Leander pełna rozmiarówka",
+   "link": "https://www.pepper.pl/promocje/meska-kurtka-softhshell-endurance-leander-pelna-rozmiarowka-1407464",
+   "price": "43zł",
+   "currency": "zł",
+   "merchant": "Picksport",
+   "image": "https://static.pepper.pl/threads/raw/w5VR2/1407464_1/re/150x150/qt/55/1407464_1.jpg",
+   "category": "Moda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 86,
+   "price_value": 43.0,
+   "was_price": 307.14,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "86% off"
+   ],
+   "posted": "2026-12-02T19:42:38+00:00",
+   "snippet": "43zł - Picksport Męska kurtka softshellowa Endurance Leander XCS (niebieska) za 9,99 € (~43 zł) + wysyłka 5,99 € @ PickSport Endurance Leander M XCS (E223471-2062) w mocnej przecenie -86% (z 69,99 €). W polskich sklepach",
+   "currency_code": "PLN",
+   "saving": 264.14,
+   "saving_eur": 59.72,
+   "first_seen": "2026-12-02T20:06:57.796599+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.dealabs.com/bons-plans/crossover-jeux-windows-sur-mac-3475060",
    "title": "CrossOver+ sur Mac (Dématérialisé - codeweavers.com)",
    "link": "https://www.dealabs.com/bons-plans/crossover-jeux-windows-sur-mac-3475060",
@@ -656,6 +656,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepper.pl/promocje/flightradar24-premium-najpopularniejszy-radar-lotow-na-swiecie-73-2099-plan-roczny-1397718",
+   "title": "Flightradar24 PREMIUM / Najpopularniejszy radar lotów na świecie -73% / 20,99$ plan roczny",
+   "link": "https://www.pepper.pl/promocje/flightradar24-premium-najpopularniejszy-radar-lotow-na-swiecie-73-2099-plan-roczny-1397718",
+   "price": "85,21zł",
+   "currency": "zł",
+   "merchant": "",
+   "image": "https://static.pepper.pl/threads/raw/YMNh8/1397718_1/re/150x150/qt/55/1397718_1.jpg",
+   "category": "Usługi i subskrypcje",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": 214,
+   "discount": 73,
+   "price_value": 85.21,
+   "was_price": 315.59,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "73% off"
+   ],
+   "posted": "2026-12-02T19:56:38+00:00",
+   "snippet": "85,21zł wersja na android: https://play.google.com/store/apps/details?i...",
+   "currency_code": "PLN",
+   "saving": 230.38,
+   "saving_eur": 52.09,
+   "first_seen": "2026-12-02T20:06:57.796599+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/82-rabatt-pa-knahoga-boots-hos-asos-22229",
    "title": "82% rabatt på knähöga boots hos ASOS",
    "link": "https://www.pepperdeals.se/deals/82-rabatt-pa-knahoga-boots-hos-asos-22229",
@@ -709,6 +737,34 @@
    "saving": 50.0,
    "saving_eur": 50.0,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/steampc-cronos-new-dawn-layers-of-fear-bundle-5054862",
+   "title": "[Steam/PC] Cronos New Dawn & Layers of Fear Bundle",
+   "link": "https://www.hotukdeals.com/deals/steampc-cronos-new-dawn-layers-of-fear-bundle-5054862",
+   "price": "£13.23",
+   "currency": "£",
+   "merchant": "Steam",
+   "image": "https://images.hotukdeals.com/threads/raw/MFlgV/5054862_1/re/150x150/qt/55/5054862_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": null,
+   "price_value": 13.23,
+   "was_price": null,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"misprice\""
+   ],
+   "posted": "2026-12-02T19:36:28+00:00",
+   "snippet": "£13.23 - Steam Double discount on both games, Cronos is £12.49 if you own Layers of Fear (2016). Possible misprice? About this bundle Revisit the unsettling world of Layers of Fear, where artistic aspiration devolves int",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T20:06:57.796599+00:00",
    "alerted": false
   },
   {
@@ -806,7 +862,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 111,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -815,8 +871,8 @@
    "reasons": [
     "75% off"
    ],
-   "posted": "2026-12-02T15:52:01+00:00",
-   "snippet": "Michael Kors Bij Michael Kors loopt weer een flinke sale met ruim 1.200 artikelen, waaronder 222 handtassen. Veel tassen zijn tot 75% afgeprijsd, zoals de populaire Jet Set-crossbodytassen en de Arden-tas. Op is op, dus ",
+   "posted": "2026-12-02T19:02:32+00:00",
+   "snippet": "Michael Kors Bij Michael Kors loopt weer een flinke sale met ruim 1.200 artikelen, waaronder 222 handtassen. Veel tassen zijn tot 75% afgeprijsd, zoals de populaire Jet S...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
