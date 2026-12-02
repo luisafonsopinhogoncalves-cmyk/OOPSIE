@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:12:17.361090+00:00",
+ "updated": "2026-12-02T18:05:52.132410+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -344,34 +344,6 @@
    "saving": 234.11,
    "saving_eur": 234.11,
    "first_seen": "2026-12-01T22:19:48.998998+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/new-balance-1906l-loafer-silver-u1906lae-black-u19068g9-gr-43-455-2er-kombi-4990eur-ab-150eur-4740eur-nb-sale-2885464",
-   "title": "New Balance 1906L Loafer (Silver U1906LAE & Black U19068G9, Gr. 43–45.5) [2er-Kombi: 49,90€ / ab 150€: 47,40€] + NB Sale",
-   "link": "https://www.mydealz.de/deals/new-balance-1906l-loafer-silver-u1906lae-black-u19068g9-gr-43-455-2er-kombi-4990eur-ab-150eur-4740eur-nb-sale-2885464",
-   "price": "52,40€",
-   "currency": "€",
-   "merchant": "Bonkers",
-   "image": "https://static.mydealz.de/threads/raw/cblMn/2885464_1/re/150x150/qt/55/2885464_1.jpg",
-   "category": "Fashion & Accessoires",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 75,
-   "price_value": 52.4,
-   "was_price": 209.6,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-11-29T15:33:41+00:00",
-   "snippet": "52,40€ - Bonkers Beim Frankfurter Skateshop Bonkers läuft aktuell ein starker Sale mit bis zu -75% auf die UVP – viele gängige Herrengrößen sind noch auf Lager. Besonders der gehypte Loafer-Sneaker-Hybrid New Balance 190",
-   "currency_code": "EUR",
-   "saving": 157.2,
-   "saving_eur": 157.2,
-   "first_seen": "2026-11-29T16:20:20.976253+00:00",
    "alerted": false
   },
   {
@@ -737,6 +709,90 @@
    "saving": 50.0,
    "saving_eur": 50.0,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/up-to-90-off-sale-plus-a-further-11-off-with-student-beans-5054784",
+   "title": "Up to 90% off Sale plus a further 11% off with Student Beans",
+   "link": "https://www.hotukdeals.com/deals/up-to-90-off-sale-plus-a-further-11-off-with-student-beans-5054784",
+   "price": "",
+   "currency": "£",
+   "merchant": "Ego",
+   "image": "https://images.hotukdeals.com/threads/raw/lqqBm/5054784_1/re/150x150/qt/55/5054784_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-02T17:27:55+00:00",
+   "snippet": "Ego 90% off end-of-year sale. A further 11% off with a student discount code. Standard delivery is £3.99 Sale examples: Mid Rise Floaty Mini Skirt In Lemon - Was £22, Now £1 or 89p with student discount Sleeveless Asymme",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T18:05:52.132410+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-77-korting-op-sneakers-van-salomon-sportstyle-saucony-originals-asics-sportstyle-430697",
+   "title": "Zalando Lounge | Tot 77% korting op sneakers van Salomon Sportstyle, Saucony Originals & ASICS SportStyle",
+   "link": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-77-korting-op-sneakers-van-salomon-sportstyle-saucony-originals-asics-sportstyle-430697",
+   "price": "",
+   "currency": "€",
+   "merchant": "Lounge by Zalando",
+   "image": "https://static.pepper.com/threads/raw/IAYjL/430697_1/re/150x150/qt/55/430697_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 77,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-02T16:52:59+00:00",
+   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je tot 77% korting op sneakers van Salomon Sportstyle, Saucony Originals en ASICS SportStyle. Van sommige sneakers is de maatvoorraad beperkt, dus filter goed op jouw maat! Beki",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T18:05:52.132410+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/new-yorker-spara-upp-till-70-rabatt-under-black-week-for-herr-22001",
+   "title": "New Yorker - Spara upp till 70% rabatt under Black Week för herr",
+   "link": "https://www.pepperdeals.se/deals/new-yorker-spara-upp-till-70-rabatt-under-black-week-for-herr-22001",
+   "price": "",
+   "currency": "kr",
+   "merchant": "New Yorker",
+   "image": "https://static.pepperdeals.se/threads/raw/1geSm/22001_1/re/150x150/qt/55/22001_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 148,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-27T10:21:37+00:00",
+   "snippet": "New Yorker BLACK WEEK hos NEW YORKER med upp till 70 % rabatt på herr! Dags att uppdatera garderoben? Nu kan du fynda massor av snygga herrkläd...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T18:05:52.132410+00:00",
    "alerted": false
   },
   {
@@ -1663,34 +1719,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-29T20:09:20.207224+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/megarecopilacion-de-juegos-rebajas-black-friday-destacados-de-pc-desde-049-eur-steam-xbox-rockstar-microsoft-store-y-ubisoft-2096514",
-   "title": "Megarecopilación de Juegos Rebajas Black Friday — Destacados de PC desde 0,49 € (Steam, Xbox, Rockstar, Microsoft Store y Ubisoft)",
-   "link": "https://www.chollometro.com/ofertas/megarecopilacion-de-juegos-rebajas-black-friday-destacados-de-pc-desde-049-eur-steam-xbox-rockstar-microsoft-store-y-ubisoft-2096514",
-   "price": "",
-   "currency": "€",
-   "merchant": "eww.gg",
-   "image": "https://static.chollometro.com/threads/raw/QWM4k/2096514_1/re/150x150/qt/55/2096514_1.jpg",
-   "category": "Gaming",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 99,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "99% off"
-   ],
-   "posted": "2026-11-29T16:00:55+00:00",
-   "snippet": "eww.gg Destacados en PC (más demanda y precios top) DOOM Eternal (Microsoft Store PC — Global) — 39,99 € 0,49 € (-99 %) — FPS frenético, preciso y contundente con un diseño de combate exigente y adictivo; por debajo de m",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-29T16:20:20.976253+00:00",
    "alerted": false
   }
  ]
