@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:25:44.268538+00:00",
+ "updated": "2026-12-02T04:40:47.194657+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -740,6 +740,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepper.pl/promocje/motorola-edge-70-12512-ladowarka-1406451",
+   "title": "Smartfon Motorola Edge 70 12/512 + ładowarka 68w",
+   "link": "https://www.pepper.pl/promocje/motorola-edge-70-12512-ladowarka-1406451",
+   "price": "1 699zł",
+   "currency": "zł",
+   "merchant": "x-kom",
+   "image": "https://static.pepper.pl/threads/raw/OOlrg/1406451_1/re/150x150/qt/55/1406451_1.jpg",
+   "category": "Elektronika",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": 211,
+   "discount": null,
+   "price_value": 1699.0,
+   "was_price": null,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\""
+   ],
+   "posted": "2026-12-02T04:00:04+00:00",
+   "snippet": "1 699zł - x-kom Nie jest to najniższa historycznie oferta, ale do telefonu w dobrej cenie dodana jest ładowarka 68w. Wygląda jak błąd cenowy, bo na stronie x-kom przy wersji be...",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T04:40:47.194657+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.mydealz.de/deals/kleiner-preisfehler-bei-latam-reisebuchungen-uber-expedia-kofferfehler-bis-zu-115eur-pro-person-2887391",
    "title": "Kleiner Preisfehler bei LATAM Reisebuchungen über Expedia (Kofferfehler) bis zu 115€ pro Person",
    "link": "https://www.mydealz.de/deals/kleiner-preisfehler-bei-latam-reisebuchungen-uber-expedia-kofferfehler-bis-zu-115eur-pro-person-2887391",
@@ -862,7 +890,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 158,
+   "temperature": 155,
    "discount": 78,
    "price_value": null,
    "was_price": null,
