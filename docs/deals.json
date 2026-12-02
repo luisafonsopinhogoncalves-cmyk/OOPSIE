@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:19:48.998998+00:00",
+ "updated": "2026-12-02T00:06:45.371403+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -319,34 +319,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/french-connection-mens-hooded-puffer-jacket-blackkhakinavy-5051196",
-   "title": "French Connection Men's Hooded Puffer Jacket (Black/Khaki/Navy)",
-   "link": "https://www.hotukdeals.com/deals/french-connection-mens-hooded-puffer-jacket-blackkhakinavy-5051196",
-   "price": "£34.99",
-   "currency": "£",
-   "merchant": "MandM",
-   "image": "https://images.hotukdeals.com/threads/raw/j7r2v/5051196_1/re/150x150/qt/55/5051196_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 79,
-   "price_value": 34.99,
-   "was_price": 166.62,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "79% off"
-   ],
-   "posted": "2026-11-28T21:52:41+00:00",
-   "snippet": "£34.99 - MandM French Connection Men's Puffer Row Jacket reduced to £34.99 at MandM Direct for Black Friday. Previously £39.99, with a stated RRP of £169.99. That's approximately 79% off RRP. A decent price for a branded",
-   "currency_code": "GBP",
-   "saving": 131.63,
-   "saving_eur": 157.63,
-   "first_seen": "2026-11-28T22:27:22.243693+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.mydealz.de/deals/new-balance-1906l-loafer-silver-u1906lae-black-u19068g9-gr-43-455-2er-kombi-4990eur-ab-150eur-4740eur-nb-sale-2885464",
    "title": "New Balance 1906L Loafer (Silver U1906LAE & Black U19068G9, Gr. 43–45.5) [2er-Kombi: 49,90€ / ab 150€: 47,40€] + NB Sale",
    "link": "https://www.mydealz.de/deals/new-balance-1906l-loafer-silver-u1906lae-black-u19068g9-gr-43-455-2er-kombi-4990eur-ab-150eur-4740eur-nb-sale-2885464",
@@ -457,34 +429,6 @@
    "saving_eur": 117.01,
    "first_seen": "2026-11-29T23:28:13.381123+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/nicce-mens-charing-hooded-puffer-jacket-black-5051200",
-   "title": "NICCE Men's Charing Hooded Puffer Jacket, Black",
-   "link": "https://www.hotukdeals.com/deals/nicce-mens-charing-hooded-puffer-jacket-black-5051200",
-   "price": "£26.99",
-   "currency": "£",
-   "merchant": "MandM",
-   "image": "https://images.hotukdeals.com/threads/raw/paofu/5051200_1/re/150x150/qt/55/5051200_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 73,
-   "price_value": 26.99,
-   "was_price": 99.96,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "73% off"
-   ],
-   "posted": "2026-11-28T21:58:03+00:00",
-   "snippet": "£26.99 - MandM NICCE Charing padded hooded jacket in black, reduced to £26.99 at MandM Direct for Black Friday. Originally listed at £99.99 RRP, previously £29.99. That's 73% off RRP , making it a decent price for a bran",
-   "currency_code": "GBP",
-   "saving": 72.97,
-   "saving_eur": 87.39,
-   "first_seen": "2026-11-28T22:27:22.243693+00:00",
-   "alerted": false
   },
   {
    "id": "https://www.hotukdeals.com/deals/dublin-lansdowne-hotel-1-night-stay-for-2-people-from-ps2241-ps30-with-breakfast-jan-dates-5053452",
@@ -806,7 +750,7 @@
    "category": "Home & Living",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 101,
+   "temperature": 118,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -890,7 +834,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 146,
+   "temperature": 158,
    "discount": 78,
    "price_value": null,
    "was_price": null,
@@ -1634,34 +1578,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-29T05:39:26.240302+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/dysk-twardy-seagate-exos-x18-st18000nm000j-18tb-sata-iii-35-1404259",
-   "title": "Dysk twardy Seagate Exos X18 ST18000NM000J 18TB SATA III 3,5\"",
-   "link": "https://www.pepper.pl/promocje/dysk-twardy-seagate-exos-x18-st18000nm000j-18tb-sata-iii-35-1404259",
-   "price": "2 619zł",
-   "currency": "zł",
-   "merchant": "Allegro",
-   "image": "https://static.pepper.pl/threads/raw/FOtIq/1404259_1/re/150x150/qt/55/1404259_1.jpg",
-   "category": "Elektronika",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": null,
-   "price_value": 2619.0,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-11-28T21:42:41+00:00",
-   "snippet": "2 619zł - Allegro Jakaś chora cena jak na dzisiejsze realia albo błąd cenowy po stronie sprzedawcy. Na amazon ten dysk za 4800, na ceneo 6 tysięcy. Cena za TB 145,5 PLN Dla porównania kilka dni temu rozważałem do NAS zak",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-28T22:27:22.243693+00:00",
    "alerted": false
   }
  ]
