@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:06:57.796599+00:00",
+ "updated": "2026-12-02T22:07:37.656747+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -92,34 +92,6 @@
    "saving": 3030.2,
    "saving_eur": 3627.11,
    "first_seen": "2026-12-02T09:28:57.256366+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sony-a7r-v-alpha-7r-v-2885651",
-   "title": "Sony a7R V Alpha 7R V",
-   "link": "https://www.mydealz.de/deals/sony-a7r-v-alpha-7r-v-2885651",
-   "price": "2.591,32€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.mydealz.de/threads/raw/16Dk6/2885651_1/re/150x150/qt/55/2885651_1.jpg",
-   "category": "Elektronik",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 32,
-   "price_value": 2591.32,
-   "was_price": 3788.0,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-11-29T21:27:52+00:00",
-   "snippet": "2.591,32€ - Amazon Von unterweg reingestellt Bei Amazon gibt es aktuell die Sony Alpha 7R V zum außergewöhnlich günstigen Preis von 2.591,32 €. 61 MP Vollformatsensor KI-gestützter Autofokus 9,44 Millionen Bildpunkte im ",
-   "currency_code": "EUR",
-   "saving": 1196.68,
-   "saving_eur": 1196.68,
-   "first_seen": "2026-11-29T21:48:03.845841+00:00",
    "alerted": false
   },
   {
@@ -459,34 +431,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-sur-xbox-series-xs-et-pc-dematerialise-3474776",
-   "title": "Hogwarts Legacy: L'Héritage de Poudlard sur Xbox Series X|S et PC (Dématérialisé)",
-   "link": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-sur-xbox-series-xs-et-pc-dematerialise-3474776",
-   "price": "7,49€",
-   "currency": "€",
-   "merchant": "Xbox Store",
-   "image": "https://static-pepper.dealabs.com/threads/raw/MfC0Z/3474776_1/re/150x150/qt/55/3474776_1.jpg",
-   "category": "Consoles & Jeux vidéo",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 157,
-   "discount": 90,
-   "price_value": 7.49,
-   "was_price": 74.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-11-30T05:27:57+00:00",
-   "snippet": "7,49€ - Xbox Store Prix : 7,49 € au lieu de 74,99 € (-90 %) Offre valable jusqu'au 03/12/2026 Hogwarts Legacy : L'Héritage de Poudlard est un RPG d'action-aventure i...",
-   "currency_code": "EUR",
-   "saving": 67.5,
-   "saving_eur": 67.5,
-   "first_seen": "2026-11-29T20:09:20.207224+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://nl.pepper.com/aanbiedingen/steam-need-for-speed-heat-deluxe-edition-95-korting-eur349-all-time-low-430411",
    "title": "[Steam] Need for Speed Heat Deluxe Edition | 95% korting €3,49 | ALL-TIME LOW",
    "link": "https://nl.pepper.com/aanbiedingen/steam-need-for-speed-heat-deluxe-edition-95-korting-eur349-all-time-low-430411",
@@ -806,7 +750,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 108,
    "discount": 77,
    "price_value": null,
    "was_price": null,
@@ -815,8 +759,8 @@
    "reasons": [
     "77% off"
    ],
-   "posted": "2026-12-02T16:52:59+00:00",
-   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je tot 77% korting op sneakers van Salomon Sportstyle, Saucony Originals en ASICS SportStyle. Van sommige sneakers is de maatvoorraad beperkt, dus filter goed op jouw maat! Beki",
+   "posted": "2026-12-02T21:53:41+00:00",
+   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je tot 77% korting op sneakers van Salomon Sportstyle, Saucony Originals en ASICS SportStyle. Van sommige sneakers is de maatvoorraa...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -862,7 +806,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 111,
+   "temperature": 142,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1718,63 +1662,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-29T22:40:24.848909+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/hm-cyber-monday-tot-70-korting-op-geselecteerde-items-430236",
-   "title": "[H&M] Cyber monday tot -75% korting op geselecteerde items",
-   "link": "https://nl.pepper.com/aanbiedingen/hm-cyber-monday-tot-70-korting-op-geselecteerde-items-430236",
-   "price": "",
-   "currency": "€",
-   "merchant": "H&amp;M",
-   "image": "https://static.pepper.com/threads/raw/W9ha7/430236_1/re/150x150/qt/55/430236_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 511,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "75% off",
-    "511° hot"
-   ],
-   "posted": "2026-11-29T21:54:33+00:00",
-   "snippet": "H&M Geldig t/m 30-11-2026 in de H&M-app en op hm.com, zolang de voorraad strekt. Niet geldig op items van geselecteerde (externe) merken, speciale collecties, v...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-29T20:59:52.250128+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-24-descuentos-del-88-al-50-como-nuevo-y-muy-bueno-2096737",
-   "title": "Selección Cazachollos Amazon Segunda Mano 24 (Descuentos del 88% al 50% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-24-descuentos-del-88-al-50-como-nuevo-y-muy-bueno-2096737",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/xO1h0/2096737_1/re/150x150/qt/55/2096737_1.jpg",
-   "category": "Hogar, vivienda y oficina",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 237,
-   "discount": 88,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "88% off"
-   ],
-   "posted": "2026-11-29T20:12:27+00:00",
-   "snippet": "Amazon ¡Nueva entrega #24 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -88% hasta el -50%! Guía rápida de comp...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-29T20:09:20.207224+00:00",
    "alerted": false
   }
  ]
