@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:56:34.916650+00:00",
+ "updated": "2026-12-02T16:12:17.361090+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -317,34 +317,6 @@
    "saving_eur": 265.27,
    "first_seen": "2026-12-01T14:19:03.941722+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/dysk-ssd-kingston-kc600-256-gb-25-sata-iii-blad-cenowy-1404697",
-   "title": "Dysk SSD Kingston KC600 256 GB 2.5\" SATA III - Błąd cenowy",
-   "link": "https://www.pepper.pl/promocje/dysk-ssd-kingston-kc600-256-gb-25-sata-iii-blad-cenowy-1404697",
-   "price": "175,22zł",
-   "currency": "zł",
-   "merchant": "",
-   "image": "https://static.pepper.pl/threads/raw/Bgf0S/1404697_1/re/150x150/qt/55/1404697_1.jpg",
-   "category": "Elektronika",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 87,
-   "price_value": 175.22,
-   "was_price": 1300.0,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-11-29T13:55:39+00:00",
-   "snippet": "175,22zł Wygląda to na błąd cenowy. Czas dostawy: 2–14 dni Kingston KC600 to wydajny dysk SSD w formacie 2,5\", zaprojektowany z myślą o zapewnieniu maksymalnej responsywności systemu, szybkiego uruchamiania aplikacji ora",
-   "currency_code": "PLN",
-   "saving": 1124.78,
-   "saving_eur": 251.75,
-   "first_seen": "2026-11-29T14:41:53.860702+00:00",
-   "alerted": true
   },
   {
    "id": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
@@ -684,34 +656,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/manchette-orient-les-georgettes-3474569",
-   "title": "Manchette Orient \"Les Georgettes\" - Taille M",
-   "link": "https://www.dealabs.com/bons-plans/manchette-orient-les-georgettes-3474569",
-   "price": "23,70€",
-   "currency": "€",
-   "merchant": "Les Georgettes",
-   "image": "https://static-pepper.dealabs.com/threads/raw/6qqYE/3474569_1/re/150x150/qt/55/3474569_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 23.7,
-   "was_price": 79.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-29T14:09:13+00:00",
-   "snippet": "23,70€ - Les Georgettes • Manchette personnalisable • Cuir réversible Terre cuite/ Bronze -70% durant 48h",
-   "currency_code": "EUR",
-   "saving": 55.3,
-   "saving_eur": 55.3,
-   "first_seen": "2026-11-29T14:41:53.860702+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/xlmoto-slipstream-carbon-look-motorcycle-backpack-5051980",
    "title": "XLMOTO Slipstream Carbon Look Motorcycle Backpack",
    "link": "https://www.hotukdeals.com/deals/xlmoto-slipstream-carbon-look-motorcycle-backpack-5051980",
@@ -763,7 +707,7 @@
    "snippet": "127kr - Afound Hos ASOS hittar du just nu ASOS DESIGN Cecilia, ett par svarta, platta knähöga boots med grov sula, för endast 143,28 kr. Tidigare pris var 689 kr, vilket in...",
    "currency_code": "SEK",
    "saving": 578.56,
-   "saving_eur": 51.68,
+   "saving_eur": 51.53,
    "first_seen": "2026-12-01T14:19:03.941722+00:00",
    "alerted": false
   },
@@ -793,6 +737,34 @@
    "saving": 50.0,
    "saving_eur": 50.0,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/michael-kors-sale-tot-75-korting-op-tassen-oa-jet-set-en-arden-430659",
+   "title": "Michael Kors Sale: tot 75% korting op tassen (o.a. Jet Set en Arden)",
+   "link": "https://nl.pepper.com/aanbiedingen/michael-kors-sale-tot-75-korting-op-tassen-oa-jet-set-en-arden-430659",
+   "price": "",
+   "currency": "€",
+   "merchant": "Michael Kors",
+   "image": "https://static.pepper.com/threads/raw/LQ3Dk/430659_1/re/150x150/qt/55/430659_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-02T15:52:01+00:00",
+   "snippet": "Michael Kors Bij Michael Kors loopt weer een flinke sale met ruim 1.200 artikelen, waaronder 222 handtassen. Veel tassen zijn tot 75% afgeprijsd, zoals de populaire Jet Set-crossbodytassen en de Arden-tas. Op is op, dus ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T16:12:17.361090+00:00",
    "alerted": false
   },
   {
@@ -1719,62 +1691,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-29T16:20:20.976253+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/new-yorker-spara-upp-till-70-rabatt-under-black-week-for-herr-22001",
-   "title": "New Yorker - Spara upp till 70% rabatt under Black Week för herr",
-   "link": "https://www.pepperdeals.se/deals/new-yorker-spara-upp-till-70-rabatt-under-black-week-for-herr-22001",
-   "price": "",
-   "currency": "kr",
-   "merchant": "New Yorker",
-   "image": "https://static.pepperdeals.se/threads/raw/1geSm/22001_1/re/150x150/qt/55/22001_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 148,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-27T10:21:37+00:00",
-   "snippet": "New Yorker BLACK WEEK hos NEW YORKER med upp till 70 % rabatt på herr! Dags att uppdatera garderoben? Nu kan du fynda massor av snygga herrkläd...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-29T14:41:53.860702+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/bik-bok-spara-upp-till-80-under-black-week-fran-99kr-22002",
-   "title": "Bik Bok - Spara upp till 80% under Black Week, från 99kr",
-   "link": "https://www.pepperdeals.se/deals/bik-bok-spara-upp-till-80-under-black-week-fran-99kr-22002",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Bik Bok",
-   "image": "https://static.pepperdeals.se/threads/raw/1h8ge/22002_1/re/150x150/qt/55/22002_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 144,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-11-27T10:21:31+00:00",
-   "snippet": "Bik Bok Nu kan du fynda massor av snygga plagg till riktigt fantastiska priser! Missa inte Black Week erbjudanden upp till 80% rabatt med priser från 99kr. </st...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-29T14:41:53.860702+00:00",
    "alerted": false
   }
  ]
