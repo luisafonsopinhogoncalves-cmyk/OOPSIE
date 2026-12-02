@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:40:47.194657+00:00",
+ "updated": "2026-12-02T06:51:46.318401+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -740,6 +740,62 @@
    "alerted": false
   },
   {
+   "id": "https://www.hotukdeals.com/deals/patagonia-better-sweater-jacket-black-new-navy-stonewash-5054156",
+   "title": "Patagonia Better Sweater Jacket - Black / New Navy / Stonewash - w/Code",
+   "link": "https://www.hotukdeals.com/deals/patagonia-better-sweater-jacket-black-new-navy-stonewash-5054156",
+   "price": "£59.85",
+   "currency": "£",
+   "merchant": "End Clothing",
+   "image": "https://images.hotukdeals.com/threads/raw/fhczO/5054156_1/re/150x150/qt/55/5054156_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": null,
+   "price_value": 59.85,
+   "was_price": null,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"glitch\""
+   ],
+   "posted": "2026-12-02T06:21:32+00:00",
+   "snippet": "£59.85 - End Clothing Not sure if this is a glitch on their website as it's a great price, but I've just managed to get these for £59.85 using the code CYBER10 . Even without the code they're showing as £66.50 . Don't kn",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T06:51:46.318401+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/matsmart-skafferidagar-med-upp-till-90-rabatt-22255",
+   "title": "Matsmart • Skafferidagar med upp till 90% Rabatt!",
+   "link": "https://www.pepperdeals.se/deals/matsmart-skafferidagar-med-upp-till-90-rabatt-22255",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Matsmart",
+   "image": "https://static.pepperdeals.se/threads/raw/EjUyU/22255_1/re/150x150/qt/55/22255_1.jpg",
+   "category": "Mat & Livsmedel",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-02T05:31:51+00:00",
+   "snippet": "Matsmart Inga pengar kvar efter black week? No problemo, rädda plånboken med räddad mat i vår skafferirea. Vi har sänkt priserna på över 150 produkter - så passa på att bunkra mat, dryck och snacks med extra stor rabatt!",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T06:51:46.318401+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepper.pl/promocje/motorola-edge-70-12512-ladowarka-1406451",
    "title": "Smartfon Motorola Edge 70 12/512 + ładowarka 68w",
    "link": "https://www.pepper.pl/promocje/motorola-edge-70-12512-ladowarka-1406451",
@@ -750,7 +806,7 @@
    "category": "Elektronika",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 211,
+   "temperature": 249,
    "discount": null,
    "price_value": 1699.0,
    "was_price": null,
@@ -1606,34 +1662,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-29T08:47:29.395856+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.preispirat.ch/?p=789584",
-   "title": "Bis zu 70% Rabatt auf Sextoys & Dessous",
-   "link": "https://www.preispirat.ch/bis-zu-70-rabatt-auf-sextoys-dessous-18/",
-   "price": "",
-   "currency": "CHF",
-   "merchant": "",
-   "image": "",
-   "category": "Verschiedenes",
-   "source": "Preispirat",
-   "country": "Switzerland",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-29T05:00:00+00:00",
-   "snippet": "Profitiere von bis zu 70% Rabatt zu Black Friday 2026 bei Amorana. Jetzt beim Loveshop Nr. 1 der Schweiz bestellen. Denn mit den Produkten von Amorana sorgst du garantiert für lustvolle Momente - alleine und auch zu zwei",
-   "currency_code": "CHF",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-29T05:39:26.240302+00:00",
    "alerted": false
   }
  ]
