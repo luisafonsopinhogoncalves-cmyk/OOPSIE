@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:06:45.371403+00:00",
+ "updated": "2026-12-02T02:25:44.268538+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -740,6 +740,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/kleiner-preisfehler-bei-latam-reisebuchungen-uber-expedia-kofferfehler-bis-zu-115eur-pro-person-2887391",
+   "title": "Kleiner Preisfehler bei LATAM Reisebuchungen über Expedia (Kofferfehler) bis zu 115€ pro Person",
+   "link": "https://www.mydealz.de/deals/kleiner-preisfehler-bei-latam-reisebuchungen-uber-expedia-kofferfehler-bis-zu-115eur-pro-person-2887391",
+   "price": "",
+   "currency": "€",
+   "merchant": "Expedia",
+   "image": "https://static.mydealz.de/threads/raw/BY8ip/2887391_1/re/150x150/qt/55/2887391_1.jpg",
+   "category": "Urlaub & Reisen",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": null,
+   "price_value": null,
+   "was_price": null,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-02T00:44:14+00:00",
+   "snippet": "Expedia Kurz Vorweg: Der Preisfehler Bezieht sich ausschließlich auf die erste große Kofferbuchung (Aufgegebenes Gepäckstück) pro Person und ausschließlich bei LATAM über Expedia . Dadurch kann man bis zu 115€ Pro Person",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T02:25:44.268538+00:00",
+   "alerted": true
+  },
+  {
    "id": "https://www.mydealz.de/deals/ikea-essen-bis-zu-70-rabatt-auf-vinterfint-strala-10-extra-mit-shop-go-weihnachtsdeko-ab-044-eur-2887128",
    "title": "[IKEA Essen] Bis zu 70 % Rabatt auf VINTERFINT & STRÅLA + 10 % extra mit Shop & Go | Weihnachtsdeko ab 0,44 €",
    "link": "https://www.mydealz.de/deals/ikea-essen-bis-zu-70-rabatt-auf-vinterfint-strala-10-extra-mit-shop-go-weihnachtsdeko-ab-044-eur-2887128",
@@ -750,7 +778,7 @@
    "category": "Home & Living",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 118,
+   "temperature": 122,
    "discount": 70,
    "price_value": null,
    "was_price": null,
