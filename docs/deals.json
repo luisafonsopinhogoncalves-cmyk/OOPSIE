@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:49:04.571742+00:00",
+ "updated": "2026-12-02T13:56:34.916650+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -403,34 +403,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-tretorn-leia-coat-21985",
-   "title": "70% rabatt på Tretorn Leia Coat",
-   "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-tretorn-leia-coat-21985",
-   "price": "749,70kr",
-   "currency": "kr",
-   "merchant": "Booztlet",
-   "image": "https://static.pepperdeals.se/threads/raw/rxDur/21985_1/re/150x150/qt/55/21985_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 151,
-   "discount": 70,
-   "price_value": 749.7,
-   "was_price": 2499.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-27T10:21:25+00:00",
-   "snippet": "749,70kr - Booztlet Just nu är det 70% rabatt på Tretorn Leia Coat i färgen Jet Black. Dunkappan kostar nu 749,70 kr istället för 2 499 kr, vilket innebär en besparing på 1 749,...",
-   "currency_code": "SEK",
-   "saving": 1749.3,
-   "saving_eur": 156.24,
-   "first_seen": "2026-11-29T12:41:14.971146+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepperdeals.se/deals/relode-winter-sale-upp-till-70-rabatt-pa-allt-22234",
    "title": "Relode Winter Sale - Upp till 70% rabatt på allt",
    "link": "https://www.pepperdeals.se/deals/relode-winter-sale-upp-till-70-rabatt-pa-allt-22234",
@@ -485,6 +457,34 @@
    "saving_eur": 117.01,
    "first_seen": "2026-11-29T23:28:13.381123+00:00",
    "alerted": true
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/brutal-liquidacion-vaqueros-calvin-klein-jeans-para-mujer-por-solo-10-eur-pvp-100-eur-90-2100174",
+   "title": "BRUTAL LIQUIDACIÓN | Vaqueros CALVIN KLEIN JEANS para mujer por SOLO 10 € | PVP 100 € (-90 %)",
+   "link": "https://www.chollometro.com/ofertas/brutal-liquidacion-vaqueros-calvin-klein-jeans-para-mujer-por-solo-10-eur-pvp-100-eur-90-2100174",
+   "price": "10€",
+   "currency": "€",
+   "merchant": "Sports Direct",
+   "image": "https://static.chollometro.com/threads/raw/Q9Qbt/2100174_1/re/150x150/qt/55/2100174_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": 207,
+   "discount": 90,
+   "price_value": 10.0,
+   "was_price": 100.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-02T12:47:14+00:00",
+   "snippet": "10€ - Sports Direct BRUTAL LIQUIDACIÓN | Vaqueros CALVIN KLEIN JEANS para mujer por SOLO 10 € | PVP 100 € (-90 %) ¡Precio de derribo en Sports Direct! Vaqueros Calvin Kl...",
+   "currency_code": "EUR",
+   "saving": 90.0,
+   "saving_eur": 90.0,
+   "first_seen": "2026-12-02T13:56:34.916650+00:00",
+   "alerted": false
   },
   {
    "id": "https://www.hotukdeals.com/deals/dublin-lansdowne-hotel-1-night-stay-for-2-people-from-ps2241-ps30-with-breakfast-jan-dates-5053452",
@@ -793,6 +793,62 @@
    "saving": 50.0,
    "saving_eur": 50.0,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/fynda-julklappar-hos-maxgaming-706-produkter-upp-till-75-rabatt-pa-tangentbord-gamingmoss-skarmstativ-simracing-22289",
+   "title": "Fynda julklappar hos MaxGaming Upp till 75 % rabatt på Elektronik, Gaming",
+   "link": "https://www.pepperdeals.se/deals/fynda-julklappar-hos-maxgaming-706-produkter-upp-till-75-rabatt-pa-tangentbord-gamingmoss-skarmstativ-simracing-22289",
+   "price": "",
+   "currency": "kr",
+   "merchant": "MaxGaming",
+   "image": "https://static.pepperdeals.se/threads/raw/4BzBp/22289_1/re/150x150/qt/55/22289_1.jpg",
+   "category": "Elektronik",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-02T11:58:10+00:00",
+   "snippet": "MaxGaming MaxGaming har samlat 706 produkter under Julklappstips med flera kraftigt prissänkta gaming- och skrivbordsprylar (upp till 75 % rabatt på utvalda varor).",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T13:56:34.916650+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/cyber-monday-hos-hm-upp-till-70-rabatt-1000-stilar-22131",
+   "title": "Cyber Monday hos H&M - upp till 70% rabatt 1000+ stilar",
+   "link": "https://www.pepperdeals.se/deals/cyber-monday-hos-hm-upp-till-70-rabatt-1000-stilar-22131",
+   "price": "",
+   "currency": "kr",
+   "merchant": "",
+   "image": "https://static.pepperdeals.se/threads/raw/2YFp2/22131_1/re/150x150/qt/55/22131_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 141,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-29T17:31:33+00:00",
+   "snippet": "Nu börjar H&M deras Cyber Monday rea med upp till 70% rabatt på 1000+ stilar Dam - herr - barn - home - beauty",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-02T13:56:34.916650+00:00",
    "alerted": false
   },
   {
