@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:33:22.707487+00:00",
+ "updated": "2026-12-03T15:05:26.669345+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -92,34 +92,6 @@
    "saving": 597.85,
    "saving_eur": 597.85,
    "first_seen": "2026-12-02T11:49:04.571742+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/wago-klemmen-430355",
-   "title": "Wago klemmen",
-   "link": "https://nl.pepper.com/aanbiedingen/wago-klemmen-430355",
-   "price": "€1,10",
-   "currency": "€",
-   "merchant": "Amazon.nl",
-   "image": "https://static.pepper.com/threads/raw/36TvL/430355_1/re/150x150/qt/55/430355_1.jpg",
-   "category": "Tuin & Doe-het-zelf",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 100,
-   "price_value": 1.1,
-   "was_price": 419.88,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"prijsfout\""
-   ],
-   "posted": "2026-11-30T13:47:19+00:00",
-   "snippet": "€1,10 - Amazon.nl Daar zijn ze weer. Wago licht klemmen. Is een prijsfout dus zal niet zo lang beschikbaar zijn . Over dit artikel Direct aansluiten van eendradige geleider aan de installatiezijde. Aansluiting van alle g",
-   "currency_code": "EUR",
-   "saving": 418.78,
-   "saving_eur": 418.78,
-   "first_seen": "2026-11-30T13:53:17.518005+00:00",
    "alerted": false
   },
   {
@@ -483,7 +455,7 @@
    "snippet": "127kr - Afound Hos ASOS hittar du just nu ASOS DESIGN Cecilia, ett par svarta, platta knähöga boots med grov sula, för endast 143,28 kr. Tidigare pris var 689 kr, vilket in...",
    "currency_code": "SEK",
    "saving": 578.56,
-   "saving_eur": 51.53,
+   "saving_eur": 51.55,
    "first_seen": "2026-12-01T14:19:03.941722+00:00",
    "alerted": false
   },
@@ -513,6 +485,34 @@
    "saving": 50.0,
    "saving_eur": 50.0,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dickies-werkbroeken-en-utility-bodywarmer-430839",
+   "title": "Tot 70% korting op Dickies werkkleding: werkbroek (drie soorten) en utility bodywarmer",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dickies-werkbroeken-en-utility-bodywarmer-430839",
+   "price": "",
+   "currency": "€",
+   "merchant": "Sport-Korting",
+   "image": "https://static.pepper.com/threads/raw/8EkrL/430839_1/re/150x150/qt/55/430839_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-03T14:42:13+00:00",
+   "snippet": "Sport-Korting Bij Sport-Korting krijg je hoge kortingen op Dickies-werkkleding. Je vindt hier drie werkbroeken en een utility bodywarmer voor een scherpe prijs. Dickies Action Flex broek Stevige werkbroek met stretch, ve",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-03T15:05:26.669345+00:00",
    "alerted": false
   },
   {
@@ -1242,90 +1242,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-30T17:03:03.895164+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-adidas-sneakers-kleding-oa-campus-00s-handball-spezial-430356",
-   "title": "Tot 70% korting op adidas sneakers & kleding (o.a. Campus 00s, Handball Spezial)",
-   "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-adidas-sneakers-kleding-oa-campus-00s-handball-spezial-430356",
-   "price": "",
-   "currency": "€",
-   "merchant": "Lounge by Zalando",
-   "image": "https://static.pepper.com/threads/raw/NUPl7/430356_1/re/150x150/qt/55/430356_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 113,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-30T20:57:10+00:00",
-   "snippet": "Lounge by Zalando Bij Lounge by Zalando loopt een adidas Originals-campagne met honderden sneakers en kledingstukken tot 70% onder de adviesprijs. Je vindt er klassiekers als ...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-30T14:57:47.303578+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/now-up-to-70-off-cyber-monday-sale-extra-20-off-with-code-including-nike-the-north-face-adidas-ralph-lauren-free-del-over-ps40-5052438",
-   "title": "Now Up to 70% Off Cyber Monday Sale + Extra 20% Off With Code (Including Nike, The North Face, Adidas, Ralph Lauren) + Free Del Over £40",
-   "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-cyber-monday-sale-extra-20-off-with-code-including-nike-the-north-face-adidas-ralph-lauren-free-del-over-ps40-5052438",
-   "price": "",
-   "currency": "£",
-   "merchant": "ASOS",
-   "image": "https://images.hotukdeals.com/threads/raw/E0qOl/5052438_1/re/150x150/qt/55/5052438_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 128,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-30T13:08:32+00:00",
-   "snippet": "ASOS Now Up to 70% Off Cyber Monday Sale + Extra 20% Off With Code CYBER (Including Nike, The North Face, Adidas, Ralph Lauren) + Free Del Over £...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-30T13:53:17.518005+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-25-descuentos-del-84-al-47-como-nuevo-y-muy-bueno-2097797",
-   "title": "Selección Cazachollos Amazon Segunda Mano 25 (Descuentos del 84% al 47% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-25-descuentos-del-84-al-47-como-nuevo-y-muy-bueno-2097797",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/3zLue/2097797_1/re/150x150/qt/55/2097797_1.jpg",
-   "category": "Coches y motos",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 266,
-   "discount": 84,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "84% off"
-   ],
-   "posted": "2026-11-30T13:28:10+00:00",
-   "snippet": "Amazon ¡Nueva entrega #25 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -84% hasta el -47%! Guía rápida d...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-30T13:53:17.518005+00:00",
    "alerted": false
   }
  ]
