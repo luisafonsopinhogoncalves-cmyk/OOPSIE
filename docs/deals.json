@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:06:38.300810+00:00",
+ "updated": "2026-12-03T02:36:31.605688+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -544,34 +544,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/xlmoto-slipstream-carbon-look-motorcycle-backpack-5051980",
-   "title": "XLMOTO Slipstream Carbon Look Motorcycle Backpack",
-   "link": "https://www.hotukdeals.com/deals/xlmoto-slipstream-carbon-look-motorcycle-backpack-5051980",
-   "price": "£14.99",
-   "currency": "£",
-   "merchant": "XL Moto",
-   "image": "https://images.hotukdeals.com/threads/raw/OxlvU/5051980_1/re/150x150/qt/55/5051980_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 75,
-   "price_value": 14.99,
-   "was_price": 59.96,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-11-29T23:42:07+00:00",
-   "snippet": "£14.99 - XL Moto 75% OFF The XLMOTO Slipstream Motorcycle Backpack has a hard-shell, water-resistant and streamlined exterior that will not deform from high-speed wind gusts. The backpack is designed to fit your body per",
-   "currency_code": "GBP",
-   "saving": 44.97,
-   "saving_eur": 53.85,
-   "first_seen": "2026-11-30T00:20:01.821800+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/flightradar24-premium-najpopularniejszy-radar-lotow-na-swiecie-73-2099-plan-roczny-1397718",
    "title": "Flightradar24 PREMIUM / Najpopularniejszy radar lotów na świecie -73% / 20,99$ plan roczny",
    "link": "https://www.pepper.pl/promocje/flightradar24-premium-najpopularniejszy-radar-lotow-na-swiecie-73-2099-plan-roczny-1397718",
@@ -806,7 +778,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 148,
+   "temperature": 156,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1522,62 +1494,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-30T06:48:30.795180+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/cyber-monday-uo-to-70-off-sale-3000-items-men-women-children-free-click-collect-5052040",
-   "title": "H&M Cyber Monday - Uo to 70% Off Sale (3,000+ Items - Men / Women / Children) - Free Click & Collect",
-   "link": "https://www.hotukdeals.com/deals/cyber-monday-uo-to-70-off-sale-3000-items-men-women-children-free-click-collect-5052040",
-   "price": "",
-   "currency": "£",
-   "merchant": "H&amp;M",
-   "image": "https://images.hotukdeals.com/threads/raw/XXhsS/5052040_1/re/150x150/qt/55/5052040_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 164,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-30T07:54:47+00:00",
-   "snippet": "H&M Up to 70% off Cyber Monday sale - over 3,000+ items included. Departments <a href=\"https://www2.hm.com/en_gb/ladies/deal...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-30T01:54:57.077734+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/zalando-recopilacion-de-streetwear-zapatillas-y-ropa-hasta-70-desde-669-eur-2096760",
-   "title": "Zalando: recopilación de streetwear, zapatillas y ropa hasta -70 % desde 6,69 €",
-   "link": "https://www.chollometro.com/ofertas/zalando-recopilacion-de-streetwear-zapatillas-y-ropa-hasta-70-desde-669-eur-2096760",
-   "price": "",
-   "currency": "€",
-   "merchant": "Zalando",
-   "image": "https://static.chollometro.com/threads/raw/XOfnC/2096760_1/re/150x150/qt/55/2096760_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 252,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-30T00:13:55+00:00",
-   "snippet": "Zalando Selección de artículos de Zalando con descuentos de hasta el 70 % sobre el PVPR, ordenados del más barato al más caro. Los precios indicados son los más bajo...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-30T00:20:01.821800+00:00",
    "alerted": false
   }
  ]
