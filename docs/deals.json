@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:13:38.265897+00:00",
+ "updated": "2026-12-03T19:13:59.320277+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -291,6 +291,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/sammeldeal-apnx-pc-gehause-zb-apnx-v1-w-bk-v3-midi-tower-atx-holz-2x-glas-4x-120mm-argb-lufter-360mm-radiator-usb-c-fur-3789eur-2888625",
+   "title": "[Sammeldeal] APNX PC-Gehäuse | z.B. APNX V1-W-BK-v3, Midi-Tower, ATX, Holz, 2x Glas, 4x 120mm ARGB-Lüfter, 360mm Radiator, USB-C für 37,89€",
+   "link": "https://www.mydealz.de/deals/sammeldeal-apnx-pc-gehause-zb-apnx-v1-w-bk-v3-midi-tower-atx-holz-2x-glas-4x-120mm-argb-lufter-360mm-radiator-usb-c-fur-3789eur-2888625",
+   "price": "37,89€",
+   "currency": "€",
+   "merchant": "Alternate",
+   "image": "https://static.mydealz.de/threads/raw/BNnqp/2888625_1/re/150x150/qt/55/2888625_1.jpg",
+   "category": "Elektronik",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 37.89,
+   "was_price": 126.3,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-03T18:27:18+00:00",
+   "snippet": "37,89€ - Alternate Bei Alternate gibt es gerade drei APNX-Gehäuse stark reduziert. Alle angegebenen Preise sind inkl. 7,99€ Versand. Mit Zahlung per Wero lassen sich ggf. noch 10€ sparen. APNX V1-W-BK-v3 - für 37,89€ - P",
+   "currency_code": "EUR",
+   "saving": 88.41,
+   "saving_eur": 88.41,
+   "first_seen": "2026-12-03T19:13:59.320277+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/dublin-lansdowne-hotel-1-night-stay-for-2-people-from-ps2241-ps30-with-breakfast-jan-dates-5053452",
    "title": "Dublin - Lansdowne Hotel 1 night stay for 2 people from £22.41 (£30 with breakfast) - Jan dates",
    "link": "https://www.hotukdeals.com/deals/dublin-lansdowne-hotel-1-night-stay-for-2-people-from-ps2241-ps30-with-breakfast-jan-dates-5053452",
@@ -345,35 +373,6 @@
    "saving_eur": 66.5,
    "first_seen": "2026-11-30T22:36:10.931592+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/chusteczki-pampers-blad-cenowy-4x48-za-115zl-1405679",
-   "title": "Chusteczki Pampers - błąd cenowy. 4x48 za 11.5zł.",
-   "link": "https://www.pepper.pl/promocje/chusteczki-pampers-blad-cenowy-4x48-za-115zl-1405679",
-   "price": "11,50zł",
-   "currency": "zł",
-   "merchant": "Kaufland",
-   "image": "https://static.pepper.pl/threads/raw/s4R34/1405679_1/re/150x150/qt/55/1405679_1.jpg",
-   "category": "Rodzina i dzieci",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 373,
-   "discount": 96,
-   "price_value": 11.5,
-   "was_price": 299.0,
-   "score": 80,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\"",
-    "373° hot"
-   ],
-   "posted": "2026-11-30T18:02:56+00:00",
-   "snippet": "11,50zł - Kaufland Zazwyczaj taki zestaw kupowałem w Rossmannie za 40zł. Trafione w Kauflandzie w Głogowie, trzeba by było sprawdzić jak w innych Kauflandach.",
-   "currency_code": "PLN",
-   "saving": 287.5,
-   "saving_eur": 64.26,
-   "first_seen": "2026-11-30T18:15:43.954478+00:00",
-   "alerted": true
   },
   {
    "id": "https://www.pepper.pl/promocje/meska-kurtka-softhshell-endurance-leander-pelna-rozmiarowka-1407464",
@@ -485,6 +484,34 @@
    "saving": 50.0,
    "saving_eur": 50.0,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/mango-outlet-kleed-je-voor-kerst-tot-70-korting-op-dames-en-herenkleding-oa-jassen-jeans-en-laarzen-430830",
+   "title": "Mango Outlet \"Kleed je voor kerst\": tot 70% korting op dames- en herenkleding (o.a. jassen, jeans en laarzen)",
+   "link": "https://nl.pepper.com/aanbiedingen/mango-outlet-kleed-je-voor-kerst-tot-70-korting-op-dames-en-herenkleding-oa-jassen-jeans-en-laarzen-430830",
+   "price": "",
+   "currency": "€",
+   "merchant": "Mango Outlet",
+   "image": "https://static.pepper.com/threads/raw/HZhWz/430830_1/re/150x150/qt/55/430830_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-03T18:02:00+00:00",
+   "snippet": "Mango Outlet Bij Mango Outlet loopt de actie \"Kleed je voor kerst\" met tot 70% korting op jassen, broeken, jeans en schoenen voor dames en heren. Handig voor de feestdagen of als cadeau, en de actie loopt zolang de voorr",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-03T19:13:59.320277+00:00",
    "alerted": false
   },
   {
