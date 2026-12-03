@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:17:34.341840+00:00",
+ "updated": "2026-12-03T23:09:31.720627+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -347,34 +347,6 @@
    "alerted": false
   },
   {
-   "id": "https://nl.pepper.com/aanbiedingen/steam-need-for-speed-heat-deluxe-edition-95-korting-eur349-all-time-low-430411",
-   "title": "[Steam] Need for Speed Heat Deluxe Edition | 95% korting €3,49 | ALL-TIME LOW",
-   "link": "https://nl.pepper.com/aanbiedingen/steam-need-for-speed-heat-deluxe-edition-95-korting-eur349-all-time-low-430411",
-   "price": "€3,49",
-   "currency": "€",
-   "merchant": "Steam",
-   "image": "https://static.pepper.com/threads/raw/8jsWq/430411_1/re/150x150/qt/55/430411_1.jpg",
-   "category": "Gaming",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 235,
-   "discount": 95,
-   "price_value": 3.49,
-   "was_price": 69.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "95% off"
-   ],
-   "posted": "2026-12-01T00:25:43+00:00",
-   "snippet": "€3,49 - Steam Need for Speed Heat Deluxe Edition is momenteel met 95% korting verkrijgbaar op Steam. Je betaalt nu €3,49 in plaats van €69,99. All-time low: Vo...",
-   "currency_code": "EUR",
-   "saving": 66.5,
-   "saving_eur": 66.5,
-   "first_seen": "2026-11-30T22:36:10.931592+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/meska-kurtka-softhshell-endurance-leander-pelna-rozmiarowka-1407464",
    "title": "Męska kurtka softhshell Endurance Leander pełna rozmiarówka",
    "link": "https://www.pepper.pl/promocje/meska-kurtka-softhshell-endurance-leander-pelna-rozmiarowka-1407464",
@@ -581,7 +553,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 119,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -590,8 +562,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-03T08:45:29+00:00",
-   "snippet": "Terstal Het zijn weer Hebbedagen bij terStal: de helft van de actie-artikelen is 50% of meer afgeprijsd, en bij de kinderkleding zit het zelfs op 70%. Zo kost de wollook trenchcoat met capuchon €35 in plaats van €69,99, ",
+   "posted": "2026-12-03T21:28:31+00:00",
+   "snippet": "Terstal Het zijn weer Hebbedagen bij terStal: de helft van de actie-artikelen is 50% of meer afgeprijsd, en bij de kinderkleding zit het zelfs op 70%. Zo kost de wol...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
