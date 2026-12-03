@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:20:21.342679+00:00",
+ "updated": "2026-12-03T10:11:04.834374+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,34 +10,6 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/muchachomalo-tot-70-korting-10-extra-430275",
-   "title": "Muchachomalo tot 70% korting +10% extra",
-   "link": "https://nl.pepper.com/aanbiedingen/muchachomalo-tot-70-korting-10-extra-430275",
-   "price": "€14,85",
-   "currency": "€",
-   "merchant": "Muchachomalo",
-   "image": "https://static.pepper.com/threads/raw/UYvc1/430275_1/re/150x150/qt/55/430275_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 14.85,
-   "was_price": 16492.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-30T08:19:18+00:00",
-   "snippet": "€14,85 - Muchachomalo Prijzen bij Muchachomalo zijn voor Cyber Monday extra verlaagd. Nu tot 70% korting. Prijsvergelijking is op basis van een heren 3-pack. Goedkoopste combinatie voor gratis verzending vanaf €80 is: 4x",
-   "currency_code": "EUR",
-   "saving": 16477.15,
-   "saving_eur": 16477.15,
-   "first_seen": "2026-11-30T08:37:19.730822+00:00",
-   "alerted": false
-  },
   {
    "id": "https://www.hotukdeals.com/deals/mafia-trilogy-ps4-ps5-5053081",
    "title": "Mafia: Trilogy (PS4 / PS5)",
@@ -460,34 +432,6 @@
    "alerted": true
   },
   {
-   "id": "https://www.mydealz.de/deals/pegador-cyber-monday-bis-zu-70-rabatt-10-extra-winterjacken-hoodies-streetwear-z-b-hose-2885924",
-   "title": "PEGADOR: Cyber Monday | Bis zu 70 % Rabatt + 10 % EXTRA | Winterjacken, Hoodies, Streetwear | z. B. Hose",
-   "link": "https://www.mydealz.de/deals/pegador-cyber-monday-bis-zu-70-rabatt-10-extra-winterjacken-hoodies-streetwear-z-b-hose-2885924",
-   "price": "26,54€",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.mydealz.de/threads/raw/6OC3a/2885924_1/re/150x150/qt/55/2885924_1.jpg",
-   "category": "Fashion & Accessoires",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 26.54,
-   "was_price": 88.47,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-30T09:37:03+00:00",
-   "snippet": "26,54€ Ordentliche Sale-Preise, dafür aber auch nicht mehr die beste Verfügbarkeit. Wer PEGADOR feiert, kann nochmal beim CYBER MONDAY auf Shopping Spree gehen. :) Die Streetwear der deutschen Marke teilt sich in wie fol",
-   "currency_code": "EUR",
-   "saving": 61.93,
-   "saving_eur": 61.93,
-   "first_seen": "2026-11-30T09:58:39.010112+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/meska-kurtka-softhshell-endurance-leander-pelna-rozmiarowka-1407464",
    "title": "Męska kurtka softhshell Endurance Leander pełna rozmiarówka",
    "link": "https://www.pepper.pl/promocje/meska-kurtka-softhshell-endurance-leander-pelna-rozmiarowka-1407464",
@@ -513,34 +457,6 @@
    "saving": 264.14,
    "saving_eur": 59.72,
    "first_seen": "2026-12-02T20:06:57.796599+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/crossover-jeux-windows-sur-mac-3475060",
-   "title": "CrossOver+ sur Mac (Dématérialisé - codeweavers.com)",
-   "link": "https://www.dealabs.com/bons-plans/crossover-jeux-windows-sur-mac-3475060",
-   "price": "18,50€",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static-pepper.dealabs.com/threads/raw/F4pUi/3475060_1/re/150x150/qt/55/3475060_1.jpg",
-   "category": "High-Tech",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 131,
-   "discount": 75,
-   "price_value": 18.5,
-   "was_price": 74.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-01T18:45:54+00:00",
-   "snippet": "18,50€ CrossOver+ pour Mac à -75% : vos apps et jeux Windows sur macOS sans installer Windows 8) La prochaine c’est cyber...",
-   "currency_code": "EUR",
-   "saving": 55.5,
-   "saving_eur": 55.5,
-   "first_seen": "2026-11-30T08:37:19.730822+00:00",
    "alerted": false
   },
   {
@@ -625,6 +541,62 @@
    "saving": 50.0,
    "saving_eur": 50.0,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/terstal-hebbedagen-tot-70-korting-op-kleding-voor-dames-heren-en-kids-430756",
+   "title": "terStal Hebbedagen: tot 70% korting op kleding voor dames, heren en kids",
+   "link": "https://nl.pepper.com/aanbiedingen/terstal-hebbedagen-tot-70-korting-op-kleding-voor-dames-heren-en-kids-430756",
+   "price": "",
+   "currency": "€",
+   "merchant": "Terstal",
+   "image": "https://static.pepper.com/threads/raw/RM8Bb/430756_1/re/150x150/qt/55/430756_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-03T08:45:29+00:00",
+   "snippet": "Terstal Het zijn weer Hebbedagen bij terStal: de helft van de actie-artikelen is 50% of meer afgeprijsd, en bij de kinderkleding zit het zelfs op 70%. Zo kost de wollook trenchcoat met capuchon €35 in plaats van €69,99, ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-03T10:11:04.834374+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/veromda-upp-till-70-rabatt-pa-klader-jeans-ytterplagg-stickat-22149",
+   "title": "Vero Moda • Upp till 70 % rabatt på kläder, jeans, ytterplagg & stickat",
+   "link": "https://www.pepperdeals.se/deals/veromda-upp-till-70-rabatt-pa-klader-jeans-ytterplagg-stickat-22149",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Vero Moda",
+   "image": "https://static.pepperdeals.se/threads/raw/aPz2b/22149_1/re/150x150/qt/55/22149_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 144,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-11-30T12:22:23+00:00",
+   "snippet": "Vero Moda VERO MODA kör med upp till 70 % rabatt på utvalda kläder, jeans och accessoarer.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-03T10:11:04.834374+00:00",
    "alerted": false
   },
   {
@@ -722,7 +694,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 147,
+   "temperature": 151,
    "discount": 77,
    "price_value": null,
    "was_price": null,
@@ -1438,34 +1410,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-30T11:11:35.520864+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.preisjaeger.at/deals/qwertee-cyber-monday-bis-88-gratis-versand-ab-6-shirts-373722",
-   "title": "[QWERTEE] Cyber Monday: bis -88% + gratis Versand ab 6 Shirts",
-   "link": "https://www.preisjaeger.at/deals/qwertee-cyber-monday-bis-88-gratis-versand-ab-6-shirts-373722",
-   "price": "",
-   "currency": "€",
-   "merchant": "qwertee",
-   "image": "https://static.preisjaeger.at/threads/raw/hqcQJ/373722_1/re/150x150/qt/55/373722_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "Preisjaeger",
-   "country": "Austria",
-   "temperature": 184,
-   "discount": 88,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "88% off"
-   ],
-   "posted": "2026-11-30T06:47:01+00:00",
-   "snippet": "qwertee Cyber Monday Sale bei Qwertee Shirts ab 2€ ; bisher nur eines, vlt. werdens noch 2-3 mehr. Ein paar um 3€, einige ab 4€ sowie ...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-30T08:37:19.730822+00:00",
    "alerted": false
   }
  ]
