@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:11:04.834374+00:00",
+ "updated": "2026-12-03T12:33:22.707487+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -347,34 +347,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.chollometro.com/ofertas/jordan-en-prive-by-zalando-recopilacion-de-zapatillas-chaquetas-y-ropa-hasta-73-desde-2790-eur-2097506",
-   "title": "Jordan en Privé by Zalando: recopilación de zapatillas, chaquetas y ropa hasta -73 % desde 27,90 €",
-   "link": "https://www.chollometro.com/ofertas/jordan-en-prive-by-zalando-recopilacion-de-zapatillas-chaquetas-y-ropa-hasta-73-desde-2790-eur-2097506",
-   "price": "27,90€",
-   "currency": "€",
-   "merchant": "Privé by Zalando",
-   "image": "https://static.chollometro.com/threads/raw/PNAgD/2097506_1/re/150x150/qt/55/2097506_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 201,
-   "discount": 73,
-   "price_value": 27.9,
-   "was_price": 103.33,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "73% off"
-   ],
-   "posted": "2026-11-30T11:43:15+00:00",
-   "snippet": "27,90€ - Privé by Zalando Selección de Jordan en Privé by Zalando con descuentos de hasta el 73 % sobre el PVP recomendado, ordenada de menor a mayor precio. Los precios no incluyen g...",
-   "currency_code": "EUR",
-   "saving": 75.43,
-   "saving_eur": 75.43,
-   "first_seen": "2026-11-30T12:20:41.335134+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://nl.pepper.com/aanbiedingen/steam-need-for-speed-heat-deluxe-edition-95-korting-eur349-all-time-low-430411",
    "title": "[Steam] Need for Speed Heat Deluxe Edition | 95% korting €3,49 | ALL-TIME LOW",
    "link": "https://nl.pepper.com/aanbiedingen/steam-need-for-speed-heat-deluxe-edition-95-korting-eur349-all-time-low-430411",
@@ -541,6 +513,34 @@
    "saving": 50.0,
    "saving_eur": 50.0,
    "first_seen": "2026-12-01T00:41:36.487220+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/upp-till-70-rabatt-hos-twistshake-20-extra-med-kod-22314",
+   "title": "Upp till 70% rabatt hos Twistshake + 20% extra med Kod",
+   "link": "https://www.pepperdeals.se/deals/upp-till-70-rabatt-hos-twistshake-20-extra-med-kod-22314",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Twistshake",
+   "image": "https://static.pepperdeals.se/threads/raw/6bN8i/22314_1/re/150x150/qt/55/22314_1.jpg",
+   "category": "Familj & Barn",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-03T11:19:48+00:00",
+   "snippet": "Twistshake Black Friday deal his Twistshake försätter med upp till 70% rabatt + 20% extra rabatt med koden C20 !! Här är example på produkter",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-03T12:33:22.707487+00:00",
    "alerted": false
   },
   {
@@ -1326,90 +1326,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-30T13:53:17.518005+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/up-to-70-off-extra-20-off-with-code-brands-include-ted-baker-the-north-face-under-armour-hunter-many-more-5052482",
-   "title": "Up to 70% off + Extra 20% off with Code Brands include Ted Baker, The North Face, Under Armour, Hunter + Many More",
-   "link": "https://www.hotukdeals.com/deals/up-to-70-off-extra-20-off-with-code-brands-include-ted-baker-the-north-face-under-armour-hunter-many-more-5052482",
-   "price": "",
-   "currency": "£",
-   "merchant": "Secret Sales",
-   "image": "https://images.hotukdeals.com/threads/raw/9pgZw/5052482_1/re/150x150/qt/55/5052482_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 122,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-30T15:43:23+00:00",
-   "snippet": "Secret Sales Extra 20% off Cyber Monday Deals hoka_one_one Hoka Project Cl...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-30T12:20:41.335134+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/steam-black-friday-upp-till-90-rabatt-pa-tusentals-spel-22161",
-   "title": "Steam Black Friday - upp till 90% rabatt på tusentals spel",
-   "link": "https://www.pepperdeals.se/deals/steam-black-friday-upp-till-90-rabatt-pa-tusentals-spel-22161",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Steam",
-   "image": "https://static.pepperdeals.se/threads/raw/kIrPt/22161_1/re/150x150/qt/55/22161_1.jpg",
-   "category": "Spel & Gaming",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-11-30T11:31:13+00:00",
-   "snippet": "Steam Steam är i sluttampen av sin Black Friday-rea med tusentals rabatterade spel och rabatter på upp till 90% bland de utvalda titlarna. Det finns en bra blandning av relativt nya storspel, äldre klassiker och mindre i",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-30T12:20:41.335134+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/codes-promo/70-sur-tout-les-wet-liner-3475237",
-   "title": "70% de réduction sur tout les Wet Liners (glistencosmetics.com)",
-   "link": "https://www.dealabs.com/codes-promo/70-sur-tout-les-wet-liner-3475237",
-   "price": "",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://www.dealabs.com/assets/img/default-voucher_ee5e5.svg",
-   "category": "Mode & Accessoires",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-30T10:46:49+00:00",
-   "snippet": "- 70% sur l'ensemble de tout les liners graphiques de la marque glisten cosmétiques. - Disponible en plusieurs couleurs. - Frais de port à 10.95 € ! - Mettre le code promos WET70 Créez des looks éclatants grâce à nos « S",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-30T11:11:35.520864+00:00",
    "alerted": false
   }
  ]
