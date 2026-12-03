@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:05:26.669345+00:00",
+ "updated": "2026-12-03T17:13:38.265897+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1214,34 +1214,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-11-30T20:26:09.778124+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/gutscheine/gigas-nutrition-black-week-bis-78-10-extra-mit-code-bestprice-zb-cordyceps-441eur-tongkat-ali-2394eur-kreatin-1341eur-2886315",
-   "title": "[Gigas Nutrition] Black Week bis -78% + 10% extra mit Code BESTPRICE (z.B. Cordyceps 4,41€, Tongkat Ali 23,94€, Kreatin 13,41€)",
-   "link": "https://www.mydealz.de/gutscheine/gigas-nutrition-black-week-bis-78-10-extra-mit-code-bestprice-zb-cordyceps-441eur-tongkat-ali-2394eur-kreatin-1341eur-2886315",
-   "price": "",
-   "currency": "€",
-   "merchant": "Gigas Nutrition",
-   "image": "https://static.mydealz.de/merchants/raw/avatar/12804_1/re/352x352/qt/60/12804_1.jpg",
-   "category": "Sport & Outdoor",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 78,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "78% off"
-   ],
-   "posted": "2026-11-30T16:40:38+00:00",
-   "snippet": "Gigas Nutrition Bei Gigas Nutrition läuft die Black Week: bis zu -78 % auf ausgewählte Supplements und Rabatt auf das gesamte Sortiment. Mit dem Code BESTPRICE gibt es im Warenkorb nochmal 10 % extra obendrauf, auch auf ",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-11-30T17:03:03.895164+00:00",
    "alerted": false
   }
  ]
