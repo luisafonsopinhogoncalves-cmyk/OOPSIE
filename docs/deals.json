@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:09:31.720627+00:00",
+ "updated": "2026-12-04T01:23:31.495060+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,34 +10,6 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
-  {
-   "id": "https://www.hotukdeals.com/deals/mafia-trilogy-ps4-ps5-5053081",
-   "title": "Mafia: Trilogy (PS4 / PS5)",
-   "link": "https://www.hotukdeals.com/deals/mafia-trilogy-ps4-ps5-5053081",
-   "price": "£9.99",
-   "currency": "£",
-   "merchant": "Playstation Store",
-   "image": "https://images.hotukdeals.com/threads/raw/G1CDn/5053081_1/re/150x150/qt/55/5053081_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 129,
-   "discount": 80,
-   "price_value": 9.99,
-   "was_price": 4999.8,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-01T08:35:59+00:00",
-   "snippet": "£9.99 - Playstation Store £9.99, was £49.99, 80% off All 3 games remastered definitive editions Includes main games and DLC releases. <b...",
-   "currency_code": "GBP",
-   "saving": 4989.81,
-   "saving_eur": 5976.54,
-   "first_seen": "2026-12-01T00:41:36.487220+00:00",
-   "alerted": false
-  },
   {
    "id": "https://www.hotukdeals.com/deals/bluetti-premium-200-v2-portable-power-station-2700w-20736wh-joyplus-price-5054334",
    "title": "BLUETTI Premium 200 V2 Portable Power Station | 2,700W 2,073.6Wh - JoyPlus price",
@@ -428,34 +400,6 @@
    "saving": 578.56,
    "saving_eur": 51.55,
    "first_seen": "2026-12-01T14:19:03.941722+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/plancha-de-vapor-vertical-rowenta-dr3051f0-1300-w-2098546",
-   "title": "Plancha de Vapor Vertical Rowenta DR3051F0, 1300 W",
-   "link": "https://www.chollometro.com/ofertas/plancha-de-vapor-vertical-rowenta-dr3051f0-1300-w-2098546",
-   "price": "9€",
-   "currency": "€",
-   "merchant": "Carrefour",
-   "image": "https://static.chollometro.com/threads/raw/MmnPA/2098546_1/re/150x150/qt/55/2098546_1.jpg",
-   "category": "Hogar, vivienda y oficina",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 85,
-   "price_value": 9.0,
-   "was_price": 59.0,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"error de precio\""
-   ],
-   "posted": "2026-12-01T00:26:53+00:00",
-   "snippet": "9€ - Carrefour ¡Liquidación o posible error de precio en Carrefour! Bajada brutal de casi el 90 % para este cepillo de vapor vertical plegable Rowenta Access'Steam Pocket (DR3051F0) vendido directamente por Carrefour y c",
-   "currency_code": "EUR",
-   "saving": 50.0,
-   "saving_eur": 50.0,
-   "first_seen": "2026-12-01T00:41:36.487220+00:00",
    "alerted": false
   },
   {
