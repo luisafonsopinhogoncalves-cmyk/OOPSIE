@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:43:40.817960+00:00",
+ "updated": "2026-12-04T19:53:18.048427+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -120,6 +120,35 @@
    "saving": 1470.0,
    "saving_eur": 330.89,
    "first_seen": "2026-12-01T22:19:48.998998+00:00",
+   "alerted": true
+  },
+  {
+   "id": "https://www.mydealz.de/deals/2-in-1-schlafsofa-mit-ausziehfunktion-stauraum-matratze-oder-schlafsofa-klappsofa-2-sitzer-jeweils-10999eur-2875578",
+   "title": "2 in 1 Schlafsofa mit Ausziehfunktion, Stauraum & Matratze oder Schlafsofa Klappsofa 2-Sitzer jeweils 109,99€",
+   "link": "https://www.mydealz.de/deals/2-in-1-schlafsofa-mit-ausziehfunktion-stauraum-matratze-oder-schlafsofa-klappsofa-2-sitzer-jeweils-10999eur-2875578",
+   "price": "109,99€",
+   "currency": "€",
+   "merchant": "DealClub",
+   "image": "https://static.mydealz.de/threads/raw/gYAY9/2875578_1/re/150x150/qt/55/2875578_1.jpg",
+   "category": "Home & Living",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 72,
+   "price_value": 109.99,
+   "was_price": 392.82,
+   "score": 75,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\"",
+    "72% off"
+   ],
+   "posted": "2026-12-04T19:41:55+00:00",
+   "snippet": "109,99€ - DealClub Moin, bei Dealclub gibt es aktuell 2 richtig starke Angebote: 2-in-1- Ausziehsofa / Ausziehbare Schlafcouch mit Matratze oder Schlafsofa Klappsofa 2-Sitzer jeweils 109,99€. Ich habe mal auf einen Preis",
+   "currency_code": "EUR",
+   "saving": 282.83,
+   "saving_eur": 282.83,
+   "first_seen": "2026-12-04T19:53:18.048427+00:00",
    "alerted": true
   },
   {
@@ -260,6 +289,34 @@
    "saving": 88.41,
    "saving_eur": 88.41,
    "first_seen": "2026-12-03T19:13:59.320277+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/menu-maxi-best-of-secret-santa-marseille-la-valentine-3478763",
+   "title": "Menu Maxi Best Of Secret santa pour 3 - Marseille la Valentine(13)",
+   "link": "https://www.dealabs.com/bons-plans/menu-maxi-best-of-secret-santa-marseille-la-valentine-3478763",
+   "price": "1,50€",
+   "currency": "€",
+   "merchant": "McDonald's",
+   "image": "https://static-pepper.dealabs.com/threads/raw/u7BmF/3478763_1/re/150x150/qt/55/3478763_1.jpg",
+   "category": "Épicerie & Courses",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": 257,
+   "discount": 98,
+   "price_value": 1.5,
+   "was_price": 86.0,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"erreur de prix\""
+   ],
+   "posted": "2026-12-04T19:36:54+00:00",
+   "snippet": "1,50€ - McDonald's Erreur de prix - boîte pour 2 ou 3",
+   "currency_code": "EUR",
+   "saving": 84.5,
+   "saving_eur": 84.5,
+   "first_seen": "2026-12-04T19:53:18.048427+00:00",
    "alerted": false
   },
   {
@@ -628,7 +685,7 @@
   },
   {
    "id": "https://www.chollometro.com/ofertas/recopilacion-mascotas-perros-y-gatos-desde-1eur-y-hasta-90-comida-humeda-schesir-y-sheba-piensos-de-14-15-kg-juguetes-y-accesorios-2103044",
-   "title": "Recopilación mascotas (perros y gatos) desde 1€ y hasta -90%: comida húmeda Schesir y Sheba, piensos de 14–15 kg, juguetes y accesorios",
+   "title": "Recopilación mascotas (perros y gatos) desde 1€ y hasta -90%: comida húmeda, piensos, treats, juguetes y accesorios",
    "link": "https://www.chollometro.com/ofertas/recopilacion-mascotas-perros-y-gatos-desde-1eur-y-hasta-90-comida-humeda-schesir-y-sheba-piensos-de-14-15-kg-juguetes-y-accesorios-2103044",
    "price": "",
    "currency": "€",
@@ -637,7 +694,7 @@
    "category": "Supermercado y alimentación",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 214,
+   "temperature": 237,
    "discount": 90,
    "price_value": null,
    "was_price": null,
@@ -647,7 +704,7 @@
     "90% off"
    ],
    "posted": "2026-12-04T17:40:00+00:00",
-   "snippet": "Outlet PC Buen surtido de alimentación, snacks y accesorios para gatos y perros en Outlet PC con descuentos muy fuertes frente a tien...",
+   "snippet": "Outlet PC Buen surtido de alimentación, snacks y accesorios para gatos y perros en Outlet PC con descuentos muy fuertes frente a tiendas...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
