@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:15:43.853170+00:00",
+ "updated": "2026-12-04T04:46:48.587018+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -403,6 +403,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.dealabs.com/bons-plans/jeux-video-jusqua-70-cagnotte-sur-une-partie-des-jeux-auchan-3478223",
+   "title": "Jeux vidéo jusqu'à -70% cagnotté sur une partie des jeux vidéo disponibles chez Auchan",
+   "link": "https://www.dealabs.com/bons-plans/jeux-video-jusqua-70-cagnotte-sur-une-partie-des-jeux-auchan-3478223",
+   "price": "",
+   "currency": "€",
+   "merchant": "Auchan",
+   "image": "https://static-pepper.dealabs.com/threads/raw/ywoOb/3478223_1/re/150x150/qt/55/3478223_1.jpg",
+   "category": "Consoles & Jeux vidéo",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-04T03:51:33+00:00",
+   "snippet": "Auchan Bonjour, Jusqu'à -70 % cagnotte sur plein de jeux vidéo sur Auchan ( les jeux peuvent changer en fonction des Auchan) Sur PS5 , switch 1, switch 2 et sur Xbox",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-04T04:46:48.587018+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/mango-outlet-kleed-je-voor-kerst-tot-70-korting-op-dames-en-herenkleding-oa-jassen-jeans-en-laarzen-430830",
    "title": "Mango Outlet \"Kleed je voor kerst\": tot 70% korting op dames- en herenkleding (o.a. jassen, jeans en laarzen)",
    "link": "https://nl.pepper.com/aanbiedingen/mango-outlet-kleed-je-voor-kerst-tot-70-korting-op-dames-en-herenkleding-oa-jassen-jeans-en-laarzen-430830",
@@ -497,7 +525,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 119,
+   "temperature": 116,
    "discount": 70,
    "price_value": null,
    "was_price": null,
