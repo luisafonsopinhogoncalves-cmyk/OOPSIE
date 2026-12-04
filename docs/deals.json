@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:53:18.048427+00:00",
+ "updated": "2026-12-04T20:44:53.997169+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -302,14 +302,15 @@
    "category": "Épicerie & Courses",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 257,
+   "temperature": 387,
    "discount": 98,
    "price_value": 1.5,
    "was_price": 86.0,
-   "score": 45,
+   "score": 55,
    "watchlist": false,
    "reasons": [
-    "mentions \"erreur de prix\""
+    "mentions \"erreur de prix\"",
+    "387° hot"
    ],
    "posted": "2026-12-04T19:36:54+00:00",
    "snippet": "1,50€ - McDonald's Erreur de prix - boîte pour 2 ou 3",
@@ -442,7 +443,7 @@
    "category": "Gaming",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 185,
    "discount": 78,
    "price_value": null,
    "was_price": null,
@@ -451,8 +452,8 @@
    "reasons": [
     "78% off"
    ],
-   "posted": "2026-12-04T16:02:42+00:00",
-   "snippet": "driffle Nueva selección de juegos para Xbox y PC con descuentos de hasta el 78% respecto a la Microsoft Store. Este fin de semana podemos aprovechar un nuevo código promocional de Driffle para ampliar nuestra biblioteca ",
+   "posted": "2026-12-04T20:37:02+00:00",
+   "snippet": "driffle Nueva selección de juegos para Xbox y PC con descuentos de hasta el 78% respecto a la Microsoft Store. Este fin de semana podemos ap...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
