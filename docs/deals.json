@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:38:46.780038+00:00",
+ "updated": "2026-12-04T23:39:10.947552+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -36,6 +36,34 @@
    "saving": 3030.2,
    "saving_eur": 3627.11,
    "first_seen": "2026-12-02T09:28:57.256366+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/higgsfield-ai-bis-zu-70-auf-jahresabos-bis-zu-100-seedance-25-credits-cashback-z-b-plus-30-eurmonat-ultra-45-eurmonat-2889381",
+   "title": "[Higgsfield AI] Bis zu 70 % auf Jahresabos + bis zu 100 % Seedance 2.5 Credits-Cashback (Basic 5 €/Monat, Plus 25 €/Monat, Ultra 45 €/Monat)",
+   "link": "https://www.mydealz.de/deals/higgsfield-ai-bis-zu-70-auf-jahresabos-bis-zu-100-seedance-25-credits-cashback-z-b-plus-30-eurmonat-ultra-45-eurmonat-2889381",
+   "price": "300€",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static.mydealz.de/threads/raw/5QEWX/2889381_1/re/150x150/qt/55/2889381_1.jpg",
+   "category": "Dienstleistungen & Verträge",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 300.0,
+   "was_price": 1000.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-04T22:46:44+00:00",
+   "snippet": "300€ Bei Higgsfield AI läuft aktuell eine zeitlich begrenzte Aktion (Restlaufzeit rund 3 Tage) auf die Jahresabos mit bis zu 70 % Rabatt sowie bis zu 100 % Credits-Cashback auf Seedance 2.5 bei Plus und Ultra. Unten die ",
+   "currency_code": "EUR",
+   "saving": 700.0,
+   "saving_eur": 700.0,
+   "first_seen": "2026-12-04T23:39:10.947552+00:00",
    "alerted": false
   },
   {
@@ -374,6 +402,34 @@
    "saving": 578.56,
    "saving_eur": 51.49,
    "first_seen": "2026-12-04T15:43:45.048198+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/lidl-sonderverkaufe-an-bis-zu-34-standorten-bis-zu-80-rabatt-auf-viele-artikel-2889390",
+   "title": "Lidl Sonderverkäufe an bis zu 34 Standorten (bis zu 80% Rabatt auf viele Artikel)",
+   "link": "https://www.mydealz.de/deals/lidl-sonderverkaufe-an-bis-zu-34-standorten-bis-zu-80-rabatt-auf-viele-artikel-2889390",
+   "price": "",
+   "currency": "€",
+   "merchant": "Lidl",
+   "image": "https://static.mydealz.de/threads/raw/pWE0D/2889390_1/re/150x150/qt/55/2889390_1.jpg",
+   "category": "Home & Living",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-04T23:15:11+00:00",
+   "snippet": "Lidl Für den 04.12. bis 12.12. hat Lidl wieder einige Standorte für die Lidl-Sonderverkäufe bekannt gegeben. Lidl-Sonderverkäufe sind Aktionen, bei denen Lidl bestimmte Produkte zu deutlich reduzierten Preisen anbietet. ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-04T23:39:10.947552+00:00",
    "alerted": false
   },
   {
