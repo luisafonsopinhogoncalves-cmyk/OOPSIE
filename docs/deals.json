@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:42:09.776362+00:00",
+ "updated": "2026-12-04T17:43:04.998405+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -176,6 +176,34 @@
    "saving": 964.17,
    "saving_eur": 216.72,
    "first_seen": "2026-12-04T16:42:09.776362+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/oral-b-io3-ultimate-clean-electric-toothbrush-blush-pink-long-lasting-battery-with-travel-case-for-home-and-ps4999-at-amazon-5056399",
+   "title": "Oral-B iO3 Ultimate Clean Electric Toothbrush, Blush Pink, Long-Lasting Battery with Travel Case for Home - Pink",
+   "link": "https://www.hotukdeals.com/deals/oral-b-io3-ultimate-clean-electric-toothbrush-blush-pink-long-lasting-battery-with-travel-case-for-home-and-ps4999-at-amazon-5056399",
+   "price": "£49.99",
+   "currency": "£",
+   "merchant": "Amazon",
+   "image": "https://images.hotukdeals.com/threads/raw/RxiBI/5056399_1/re/150x150/qt/55/5056399_1.jpg",
+   "category": "Health & Beauty",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 71,
+   "price_value": 49.99,
+   "was_price": 172.38,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "71% off"
+   ],
+   "posted": "2026-12-04T17:03:45+00:00",
+   "snippet": "£49.99 - Amazon Down to £49.99 from £175.00 (rrp price), 71% off. Rated 4.3/5 from 1,637 reviews. The Oral-B iO3 Ultimate Clean Electric Toothbrush in Blush Pink is available on Amazon for £49.99 . This electric toothbru",
+   "currency_code": "GBP",
+   "saving": 122.39,
+   "saving_eur": 146.73,
+   "first_seen": "2026-12-04T17:43:04.998405+00:00",
    "alerted": false
   },
   {
@@ -553,7 +581,7 @@
    "category": "Sport & Outdoor",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 105,
+   "temperature": 122,
    "discount": 87,
    "price_value": null,
    "was_price": null,
@@ -637,7 +665,7 @@
    "category": "Supermercado y alimentación",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 186,
    "discount": 90,
    "price_value": null,
    "was_price": null,
@@ -646,8 +674,8 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-12-04T10:37:18+00:00",
-   "snippet": "Outlet PC Buen surtido de alimentación, snacks y accesorios para gatos y perros en Outlet PC con descuentos muy fuertes frente a tiendas especializadas habituales. He filtrado solo productos nuevos y con caducidades larg",
+   "posted": "2026-12-04T17:40:00+00:00",
+   "snippet": "Outlet PC Buen surtido de alimentación, snacks y accesorios para gatos y perros en Outlet PC con descuentos muy fuertes frente a tien...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
