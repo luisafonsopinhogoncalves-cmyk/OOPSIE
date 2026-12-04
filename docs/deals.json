@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:05:55.249463+00:00",
+ "updated": "2026-12-04T08:39:56.077437+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -64,6 +64,34 @@
    "saving": 597.85,
    "saving_eur": 597.85,
    "first_seen": "2026-12-02T11:49:04.571742+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/poco-x8-pro-max-12gb-ram-512-gb-opslag-430920",
+   "title": "Poco X8 Pro Max 12gb RAM + 512 GB opslag",
+   "link": "https://nl.pepper.com/aanbiedingen/poco-x8-pro-max-12gb-ram-512-gb-opslag-430920",
+   "price": "€409,90",
+   "currency": "€",
+   "merchant": "Amazon.nl",
+   "image": "https://static.pepper.com/threads/raw/VAkcd/430920_1/re/150x150/qt/55/430920_1.jpg",
+   "category": "Elektronica",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 49,
+   "price_value": 409.9,
+   "was_price": 799.0,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"prijsfout\""
+   ],
+   "posted": "2026-12-04T08:08:01+00:00",
+   "snippet": "€409,90 - Amazon.nl Mooie prijs voor deze Poco X8 Pro Max met 12GB ram en 512 GB geheugen. Inmiddels zelf besteld en binnen. De 256GB versie is gek genoeg duurder bij amazon, wellicht een prijsfout? 【Flagship Dimensity 9",
+   "currency_code": "EUR",
+   "saving": 389.1,
+   "saving_eur": 389.1,
+   "first_seen": "2026-12-04T08:39:56.077437+00:00",
    "alerted": false
   },
   {
@@ -316,6 +344,34 @@
    "saving": 67.23,
    "saving_eur": 80.52,
    "first_seen": "2026-12-01T12:01:09.943197+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/brutal-recopilacion-amazon-54-ofertas-de-ropa-y-calzado-desde-711-eur-tommy-hilfiger-calvin-klein-adidas-nike-y-mas-hasta-78-2102862",
+   "title": "BRUTAL RECOPILACIÓN AMAZON | 54 ofertas de ropa y calzado desde 7,11 € | Tommy Hilfiger, Calvin Klein, Adidas, Nike y más | Hasta -78 %",
+   "link": "https://www.chollometro.com/ofertas/brutal-recopilacion-amazon-54-ofertas-de-ropa-y-calzado-desde-711-eur-tommy-hilfiger-calvin-klein-adidas-nike-y-mas-hasta-78-2102862",
+   "price": "21,88€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/gNNp1/2102862_1/re/150x150/qt/55/2102862_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": 200,
+   "discount": 78,
+   "price_value": 21.88,
+   "was_price": 99.45,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "78% off"
+   ],
+   "posted": "2026-12-04T08:37:25+00:00",
+   "snippet": "21,88€ - Amazon BRUTAL RECOPILACIÓN AMAZON | 54 ofertas de ropa y calzado desde 7,11 € | Tommy Hilfiger, Calvin Klein, Adidas, Nike y más | Hasta -78 % Nueva recopil...",
+   "currency_code": "EUR",
+   "saving": 77.57,
+   "saving_eur": 77.57,
+   "first_seen": "2026-12-04T08:39:56.077437+00:00",
    "alerted": false
   },
   {
