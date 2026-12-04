@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:57:05.948947+00:00",
+ "updated": "2026-12-04T13:13:26.390159+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -92,34 +92,6 @@
    "saving": 389.1,
    "saving_eur": 389.1,
    "first_seen": "2026-12-04T08:39:56.077437+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/lot-de-3-boxers-calvin-klein-lv00nb4389-95-coton-5-elasthanne-du-xs-au-4xl-3476149",
-   "title": "Lot de 3 boxers Calvin Klein LV00NB4389 - 95 % coton, 5 % élasthanne, du XS au 4XL",
-   "link": "https://www.dealabs.com/bons-plans/lot-de-3-boxers-calvin-klein-lv00nb4389-95-coton-5-elasthanne-du-xs-au-4xl-3476149",
-   "price": "18,90€",
-   "currency": "€",
-   "merchant": "Dakonda",
-   "image": "https://static-pepper.dealabs.com/threads/raw/FnhO4/3476149_1/re/150x150/qt/55/3476149_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 95,
-   "price_value": 18.9,
-   "was_price": 378.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "95% off"
-   ],
-   "posted": "2026-12-01T11:58:33+00:00",
-   "snippet": "18,90€ - Dakonda Lot de 3 boxers Calvin Klein LV00NB4389 à 18,90 € chez Dakonda Le lot de 3 boxers Calvin Klein LV00NB4389 est à 18,90 € chez Dakonda, soit 6,30 € le boxer. Ce sont des boxers en coton stretch (95 % coton",
-   "currency_code": "EUR",
-   "saving": 359.1,
-   "saving_eur": 359.1,
-   "first_seen": "2026-12-01T12:01:09.943197+00:00",
    "alerted": false
   },
   {
@@ -319,34 +291,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/dublin-lansdowne-hotel-1-night-stay-for-2-people-from-ps2241-ps30-with-breakfast-jan-dates-5053452",
-   "title": "Dublin - Lansdowne Hotel 1 night stay for 2 people from £22.41 (£30 with breakfast) - Jan dates",
-   "link": "https://www.hotukdeals.com/deals/dublin-lansdowne-hotel-1-night-stay-for-2-people-from-ps2241-ps30-with-breakfast-jan-dates-5053452",
-   "price": "£22.41",
-   "currency": "£",
-   "merchant": "Hotels.com",
-   "image": "https://images.hotukdeals.com/threads/raw/saPEN/5053452_1/re/150x150/qt/55/5053452_1.jpg",
-   "category": "Travel",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 130,
-   "discount": 75,
-   "price_value": 22.41,
-   "was_price": 89.64,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-01T11:36:46+00:00",
-   "snippet": "£22.41 - Hotels.com 75% off flash sale on this Dublin hotel with rates of £22 for 1 night stay in Jan double room (£30 with breakfast) for two people. <a href=\"https://www...",
-   "currency_code": "GBP",
-   "saving": 67.23,
-   "saving_eur": 80.52,
-   "first_seen": "2026-12-01T12:01:09.943197+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.chollometro.com/ofertas/brutal-recopilacion-amazon-54-ofertas-de-ropa-y-calzado-desde-711-eur-tommy-hilfiger-calvin-klein-adidas-nike-y-mas-hasta-78-2102862",
    "title": "BRUTAL RECOPILACIÓN AMAZON | 54 ofertas de ropa y calzado desde 7,11 € | Tommy Hilfiger, Calvin Klein, Adidas, Nike y más | Hasta -78 %",
    "link": "https://www.chollometro.com/ofertas/brutal-recopilacion-amazon-54-ofertas-de-ropa-y-calzado-desde-711-eur-tommy-hilfiger-calvin-klein-adidas-nike-y-mas-hasta-78-2102862",
@@ -456,6 +400,62 @@
    "saving": 578.56,
    "saving_eur": 51.55,
    "first_seen": "2026-12-01T14:19:03.941722+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/adventsaktion-hamburger-sv-im-onlineshop-10151887-rabatt-2889072",
+   "title": "Adventsaktion Hamburger SV im Onlineshop 10%/15%/18,87% Rabatt",
+   "link": "https://www.mydealz.de/deals/adventsaktion-hamburger-sv-im-onlineshop-10151887-rabatt-2889072",
+   "price": "",
+   "currency": "€",
+   "merchant": "HSV",
+   "image": "https://static.mydealz.de/threads/raw/7aPIG/2889072_1/re/150x150/qt/55/2889072_1.jpg",
+   "category": "Sport & Outdoor",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 87,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "87% off"
+   ],
+   "posted": "2026-12-04T12:57:53+00:00",
+   "snippet": "HSV Moin im HSV Online-Shop gibt es bis zum 6.12.2026 23:59 aktuell einen Staffelrabatt. Ab 50€ Warenwert mit dem Code \"XMAS10\" 10% Rabatt Ab 100€ mit dem Code \"XMAS15\" 15% Rabatt Ab 200€ mit dem Code \"XMAS1887\" 20% Raba",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-04T13:13:26.390159+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-29-descuentos-del-86-al-46-como-nuevo-y-muy-bueno-2103206",
+   "title": "Selección Cazachollos Amazon Segunda Mano 29 (Descuentos del 86% al 46% · Como Nuevo y Muy Bueno)",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-29-descuentos-del-86-al-46-como-nuevo-y-muy-bueno-2103206",
+   "price": "",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/DcyJW/2103206_1/re/150x150/qt/55/2103206_1.jpg",
+   "category": "Electrónica",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 86,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "86% off"
+   ],
+   "posted": "2026-12-04T12:33:37+00:00",
+   "snippet": "Amazon ¡Nueva entrega #29 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -86% hasta el -46%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-04T13:13:26.390159+00:00",
    "alerted": false
   },
   {
@@ -1241,62 +1241,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-01T16:28:22.909338+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/playstation-store-wyprzedaz-okazja-zbiorcza-od-1140-zl-dying-light-hogwarts-legacy-need-for-speed-robocop-rogue-city-1406351",
-   "title": "PlayStation Store - Wyprzedaż - okazja zbiorcza od 11,40 zł (Dying Light/ Hogwarts Legacy/ Need for Speed/ RoboCop: Rogue City )",
-   "link": "https://www.pepper.pl/promocje/playstation-store-wyprzedaz-okazja-zbiorcza-od-1140-zl-dying-light-hogwarts-legacy-need-for-speed-robocop-rogue-city-1406351",
-   "price": "",
-   "currency": "zł",
-   "merchant": "PlayStation Store",
-   "image": "https://static.pepper.pl/threads/raw/BOMRp/1406351_1/re/150x150/qt/55/1406351_1.jpg",
-   "category": "Gaming",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-01T11:57:53+00:00",
-   "snippet": "PlayStation Store 1. Red Dead Redemption 2: Ultimate Edition Cena: 85,80 zł (było 429,00 zł) -80% Link: https://store.playstation.com/pl-pl/product/EP1004-CUSA08519_00-RDR2ULTMEDTNBUND Opis: Jedna z najlepszych gier open",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-01T12:01:09.943197+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/coolstuff-black-friday-fynda-julklappar-prylar-upp-till-80-90-rabatt-fran-690-kr-21900",
-   "title": "Coolstuff Black Friday: Fynda julklappar & prylar upp till 80–90 % rabatt (från 6,90 kr)",
-   "link": "https://www.pepperdeals.se/deals/coolstuff-black-friday-fynda-julklappar-prylar-upp-till-80-90-rabatt-fran-690-kr-21900",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Coolstuff",
-   "image": "https://static.pepperdeals.se/threads/raw/p34HF/21900_1/re/150x150/qt/55/21900_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 139,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-11-26T08:34:50+00:00",
-   "snippet": "Coolstuff Coolstuff har dragit igång sin Black Week / Black Friday-rea med 480 rabatterade produkter och upp till 80–90 % rabatt på bl.a. julklappar, prylar, ljus, godis/...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-01T12:01:09.943197+00:00",
    "alerted": false
   }
  ]
