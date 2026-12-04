@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:43:45.048198+00:00",
+ "updated": "2026-12-04T16:42:09.776362+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -123,34 +123,6 @@
    "alerted": true
   },
   {
-   "id": "https://www.mydealz.de/deals/preisfehler-master-lock-sentry-safe-hl100es-tresor-mit-kartenlesefunktion-fur-6999eur-statt-366eur-2887038",
-   "title": "Preisfehler: Master Lock Sentry Safe Tresor mit Kartenlesefunktion für 69,99€ statt 366€",
-   "link": "https://www.mydealz.de/deals/preisfehler-master-lock-sentry-safe-hl100es-tresor-mit-kartenlesefunktion-fur-6999eur-statt-366eur-2887038",
-   "price": "69,99€",
-   "currency": "€",
-   "merchant": "DealClub",
-   "image": "https://static.mydealz.de/threads/raw/veYn4/2887038_1/re/150x150/qt/55/2887038_1.jpg",
-   "category": "Home & Living",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 268,
-   "discount": 81,
-   "price_value": 69.99,
-   "was_price": 366.0,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-12-01T15:36:35+00:00",
-   "snippet": "69,99€ - DealClub Moin, müsste ein Preisfehler sein: Master Lock Sentry Safe HL100ES Tresor mit Kartenlesefunktion für 69,99€ statt 366€. <a href=\"https://www.idealo.de/...",
-   "currency_code": "EUR",
-   "saving": 296.01,
-   "saving_eur": 296.01,
-   "first_seen": "2026-12-01T16:28:22.909338+00:00",
-   "alerted": true
-  },
-  {
    "id": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
    "title": "77 % Rabatt auf Gutscheinbuch.de Schlemmerblöcke, Freizeitblöcke 2026/2027, Ab 7 Blöcken nur 9,99 €/Stk. (statt 44,90 €)",
    "link": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
@@ -176,6 +148,34 @@
    "saving": 234.11,
    "saving_eur": 234.11,
    "first_seen": "2026-12-01T22:19:48.998998+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/meski-plaszcz-z-50-welny-feraud-amsterdam-ciemnobrazowy-bestsecret-duzo-rozmiarow-1408857",
+   "title": "Męski płaszcz z 50% wełny! Féraud Amsterdam (ciemnobrązowy) – BestSecret, dużo rozmiarów",
+   "link": "https://www.pepper.pl/promocje/meski-plaszcz-z-50-welny-feraud-amsterdam-ciemnobrazowy-bestsecret-duzo-rozmiarow-1408857",
+   "price": "288zł",
+   "currency": "zł",
+   "merchant": "BestSecret",
+   "image": "https://static.pepper.pl/threads/raw/71uCS/1408857_1/re/150x150/qt/55/1408857_1.jpg",
+   "category": "Moda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 77,
+   "price_value": 288.0,
+   "was_price": 1252.17,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-04T16:14:06+00:00",
+   "snippet": "288zł - BestSecret Féraud (model Amsterdam) z domieszką wełny, w bardzo ładnym, ciemnobrązowym kolorze. Kosztuje 288 zł (cena katalogowa to 1267 zł, więc rabat wychodzi -77%). Wiadomo, jak to bywa z RRP w klubach zakupow",
+   "currency_code": "PLN",
+   "saving": 964.17,
+   "saving_eur": 216.72,
+   "first_seen": "2026-12-04T16:42:09.776362+00:00",
    "alerted": false
   },
   {
@@ -375,6 +375,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.chollometro.com/ofertas/9-juegazos-de-xbox-y-pc-desde-843eur-en-driffle-minecraft-resident-evil-4-hollow-knight-silksong-y-mas-hasta-78-2103428",
+   "title": "9 juegazos de Xbox y PC desde 8,43€ en Driffle: Minecraft, Resident Evil 4, Hollow Knight Silksong y más (hasta -78%)",
+   "link": "https://www.chollometro.com/ofertas/9-juegazos-de-xbox-y-pc-desde-843eur-en-driffle-minecraft-resident-evil-4-hollow-knight-silksong-y-mas-hasta-78-2103428",
+   "price": "",
+   "currency": "€",
+   "merchant": "driffle",
+   "image": "https://static.chollometro.com/threads/raw/yV5zA/2103428_1/re/150x150/qt/55/2103428_1.jpg",
+   "category": "Gaming",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 78,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "78% off"
+   ],
+   "posted": "2026-12-04T16:02:42+00:00",
+   "snippet": "driffle Nueva selección de juegos para Xbox y PC con descuentos de hasta el 78% respecto a la Microsoft Store. Este fin de semana podemos aprovechar un nuevo código promocional de Driffle para ampliar nuestra biblioteca ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-04T16:42:09.776362+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.dealabs.com/bons-plans/liquidation-pour-fermeture-70-sur-tout-le-site-comptoir-de-lhomme-hors-marque-aesop-3478611",
    "title": "70% de réduction sur tout le site (hors marque Aesop)",
    "link": "https://www.dealabs.com/bons-plans/liquidation-pour-fermeture-70-sur-tout-le-site-comptoir-de-lhomme-hors-marque-aesop-3478611",
@@ -525,7 +553,7 @@
    "category": "Sport & Outdoor",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 105,
    "discount": 87,
    "price_value": null,
    "was_price": null,
@@ -534,8 +562,8 @@
    "reasons": [
     "87% off"
    ],
-   "posted": "2026-12-04T12:57:53+00:00",
-   "snippet": "HSV Moin im HSV Online-Shop gibt es bis zum 6.12.2026 23:59 aktuell einen Staffelrabatt. Ab 50€ Warenwert mit dem Code \"XMAS10\" 10% Rabatt Ab 100€ mit dem Code \"XMAS15\" 15% Rabatt Ab 200€ mit dem Code \"XMAS1887\" 20% Raba",
+   "posted": "2026-12-04T16:37:17+00:00",
+   "snippet": "HSV Moin im HSV Online-Shop gibt es bis zum 6.12.2026 23:59 aktuell einen Staffelrabatt. Ab 50€ Warenwert mit dem Code \"XMAS10\" 10% Rabatt A...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1297,62 +1325,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-01T18:26:25.963366+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/vouchers/75-off-select-hotels-eg-edinburgh-dublin-tokyo-paris-london-december-2026-to-april-2027-booking-period-5053613",
-   "title": "75% off select hotels e.g. Edinburgh, Dublin, Tokyo, Paris, London - December 2026 to April 2027 booking period",
-   "link": "https://www.hotukdeals.com/vouchers/75-off-select-hotels-eg-edinburgh-dublin-tokyo-paris-london-december-2026-to-april-2027-booking-period-5053613",
-   "price": "",
-   "currency": "£",
-   "merchant": "Hotels.com",
-   "image": "https://images.hotukdeals.com/merchants/raw/avatar/9210_2/re/352x352/qt/60/9210_2.jpg",
-   "category": "Travel",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 225,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-01T14:17:06+00:00",
-   "snippet": "Hotels.com Travel Tuesday offer, 75% off select hotels via deal link (no code needed), some genuine bargains. Booking period is 1st December to 30th April 2027. Offer e...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-01T16:28:22.909338+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-78-korting-op-sneakers-voor-dames-heren-en-kids-oa-reebok-vans-nike-en-puma-430543",
-   "title": "Zalando Lounge | Tot 78% korting op sneakers voor dames, heren en kids (o.a. Reebok, Vans, Nike en Puma)",
-   "link": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-78-korting-op-sneakers-voor-dames-heren-en-kids-oa-reebok-vans-nike-en-puma-430543",
-   "price": "",
-   "currency": "€",
-   "merchant": "Lounge by Zalando",
-   "image": "https://static.pepper.com/threads/raw/rY02L/430543_1/re/150x150/qt/55/430543_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 155,
-   "discount": 78,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "78% off"
-   ],
-   "posted": "2026-12-01T18:05:05+00:00",
-   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je tot 78% korting op sneakers voor heren, dames en kids. Je vindt hier merken als Reebok, Vans, Nike en Puma. Bekijk <a href=\"https...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-01T16:28:22.909338+00:00",
    "alerted": false
   }
  ]
