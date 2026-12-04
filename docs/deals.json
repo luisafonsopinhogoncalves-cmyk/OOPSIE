@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:39:56.077437+00:00",
+ "updated": "2026-12-04T09:52:12.019338+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -459,8 +459,36 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/tot-71-korting-op-emu-australia-boots-laarzen-en-pantoffels-dames-430947",
+   "title": "Tot 71% korting op EMU Australia boots, laarzen en pantoffels (dames)",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-71-korting-op-emu-australia-boots-laarzen-en-pantoffels-dames-430947",
+   "price": "",
+   "currency": "€",
+   "merchant": "Lounge by Zalando",
+   "image": "https://static.pepper.com/threads/raw/MEn1h/430947_1/re/150x150/qt/55/430947_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 71,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "71% off"
+   ],
+   "posted": "2026-12-04T09:18:49+00:00",
+   "snippet": "Lounge by Zalando Bij Lounge by Zalando is er een EMU Australia-campagne met 51 artikelen tot 71% onder de adviesprijs. Je vindt er snowboots, enkellaarsjes, pantoffels en sneakers voor dames, veel met een warme voering ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-04T09:52:12.019338+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.dealabs.com/bons-plans/jeux-video-jusqua-70-cagnotte-sur-une-partie-des-jeux-auchan-3478223",
-   "title": "Jeux vidéo jusqu'à -70% cagnotté sur une partie des jeux vidéo disponibles chez Auchan",
+   "title": "70% remboursées sur cagnotte sur une sélection de jeux vidéo ( Retrait Magasin)",
    "link": "https://www.dealabs.com/bons-plans/jeux-video-jusqua-70-cagnotte-sur-une-partie-des-jeux-auchan-3478223",
    "price": "",
    "currency": "€",
@@ -469,7 +497,7 @@
    "category": "Consoles & Jeux vidéo",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 183,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -478,8 +506,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-04T03:51:33+00:00",
-   "snippet": "Auchan Bonjour, Jusqu'à -70 % cagnotte sur plein de jeux vidéo sur Auchan ( les jeux peuvent changer en fonction des Auchan) Sur PS5 , switch 1, switch 2 et sur Xbox",
+   "posted": "2026-12-04T09:17:39+00:00",
+   "snippet": "Auchan Bonjour, Jusqu'à -70 % cagnotte sur plein de jeux vidéo sur Auchan ( les jeux peuvent changer en fonction des Auchan) Sur PS5 , switch 1, switc...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
