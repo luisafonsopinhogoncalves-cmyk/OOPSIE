@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:38:03.960711+00:00",
+ "updated": "2026-12-04T22:38:46.780038+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -95,34 +95,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepper.pl/promocje/blad-cenowy-komoda-z-przewijakiem-i-mata-gucio-szary-1406753",
-   "title": "Komoda z przewijakiem i matą Gucio szary | Blad cenowy @Allegro",
-   "link": "https://www.pepper.pl/promocje/blad-cenowy-komoda-z-przewijakiem-i-mata-gucio-szary-1406753",
-   "price": "29zł",
-   "currency": "zł",
-   "merchant": "Allegro",
-   "image": "https://static.pepper.pl/threads/raw/cSnGC/1406753_1/re/150x150/qt/55/1406753_1.jpg",
-   "category": "Dom i mieszkanie",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 98,
-   "price_value": 29.0,
-   "was_price": 1499.0,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"blad cenowy\""
-   ],
-   "posted": "2026-12-01T22:02:37+00:00",
-   "snippet": "29zł - Allegro Wymiary komody wys/szer/gł: 85cm x 80cm x 50cm Wymiary przewijaka wewnątrz wys/szer/gł: 8cm x 50cm x 70cm Wykonanie: płyta MDF",
-   "currency_code": "PLN",
-   "saving": 1470.0,
-   "saving_eur": 330.89,
-   "first_seen": "2026-12-01T22:19:48.998998+00:00",
-   "alerted": true
-  },
-  {
    "id": "https://www.mydealz.de/deals/2-in-1-schlafsofa-mit-ausziehfunktion-stauraum-matratze-oder-schlafsofa-klappsofa-2-sitzer-jeweils-10999eur-2875578",
    "title": "2 in 1 Schlafsofa mit Ausziehfunktion, Stauraum & Matratze oder Schlafsofa Klappsofa 2-Sitzer jeweils 109,99€",
    "link": "https://www.mydealz.de/deals/2-in-1-schlafsofa-mit-ausziehfunktion-stauraum-matratze-oder-schlafsofa-klappsofa-2-sitzer-jeweils-10999eur-2875578",
@@ -150,34 +122,6 @@
    "saving_eur": 282.83,
    "first_seen": "2026-12-04T19:53:18.048427+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
-   "title": "77 % Rabatt auf Gutscheinbuch.de Schlemmerblöcke, Freizeitblöcke 2026/2027, Ab 7 Blöcken nur 9,99 €/Stk. (statt 44,90 €)",
-   "link": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
-   "price": "69,93€",
-   "currency": "€",
-   "merchant": "Gutscheinbuch.de",
-   "image": "https://static.mydealz.de/threads/raw/b32qF/2887303_1/re/150x150/qt/55/2887303_1.jpg",
-   "category": "Dienstleistungen & Verträge",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 77,
-   "price_value": 69.93,
-   "was_price": 304.04,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "77% off"
-   ],
-   "posted": "2026-12-01T21:06:31+00:00",
-   "snippet": "69,93€ - Gutscheinbuch.de Bei Bestellung ab 7 Blöcken zahlt man keine Versandkosten und jeder Block kostet dann nur 9,99€. Aktionsbedingungen Vorteil: bis zu 77 % Rabatt auf die Gutscheinbuch.de Schlemmerblöcke, Freizeit",
-   "currency_code": "EUR",
-   "saving": 234.11,
-   "saving_eur": 234.11,
-   "first_seen": "2026-12-01T22:19:48.998998+00:00",
-   "alerted": false
   },
   {
    "id": "https://www.pepper.pl/promocje/meski-plaszcz-z-50-welny-feraud-amsterdam-ciemnobrazowy-bestsecret-duzo-rozmiarow-1408857",
@@ -1328,34 +1272,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-02T02:25:44.268538+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.mydealz.de/deals/ikea-essen-bis-zu-70-rabatt-auf-vinterfint-strala-10-extra-mit-shop-go-weihnachtsdeko-ab-044-eur-2887128",
-   "title": "[IKEA Essen] Bis zu 70 % Rabatt auf VINTERFINT & STRÅLA + 10 % extra mit Shop & Go | Weihnachtsdeko ab 0,44 €",
-   "link": "https://www.mydealz.de/deals/ikea-essen-bis-zu-70-rabatt-auf-vinterfint-strala-10-extra-mit-shop-go-weihnachtsdeko-ab-044-eur-2887128",
-   "price": "",
-   "currency": "€",
-   "merchant": "IKEA",
-   "image": "https://static.mydealz.de/threads/raw/0KNoT/2887128_1/re/150x150/qt/55/2887128_1.jpg",
-   "category": "Home & Living",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 122,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-01T22:16:52+00:00",
-   "snippet": "IKEA Bei IKEA Essen bekommt ihr vom 01.12. bis 14.12.2026 auf dem Weihnachtsmarkt ausgewählte Einzelprodukte aus den Serien <str...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-01T22:19:48.998998+00:00",
-   "alerted": false
   }
  ]
 }
