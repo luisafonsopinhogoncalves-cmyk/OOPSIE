@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:45:48.300246+00:00",
+ "updated": "2026-12-05T12:52:12.885403+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -92,34 +92,6 @@
    "saving": 700.0,
    "saving_eur": 700.0,
    "first_seen": "2026-12-04T23:39:10.947552+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/seasonic-prime-fanless-tx-series-tx-700-power-supply-700-watt-430644",
-   "title": "Seasonic PRIME Fanless TX Series - TX-700 Power Supply - 700 Watt",
-   "link": "https://nl.pepper.com/aanbiedingen/seasonic-prime-fanless-tx-series-tx-700-power-supply-700-watt-430644",
-   "price": "€101,15",
-   "currency": "€",
-   "merchant": "Amazon.nl",
-   "image": "https://static.pepper.com/threads/raw/ifqsl/430644_1/re/150x150/qt/55/430644_1.jpg",
-   "category": "Elektronica",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 86,
-   "price_value": 101.15,
-   "was_price": 699.0,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"prijsfout\""
-   ],
-   "posted": "2026-12-02T10:31:51+00:00",
-   "snippet": "€101,15 - Amazon.nl Ik wil het geen prijsfout noemen en de wolven wakker maken, maar deze prijs is wel heel scherp, Amazon marketplace heeft hem ook staan voor 101 euro, dat is nog steeds veel lager dan de 238 euro die h",
-   "currency_code": "EUR",
-   "saving": 597.85,
-   "saving_eur": 597.85,
-   "first_seen": "2026-12-02T11:49:04.571742+00:00",
    "alerted": false
   },
   {
@@ -514,6 +486,34 @@
    "saving": 578.56,
    "saving_eur": 51.49,
    "first_seen": "2026-12-04T15:43:45.048198+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-30-descuentos-del-81-al-51-como-nuevo-y-muy-bueno-2104183",
+   "title": "Selección Cazachollos Amazon Segunda Mano 30 (Descuentos del 81% al 51% · Como Nuevo y Muy Bueno)",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-30-descuentos-del-81-al-51-como-nuevo-y-muy-bueno-2104183",
+   "price": "",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/RlUVg/2104183_1/re/150x150/qt/55/2104183_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 81,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "81% off"
+   ],
+   "posted": "2026-12-05T12:41:25+00:00",
+   "snippet": "Amazon ¡Nueva entrega #30 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -81% hasta el -51%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-05T12:52:12.885403+00:00",
    "alerted": false
   },
   {
@@ -1270,63 +1270,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-02T13:56:34.916650+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/ps199-breakfast-mcdonalds-hack-glitch-maybe-5054264",
-   "title": "Single Sausage & Egg McMuffin & Hot Drink (Selected Restaurants)",
-   "link": "https://www.hotukdeals.com/deals/ps199-breakfast-mcdonalds-hack-glitch-maybe-5054264",
-   "price": "£1.99",
-   "currency": "£",
-   "merchant": "McDonalds",
-   "image": "https://images.hotukdeals.com/threads/raw/tcJwe/5054264_1/re/150x150/qt/55/5054264_1.jpg",
-   "category": "Services & Contracts",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 228,
-   "discount": null,
-   "price_value": 1.99,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"glitch\""
-   ],
-   "posted": "2026-12-02T10:11:13+00:00",
-   "snippet": "£1.99 - McDonalds McDonald’s hack or glitch I have discovered that if you ask at your local McDonald’s drive through for a single sausage and egg McMuffin and a latte for £1.99 t...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-02T11:49:04.571742+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/juegos-de-mesa-hasta-88dune-arrakis-8eur-gen7-12eur-virtu-8eur-shadows-amsterdam-5eur-bitoku-30eur-planet-steam10eur-marvel-villainous-15eury-2100334",
-   "title": "Juegos de Mesa hasta -88%(Dune Arrakis 8€, Gen7 12€, Virtu 8€, Shadows Amsterdam 5€, Bitoku 30€, Planet Steam10€, Marvel Villainous 15€)y ++",
-   "link": "https://www.chollometro.com/ofertas/juegos-de-mesa-hasta-88dune-arrakis-8eur-gen7-12eur-virtu-8eur-shadows-amsterdam-5eur-bitoku-30eur-planet-steam10eur-marvel-villainous-15eury-2100334",
-   "price": "",
-   "currency": "€",
-   "merchant": "Mathom",
-   "image": "https://static.chollometro.com/threads/raw/b0M6U/2100334_1/re/150x150/qt/55/2100334_1.jpg",
-   "category": "Juguetes, familia e hijos",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 329,
-   "discount": 88,
-   "price_value": null,
-   "was_price": null,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "88% off",
-    "329° hot"
-   ],
-   "posted": "2026-12-02T10:49:16+00:00",
-   "snippet": "Mathom Liquidación en Mathom con descuentos de hasta el -88 % en juegos de mesa completos (unidades nuevas; recuerda que el envío a domic...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-02T11:49:04.571742+00:00",
    "alerted": false
   }
  ]
