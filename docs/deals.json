@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:40:57.403941+00:00",
+ "updated": "2026-12-05T16:30:18.475364+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -527,7 +527,7 @@
    "category": "Moda y accesorios",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 245,
+   "temperature": 246,
    "discount": 81,
    "price_value": null,
    "was_price": null,
@@ -1214,34 +1214,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-02T18:05:52.132410+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/michael-kors-sale-tot-75-korting-op-tassen-oa-jet-set-en-arden-430659",
-   "title": "Michael Kors Sale: tot 75% korting op tassen (o.a. Jet Set en Arden)",
-   "link": "https://nl.pepper.com/aanbiedingen/michael-kors-sale-tot-75-korting-op-tassen-oa-jet-set-en-arden-430659",
-   "price": "",
-   "currency": "€",
-   "merchant": "Michael Kors",
-   "image": "https://static.pepper.com/threads/raw/LQ3Dk/430659_1/re/150x150/qt/55/430659_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 168,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-02T19:02:32+00:00",
-   "snippet": "Michael Kors Bij Michael Kors loopt weer een flinke sale met ruim 1.200 artikelen, waaronder 222 handtassen. Veel tassen zijn tot 75% afgeprijsd, zoals de populaire Jet S...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-02T16:12:17.361090+00:00",
    "alerted": false
   }
  ]
