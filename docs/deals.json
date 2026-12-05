@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:38:19.808685+00:00",
+ "updated": "2026-12-05T07:58:19.472144+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -405,6 +405,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepper.pl/promocje/steam-wyprzedaz-gier-zbiorcza-pc-steam-deck-1409176",
+   "title": "STEAM - wyprzedaż gier - zbiorcza PC / Steam Deck",
+   "link": "https://www.pepper.pl/promocje/steam-wyprzedaz-gier-zbiorcza-pc-steam-deck-1409176",
+   "price": "",
+   "currency": "zł",
+   "merchant": "Steam",
+   "image": "https://static.pepper.pl/threads/raw/hUCHw/1409176_1/re/150x150/qt/55/1409176_1.jpg",
+   "category": "Gaming",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-05T07:51:07+00:00",
+   "snippet": "Steam Strona główna ofert specjalnych: store.steampowered.com/search/?l=polish&specials=1 NAJWIĘKSZE HITY AAA I GŁOŚNE PRODUKCJE • Dziedzictwo Hogwartu (Hogwarts Legacy) – -90% | 26,90 zł (reg. 269,00 zł) | Steam Deck: ✅",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-05T07:58:19.472144+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.mydealz.de/deals/lidl-sonderverkaufe-an-bis-zu-34-standorten-bis-zu-80-rabatt-auf-viele-artikel-2889390",
    "title": "Lidl Sonderverkäufe an bis zu 34 Standorten (bis zu 80% Rabatt auf viele Artikel)",
    "link": "https://www.mydealz.de/deals/lidl-sonderverkaufe-an-bis-zu-34-standorten-bis-zu-80-rabatt-auf-viele-artikel-2889390",
@@ -415,7 +443,7 @@
    "category": "Home & Living",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 152,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -424,8 +452,8 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-04T23:15:11+00:00",
-   "snippet": "Lidl Für den 04.12. bis 12.12. hat Lidl wieder einige Standorte für die Lidl-Sonderverkäufe bekannt gegeben. Lidl-Sonderverkäufe sind Aktionen, bei denen Lidl bestimmte Produkte zu deutlich reduzierten Preisen anbietet. ",
+   "posted": "2026-12-05T07:17:26+00:00",
+   "snippet": "Lidl Für den 04.12. bis 12.12. hat Lidl wieder einige Standorte für die Lidl-Sonderverkäufe bekannt gegeben. Lidl-Sonderverkäufe s...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1215,62 +1243,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-02T09:28:57.256366+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/patagonia-better-sweater-jacket-black-new-navy-stonewash-5054156",
-   "title": "Patagonia Better Sweater Jacket - Black / New Navy / Stonewash - w/Code",
-   "link": "https://www.hotukdeals.com/deals/patagonia-better-sweater-jacket-black-new-navy-stonewash-5054156",
-   "price": "£59.85",
-   "currency": "£",
-   "merchant": "End Clothing",
-   "image": "https://images.hotukdeals.com/threads/raw/fhczO/5054156_1/re/150x150/qt/55/5054156_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": null,
-   "price_value": 59.85,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"glitch\""
-   ],
-   "posted": "2026-12-02T06:21:32+00:00",
-   "snippet": "£59.85 - End Clothing Not sure if this is a glitch on their website as it's a great price, but I've just managed to get these for £59.85 using the code CYBER10 . Even without the code they're showing as £66.50 . Don't kn",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-02T06:51:46.318401+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/matsmart-skafferidagar-med-upp-till-90-rabatt-22255",
-   "title": "Matsmart • Skafferidagar med upp till 90% Rabatt!",
-   "link": "https://www.pepperdeals.se/deals/matsmart-skafferidagar-med-upp-till-90-rabatt-22255",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Matsmart",
-   "image": "https://static.pepperdeals.se/threads/raw/EjUyU/22255_1/re/150x150/qt/55/22255_1.jpg",
-   "category": "Mat & Livsmedel",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-02T05:31:51+00:00",
-   "snippet": "Matsmart Inga pengar kvar efter black week? No problemo, rädda plånboken med räddad mat i vår skafferirea. Vi har sänkt priserna på över 150 produkter - så passa på att bunkra mat, dryck och snacks med extra stor rabatt!",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-02T06:51:46.318401+00:00",
    "alerted": false
   }
  ]
