@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:34:51.287160+00:00",
+ "updated": "2026-12-05T04:40:50.384586+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1271,34 +1271,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-02T06:51:46.318401+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/motorola-edge-70-12512-ladowarka-1406451",
-   "title": "Smartfon Motorola Edge 70 12/512 + ładowarka 68w",
-   "link": "https://www.pepper.pl/promocje/motorola-edge-70-12512-ladowarka-1406451",
-   "price": "1 699zł",
-   "currency": "zł",
-   "merchant": "x-kom",
-   "image": "https://static.pepper.pl/threads/raw/OOlrg/1406451_1/re/150x150/qt/55/1406451_1.jpg",
-   "category": "Elektronika",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 249,
-   "discount": null,
-   "price_value": 1699.0,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-12-02T04:00:04+00:00",
-   "snippet": "1 699zł - x-kom Nie jest to najniższa historycznie oferta, ale do telefonu w dobrej cenie dodana jest ładowarka 68w. Wygląda jak błąd cenowy, bo na stronie x-kom przy wersji be...",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-02T04:40:47.194657+00:00",
    "alerted": false
   }
  ]
