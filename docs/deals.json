@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:40:43.949236+00:00",
+ "updated": "2026-12-05T23:26:16.816594+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -359,7 +359,7 @@
    "category": "High-Tech",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 130,
+   "temperature": 250,
    "discount": 80,
    "price_value": 20.6,
    "was_price": 103.0,
