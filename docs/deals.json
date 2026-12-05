@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:50:44.644544+00:00",
+ "updated": "2026-12-05T15:40:57.403941+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -321,6 +321,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/personalisiert-chatgpt-pro-1-monat-80-rabatt-2889777",
+   "title": "[Personalisiert] ChatGPT Pro 1 Monat – 80 % Rabatt",
+   "link": "https://www.mydealz.de/deals/personalisiert-chatgpt-pro-1-monat-80-rabatt-2889777",
+   "price": "20,60€",
+   "currency": "€",
+   "merchant": "OpenAI",
+   "image": "https://static.mydealz.de/threads/raw/Vc1kQ/2889777_1/re/150x150/qt/55/2889777_1.jpg",
+   "category": "Elektronik",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 20.6,
+   "was_price": 103.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-05T15:31:25+00:00",
+   "snippet": "20,60€ - OpenAI Hallo zusammen, durch Zufall bin ich eben bei ChatGPT drauf gestoßen, dass man (vermutlich nur als bestehender Plus Abo subscriber) einen Monat 80% auf das Pro 100 Abo bekommt. Wichtig ist das sich das na",
+   "currency_code": "EUR",
+   "saving": 82.4,
+   "saving_eur": 82.4,
+   "first_seen": "2026-12-05T15:40:57.403941+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/brutal-recopilacion-amazon-54-ofertas-de-ropa-y-calzado-desde-711-eur-tommy-hilfiger-calvin-klein-adidas-nike-y-mas-hasta-78-2102862",
    "title": "BRUTAL RECOPILACIÓN AMAZON | 54 ofertas de ropa y calzado desde 7,11 € | Tommy Hilfiger, Calvin Klein, Adidas, Nike y más | Hasta -78 %",
    "link": "https://www.chollometro.com/ofertas/brutal-recopilacion-amazon-54-ofertas-de-ropa-y-calzado-desde-711-eur-tommy-hilfiger-calvin-klein-adidas-nike-y-mas-hasta-78-2102862",
@@ -461,6 +489,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/revolutionrace-rea-mellan-40-70-rabatt-pa-friluftsklader-22405",
+   "title": "Revolutionrace - Rea mellan 40-70% rabatt på friluftskläder",
+   "link": "https://www.pepperdeals.se/deals/revolutionrace-rea-mellan-40-70-rabatt-pa-friluftsklader-22405",
+   "price": "",
+   "currency": "kr",
+   "merchant": "RevolutionRace",
+   "image": "https://static.pepperdeals.se/threads/raw/ILSdl/22405_1/re/150x150/qt/55/22405_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-05T15:07:58+00:00",
+   "snippet": "RevolutionRace Nu har du chansen att fynda friluftskläder i deras outlet med 40-70% rabatt , ett bra nedsatt pris! Du hittar allt för både herr, barn & dam!",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-05T15:40:57.403941+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-30-descuentos-del-81-al-51-como-nuevo-y-muy-bueno-2104183",
    "title": "Selección Cazachollos Amazon Segunda Mano 30 (Descuentos del 81% al 51% · Como Nuevo y Muy Bueno)",
    "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-30-descuentos-del-81-al-51-como-nuevo-y-muy-bueno-2104183",
@@ -471,7 +527,7 @@
    "category": "Moda y accesorios",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 189,
+   "temperature": 245,
    "discount": 81,
    "price_value": null,
    "was_price": null,
