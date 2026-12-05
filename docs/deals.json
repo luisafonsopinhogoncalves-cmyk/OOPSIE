@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:40:03.963614+00:00",
+ "updated": "2026-12-05T06:38:19.808685+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -779,7 +779,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 107,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -788,8 +788,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-03T18:02:00+00:00",
-   "snippet": "Mango Outlet Bij Mango Outlet loopt de actie \"Kleed je voor kerst\" met tot 70% korting op jassen, broeken, jeans en schoenen voor dames en heren. Handig voor de feestdagen of als cadeau, en de actie loopt zolang de voorr",
+   "posted": "2026-12-05T06:02:57+00:00",
+   "snippet": "Mango Outlet Bij Mango Outlet loopt de actie \"Kleed je voor kerst\" met tot 70% korting op jassen, broeken, jeans en schoenen voor dames en heren. Handig voor de feestdage...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
