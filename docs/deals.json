@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:50:33.435899+00:00",
+ "updated": "2026-12-05T09:47:03.195063+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,34 +10,6 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
-  {
-   "id": "https://www.hotukdeals.com/deals/bluetti-premium-200-v2-portable-power-station-2700w-20736wh-joyplus-price-5054334",
-   "title": "BLUETTI Premium 200 V2 Portable Power Station | 2,700W 2,073.6Wh - JoyPlus price",
-   "link": "https://www.hotukdeals.com/deals/bluetti-premium-200-v2-portable-power-station-2700w-20736wh-joyplus-price-5054334",
-   "price": "£757.55",
-   "currency": "£",
-   "merchant": "Joybuy",
-   "image": "https://images.hotukdeals.com/threads/raw/SJSUV/5054334_1/re/150x150/qt/55/5054334_1.jpg",
-   "category": "Electronics",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 757.55,
-   "was_price": 3787.75,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-02T09:27:43+00:00",
-   "snippet": "£757.55 - Joybuy Even cheaper than last week! - 2.700W AC Output / 3.900W Power Lifting Mode Capacity: 2.073,6Wh - 0-80% Recharging in 1 Hours with 2.400W AC Input - 1.000W Max. Solar Input - 6 Ways to Recharge (AC/Solar",
-   "currency_code": "GBP",
-   "saving": 3030.2,
-   "saving_eur": 3627.11,
-   "first_seen": "2026-12-02T09:28:57.256366+00:00",
-   "alerted": false
-  },
   {
    "id": "https://www.mydealz.de/deals/higgsfield-ai-bis-zu-70-auf-jahresabos-bis-zu-100-seedance-25-credits-cashback-z-b-plus-30-eurmonat-ultra-45-eurmonat-2889381",
    "title": "[Higgsfield AI] Bis zu 70 % auf Jahresabos + bis zu 100 % Seedance 2.5 Credits-Cashback (Basic 5 €/Monat, Plus 25 €/Monat, Ultra 45 €/Monat)",
@@ -374,6 +346,34 @@
    "saving": 77.57,
    "saving_eur": 77.57,
    "first_seen": "2026-12-04T08:39:56.077437+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/xiaomi-17-ultra-161024-gb-1-tb-czarny-374999-zl-mozliwe-raty-at-amazonpl-1409198",
+   "title": "Smartfon XIAOMI 17 Ultra 16+1024 czarny (bez zasilacza w zestawie)",
+   "link": "https://www.pepper.pl/promocje/xiaomi-17-ultra-161024-gb-1-tb-czarny-374999-zl-mozliwe-raty-at-amazonpl-1409198",
+   "price": "3 749,99zł",
+   "currency": "zł",
+   "merchant": "Amazon.pl",
+   "image": "https://static.pepper.pl/threads/raw/haDLt/1409198_1/re/150x150/qt/55/1409198_1.jpg",
+   "category": "Elektronika",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 8,
+   "price_value": 3749.99,
+   "was_price": 4095.0,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\""
+   ],
+   "posted": "2026-12-05T09:04:56+00:00",
+   "snippet": "3 749,99zł - Amazon.pl Bardzo mocna cena na flagowego Xiaomi 17 Ultra w najwyższej wersji pamięciowej 16 GB RAM / 1 TB (1024 GB) – w polskich elektromarketach ten wariant kosztuje ponad 6200 zł, więc różnica to ponad 250",
+   "currency_code": "PLN",
+   "saving": 345.01,
+   "saving_eur": 77.55,
+   "first_seen": "2026-12-05T09:47:03.195063+00:00",
    "alerted": false
   },
   {
@@ -863,7 +863,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 108,
+   "temperature": 116,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1271,34 +1271,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-02T11:49:04.571742+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/dagens-lucka-hos-matsmart-86-rabatt-pa-olivolja-fran-zeta-22267",
-   "title": "Dagens lucka hos Matsmart – 86% rabatt på olivolja från Zeta",
-   "link": "https://www.pepperdeals.se/deals/dagens-lucka-hos-matsmart-86-rabatt-pa-olivolja-fran-zeta-22267",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Matsmart",
-   "image": "https://static.pepperdeals.se/threads/raw/bcCXC/22267_1/re/150x150/qt/55/22267_1.jpg",
-   "category": "Mat & Livsmedel",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 86,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "86% off"
-   ],
-   "posted": "2026-12-02T07:41:05+00:00",
-   "snippet": "Matsmart I dagens lucka hos Matsmart hittar du Zeta Fruttato Extra Virgin olivolja på 750 ml för endast 15 kr. Normalpriset ligger på 109 kr, så du sparar hela 94 kr, vilket motsvarar cirka 86 % rabatt. Jämförpriset blir",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-02T09:28:57.256366+00:00",
    "alerted": false
   }
  ]
