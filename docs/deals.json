@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:47:03.195063+00:00",
+ "updated": "2026-12-05T10:48:40.830495+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,6 +10,62 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
+  {
+   "id": "https://www.dealabs.com/bons-plans/sejour-a-seville-hotel-san-gil-4-pour-3-nuits-avec-petit-dejeuner-vols-inclus-au-depart-de-paris-des-202-eurpers-3479039",
+   "title": "Séjour à Séville pour 2 pers. Hôtel San Gil 4* pour 3 nuits avec petit-déjeuner, vols inclus au départ de Paris - ex : du 11 au 14 janvier",
+   "link": "https://www.dealabs.com/bons-plans/sejour-a-seville-hotel-san-gil-4-pour-3-nuits-avec-petit-dejeuner-vols-inclus-au-depart-de-paris-des-202-eurpers-3479039",
+   "price": "424€",
+   "currency": "€",
+   "merchant": "Voyage privé",
+   "image": "https://static-pepper.dealabs.com/threads/raw/f6Mj5/3479039_1/re/150x150/qt/55/3479039_1.jpg",
+   "category": "Voyages",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 424.0,
+   "was_price": 1413.33,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-05T10:13:11+00:00",
+   "snippet": "424€ - Voyage privé Voyage Privé propose un séjour à Séville à l'Hôtel San Gil 4*, un ancien manoir andalou de 1901, situé à environ 15 minutes à pied du centre-ville. La page annonce « jusqu'à -70 % », mais ce chiffre e",
+   "currency_code": "EUR",
+   "saving": 989.33,
+   "saving_eur": 989.33,
+   "first_seen": "2026-12-05T10:48:40.830495+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/70-rabatt-auf-bmw-motorrad-premium-klamotten-2889614",
+   "title": "70% Rabatt auf BMW Jacke Furka Damen Größe 42/44 303,00€ statt 1013,00€",
+   "link": "https://www.mydealz.de/deals/70-rabatt-auf-bmw-motorrad-premium-klamotten-2889614",
+   "price": "303€",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static.mydealz.de/threads/raw/xxAJ3/2889614_1/re/150x150/qt/55/2889614_1.jpg",
+   "category": "Fashion & Accessoires",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 303.0,
+   "was_price": 1013.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-05T10:32:10+00:00",
+   "snippet": "303€ • Atmungsaktive Lederjacke • Obermaterial aus hydrophobiertem Nubukleder vom Jungbullen • Leder mit leichter Elastizität • Zwei Außentaschen • Wasserdichte Nähte • Wasserabweisende Reißverschlüsse",
+   "currency_code": "EUR",
+   "saving": 710.0,
+   "saving_eur": 710.0,
+   "first_seen": "2026-12-05T10:48:40.830495+00:00",
+   "alerted": false
+  },
   {
    "id": "https://www.mydealz.de/deals/higgsfield-ai-bis-zu-70-auf-jahresabos-bis-zu-100-seedance-25-credits-cashback-z-b-plus-30-eurmonat-ultra-45-eurmonat-2889381",
    "title": "[Higgsfield AI] Bis zu 70 % auf Jahresabos + bis zu 100 % Seedance 2.5 Credits-Cashback (Basic 5 €/Monat, Plus 25 €/Monat, Ultra 45 €/Monat)",
