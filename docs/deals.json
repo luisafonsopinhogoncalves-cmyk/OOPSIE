@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:00:05.873019+00:00",
+ "updated": "2026-12-05T14:50:44.644544+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -471,7 +471,7 @@
    "category": "Moda y accesorios",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 189,
    "discount": 81,
    "price_value": null,
    "was_price": null,
@@ -480,8 +480,8 @@
    "reasons": [
     "81% off"
    ],
-   "posted": "2026-12-05T12:41:25+00:00",
-   "snippet": "Amazon ¡Nueva entrega #30 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -81% hasta el -51%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "posted": "2026-12-05T14:37:55+00:00",
+   "snippet": "Amazon ¡Nueva entrega #30 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -81% hasta el -51%! Guía rápida de comp...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
