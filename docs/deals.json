@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:48:12.836551+00:00",
+ "updated": "2026-12-05T22:40:43.949236+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -359,7 +359,7 @@
    "category": "High-Tech",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 130,
    "discount": 80,
    "price_value": 20.6,
    "was_price": 103.0,
@@ -368,8 +368,8 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-05T18:15:10+00:00",
-   "snippet": "20,60€ [Abonnés Plus éligibles] 80% de réduction sur le premier mois d’abonnement ChatGPT Pro Pensez à vérifier vos mails ! OpenAI propose actuellement une réduction de 80 % sur le premier mois d’abonnement ChatGPT Pro p",
+   "posted": "2026-12-05T22:20:47+00:00",
+   "snippet": "20,60€ [Abonnés Plus éligibles] 80% de réduction sur le premier mois d’abonnement ChatGPT Pro Pensez à vérifier vos mails ! OpenAI propose actuel...",
    "currency_code": "EUR",
    "saving": 82.4,
    "saving_eur": 82.4,
