@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:14:35.771705+00:00",
+ "updated": "2026-12-05T20:10:55.391749+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -430,62 +430,6 @@
    "saving": 345.01,
    "saving_eur": 77.55,
    "first_seen": "2026-12-05T09:47:03.195063+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/meska-kurtka-softhshell-endurance-leander-pelna-rozmiarowka-1407464",
-   "title": "Męska kurtka softhshell Endurance Leander pełna rozmiarówka",
-   "link": "https://www.pepper.pl/promocje/meska-kurtka-softhshell-endurance-leander-pelna-rozmiarowka-1407464",
-   "price": "43zł",
-   "currency": "zł",
-   "merchant": "Picksport",
-   "image": "https://static.pepper.pl/threads/raw/w5VR2/1407464_1/re/150x150/qt/55/1407464_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 86,
-   "price_value": 43.0,
-   "was_price": 307.14,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "86% off"
-   ],
-   "posted": "2026-12-02T19:42:38+00:00",
-   "snippet": "43zł - Picksport Męska kurtka softshellowa Endurance Leander XCS (niebieska) za 9,99 € (~43 zł) + wysyłka 5,99 € @ PickSport Endurance Leander M XCS (E223471-2062) w mocnej przecenie -86% (z 69,99 €). W polskich sklepach",
-   "currency_code": "PLN",
-   "saving": 264.14,
-   "saving_eur": 59.72,
-   "first_seen": "2026-12-02T20:06:57.796599+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/flightradar24-premium-najpopularniejszy-radar-lotow-na-swiecie-73-2099-plan-roczny-1397718",
-   "title": "Flightradar24 PREMIUM / Najpopularniejszy radar lotów na świecie -73% / 20,99$ plan roczny",
-   "link": "https://www.pepper.pl/promocje/flightradar24-premium-najpopularniejszy-radar-lotow-na-swiecie-73-2099-plan-roczny-1397718",
-   "price": "85,21zł",
-   "currency": "zł",
-   "merchant": "",
-   "image": "https://static.pepper.pl/threads/raw/YMNh8/1397718_1/re/150x150/qt/55/1397718_1.jpg",
-   "category": "Usługi i subskrypcje",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 214,
-   "discount": 73,
-   "price_value": 85.21,
-   "was_price": 315.59,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "73% off"
-   ],
-   "posted": "2026-12-02T19:56:38+00:00",
-   "snippet": "85,21zł wersja na android: https://play.google.com/store/apps/details?i...",
-   "currency_code": "PLN",
-   "saving": 230.38,
-   "saving_eur": 52.09,
-   "first_seen": "2026-12-02T20:06:57.796599+00:00",
    "alerted": false
   },
   {
@@ -1130,34 +1074,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-03T00:06:38.300810+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/steampc-cronos-new-dawn-layers-of-fear-bundle-5054862",
-   "title": "[Steam/PC] Cronos New Dawn & Layers of Fear Bundle",
-   "link": "https://www.hotukdeals.com/deals/steampc-cronos-new-dawn-layers-of-fear-bundle-5054862",
-   "price": "£13.23",
-   "currency": "£",
-   "merchant": "Steam",
-   "image": "https://images.hotukdeals.com/threads/raw/MFlgV/5054862_1/re/150x150/qt/55/5054862_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": null,
-   "price_value": 13.23,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"misprice\""
-   ],
-   "posted": "2026-12-02T19:36:28+00:00",
-   "snippet": "£13.23 - Steam Double discount on both games, Cronos is £12.49 if you own Layers of Fear (2016). Possible misprice? About this bundle Revisit the unsettling world of Layers of Fear, where artistic aspiration devolves int",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-02T20:06:57.796599+00:00",
    "alerted": false
   }
  ]
