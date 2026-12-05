@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:17:01.179397+00:00",
+ "updated": "2026-12-05T03:34:51.287160+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1300,34 +1300,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-02T04:40:47.194657+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/kleiner-preisfehler-bei-latam-reisebuchungen-uber-expedia-kofferfehler-bis-zu-115eur-pro-person-2887391",
-   "title": "Kleiner Preisfehler bei LATAM Reisebuchungen über Expedia (Kofferfehler) bis zu 115€ pro Person",
-   "link": "https://www.mydealz.de/deals/kleiner-preisfehler-bei-latam-reisebuchungen-uber-expedia-kofferfehler-bis-zu-115eur-pro-person-2887391",
-   "price": "",
-   "currency": "€",
-   "merchant": "Expedia",
-   "image": "https://static.mydealz.de/threads/raw/BY8ip/2887391_1/re/150x150/qt/55/2887391_1.jpg",
-   "category": "Urlaub & Reisen",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": null,
-   "price_value": null,
-   "was_price": null,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-12-02T00:44:14+00:00",
-   "snippet": "Expedia Kurz Vorweg: Der Preisfehler Bezieht sich ausschließlich auf die erste große Kofferbuchung (Aufgegebenes Gepäckstück) pro Person und ausschließlich bei LATAM über Expedia . Dadurch kann man bis zu 115€ Pro Person",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-02T02:25:44.268538+00:00",
-   "alerted": true
   }
  ]
 }
