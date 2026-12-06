@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:33:42.098014+00:00",
+ "updated": "2026-12-06T03:39:46.495818+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -515,6 +515,34 @@
    "saving": 578.56,
    "saving_eur": 51.49,
    "first_seen": "2026-12-04T15:43:45.048198+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/cariqa-app-schnellladen-an-ua-schnellladestationen-bis-360kw-deutschlandweit-for-free-zb-bremen-kassel-viele-weitere-stadte-2890015",
+   "title": "Cariqa-App: Schnellladen an u.a. Schnellladestationen (bis 360kW) deutschlandweit for FREE - z.B. Bremen, Kassel + viele weitere Städte!",
+   "link": "https://www.mydealz.de/deals/cariqa-app-schnellladen-an-ua-schnellladestationen-bis-360kw-deutschlandweit-for-free-zb-bremen-kassel-viele-weitere-stadte-2890015",
+   "price": "",
+   "currency": "€",
+   "merchant": "Cariqa",
+   "image": "https://static.mydealz.de/threads/raw/WHZtA/2890015_1/re/150x150/qt/55/2890015_1.jpg",
+   "category": "Auto & Motorrad",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": null,
+   "price_value": null,
+   "was_price": null,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-06T03:01:48+00:00",
+   "snippet": "Cariqa Moin liebe Elektroautofahrer-Gemeinde, passend zum zweiten Advent hat sich in der Elektroauto-Ladeapp CARIQA offenbar ein Preisfehler eingeschlichen: An rund 20 Standorten deutschlandweit (+ Österreich) sind HPC-S",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-06T03:39:46.495818+00:00",
    "alerted": false
   },
   {
