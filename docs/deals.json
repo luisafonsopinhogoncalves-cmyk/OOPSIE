@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:34:11.990787+00:00",
+ "updated": "2026-12-06T14:28:11.296448+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -289,6 +289,34 @@
    "saving": 647.12,
    "saving_eur": 145.45,
    "first_seen": "2026-12-05T20:59:59.231959+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/markslojd-norrsken-pendellampa-svartvit-5-lampor-299-kr-ord-pris-1-795-kr-83-rabatt-22465",
+   "title": "Markslöjd Norrsken Pendellampa (Svart/Vit, 5 lampor) – 299 kr (Ord. pris 1 795 kr) – 83% rabatt!",
+   "link": "https://www.pepperdeals.se/deals/markslojd-norrsken-pendellampa-svartvit-5-lampor-299-kr-ord-pris-1-795-kr-83-rabatt-22465",
+   "price": "299kr",
+   "currency": "kr",
+   "merchant": "Bauhaus",
+   "image": "https://static.pepperdeals.se/threads/raw/NDMCv/22465_1/re/150x150/qt/55/22465_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 83,
+   "price_value": 299.0,
+   "was_price": 1758.82,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "83% off"
+   ],
+   "posted": "2026-12-06T14:18:56+00:00",
+   "snippet": "299kr - Bauhaus Riktigt bra kampanjpris hos Bauhaus på den moderna takpendeln Markslöjd Norrsken i svart metall med fem vita glaskupor. Perfekt över exempelvis matbordet! Priset gäller t.o.m. 13 december (eller så långt ",
+   "currency_code": "SEK",
+   "saving": 1459.82,
+   "saving_eur": 129.92,
+   "first_seen": "2026-12-06T14:28:11.296448+00:00",
    "alerted": false
   },
   {
