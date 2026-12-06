@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:18:03.401361+00:00",
+ "updated": "2026-12-06T13:34:11.990787+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -153,7 +153,7 @@
   },
   {
    "id": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
-   "title": "Flash Furniture Vilstol & Fotpall i konstläder – 79% rabatt! (Ord. pris 3 548 kr)",
+   "title": "Flash Furniture Vilstol & Fotpall i konstläder – 79% rabatt",
    "link": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
    "price": "735,62kr",
    "currency": "kr",
@@ -1159,34 +1159,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-03T15:05:26.669345+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/upp-till-70-rabatt-hos-twistshake-20-extra-med-kod-22314",
-   "title": "Upp till 70% rabatt hos Twistshake + 20% extra med Kod",
-   "link": "https://www.pepperdeals.se/deals/upp-till-70-rabatt-hos-twistshake-20-extra-med-kod-22314",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Twistshake",
-   "image": "https://static.pepperdeals.se/threads/raw/6bN8i/22314_1/re/150x150/qt/55/22314_1.jpg",
-   "category": "Familj & Barn",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-03T11:19:48+00:00",
-   "snippet": "Twistshake Black Friday deal his Twistshake försätter med upp till 70% rabatt + 20% extra rabatt med koden C20 !! Här är example på produkter",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-03T12:33:22.707487+00:00",
    "alerted": false
   }
  ]
