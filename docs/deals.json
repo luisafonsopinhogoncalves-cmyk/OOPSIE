@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:17:48.069858+00:00",
+ "updated": "2026-12-06T16:18:40.003297+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -218,7 +218,7 @@
    "category": "Mode & Accessoires",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 125,
+   "temperature": 146,
    "discount": 95,
    "price_value": 8.99,
    "was_price": 179.8,
@@ -627,6 +627,34 @@
    "saving": 578.56,
    "saving_eur": 51.49,
    "first_seen": "2026-12-04T15:43:45.048198+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/80-de-remise-cagnottee-sur-les-pates-a-tartiner-biscuits-et-confiseries-chocolatees-de-marques-partenaires-3479673",
+   "title": "80% de remise cagnottée sur les pates a tartiner, biscuits et confiseries chocolatées de marques partenaires",
+   "link": "https://www.dealabs.com/bons-plans/80-de-remise-cagnottee-sur-les-pates-a-tartiner-biscuits-et-confiseries-chocolatees-de-marques-partenaires-3479673",
+   "price": "",
+   "currency": "€",
+   "merchant": "Casino",
+   "image": "https://static-pepper.dealabs.com/threads/raw/nu4L7/3479673_1/re/150x150/qt/55/3479673_1.jpg",
+   "category": "Épicerie & Courses",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-06T16:03:54+00:00",
+   "snippet": "Casino -80% de remise cagnottée sur les pâtes à tartiner, biscuits et confiseries chocolatées de marques partenaires ! C'est l'offre folle du moment grâce à votre carte Coup de Pouce Offre valable jusqu'au 3 janvier 2027",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-06T16:18:40.003297+00:00",
    "alerted": false
   },
   {
