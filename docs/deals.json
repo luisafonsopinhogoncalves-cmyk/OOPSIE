@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:28:11.296448+00:00",
+ "updated": "2026-12-06T15:17:48.069858+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -218,7 +218,7 @@
    "category": "Mode & Accessoires",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 125,
    "discount": 95,
    "price_value": 8.99,
    "was_price": 179.8,
@@ -227,8 +227,8 @@
    "reasons": [
     "95% off"
    ],
-   "posted": "2026-12-06T01:22:50+00:00",
-   "snippet": "8,99€ - Lidl Lot de 5 boxers pour homme , disponibles de S à XL, 95% coton pour le confort, 5% élasthanne (CREORA™) pour la tenue. Noté 5/5. Disponible en blanc/gris/noir ou tous noir (mais avec un peu moins de tailles d",
+   "posted": "2026-12-06T14:34:37+00:00",
+   "snippet": "8,99€ - Lidl Lot de 5 boxers pour homme , disponibles de S à XL, 95...",
    "currency_code": "EUR",
    "saving": 170.81,
    "saving_eur": 170.81,
@@ -317,6 +317,34 @@
    "saving": 1459.82,
    "saving_eur": 129.92,
    "first_seen": "2026-12-06T14:28:11.296448+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/eglo-lobatia-takpendel-med-4-lampor-svartgravit-925-cm-199-kr-ord-pris-1-499-kr-87-rabatt-22466",
+   "title": "Eglo Lobatia Takpendel med 4 lampor (Svart/Grå/Vit, 92,5 cm) – 199 kr (Ord. pris 1 499 kr) – 87% rabatt!",
+   "link": "https://www.pepperdeals.se/deals/eglo-lobatia-takpendel-med-4-lampor-svartgravit-925-cm-199-kr-ord-pris-1-499-kr-87-rabatt-22466",
+   "price": "199kr",
+   "currency": "kr",
+   "merchant": "Bygghemma",
+   "image": "https://static.pepperdeals.se/threads/raw/bSkH9/22466_1/re/150x150/qt/55/22466_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 87,
+   "price_value": 199.0,
+   "was_price": 1530.77,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "87% off"
+   ],
+   "posted": "2026-12-06T14:29:45+00:00",
+   "snippet": "199kr - Bygghemma Rejäl lagerrensning hos Bygghemma på den stilrena takpendeln Eglo Lobatia (modell 99532) med fyra hängande ljuspunkter i svart metall, svart trä och terrazzo. Passar utmärkt över ett matbord eller en kö",
+   "currency_code": "SEK",
+   "saving": 1331.77,
+   "saving_eur": 118.53,
+   "first_seen": "2026-12-06T15:17:48.069858+00:00",
    "alerted": false
   },
   {
@@ -1159,34 +1187,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-03T19:13:59.320277+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dickies-werkbroeken-en-utility-bodywarmer-430839",
-   "title": "Tot 70% korting op Dickies werkkleding: werkbroek (drie soorten) en utility bodywarmer",
-   "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dickies-werkbroeken-en-utility-bodywarmer-430839",
-   "price": "",
-   "currency": "€",
-   "merchant": "Sport-Korting",
-   "image": "https://static.pepper.com/threads/raw/8EkrL/430839_1/re/150x150/qt/55/430839_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-03T14:42:13+00:00",
-   "snippet": "Sport-Korting Bij Sport-Korting krijg je hoge kortingen op Dickies-werkkleding. Je vindt hier drie werkbroeken en een utility bodywarmer voor een scherpe prijs. Dickies Action Flex broek Stevige werkbroek met stretch, ve",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-03T15:05:26.669345+00:00",
    "alerted": false
   }
  ]
