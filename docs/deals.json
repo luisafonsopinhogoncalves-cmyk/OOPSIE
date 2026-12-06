@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:14:46.325357+00:00",
+ "updated": "2026-12-06T20:11:07.806518+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -233,6 +233,34 @@
    "saving": 170.81,
    "saving_eur": 170.81,
    "first_seen": "2026-12-06T01:30:15.042050+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/maska-ochronna-3m-8833-ffp3-nr-d-10-sztuk-1410012",
+   "title": "Maska ochronna 3M 8833 FFP3 NR D 10 SZTUK",
+   "link": "https://www.pepper.pl/promocje/maska-ochronna-3m-8833-ffp3-nr-d-10-sztuk-1410012",
+   "price": "9,20zł",
+   "currency": "zł",
+   "merchant": "Allegro",
+   "image": "https://static.pepper.pl/threads/raw/BQn7r/1410012_1/re/150x150/qt/55/1410012_1.jpg",
+   "category": "Ogród i majsterkowanie",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 99,
+   "price_value": 9.2,
+   "was_price": 717.0,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\""
+   ],
+   "posted": "2026-12-06T20:07:17+00:00",
+   "snippet": "9,20zł - Allegro W opisie oraz tytule cena za 10 szt. Chyba błąd cenowy",
+   "currency_code": "PLN",
+   "saving": 707.8,
+   "saving_eur": 159.09,
+   "first_seen": "2026-12-06T20:11:07.806518+00:00",
    "alerted": false
   },
   {
