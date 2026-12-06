@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:12:52.120821+00:00",
+ "updated": "2026-12-06T01:30:15.042050+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -177,6 +177,34 @@
    "saving": 964.17,
    "saving_eur": 216.72,
    "first_seen": "2026-12-04T16:42:09.776362+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/lot-de-5-boxers-homme-esmara-men-95-coton-3479358",
+   "title": "Lot de 5 boxers homme Esmara Men - 95% coton",
+   "link": "https://www.dealabs.com/bons-plans/lot-de-5-boxers-homme-esmara-men-95-coton-3479358",
+   "price": "8,99€",
+   "currency": "€",
+   "merchant": "Lidl",
+   "image": "https://static-pepper.dealabs.com/threads/raw/uOT8D/3479358_1/re/150x150/qt/55/3479358_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 95,
+   "price_value": 8.99,
+   "was_price": 179.8,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "95% off"
+   ],
+   "posted": "2026-12-06T01:22:50+00:00",
+   "snippet": "8,99€ - Lidl Lot de 5 boxers pour homme , disponibles de S à XL, 95% coton pour le confort, 5% élasthanne (CREORA™) pour la tenue. Noté 5/5. Disponible en blanc/gris/noir ou tous noir (mais avec un peu moins de tailles d",
+   "currency_code": "EUR",
+   "saving": 170.81,
+   "saving_eur": 170.81,
+   "first_seen": "2026-12-06T01:30:15.042050+00:00",
    "alerted": false
   },
   {
@@ -487,6 +515,34 @@
    "saving": 578.56,
    "saving_eur": 51.49,
    "first_seen": "2026-12-04T15:43:45.048198+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/jollyroom-jollylet-upp-till-80-rabatt-pa-leksaker-vinterklader-vinterskor-akpasar-barnrum-22432",
+   "title": "Jollyroom Jollylet: Upp till 80 % rabatt på leksaker, vinterkläder, vinterskor, åkpåsar & barnrum",
+   "link": "https://www.pepperdeals.se/deals/jollyroom-jollylet-upp-till-80-rabatt-pa-leksaker-vinterklader-vinterskor-akpasar-barnrum-22432",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Jollyroom",
+   "image": "https://static.pepperdeals.se/threads/raw/7TLly/22432_1/re/150x150/qt/55/22432_1.jpg",
+   "category": "Familj & Barn",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-06T01:13:29+00:00",
+   "snippet": "Jollyroom Jollyroom har fyllt på sin outletavdelning med upp till 80 % rabatt på ett brett sortiment för barn och baby.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-06T01:30:15.042050+00:00",
    "alerted": false
   },
   {
