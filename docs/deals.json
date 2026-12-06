@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:16:56.407482+00:00",
+ "updated": "2026-12-06T18:14:02.215611+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -68,16 +68,16 @@
   },
   {
    "id": "https://www.mydealz.de/deals/higgsfield-ai-bis-zu-70-auf-jahresabos-bis-zu-100-seedance-25-credits-cashback-z-b-plus-30-eurmonat-ultra-45-eurmonat-2889381",
-   "title": "[Higgsfield AI] Bis zu 70 % auf Jahresabos + bis zu 100 % Seedance 2.5 Credits-Cashback (Basic 5 €/Monat, Plus 25 €/Monat, Ultra 45 €/Monat)",
+   "title": "[Higgsfield AI] Bis zu 70 % auf Jahresabos + bis zu 100 % Seedance 2.5 Credits-Cashback (Plus ab 25 €/Monat, Ultra 45 €/Monat)",
    "link": "https://www.mydealz.de/deals/higgsfield-ai-bis-zu-70-auf-jahresabos-bis-zu-100-seedance-25-credits-cashback-z-b-plus-30-eurmonat-ultra-45-eurmonat-2889381",
    "price": "300€",
    "currency": "€",
    "merchant": "",
-   "image": "https://static.mydealz.de/threads/raw/5QEWX/2889381_1/re/150x150/qt/55/2889381_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/DkhhT/2889381_1/re/150x150/qt/55/2889381_1.jpg",
    "category": "Dienstleistungen & Verträge",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 106,
    "discount": 70,
    "price_value": 300.0,
    "was_price": 1000.0,
@@ -86,8 +86,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-04T22:46:44+00:00",
-   "snippet": "300€ Bei Higgsfield AI läuft aktuell eine zeitlich begrenzte Aktion (Restlaufzeit rund 3 Tage) auf die Jahresabos mit bis zu 70 % Rabatt sowie bis zu 100 % Credits-Cashback auf Seedance 2.5 bei Plus und Ultra. Unten die ",
+   "posted": "2026-12-06T18:02:07+00:00",
+   "snippet": "300€ Bei Higgsfield AI läuft aktuell eine zeitlich begrenzte Aktion (Restlaufzeit rund 3 Tage) auf die Jahresabos mit bis zu 70 % Rabatt sowie bis zu 100 % Credits-C...",
    "currency_code": "EUR",
    "saving": 700.0,
    "saving_eur": 700.0,
@@ -637,10 +637,10 @@
    "currency": "€",
    "merchant": "Amazon",
    "image": "https://static.chollometro.com/threads/raw/0vEch/2105429_1/re/150x150/qt/55/2105429_1.jpg",
-   "category": "Coches y motos",
+   "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 231,
    "discount": 87,
    "price_value": null,
    "was_price": null,
@@ -649,8 +649,8 @@
    "reasons": [
     "87% off"
    ],
-   "posted": "2026-12-06T16:43:43+00:00",
-   "snippet": "Amazon ¡Nueva entrega #31 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -87% hasta el -47%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "posted": "2026-12-06T17:41:27+00:00",
+   "snippet": "Amazon ¡Nueva entrega #31 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -87% hasta el -47%! Guía rápida de comp...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
