@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:53:49.950690+00:00",
+ "updated": "2026-12-06T06:58:45.053503+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -528,7 +528,7 @@
    "category": "Auto & Motorrad",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 149,
    "discount": null,
    "price_value": null,
    "was_price": null,
@@ -537,8 +537,8 @@
    "reasons": [
     "mentions \"preisfehler\""
    ],
-   "posted": "2026-12-06T03:01:48+00:00",
-   "snippet": "Cariqa Moin liebe Elektroautofahrer-Gemeinde, passend zum zweiten Advent hat sich in der Elektroauto-Ladeapp CARIQA offenbar ein Preisfehler eingeschlichen: An rund 20 Standorten deutschlandweit (+ Österreich) sind HPC-S",
+   "posted": "2026-12-06T06:19:38+00:00",
+   "snippet": "Cariqa Moin liebe Elektroautofahrer-Gemeinde, passend zum zweiten Advent hat sich in der Elektroauto-Ladeapp CARIQA offenbar ein Preisfehler...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
