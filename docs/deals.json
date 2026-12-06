@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:26:16.816594+00:00",
+ "updated": "2026-12-06T00:12:52.120821+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -359,14 +359,15 @@
    "category": "High-Tech",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 250,
+   "temperature": 305,
    "discount": 80,
    "price_value": 20.6,
    "was_price": 103.0,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "80% off"
+    "80% off",
+    "305° hot"
    ],
    "posted": "2026-12-05T22:20:47+00:00",
    "snippet": "20,60€ [Abonnés Plus éligibles] 80% de réduction sur le premier mois d’abonnement ChatGPT Pro Pensez à vérifier vos mails ! OpenAI propose actuel...",
@@ -1102,34 +1103,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-03T10:11:04.834374+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/wszystkie-kawy-jacobs-70-na-druga-sztuke-1407555",
-   "title": "Wszystkie kawy JACOBS -70% na drugą sztukę",
-   "link": "https://www.pepper.pl/promocje/wszystkie-kawy-jacobs-70-na-druga-sztuke-1407555",
-   "price": "",
-   "currency": "zł",
-   "merchant": "",
-   "image": "https://static.pepper.pl/threads/raw/ux9MW/1407555_1/re/150x150/qt/55/1407555_1.jpg",
-   "category": "Artykuły spożywcze",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-02T23:11:34+00:00",
-   "snippet": "Tylko dziś, do odebrania w aplikacji LIDL Plus w kalendarzu adwentowym. Druga tańsza za 70%. Max limit na konto 2 sztuki z rabatem ( przy zakupie 4 szt)",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-03T00:06:38.300810+00:00",
    "alerted": false
   }
  ]
