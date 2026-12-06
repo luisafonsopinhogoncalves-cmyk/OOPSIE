@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:21:33.053849+00:00",
+ "updated": "2026-12-06T10:23:48.186855+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1131,62 +1131,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-03T12:33:22.707487+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/terstal-hebbedagen-tot-70-korting-op-kleding-voor-dames-heren-en-kids-430756",
-   "title": "terStal Hebbedagen: tot 70% korting op kleding voor dames, heren en kids",
-   "link": "https://nl.pepper.com/aanbiedingen/terstal-hebbedagen-tot-70-korting-op-kleding-voor-dames-heren-en-kids-430756",
-   "price": "",
-   "currency": "€",
-   "merchant": "Terstal",
-   "image": "https://static.pepper.com/threads/raw/RM8Bb/430756_1/re/150x150/qt/55/430756_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 133,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-03T21:28:31+00:00",
-   "snippet": "Terstal Het zijn weer Hebbedagen bij terStal: de helft van de actie-artikelen is 50% of meer afgeprijsd, en bij de kinderkleding zit het zelfs op 70%. Zo kost de wol...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-03T10:11:04.834374+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/veromda-upp-till-70-rabatt-pa-klader-jeans-ytterplagg-stickat-22149",
-   "title": "Vero Moda • Upp till 70 % rabatt på kläder, jeans, ytterplagg & stickat",
-   "link": "https://www.pepperdeals.se/deals/veromda-upp-till-70-rabatt-pa-klader-jeans-ytterplagg-stickat-22149",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Vero Moda",
-   "image": "https://static.pepperdeals.se/threads/raw/aPz2b/22149_1/re/150x150/qt/55/22149_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 144,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-11-30T12:22:23+00:00",
-   "snippet": "Vero Moda VERO MODA kör med upp till 70 % rabatt på utvalda kläder, jeans och accessoarer.",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-03T10:11:04.834374+00:00",
    "alerted": false
   }
  ]
