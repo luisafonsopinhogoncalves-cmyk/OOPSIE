@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:46:32.342303+00:00",
+ "updated": "2026-12-06T23:37:54.056257+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -627,6 +627,34 @@
    "saving": 578.56,
    "saving_eur": 51.49,
    "first_seen": "2026-12-04T15:43:45.048198+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
+   "title": "Elon • Jul kampanj - Upp till 75% Rabatt! Fynda från Elektronik, TV, hörlurar, hushållsprylar",
+   "link": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
+   "price": "",
+   "currency": "kr",
+   "merchant": "ELON",
+   "image": "https://static.pepperdeals.se/threads/raw/ErVBg/22475_1/re/150x150/qt/55/22475_1.jpg",
+   "category": "Elektronik",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-06T23:36:08+00:00",
+   "snippet": "ELON Elon kör sin julkampanj Julens favoriter t.o.m. 24 december 2026 (eller så långt lagret räcker) med kampanjpriser inom TV & ljud, hem & hushåll, vitvaror samt dator, mobil & smartwatches.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-06T23:37:54.056257+00:00",
    "alerted": false
   },
   {
