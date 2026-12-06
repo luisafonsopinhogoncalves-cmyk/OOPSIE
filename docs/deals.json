@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:58:45.053503+00:00",
+ "updated": "2026-12-06T08:17:23.020249+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -525,10 +525,10 @@
    "currency": "€",
    "merchant": "Cariqa",
    "image": "https://static.mydealz.de/threads/raw/WHZtA/2890015_1/re/150x150/qt/55/2890015_1.jpg",
-   "category": "Auto & Motorrad",
+   "category": "Elektronik",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 149,
+   "temperature": 232,
    "discount": null,
    "price_value": null,
    "was_price": null,
