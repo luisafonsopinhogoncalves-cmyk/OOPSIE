@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:14:02.215611+00:00",
+ "updated": "2026-12-06T19:14:46.325357+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -404,34 +404,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.mydealz.de/deals/sammeldeal-apnx-pc-gehause-zb-apnx-v1-w-bk-v3-midi-tower-atx-holz-2x-glas-4x-120mm-argb-lufter-360mm-radiator-usb-c-fur-3789eur-2888625",
-   "title": "[Sammeldeal] APNX PC-Gehäuse | z.B. APNX V1-W-BK-v3, Midi-Tower, ATX, Holz, 2x Glas, 4x 120mm ARGB-Lüfter, 360mm Radiator, USB-C für 37,89€",
-   "link": "https://www.mydealz.de/deals/sammeldeal-apnx-pc-gehause-zb-apnx-v1-w-bk-v3-midi-tower-atx-holz-2x-glas-4x-120mm-argb-lufter-360mm-radiator-usb-c-fur-3789eur-2888625",
-   "price": "37,89€",
-   "currency": "€",
-   "merchant": "Alternate",
-   "image": "https://static.mydealz.de/threads/raw/BNnqp/2888625_1/re/150x150/qt/55/2888625_1.jpg",
-   "category": "Elektronik",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 37.89,
-   "was_price": 126.3,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-03T18:27:18+00:00",
-   "snippet": "37,89€ - Alternate Bei Alternate gibt es gerade drei APNX-Gehäuse stark reduziert. Alle angegebenen Preise sind inkl. 7,99€ Versand. Mit Zahlung per Wero lassen sich ggf. noch 10€ sparen. APNX V1-W-BK-v3 - für 37,89€ - P",
-   "currency_code": "EUR",
-   "saving": 88.41,
-   "saving_eur": 88.41,
-   "first_seen": "2026-12-03T19:13:59.320277+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.dealabs.com/bons-plans/menu-maxi-best-of-secret-santa-marseille-la-valentine-3478763",
    "title": "Menu Maxi Best Of Secret santa pour 3 - Marseille la Valentine(13)",
    "link": "https://www.dealabs.com/bons-plans/menu-maxi-best-of-secret-santa-marseille-la-valentine-3478763",
@@ -630,6 +602,62 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/scooper-energy-1x-spicy-cherry-xtra-strong-2890399",
+   "title": "Preisfehler - SCOOPER Energy 1x Spicy Cherry Xtra Strong",
+   "link": "https://www.mydealz.de/deals/scooper-energy-1x-spicy-cherry-xtra-strong-2890399",
+   "price": "7,79€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.mydealz.de/threads/raw/4GIlz/2890399_1/re/150x150/qt/55/2890399_1.jpg",
+   "category": "Lebensmittel & Haushalt",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": null,
+   "price_value": 7.79,
+   "was_price": null,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-06T19:08:04+00:00",
+   "snippet": "7,79€ - Amazon Achtung es könnte Scam sein! Schnelle Wirkung: Unsere 80 mg Scooper Energy Pouches entfalten ihre Wirkung schneller als jeder Energy Drink. Einfach unter der Oberlippe oder in der Backentasche platzieren u",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-06T19:14:46.325357+00:00",
+   "alerted": true
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/via-app-mcdo-menu-golden-ligue-1-mcdonalds-secret-santa-mcdonalds-lisle-jourdain-32-3479758",
+   "title": "[Via App McDo+] Menu Golden Ligue 1 McDonald’s Secret Santa - McDonald’s L’Isle-Jourdain (32)",
+   "link": "https://www.dealabs.com/bons-plans/via-app-mcdo-menu-golden-ligue-1-mcdonalds-secret-santa-mcdonalds-lisle-jourdain-32-3479758",
+   "price": "4,22€",
+   "currency": "€",
+   "merchant": "McDonald's",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Ni1no/3479758_1/re/150x150/qt/55/3479758_1.jpg",
+   "category": "Épicerie & Courses",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": null,
+   "price_value": 4.22,
+   "was_price": null,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"erreur de prix\""
+   ],
+   "posted": "2026-12-06T19:05:00+00:00",
+   "snippet": "4,22€ - McDonald's Erreur de prix sur le Secret Santa Beef Burger constate sur l’application McDo+",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-06T19:14:46.325357+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-31-descuentos-del-87-al-47-como-nuevo-y-muy-bueno-2105429",
    "title": "Selección Cazachollos Amazon Segunda Mano 31 (Descuentos del 87% al 47% · Como Nuevo y Muy Bueno)",
    "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-31-descuentos-del-87-al-47-como-nuevo-y-muy-bueno-2105429",
@@ -640,7 +668,7 @@
    "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 231,
+   "temperature": 297,
    "discount": 87,
    "price_value": null,
    "was_price": null,
@@ -1215,34 +1243,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-04T04:46:48.587018+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/mango-outlet-kleed-je-voor-kerst-tot-70-korting-op-dames-en-herenkleding-oa-jassen-jeans-en-laarzen-430830",
-   "title": "Mango Outlet \"Kleed je voor kerst\": tot 70% korting op dames- en herenkleding (o.a. jassen, jeans en laarzen)",
-   "link": "https://nl.pepper.com/aanbiedingen/mango-outlet-kleed-je-voor-kerst-tot-70-korting-op-dames-en-herenkleding-oa-jassen-jeans-en-laarzen-430830",
-   "price": "",
-   "currency": "€",
-   "merchant": "Mango Outlet",
-   "image": "https://static.pepper.com/threads/raw/HZhWz/430830_1/re/150x150/qt/55/430830_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 117,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-05T06:02:57+00:00",
-   "snippet": "Mango Outlet Bij Mango Outlet loopt de actie \"Kleed je voor kerst\" met tot 70% korting op jassen, broeken, jeans en schoenen voor dames en heren. Handig voor de feestdage...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-03T19:13:59.320277+00:00",
    "alerted": false
   }
  ]
