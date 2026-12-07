@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:43:30.366120+00:00",
+ "updated": "2026-12-07T20:45:49.175916+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -148,35 +148,6 @@
    "saving": 562.53,
    "saving_eur": 562.53,
    "first_seen": "2026-12-07T19:43:30.366120+00:00",
-   "alerted": true
-  },
-  {
-   "id": "https://www.mydealz.de/deals/2-in-1-schlafsofa-mit-ausziehfunktion-stauraum-matratze-oder-schlafsofa-klappsofa-2-sitzer-jeweils-10999eur-2875578",
-   "title": "2 in 1 Schlafsofa mit Ausziehfunktion, Stauraum & Matratze oder Schlafsofa Klappsofa 2-Sitzer jeweils 109,99€",
-   "link": "https://www.mydealz.de/deals/2-in-1-schlafsofa-mit-ausziehfunktion-stauraum-matratze-oder-schlafsofa-klappsofa-2-sitzer-jeweils-10999eur-2875578",
-   "price": "109,99€",
-   "currency": "€",
-   "merchant": "DealClub",
-   "image": "https://static.mydealz.de/threads/raw/gYAY9/2875578_1/re/150x150/qt/55/2875578_1.jpg",
-   "category": "Home & Living",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 72,
-   "price_value": 109.99,
-   "was_price": 392.82,
-   "score": 75,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\"",
-    "72% off"
-   ],
-   "posted": "2026-12-04T19:41:55+00:00",
-   "snippet": "109,99€ - DealClub Moin, bei Dealclub gibt es aktuell 2 richtig starke Angebote: 2-in-1- Ausziehsofa / Ausziehbare Schlafcouch mit Matratze oder Schlafsofa Klappsofa 2-Sitzer jeweils 109,99€. Ich habe mal auf einen Preis",
-   "currency_code": "EUR",
-   "saving": 282.83,
-   "saving_eur": 282.83,
-   "first_seen": "2026-12-04T19:53:18.048427+00:00",
    "alerted": true
   },
   {
@@ -432,35 +403,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/menu-maxi-best-of-secret-santa-marseille-la-valentine-3478763",
-   "title": "Menu Maxi Best Of Secret santa pour 3 - Marseille la Valentine(13)",
-   "link": "https://www.dealabs.com/bons-plans/menu-maxi-best-of-secret-santa-marseille-la-valentine-3478763",
-   "price": "1,50€",
-   "currency": "€",
-   "merchant": "McDonald's",
-   "image": "https://static-pepper.dealabs.com/threads/raw/u7BmF/3478763_1/re/150x150/qt/55/3478763_1.jpg",
-   "category": "Épicerie & Courses",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 387,
-   "discount": 98,
-   "price_value": 1.5,
-   "was_price": 86.0,
-   "score": 55,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"erreur de prix\"",
-    "387° hot"
-   ],
-   "posted": "2026-12-04T19:36:54+00:00",
-   "snippet": "1,50€ - McDonald's Erreur de prix - boîte pour 2 ou 3",
-   "currency_code": "EUR",
-   "saving": 84.5,
-   "saving_eur": 84.5,
-   "first_seen": "2026-12-04T19:53:18.048427+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.dealabs.com/bons-plans/abonnes-chatgpt-plus-80-de-reduction-sur-votre-premier-mois-de-chatgpt-pro-3479256",
    "title": "[Abonnés ChatGPT Plus] 80% de réduction sur votre premier mois de Chatgpt Pro (chatgpt.com)",
    "link": "https://www.dealabs.com/bons-plans/abonnes-chatgpt-plus-80-de-reduction-sur-votre-premier-mois-de-chatgpt-pro-3479256",
@@ -668,7 +610,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 152,
    "discount": 76,
    "price_value": null,
    "was_price": null,
@@ -677,8 +619,8 @@
    "reasons": [
     "76% off"
    ],
-   "posted": "2026-12-07T15:43:55+00:00",
-   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je tot 76% korting op sneakers voor dames en heren. Je vindt hier merken als Adidas, ASICS, New Balance en Nike. Van sommige sneakers is de maatvoorraad beperkt, dus filter goed",
+   "posted": "2026-12-07T19:55:27+00:00",
+   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je tot 76% korting op sneakers voor dames en heren. Je vindt hier merken als Adidas, ASICS, New Balance en Nike. Van sommige sneaker...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
