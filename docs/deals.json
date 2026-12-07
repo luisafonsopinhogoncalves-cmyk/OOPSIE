@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:00:13.017263+00:00",
+ "updated": "2026-12-07T05:21:15.291841+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -386,7 +386,7 @@
    "category": "Fashion & Accessories",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 127,
+   "temperature": 134,
    "discount": 70,
    "price_value": 40.49,
    "was_price": 134.97,
@@ -1299,34 +1299,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-04T09:52:12.019338+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/jeux-video-jusqua-70-cagnotte-sur-une-partie-des-jeux-auchan-3478223",
-   "title": "70% remboursées sur cagnotte sur une sélection de jeux vidéo ( Retrait Magasin)",
-   "link": "https://www.dealabs.com/bons-plans/jeux-video-jusqua-70-cagnotte-sur-une-partie-des-jeux-auchan-3478223",
-   "price": "",
-   "currency": "€",
-   "merchant": "Auchan",
-   "image": "https://static-pepper.dealabs.com/threads/raw/ywoOb/3478223_1/re/150x150/qt/55/3478223_1.jpg",
-   "category": "Consoles & Jeux vidéo",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 280,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-04T09:17:39+00:00",
-   "snippet": "Auchan Bonjour, Jusqu'à -70 % cagnotte sur plein de jeux vidéo sur Auchan ( les jeux peuvent changer en fonction des Auchan) Sur PS5 , switch 1, switc...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-04T04:46:48.587018+00:00",
    "alerted": false
   }
  ]
