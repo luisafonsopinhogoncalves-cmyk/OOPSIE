@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:55:27.148677+00:00",
+ "updated": "2026-12-07T23:52:31.958437+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -64,34 +64,6 @@
    "saving": 710.0,
    "saving_eur": 710.0,
    "first_seen": "2026-12-05T10:48:40.830495+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/higgsfield-ai-bis-zu-70-auf-jahresabos-bis-zu-100-seedance-25-credits-cashback-z-b-plus-30-eurmonat-ultra-45-eurmonat-2889381",
-   "title": "[Higgsfield AI] Bis zu 70 % auf Jahresabos + bis zu 100 % Seedance 2.5 Credits-Cashback (Plus ab 25 €/Monat, Ultra 45 €/Monat)",
-   "link": "https://www.mydealz.de/deals/higgsfield-ai-bis-zu-70-auf-jahresabos-bis-zu-100-seedance-25-credits-cashback-z-b-plus-30-eurmonat-ultra-45-eurmonat-2889381",
-   "price": "300€",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.mydealz.de/threads/raw/DkhhT/2889381_1/re/150x150/qt/55/2889381_1.jpg",
-   "category": "Dienstleistungen & Verträge",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 106,
-   "discount": 70,
-   "price_value": 300.0,
-   "was_price": 1000.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-06T18:02:07+00:00",
-   "snippet": "300€ Bei Higgsfield AI läuft aktuell eine zeitlich begrenzte Aktion (Restlaufzeit rund 3 Tage) auf die Jahresabos mit bis zu 70 % Rabatt sowie bis zu 100 % Credits-C...",
-   "currency_code": "EUR",
-   "saving": 700.0,
-   "saving_eur": 700.0,
-   "first_seen": "2026-12-04T23:39:10.947552+00:00",
    "alerted": false
   },
   {
@@ -695,7 +667,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 189,
+   "temperature": 202,
    "discount": 76,
    "price_value": null,
    "was_price": null,
@@ -1186,34 +1158,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-05T07:58:19.472144+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/lidl-sonderverkaufe-an-bis-zu-34-standorten-bis-zu-80-rabatt-auf-viele-artikel-2889390",
-   "title": "Lidl Sonderverkäufe an bis zu 34 Standorten (bis zu 80% Rabatt auf viele Artikel)",
-   "link": "https://www.mydealz.de/deals/lidl-sonderverkaufe-an-bis-zu-34-standorten-bis-zu-80-rabatt-auf-viele-artikel-2889390",
-   "price": "",
-   "currency": "€",
-   "merchant": "Lidl",
-   "image": "https://static.mydealz.de/threads/raw/pWE0D/2889390_1/re/150x150/qt/55/2889390_1.jpg",
-   "category": "Home & Living",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 179,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-05T07:17:26+00:00",
-   "snippet": "Lidl Für den 04.12. bis 12.12. hat Lidl wieder einige Standorte für die Lidl-Sonderverkäufe bekannt gegeben. Lidl-Sonderverkäufe s...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-04T23:39:10.947552+00:00",
    "alerted": false
   }
  ]
