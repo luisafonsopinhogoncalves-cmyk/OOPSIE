@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:45:49.175916+00:00",
+ "updated": "2026-12-07T21:51:50.268477+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -176,6 +176,34 @@
    "saving": 2767.33,
    "saving_eur": 246.77,
    "first_seen": "2026-12-06T12:18:03.401361+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
+   "title": "77 % Rabatt auf Gutscheinbuch.de Schlemmerblöcke, Freizeitblöcke 2026/2027, Ab 7 Blöcken nur 9,99 €/Stk. (statt 44,90 €)",
+   "link": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
+   "price": "69,93€",
+   "currency": "€",
+   "merchant": "Gutscheinbuch.de",
+   "image": "https://static.mydealz.de/threads/raw/b32qF/2887303_1/re/150x150/qt/55/2887303_1.jpg",
+   "category": "Dienstleistungen & Verträge",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 123,
+   "discount": 77,
+   "price_value": 69.93,
+   "was_price": 304.04,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-07T20:57:35+00:00",
+   "snippet": "69,93€ - Gutscheinbuch.de Bei Bestellung ab 7 Blöcken zahlt man keine Versandkosten und jeder Block kostet dann nur 9,99€. Aktionsbedingungen Vorteil: bis zu 77 % R...",
+   "currency_code": "EUR",
+   "saving": 234.11,
+   "saving_eur": 234.11,
+   "first_seen": "2026-12-07T21:51:50.268477+00:00",
    "alerted": false
   },
   {
@@ -572,6 +600,35 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepper.pl/promocje/5-pianek-rituals-blad-cenowy-1410801",
+   "title": "5 pianek rituals (błąd cenowy?)",
+   "link": "https://www.pepper.pl/promocje/5-pianek-rituals-blad-cenowy-1410801",
+   "price": "",
+   "currency": "zł",
+   "merchant": "Douglas",
+   "image": "https://static.pepper.pl/threads/raw/WgG9k/1410801_1/re/150x150/qt/55/1410801_1.jpg",
+   "category": "Zdrowie i uroda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": 1590,
+   "discount": null,
+   "price_value": null,
+   "was_price": null,
+   "score": 80,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\"",
+    "1590° hot"
+   ],
+   "posted": "2026-12-07T21:39:22+00:00",
+   "snippet": "Douglas Do koszyka dodajecie 5 pianek do mycia rituals, następnie kod Święta i pięknie rabatuje na okrągłe 0 zł. Pewnie anulują, ale cóż szkodzi spróbować. Jeszcze l...",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-07T21:51:50.268477+00:00",
+   "alerted": true
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/steamvr-forever-festival-2026-pc-pcvr-meta-quest-2-meta-quest-3-meta-quest-pro-oculus-pc-steam-vr-431314",
    "title": "SteamVR Forever Festival 2026 | PC | PCVR / Meta Quest 2 / Meta Quest 3 / Meta Quest Pro / Oculus PC | Steam VR",
    "link": "https://nl.pepper.com/aanbiedingen/steamvr-forever-festival-2026-pc-pcvr-meta-quest-2-meta-quest-3-meta-quest-pro-oculus-pc-steam-vr-431314",
@@ -610,7 +667,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 152,
+   "temperature": 167,
    "discount": 76,
    "price_value": null,
    "was_price": null,
