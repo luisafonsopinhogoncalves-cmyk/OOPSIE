@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:13:19.813733+00:00",
+ "updated": "2026-12-07T19:43:30.366120+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -121,6 +121,34 @@
    "saving_eur": 579.12,
    "first_seen": "2026-12-07T09:57:42.127835+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/amazon-prime-tragbarer-fleckenreiniger-und-staubsauger-preisfehler-verkaufversand-durch-amazon-2891145",
+   "title": "Amazon Prime - Tragbarer Fleckenreiniger und Staubsauger (Preisfehler) (Versender / Verkäufer = Amazon)",
+   "link": "https://www.mydealz.de/deals/amazon-prime-tragbarer-fleckenreiniger-und-staubsauger-preisfehler-verkaufversand-durch-amazon-2891145",
+   "price": "36,47€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.mydealz.de/threads/raw/w710z/2891145_1/re/150x150/qt/55/2891145_1.jpg",
+   "category": "Home & Living",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 94,
+   "price_value": 36.47,
+   "was_price": 599.0,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-07T19:40:03+00:00",
+   "snippet": "36,47€ - Amazon Deerma DEM-BY200 2-in-1 Tragbarer Fleckenreiniger und Staubsauger, 900W Leistung, 5 Spezialbürsten – Für Tiefenreinigung von Hartböden und Textilien Tragbarer Fleckenreiniger für Teppiche und Polster mit ",
+   "currency_code": "EUR",
+   "saving": 562.53,
+   "saving_eur": 562.53,
+   "first_seen": "2026-12-07T19:43:30.366120+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.mydealz.de/deals/2-in-1-schlafsofa-mit-ausziehfunktion-stauraum-matratze-oder-schlafsofa-klappsofa-2-sitzer-jeweils-10999eur-2875578",
