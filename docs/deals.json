@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:59:03.223745+00:00",
+ "updated": "2026-12-07T17:02:07.237476+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -177,34 +177,6 @@
    "saving": 2767.33,
    "saving_eur": 246.77,
    "first_seen": "2026-12-06T12:18:03.401361+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/meski-plaszcz-z-50-welny-feraud-amsterdam-ciemnobrazowy-bestsecret-duzo-rozmiarow-1408857",
-   "title": "Męski płaszcz z 50% wełny! Féraud Amsterdam (ciemnobrązowy) – BestSecret, dużo rozmiarów",
-   "link": "https://www.pepper.pl/promocje/meski-plaszcz-z-50-welny-feraud-amsterdam-ciemnobrazowy-bestsecret-duzo-rozmiarow-1408857",
-   "price": "288zł",
-   "currency": "zł",
-   "merchant": "BestSecret",
-   "image": "https://static.pepper.pl/threads/raw/71uCS/1408857_1/re/150x150/qt/55/1408857_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 77,
-   "price_value": 288.0,
-   "was_price": 1252.17,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "77% off"
-   ],
-   "posted": "2026-12-04T16:14:06+00:00",
-   "snippet": "288zł - BestSecret Féraud (model Amsterdam) z domieszką wełny, w bardzo ładnym, ciemnobrązowym kolorze. Kosztuje 288 zł (cena katalogowa to 1267 zł, więc rabat wychodzi -77%). Wiadomo, jak to bywa z RRP w klubach zakupow",
-   "currency_code": "PLN",
-   "saving": 964.17,
-   "saving_eur": 216.72,
-   "first_seen": "2026-12-04T16:42:09.776362+00:00",
    "alerted": false
   },
   {
@@ -630,6 +602,34 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/steamvr-forever-festival-2026-pc-pcvr-meta-quest-2-meta-quest-3-meta-quest-pro-oculus-pc-steam-vr-431314",
+   "title": "SteamVR Forever Festival 2026 | PC | PCVR / Meta Quest 2 / Meta Quest 3 / Meta Quest Pro / Oculus PC | Steam VR",
+   "link": "https://nl.pepper.com/aanbiedingen/steamvr-forever-festival-2026-pc-pcvr-meta-quest-2-meta-quest-3-meta-quest-pro-oculus-pc-steam-vr-431314",
+   "price": "",
+   "currency": "€",
+   "merchant": "Steam",
+   "image": "https://static.pepper.com/threads/raw/33WK4/431314_1/re/150x150/qt/55/431314_1.jpg",
+   "category": "Gaming",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-07T16:05:38+00:00",
+   "snippet": "Steam Steam heeft het nieuwe VR Forever Festival gelanceerd, hier vind je Arizona Sunshine VR 2 • Ondersteuning: SteamVR, Quest, Rift, Rift S, Valve Index, WMR HP Reverb G2, HTC Vive, Vive Pro • Prijs: 39,99 € → 9,99 € (",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-07T17:02:07.237476+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-sneakers-voor-dames-en-heren-oa-adidas-new-balance-en-nike-431307",
    "title": "Zalando Lounge | Tot 76% korting op sneakers voor dames en heren (o.a. Adidas, New Balance en Nike)",
    "link": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-sneakers-voor-dames-en-heren-oa-adidas-new-balance-en-nike-431307",
@@ -749,10 +749,10 @@
    "currency": "€",
    "merchant": "Amazon",
    "image": "https://static.chollometro.com/threads/raw/6ys6F/2106575_1/re/150x150/qt/55/2106575_1.jpg",
-   "category": "Jardín y bricolaje",
+   "category": "Electrónica",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 242,
    "discount": 73,
    "price_value": null,
    "was_price": null,
@@ -761,8 +761,8 @@
    "reasons": [
     "73% off"
    ],
-   "posted": "2026-12-07T13:22:24+00:00",
-   "snippet": "Amazon ¡Nueva entrega #32 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -73% hasta el -53%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "posted": "2026-12-07T16:10:54+00:00",
+   "snippet": "Amazon ¡Nueva entrega #32 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -73% hasta el -53%! Guía rápida de comp...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1159,34 +1159,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-04T23:39:10.947552+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/9-juegazos-de-xbox-y-pc-desde-843eur-en-driffle-minecraft-resident-evil-4-hollow-knight-silksong-y-mas-hasta-78-2103428",
-   "title": "9 juegazos de Xbox y PC desde 8,43€ en Driffle: Minecraft, Resident Evil 4, Hollow Knight Silksong y más (hasta -78%)",
-   "link": "https://www.chollometro.com/ofertas/9-juegazos-de-xbox-y-pc-desde-843eur-en-driffle-minecraft-resident-evil-4-hollow-knight-silksong-y-mas-hasta-78-2103428",
-   "price": "",
-   "currency": "€",
-   "merchant": "driffle",
-   "image": "https://static.chollometro.com/threads/raw/yV5zA/2103428_1/re/150x150/qt/55/2103428_1.jpg",
-   "category": "Gaming",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 214,
-   "discount": 78,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "78% off"
-   ],
-   "posted": "2026-12-04T20:37:02+00:00",
-   "snippet": "driffle Nueva selección de juegos para Xbox y PC con descuentos de hasta el 78% respecto a la Microsoft Store. Este fin de semana podemos ap...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-04T16:42:09.776362+00:00",
    "alerted": false
   }
  ]
