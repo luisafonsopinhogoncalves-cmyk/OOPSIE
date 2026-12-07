@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:37:54.056257+00:00",
+ "updated": "2026-12-07T00:28:54.191504+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -386,7 +386,7 @@
    "category": "Fashion & Accessories",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 104,
    "discount": 70,
    "price_value": 40.49,
    "was_price": 134.97,
@@ -395,8 +395,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-05T08:24:01+00:00",
-   "snippet": "£40.49 - SportsShoes Merrell's Moab Adventure 3 Waterproof walking shoes in Earth are down to £40.49 at SportsShoes, against an RRP of £134.99 — a saving of £94.50, or 70% off. I checked this through to checkout: I selec",
+   "posted": "2026-12-07T00:21:57+00:00",
+   "snippet": "£40.49 - SportsShoes Merrell's Moab Adventure 3 Waterproof walking shoes in Earth are down to £40.49 at SportsShoes, against an RRP of £134.99 — a saving of £94.50, or 70% off. I...",
    "currency_code": "GBP",
    "saving": 94.48,
    "saving_eur": 113.27,
