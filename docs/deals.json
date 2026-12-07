@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:36:51.325584+00:00",
+ "updated": "2026-12-07T09:57:42.127835+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -95,31 +95,31 @@
    "alerted": false
   },
   {
-   "id": "https://nl.pepper.com/aanbiedingen/poco-x8-pro-max-12gb-ram-512-gb-opslag-430920",
-   "title": "Poco X8 Pro Max 12gb RAM + 512 GB opslag",
-   "link": "https://nl.pepper.com/aanbiedingen/poco-x8-pro-max-12gb-ram-512-gb-opslag-430920",
-   "price": "€409,90",
+   "id": "https://www.dealabs.com/bons-plans/lot-de-12-boxer-antonio-rossi-95-coton-ajustes-3480141",
+   "title": "Lot de 12 boxers Antonio Rossi - 95% coton, ajustés, S au XXL",
+   "link": "https://www.dealabs.com/bons-plans/lot-de-12-boxer-antonio-rossi-95-coton-ajustes-3480141",
+   "price": "30,48€",
    "currency": "€",
-   "merchant": "Amazon.nl",
-   "image": "https://static.pepper.com/threads/raw/VAkcd/430920_1/re/150x150/qt/55/430920_1.jpg",
-   "category": "Elektronica",
-   "source": "Pepper NL",
-   "country": "Netherlands",
+   "merchant": "Amazon",
+   "image": "https://static-pepper.dealabs.com/threads/raw/2IiCn/3480141_1/re/150x150/qt/55/3480141_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Dealabs",
+   "country": "France",
    "temperature": null,
-   "discount": 49,
-   "price_value": 409.9,
-   "was_price": 799.0,
-   "score": 45,
+   "discount": 95,
+   "price_value": 30.48,
+   "was_price": 609.6,
+   "score": 30,
    "watchlist": false,
    "reasons": [
-    "mentions \"prijsfout\""
+    "95% off"
    ],
-   "posted": "2026-12-04T08:08:01+00:00",
-   "snippet": "€409,90 - Amazon.nl Mooie prijs voor deze Poco X8 Pro Max met 12GB ram en 512 GB geheugen. Inmiddels zelf besteld en binnen. De 256GB versie is gek genoeg duurder bij amazon, wellicht een prijsfout? 【Flagship Dimensity 9",
+   "posted": "2026-12-07T09:47:10+00:00",
+   "snippet": "30,48€ - Amazon RICHE EN COTON : Fabriqué à partir d'un riche mélange de coton, ce boxer pour homme est très doux sur la peau pour un confort tout au long de la journée CONFORTABLE : les boxers en coton pour hommes sont ",
    "currency_code": "EUR",
-   "saving": 389.1,
-   "saving_eur": 389.1,
-   "first_seen": "2026-12-04T08:39:56.077437+00:00",
+   "saving": 579.12,
+   "saving_eur": 579.12,
+   "first_seen": "2026-12-07T09:57:42.127835+00:00",
    "alerted": false
   },
   {
@@ -518,34 +518,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.chollometro.com/ofertas/brutal-recopilacion-amazon-54-ofertas-de-ropa-y-calzado-desde-711-eur-tommy-hilfiger-calvin-klein-adidas-nike-y-mas-hasta-78-2102862",
-   "title": "BRUTAL RECOPILACIÓN AMAZON | 54 ofertas de ropa y calzado desde 7,11 € | Tommy Hilfiger, Calvin Klein, Adidas, Nike y más | Hasta -78 %",
-   "link": "https://www.chollometro.com/ofertas/brutal-recopilacion-amazon-54-ofertas-de-ropa-y-calzado-desde-711-eur-tommy-hilfiger-calvin-klein-adidas-nike-y-mas-hasta-78-2102862",
-   "price": "21,88€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/gNNp1/2102862_1/re/150x150/qt/55/2102862_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 200,
-   "discount": 78,
-   "price_value": 21.88,
-   "was_price": 99.45,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "78% off"
-   ],
-   "posted": "2026-12-04T08:37:25+00:00",
-   "snippet": "21,88€ - Amazon BRUTAL RECOPILACIÓN AMAZON | 54 ofertas de ropa y calzado desde 7,11 € | Tommy Hilfiger, Calvin Klein, Adidas, Nike y más | Hasta -78 % Nueva recopil...",
-   "currency_code": "EUR",
-   "saving": 77.57,
-   "saving_eur": 77.57,
-   "first_seen": "2026-12-04T08:39:56.077437+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/xiaomi-17-ultra-161024-gb-1-tb-czarny-374999-zl-mozliwe-raty-at-amazonpl-1409198",
    "title": "Smartfon XIAOMI 17 Ultra 16+1024 czarny (bez zasilacza w zestawie)",
    "link": "https://www.pepper.pl/promocje/xiaomi-17-ultra-161024-gb-1-tb-czarny-374999-zl-mozliwe-raty-at-amazonpl-1409198",
@@ -630,6 +602,34 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/manfield-sale-tot-60-korting-op-boots-laarzen-en-sneakers-voor-dames-en-heren-431231",
+   "title": "Manfield sale: tot 60% korting op boots, laarzen en sneakers voor dames en heren",
+   "link": "https://nl.pepper.com/aanbiedingen/manfield-sale-tot-60-korting-op-boots-laarzen-en-sneakers-voor-dames-en-heren-431231",
+   "price": "€167,99",
+   "currency": "€",
+   "merchant": "Manfield",
+   "image": "https://static.pepper.com/threads/raw/A5GyP/431231_1/re/150x150/qt/55/431231_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 167.99,
+   "was_price": 220.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-07T09:04:42+00:00",
+   "snippet": "€167,99 - Manfield Bij Manfield is een sale begonnen: ruim 1.200 schoenen, laarzen en tassen met tot 60% korting. De beige suède hoge laarzen met flap kosten nu €88 in plaats van €220 , en voor heren zijn de taupe suède ",
+   "currency_code": "EUR",
+   "saving": 52.01,
+   "saving_eur": 52.01,
+   "first_seen": "2026-12-07T09:57:42.127835+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/82-rabatt-pa-knahoga-boots-hos-asos-22229",
    "title": "82% rabatt på knähöga boots hos ASOS",
    "link": "https://www.pepperdeals.se/deals/82-rabatt-pa-knahoga-boots-hos-asos-22229",
@@ -656,6 +656,34 @@
    "saving_eur": 51.49,
    "first_seen": "2026-12-04T15:43:45.048198+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.preisjaeger.at/deals/preisfehler-shovel-knight-pocket-dungeon-kostenlos-ps4-playstation-store-nordamerikanisches-konto-erforderlich-374064",
+   "title": "(Preisfehler) Shovel Knight Pocket Dungeon Kostenlos | PS4 | PlayStation Store | Nordamerikanisches Konto erforderlich",
+   "link": "https://www.preisjaeger.at/deals/preisfehler-shovel-knight-pocket-dungeon-kostenlos-ps4-playstation-store-nordamerikanisches-konto-erforderlich-374064",
+   "price": "",
+   "currency": "€",
+   "merchant": "PlayStation Store",
+   "image": "https://static.preisjaeger.at/threads/raw/4EOZN/374064_1/re/150x150/qt/55/374064_1.jpg",
+   "category": "Gaming",
+   "source": "Preisjaeger",
+   "country": "Austria",
+   "temperature": 143,
+   "discount": null,
+   "price_value": null,
+   "was_price": null,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-07T09:11:43+00:00",
+   "snippet": "PlayStation Store Derzeit gibt es einen Preisfehler im nordamerikanischen PlayStation Store. Anleitung 1) Meldet euch bei eurem US-Konto ...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-07T09:57:42.127835+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
@@ -724,7 +752,7 @@
    "category": "Épicerie & Courses",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 151,
    "discount": null,
    "price_value": 4.22,
    "was_price": null,
@@ -733,8 +761,8 @@
    "reasons": [
     "mentions \"erreur de prix\""
    ],
-   "posted": "2026-12-06T19:05:00+00:00",
-   "snippet": "4,22€ - McDonald's Erreur de prix sur le Secret Santa Beef Burger constate sur l’application McDo+",
+   "posted": "2026-12-07T09:01:06+00:00",
+   "snippet": "4,22€ - McDonald's Erreur de prix sur le Secret Santa Beef Burger constaté sur l’application McDo+",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1271,34 +1299,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-04T10:52:55.604998+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/tot-71-korting-op-emu-australia-boots-laarzen-en-pantoffels-dames-430947",
-   "title": "Tot 71% korting op EMU Australia boots, laarzen en pantoffels (dames)",
-   "link": "https://nl.pepper.com/aanbiedingen/tot-71-korting-op-emu-australia-boots-laarzen-en-pantoffels-dames-430947",
-   "price": "",
-   "currency": "€",
-   "merchant": "Lounge by Zalando",
-   "image": "https://static.pepper.com/threads/raw/MEn1h/430947_1/re/150x150/qt/55/430947_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 71,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "71% off"
-   ],
-   "posted": "2026-12-04T09:18:49+00:00",
-   "snippet": "Lounge by Zalando Bij Lounge by Zalando is er een EMU Australia-campagne met 51 artikelen tot 71% onder de adviesprijs. Je vindt er snowboots, enkellaarsjes, pantoffels en sneakers voor dames, veel met een warme voering ",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-04T09:52:12.019338+00:00",
    "alerted": false
   }
  ]
