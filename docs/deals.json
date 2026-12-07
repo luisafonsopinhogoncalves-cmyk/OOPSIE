@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:14:55.951512+00:00",
+ "updated": "2026-12-07T13:44:23.984633+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -658,6 +658,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-32-descuentos-del-73-al-53-como-nuevo-y-muy-bueno-2106575",
+   "title": "Selección Cazachollos Amazon Segunda Mano 32 (Descuentos del 73% al 53% · Como Nuevo y Muy Bueno)",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-32-descuentos-del-73-al-53-como-nuevo-y-muy-bueno-2106575",
+   "price": "",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/6ys6F/2106575_1/re/150x150/qt/55/2106575_1.jpg",
+   "category": "Jardín y bricolaje",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 73,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "73% off"
+   ],
+   "posted": "2026-12-07T13:22:24+00:00",
+   "snippet": "Amazon ¡Nueva entrega #32 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -73% hasta el -53%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-07T13:44:23.984633+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.dealabs.com/bons-plans/selection-de-couettes-en-duvet-haussling-et-balette-en-promotion-3480270",
    "title": "Sélection de couettes en duvet Häussling et Balette en promotion",
    "link": "https://www.dealabs.com/bons-plans/selection-de-couettes-en-duvet-haussling-et-balette-en-promotion-3480270",
@@ -696,7 +724,7 @@
    "category": "Gaming",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 174,
+   "temperature": 184,
    "discount": null,
    "price_value": null,
    "was_price": null,
@@ -1215,62 +1243,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-04T14:34:35.378284+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/adventsaktion-hamburger-sv-im-onlineshop-10151887-rabatt-2889072",
-   "title": "Adventsaktion Hamburger SV im Onlineshop 10%/15%/18,87% Rabatt",
-   "link": "https://www.mydealz.de/deals/adventsaktion-hamburger-sv-im-onlineshop-10151887-rabatt-2889072",
-   "price": "",
-   "currency": "€",
-   "merchant": "HSV",
-   "image": "https://static.mydealz.de/threads/raw/7aPIG/2889072_1/re/150x150/qt/55/2889072_1.jpg",
-   "category": "Sport & Outdoor",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 122,
-   "discount": 87,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "87% off"
-   ],
-   "posted": "2026-12-04T16:37:17+00:00",
-   "snippet": "HSV Moin im HSV Online-Shop gibt es bis zum 6.12.2026 23:59 aktuell einen Staffelrabatt. Ab 50€ Warenwert mit dem Code \"XMAS10\" 10% Rabatt A...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-04T13:13:26.390159+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-29-descuentos-del-86-al-46-como-nuevo-y-muy-bueno-2103206",
-   "title": "Selección Cazachollos Amazon Segunda Mano 29 (Descuentos del 86% al 46% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-29-descuentos-del-86-al-46-como-nuevo-y-muy-bueno-2103206",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/DcyJW/2103206_1/re/150x150/qt/55/2103206_1.jpg",
-   "category": "Electrónica",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 272,
-   "discount": 86,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "86% off"
-   ],
-   "posted": "2026-12-04T14:25:10+00:00",
-   "snippet": "Amazon ¡Nueva entrega #29 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -86% hasta el -46%! Guía rápida de comp...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-04T13:13:26.390159+00:00",
    "alerted": false
   }
  ]
