@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:57:42.127835+00:00",
+ "updated": "2026-12-07T11:10:38.758701+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -668,7 +668,7 @@
    "category": "Gaming",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 143,
+   "temperature": 167,
    "discount": null,
    "price_value": null,
    "was_price": null,
@@ -1243,62 +1243,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-04T13:13:26.390159+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammeldeal-spiele-apps-icons-musikaudio-und-tools-google-play-games-zb-trash-goblin-oder-hyper-light-drifter-teilweise-gratis-2888962",
-   "title": "Sammeldeal - Spiele, Apps, Icons, Musik/Audio und Tools - Google Play Games , z.B. Trash Goblin oder Hyper Light Drifter + teilweise Gratis",
-   "link": "https://www.mydealz.de/deals/sammeldeal-spiele-apps-icons-musikaudio-und-tools-google-play-games-zb-trash-goblin-oder-hyper-light-drifter-teilweise-gratis-2888962",
-   "price": "",
-   "currency": "€",
-   "merchant": "Google Play",
-   "image": "https://static.mydealz.de/threads/raw/y8Vji/2888962_1/re/150x150/qt/55/2888962_1.jpg",
-   "category": "Elektronik",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 86,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "86% off"
-   ],
-   "posted": "2026-12-04T10:28:53+00:00",
-   "snippet": "Google Play Games Werbefreie Auswahl aus deiner Liste. In-App-Käufe sind ausdrücklich markiert, sofern sie in den Angaben genannt werden. [Premium] RPG Alphadia Neo — Rollenspiele — Altpreis: 7,99 € → jetzt: 1,09 € (86 %",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-04T10:52:55.604998+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/recopilacion-mascotas-perros-y-gatos-desde-1eur-y-hasta-90-comida-humeda-schesir-y-sheba-piensos-de-14-15-kg-juguetes-y-accesorios-2103044",
-   "title": "Recopilación mascotas (perros y gatos) desde 1€ y hasta -90%: comida húmeda, piensos, treats, juguetes y accesorios",
-   "link": "https://www.chollometro.com/ofertas/recopilacion-mascotas-perros-y-gatos-desde-1eur-y-hasta-90-comida-humeda-schesir-y-sheba-piensos-de-14-15-kg-juguetes-y-accesorios-2103044",
-   "price": "",
-   "currency": "€",
-   "merchant": "Outlet PC",
-   "image": "https://static.chollometro.com/threads/raw/ZqovZ/2103044_1/re/150x150/qt/55/2103044_1.jpg",
-   "category": "Supermercado y alimentación",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 237,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-04T17:40:00+00:00",
-   "snippet": "Outlet PC Buen surtido de alimentación, snacks y accesorios para gatos y perros en Outlet PC con descuentos muy fuertes frente a tiendas...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-04T10:52:55.604998+00:00",
    "alerted": false
   }
  ]
