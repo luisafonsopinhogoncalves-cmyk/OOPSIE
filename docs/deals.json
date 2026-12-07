@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:51:50.268477+00:00",
+ "updated": "2026-12-07T22:55:27.148677+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -600,6 +600,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepper.pl/promocje/blad-cenowy-douglas-na-wszystko-50-zl-bez-mwz-rzeczy-do-50-zl-za-darmo-1410822",
+   "title": "BŁĄD CENOWY DOUGLAS NA WSZYSTKO (-50 zł bez MWZ, rzeczy do 50 zł za darmo)",
+   "link": "https://www.pepper.pl/promocje/blad-cenowy-douglas-na-wszystko-50-zl-bez-mwz-rzeczy-do-50-zl-za-darmo-1410822",
+   "price": "",
+   "currency": "zł",
+   "merchant": "Douglas",
+   "image": "https://static.pepper.pl/threads/raw/k0o2w/1410822_1/re/150x150/qt/55/1410822_1.jpg",
+   "category": "Zdrowie i uroda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": null,
+   "price_value": null,
+   "was_price": null,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\""
+   ],
+   "posted": "2026-12-07T22:19:14+00:00",
+   "snippet": "Douglas Rozwinięcie poprzedniej wstawki z piankami Rituals — błąd działa znacznie szerzej i obejmuje cały asortyment Douglas , a nie tylko wybrane produkty. Kod ŚWIĘTA zamiast odjąć 50 zł od całego zamówienia, odejmuje 5",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-07T22:55:27.148677+00:00",
+   "alerted": true
+  },
+  {
    "id": "https://www.pepper.pl/promocje/5-pianek-rituals-blad-cenowy-1410801",
    "title": "5 pianek rituals (błąd cenowy?)",
    "link": "https://www.pepper.pl/promocje/5-pianek-rituals-blad-cenowy-1410801",
@@ -610,7 +638,7 @@
    "category": "Zdrowie i uroda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 1590,
+   "temperature": 3057,
    "discount": null,
    "price_value": null,
    "was_price": null,
@@ -618,7 +646,7 @@
    "watchlist": false,
    "reasons": [
     "mentions \"błąd cenowy\"",
-    "1590° hot"
+    "3057° hot"
    ],
    "posted": "2026-12-07T21:39:22+00:00",
    "snippet": "Douglas Do koszyka dodajecie 5 pianek do mycia rituals, następnie kod Święta i pięknie rabatuje na okrągłe 0 zł. Pewnie anulują, ale cóż szkodzi spróbować. Jeszcze l...",
@@ -667,7 +695,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 167,
+   "temperature": 189,
    "discount": 76,
    "price_value": null,
    "was_price": null,
