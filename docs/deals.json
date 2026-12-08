@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:48:38.435165+00:00",
+ "updated": "2026-12-08T21:49:57.521115+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -264,34 +264,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepper.pl/promocje/obieraczka-poprzeczna-fackelmann-1409497",
-   "title": "Obieraczka poprzeczna Fackelmann",
-   "link": "https://www.pepper.pl/promocje/obieraczka-poprzeczna-fackelmann-1409497",
-   "price": "3zł",
-   "currency": "zł",
-   "merchant": "Kaufland",
-   "image": "https://static.pepper.pl/threads/raw/qjAHk/1409497_1/re/150x150/qt/55/1409497_1.jpg",
-   "category": "Dom i mieszkanie",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 100,
-   "price_value": 3.0,
-   "was_price": 650.12,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-12-05T20:50:19+00:00",
-   "snippet": "3zł - Kaufland Na etykiecie widniało 15 zł, kasa kasuje za 3 zł, prawdopodobnie błąd cenowy. Nie wiem czy cała Polska, ale tak jest w bytomskim Kauflandzie.",
-   "currency_code": "PLN",
-   "saving": 647.12,
-   "saving_eur": 145.45,
-   "first_seen": "2026-12-05T20:59:59.231959+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepperdeals.se/deals/markslojd-norrsken-pendellampa-svartvit-5-lampor-299-kr-ord-pris-1-795-kr-83-rabatt-22465",
    "title": "Markslöjd Norrsken Pendellampa (Svart/Vit, 5 lampor) – 299 kr (Ord. pris 1 795 kr) – 83% rabatt!",
    "link": "https://www.pepperdeals.se/deals/markslojd-norrsken-pendellampa-svartvit-5-lampor-299-kr-ord-pris-1-795-kr-83-rabatt-22465",
@@ -494,12 +466,12 @@
    "link": "https://nl.pepper.com/aanbiedingen/makro-duiven-70-korting-op-sint-snoepgoed-431505",
    "price": "",
    "currency": "€",
-   "merchant": "",
+   "merchant": "Makro",
    "image": "https://static.pepper.com/threads/raw/LNxT0/431505_1/re/150x150/qt/55/431505_1.jpg",
    "category": "Boodschappen",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 124,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -508,8 +480,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-08T19:51:02+00:00",
-   "snippet": "Op grootverpakkingen pepernoten maar ook suikerwerk en chocolade",
+   "posted": "2026-12-08T21:23:06+00:00",
+   "snippet": "Makro Op grootverpakkingen pepernoten maar ook suikerwerk en chocolade",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1103,34 +1075,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-06T01:30:15.042050+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/outlet-clarel-maquillaje-y-cosmetica-hasta-70-wibo-lovely-nam-revlon-2104633",
-   "title": "Outlet Clarel: maquillaje y cosmética hasta -70% (Wibo, Lovely, NAM, Revlon)",
-   "link": "https://www.chollometro.com/ofertas/outlet-clarel-maquillaje-y-cosmetica-hasta-70-wibo-lovely-nam-revlon-2104633",
-   "price": "",
-   "currency": "€",
-   "merchant": "Clarel",
-   "image": "https://static.chollometro.com/threads/raw/wgFtB/2104633_1/re/150x150/qt/55/2104633_1.jpg",
-   "category": "Salud y belleza",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-05T20:28:37+00:00",
-   "snippet": "Clarel Clarel tiene abierta su sección Outlet con descuentos de hasta el 70% en maquillaje, cosmética, cabello e higiene. Ejemplos: sombra de cejas Wibo Chosen Brow a 1,50 € (antes 4,99 €), polvo de cejas Wibo a 1,80 € (",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-05T20:59:59.231959+00:00",
    "alerted": false
   }
  ]
