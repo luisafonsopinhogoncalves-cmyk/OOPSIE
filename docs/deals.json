@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:35:38.824631+00:00",
+ "updated": "2026-12-08T19:48:51.851042+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,14 +21,15 @@
    "category": "Auto & Motorrad",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 293,
+   "temperature": 328,
    "discount": 70,
    "price_value": 568.44,
    "was_price": 1894.8,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "70% off"
+    "70% off",
+    "328° hot"
    ],
    "posted": "2026-12-08T16:06:36+00:00",
    "snippet": "568,44€ Hallo zusammen Ich darf meinen ersten Deal erstellen und den Fokus direkt auf eure Rohre richten. Bei Remus gibt es aktuell bis 31.12.2026 auf ...",
@@ -375,35 +376,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/abonnes-chatgpt-plus-80-de-reduction-sur-votre-premier-mois-de-chatgpt-pro-3479256",
-   "title": "[Abonnés ChatGPT Plus] 80% de réduction sur votre premier mois de Chatgpt Pro (chatgpt.com)",
-   "link": "https://www.dealabs.com/bons-plans/abonnes-chatgpt-plus-80-de-reduction-sur-votre-premier-mois-de-chatgpt-pro-3479256",
-   "price": "20,60€",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static-pepper.dealabs.com/threads/raw/zDChx/3479256_1/re/150x150/qt/55/3479256_1.jpg",
-   "category": "High-Tech",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 305,
-   "discount": 80,
-   "price_value": 20.6,
-   "was_price": 103.0,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "80% off",
-    "305° hot"
-   ],
-   "posted": "2026-12-05T22:20:47+00:00",
-   "snippet": "20,60€ [Abonnés Plus éligibles] 80% de réduction sur le premier mois d’abonnement ChatGPT Pro Pensez à vérifier vos mails ! OpenAI propose actuel...",
-   "currency_code": "EUR",
-   "saving": 82.4,
-   "saving_eur": 82.4,
-   "first_seen": "2026-12-05T19:14:35.771705+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
    "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
    "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
@@ -414,7 +386,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 105,
+   "temperature": 106,
    "discount": 70,
    "price_value": 329.0,
    "was_price": 1096.67,
