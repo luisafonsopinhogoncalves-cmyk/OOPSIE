@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:38:20.483967+00:00",
+ "updated": "2026-12-08T18:35:38.824631+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Auto & Motorrad",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 216,
+   "temperature": 293,
    "discount": 70,
    "price_value": 568.44,
    "was_price": 1894.8,
@@ -121,6 +121,34 @@
    "saving_eur": 302.22,
    "first_seen": "2026-12-08T12:49:36.415479+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/lidl-sosy-heinz-blad-cenowy-1411424",
+   "title": "Lidl - sosy HEINZ - blad cenowy",
+   "link": "https://www.pepper.pl/promocje/lidl-sosy-heinz-blad-cenowy-1411424",
+   "price": "1,57zł",
+   "currency": "zł",
+   "merchant": "",
+   "image": "https://static.pepper.pl/threads/raw/uPYB4/1411424_1/re/150x150/qt/55/1411424_1.jpg",
+   "category": "Artykuły spożywcze",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 100,
+   "price_value": 1.57,
+   "was_price": 1100.0,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\""
+   ],
+   "posted": "2026-12-08T18:32:59+00:00",
+   "snippet": "1,57zł Błąd cenowy - sosy Heinz - lokalizacja Komorniki - uwaga, nie wszystkie sosy w tej cenie. Data ważności luty 2027",
+   "currency_code": "PLN",
+   "saving": 1098.43,
+   "saving_eur": 246.93,
+   "first_seen": "2026-12-08T18:35:38.824631+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
