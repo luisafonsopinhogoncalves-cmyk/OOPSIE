@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:23:04.535944+00:00",
+ "updated": "2026-12-08T16:35:52.309628+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Auto & Motorrad",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": null,
+   "temperature": 158,
    "discount": 70,
    "price_value": 568.44,
    "was_price": 1894.8,
@@ -30,8 +30,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-08T13:24:12+00:00",
-   "snippet": "568,44€ Hallo zusammen Ich darf meinen ersten Deal erstellen und den Fokus direkt auf eure Rohre richten. Bei Remus gibt es aktuell bis 31.12.2026 auf ausgewählte Auspuffe, Krümmer und sonstige Teile rund ums verchromte ",
+   "posted": "2026-12-08T16:06:36+00:00",
+   "snippet": "568,44€ Hallo zusammen Ich darf meinen ersten Deal erstellen und den Fokus direkt auf eure Rohre richten. Bei Remus gibt es aktuell bis 31.12.2026 auf ...",
    "currency_code": "EUR",
    "saving": 1326.36,
    "saving_eur": 1326.36,
@@ -376,34 +376,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.mydealz.de/deals/personalisiert-chatgpt-pro-1-monat-80-rabatt-2889777",
-   "title": "[Personalisiert] ChatGPT Pro 1 Monat – 80 % Rabatt",
-   "link": "https://www.mydealz.de/deals/personalisiert-chatgpt-pro-1-monat-80-rabatt-2889777",
-   "price": "20,60€",
-   "currency": "€",
-   "merchant": "OpenAI",
-   "image": "https://static.mydealz.de/threads/raw/Vc1kQ/2889777_1/re/150x150/qt/55/2889777_1.jpg",
-   "category": "Elektronik",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 20.6,
-   "was_price": 103.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-05T15:31:25+00:00",
-   "snippet": "20,60€ - OpenAI Hallo zusammen, durch Zufall bin ich eben bei ChatGPT drauf gestoßen, dass man (vermutlich nur als bestehender Plus Abo subscriber) einen Monat 80% auf das Pro 100 Abo bekommt. Wichtig ist das sich das na",
-   "currency_code": "EUR",
-   "saving": 82.4,
-   "saving_eur": 82.4,
-   "first_seen": "2026-12-05T15:40:57.403941+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
    "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
    "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
@@ -526,7 +498,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 118,
+   "temperature": 117,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -695,7 +667,7 @@
    "category": "Hem & Inredning",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 110,
+   "temperature": 111,
    "discount": 76,
    "price_value": null,
    "was_price": null,
@@ -1074,34 +1046,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-05T20:59:59.231959+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/revolutionrace-rea-mellan-40-70-rabatt-pa-friluftsklader-22405",
-   "title": "Revolutionrace - Rea mellan 40-70% rabatt på friluftskläder",
-   "link": "https://www.pepperdeals.se/deals/revolutionrace-rea-mellan-40-70-rabatt-pa-friluftsklader-22405",
-   "price": "",
-   "currency": "kr",
-   "merchant": "RevolutionRace",
-   "image": "https://static.pepperdeals.se/threads/raw/ILSdl/22405_1/re/150x150/qt/55/22405_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-05T15:07:58+00:00",
-   "snippet": "RevolutionRace Nu har du chansen att fynda friluftskläder i deras outlet med 40-70% rabatt , ett bra nedsatt pris! Du hittar allt för både herr, barn & dam!",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-05T15:40:57.403941+00:00",
    "alerted": false
   }
  ]
