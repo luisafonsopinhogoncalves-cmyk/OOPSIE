@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:27:03.587752+00:00",
+ "updated": "2026-12-08T09:44:18.806805+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -77,7 +77,7 @@
    "category": "Mode & Accessoires",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 119,
    "discount": 95,
    "price_value": 30.48,
    "was_price": 609.6,
@@ -86,8 +86,8 @@
    "reasons": [
     "95% off"
    ],
-   "posted": "2026-12-07T09:47:10+00:00",
-   "snippet": "30,48€ - Amazon RICHE EN COTON : Fabriqué à partir d'un riche mélange de coton, ce boxer pour homme est très doux sur la peau pour un confort tout au long de la journée CONFORTABLE : les boxers en coton pour hommes sont ",
+   "posted": "2026-12-08T09:31:55+00:00",
+   "snippet": "30,48€ - Amazon RICHE EN COTON : Fabriqué à partir d'un riche mélange de coton, ce boxer pour homme est très doux sur la peau pour un confort tout au long de la jour...",
    "currency_code": "EUR",
    "saving": 579.12,
    "saving_eur": 579.12,
@@ -319,62 +319,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/merrell-moab-adventure-3-waterproof-walking-shoes-uk-65-7-only-5056694",
-   "title": "Merrell Moab Adventure 3 Waterproof Walking Shoes UK 6.5 & 7 Only",
-   "link": "https://www.hotukdeals.com/deals/merrell-moab-adventure-3-waterproof-walking-shoes-uk-65-7-only-5056694",
-   "price": "£40.49",
-   "currency": "£",
-   "merchant": "SportsShoes",
-   "image": "https://images.hotukdeals.com/threads/raw/BDlHJ/5056694_1/re/150x150/qt/55/5056694_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 134,
-   "discount": 70,
-   "price_value": 40.49,
-   "was_price": 134.97,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-07T00:21:57+00:00",
-   "snippet": "£40.49 - SportsShoes Merrell's Moab Adventure 3 Waterproof walking shoes in Earth are down to £40.49 at SportsShoes, against an RRP of £134.99 — a saving of £94.50, or 70% off. I...",
-   "currency_code": "GBP",
-   "saving": 94.48,
-   "saving_eur": 113.27,
-   "first_seen": "2026-12-05T08:50:33.435899+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/charlotte-tilbury-love-frequency-eau-de-parfum-100ml-5056690",
-   "title": "Charlotte Tilbury Love Frequency Eau de Parfum 100ml",
-   "link": "https://www.hotukdeals.com/deals/charlotte-tilbury-love-frequency-eau-de-parfum-100ml-5056690",
-   "price": "£39",
-   "currency": "£",
-   "merchant": "Charlotte Tilbury",
-   "image": "https://images.hotukdeals.com/threads/raw/tkit7/5056690_1/re/150x150/qt/55/5056690_1.jpg",
-   "category": "Health & Beauty",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 39.0,
-   "was_price": 130.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-05T08:18:59+00:00",
-   "snippet": "£39 - Charlotte Tilbury Charlotte Tilbury's Love Frequency Eau de Parfum in the full 100ml size is down to £39.00 direct from Charlotte Tilbury, reduced from its usual £130.00 — a saving of £91.00, or 70% off. This is th",
-   "currency_code": "GBP",
-   "saving": 91.0,
-   "saving_eur": 109.1,
-   "first_seen": "2026-12-05T08:50:33.435899+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.mydealz.de/deals/adidas-sammeldeal-diverse-schuhe-hosen-oberteile-zu-bestpreisen-bis-74-bestimmte-grossen-zb-mens-questar-3-laufschuh-2891086",
    "title": "Adidas Sammeldeal – Diverse Schuhe, Hosen & Oberteile zu Bestpreisen (bis -74%) (bestimmte Größen) z.B Men's Questar 3 Laufschuh",
    "link": "https://www.mydealz.de/deals/adidas-sammeldeal-diverse-schuhe-hosen-oberteile-zu-bestpreisen-bis-74-bestimmte-grossen-zb-mens-questar-3-laufschuh-2891086",
@@ -498,7 +442,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 105,
    "discount": 70,
    "price_value": 329.0,
    "was_price": 1096.67,
@@ -507,11 +451,11 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-07T00:37:41+00:00",
-   "snippet": "329kr - Boozt.com 70% rabatt på adidas takewondo skor nu hos boozt Rabatten gäller när du handlar minst 2 varor för 699 kr eller mer. Kampanjen varar från 2026-12-01 00:20 till 2026-12-25 00:00",
+   "posted": "2026-12-08T09:25:04+00:00",
+   "snippet": "329kr - Boozt.com 70% rabatt på adidas takewondo skor nu hos boozt Rabatten gäller när du handlar minst 2 varor för 699 kr eller mer. Kampanjen varar från 2026-12-...",
    "currency_code": "SEK",
    "saving": 767.67,
-   "saving_eur": 68.32,
+   "saving_eur": 68.46,
    "first_seen": "2026-12-07T01:55:55.524190+00:00",
    "alerted": false
   },
@@ -582,7 +526,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 118,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -591,7 +535,7 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-08T00:54:01+00:00",
+   "posted": "2026-12-08T09:24:41+00:00",
    "snippet": "Gina Tricot Kan inte kombineras med andra erbjudanden och rabatter.",
    "currency_code": "SEK",
    "saving": null,
@@ -601,7 +545,7 @@
   },
   {
    "id": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
-   "title": "Lekmer • Winter favorites Rea upp till 72% Rabatt + 16% EXTRA på utvalda produkter!",
+   "title": "Lekmer - Vinter-Rea upp till 72% Rabatt + 16% EXTRA på utvalda produkter!",
    "link": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
    "price": "",
    "currency": "kr",
@@ -751,7 +695,7 @@
    "category": "Hem & Inredning",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 110,
    "discount": 76,
    "price_value": null,
    "was_price": null,
@@ -760,8 +704,8 @@
    "reasons": [
     "76% off"
    ],
-   "posted": "2026-12-07T15:29:41+00:00",
-   "snippet": "Lampan För den som vill komplettera julbelysningen där hemma finns det just nu en hel del fynd att göra hos Lampan. På deras sida finns det 126 produkter med nedsatta priser, däribland adventsstjärnor, ljusstakar, julgra",
+   "posted": "2026-12-08T09:24:37+00:00",
+   "snippet": "Lampan För den som vill komplettera julbelysningen där hemma finns det just nu en hel del fynd att göra hos Lampan. På deras sida finns det 126 produkter med ...",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
@@ -919,7 +863,7 @@
    "category": "Elektronik",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 104,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -928,8 +872,8 @@
    "reasons": [
     "75% off"
    ],
-   "posted": "2026-12-06T23:36:08+00:00",
-   "snippet": "ELON Elon kör sin julkampanj Julens favoriter t.o.m. 24 december 2026 (eller så långt lagret räcker) med kampanjpriser inom TV & ljud, hem & hushåll, vitvaror samt dator, mobil & smartwatches.",
+   "posted": "2026-12-08T09:24:34+00:00",
+   "snippet": "ELON Elon kör sin julkampanj Julens favoriter t.o.m. 24 december 2026 (eller så långt lagret räcker) med kampanjpriser inom TV & ljud, hem & hushåll, vitvaro...",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
