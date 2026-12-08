@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:47:05.468057+00:00",
+ "updated": "2026-12-08T08:27:03.587752+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1186,34 +1186,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-05T12:52:12.885403+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/steam-wyprzedaz-gier-zbiorcza-pc-steam-deck-1409176",
-   "title": "STEAM - wyprzedaż gier - zbiorcza PC / Steam Deck",
-   "link": "https://www.pepper.pl/promocje/steam-wyprzedaz-gier-zbiorcza-pc-steam-deck-1409176",
-   "price": "",
-   "currency": "zł",
-   "merchant": "Steam",
-   "image": "https://static.pepper.pl/threads/raw/hUCHw/1409176_1/re/150x150/qt/55/1409176_1.jpg",
-   "category": "Gaming",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-05T07:51:07+00:00",
-   "snippet": "Steam Okazja zbiorcza na gry PC i Steam Deck wraz z informacją jak działa na decku. Wybrane najciekawsze tytułu a jest ich o wiele więcej dla tego wrzucam także link do głównej strony wyprzedaży Strona główna ofert specj",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-05T07:58:19.472144+00:00",
    "alerted": false
   }
  ]
