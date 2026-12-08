@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:35:52.309628+00:00",
+ "updated": "2026-12-08T17:38:20.483967+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Auto & Motorrad",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 158,
+   "temperature": 216,
    "discount": 70,
    "price_value": 568.44,
    "was_price": 1894.8,
@@ -458,6 +458,34 @@
    "saving_eur": 52.01,
    "first_seen": "2026-12-07T09:57:42.127835+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/pc-wraith-185-gaming-pc-ryzen-7-7800x3d-rtx-5070-12gb-16gb-ram-1tb-ssd-4k-gaming-1411389",
+   "title": "PC - Wraith 185 Gaming PC - Ryzen 7 7800X3D RTX 5070 12GB 16GB RAM 1TB SSD - BŁĄD CENOWY?",
+   "link": "https://www.pepper.pl/promocje/pc-wraith-185-gaming-pc-ryzen-7-7800x3d-rtx-5070-12gb-16gb-ram-1tb-ssd-4k-gaming-1411389",
+   "price": "2 349zł",
+   "currency": "zł",
+   "merchant": "Sports Direct",
+   "image": "https://static.pepper.pl/threads/raw/dyS6p/1411389_1/re/150x150/qt/55/1411389_1.jpg",
+   "category": "Gaming",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": null,
+   "price_value": 2349.0,
+   "was_price": null,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\""
+   ],
+   "posted": "2026-12-08T17:32:00+00:00",
+   "snippet": "2 349zł - Sports Direct BŁĄD CENOWY ? Specyfikacja produktu: Procesor AMD Ryzen 7 7800X3D Karta graficzna NVIDIA GeForce RTX 5070 Obsługa ray tracingu i DLSS Przeznaczony do gier w 1440p na ustawieniach ultra i w 4K Skła",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-08T17:38:20.483967+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.pepperdeals.se/deals/nattrea-hos-matsmart-allt-for-1-9kr-med-upp-till-90-rabatt-22533",
