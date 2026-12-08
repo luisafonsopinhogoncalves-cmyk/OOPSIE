@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:52:31.958437+00:00",
+ "updated": "2026-12-08T00:57:44.277075+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -569,6 +569,62 @@
    "saving": 52.01,
    "saving_eur": 52.01,
    "first_seen": "2026-12-07T09:57:42.127835+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
+   "title": "Gina Tricot • Outlet All Rea 70% Rabatt! Över 130 Artiklar",
+   "link": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Gina Tricot",
+   "image": "https://static.pepperdeals.se/threads/raw/DLlvF/22523_1/re/150x150/qt/55/22523_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-08T00:54:01+00:00",
+   "snippet": "Gina Tricot Kan inte kombineras med andra erbjudanden och rabatter.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-08T00:57:44.277075+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
+   "title": "Lekmer • Winter favorites Rea upp till 72% Rabatt + 16% EXTRA på utvalda produkter!",
+   "link": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Lekmer",
+   "image": "https://static.pepperdeals.se/threads/raw/mknMm/22521_1/re/150x150/qt/55/22521_1.jpg",
+   "category": "Familj & Barn",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 72,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "72% off"
+   ],
+   "posted": "2026-12-08T00:32:48+00:00",
+   "snippet": "Lekmer 16% EXTRA på utvalda produkter med koden FINAL16. Gäller 26 november–10 december 2026 på produkter märkta med erbjudandet. Minsta ordervärde 399 kr. Rabatten dras i kassan och kan inte kombineras med andra rabattk",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-08T00:57:44.277075+00:00",
    "alerted": false
   },
   {
