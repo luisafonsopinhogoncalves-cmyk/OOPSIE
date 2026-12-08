@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:49:36.415479+00:00",
+ "updated": "2026-12-08T14:13:55.305848+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,6 +10,34 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
+  {
+   "id": "https://www.preisjaeger.at/deals/remus-auspuffanlagen-374133",
+   "title": "Remus Auspuffanlagen -70%",
+   "link": "https://www.preisjaeger.at/deals/remus-auspuffanlagen-374133",
+   "price": "568,44€",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static.preisjaeger.at/threads/raw/nXfJ8/374133_1/re/150x150/qt/55/374133_1.jpg",
+   "category": "Auto & Motorrad",
+   "source": "Preisjaeger",
+   "country": "Austria",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 568.44,
+   "was_price": 1894.8,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-08T13:24:12+00:00",
+   "snippet": "568,44€ Hallo zusammen Ich darf meinen ersten Deal erstellen und den Fokus direkt auf eure Rohre richten. Bei Remus gibt es aktuell bis 31.12.2026 auf ausgewählte Auspuffe, Krümmer und sonstige Teile rund ums verchromte ",
+   "currency_code": "EUR",
+   "saving": 1326.36,
+   "saving_eur": 1326.36,
+   "first_seen": "2026-12-08T14:13:55.305848+00:00",
+   "alerted": false
+  },
   {
    "id": "https://www.dealabs.com/bons-plans/lot-de-12-boxer-antonio-rossi-95-coton-ajustes-3480141",
    "title": "Lot de 12 boxers Antonio Rossi - 95% coton, ajustés, S au XXL",
@@ -1074,34 +1102,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-05T15:40:57.403941+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-30-descuentos-del-81-al-51-como-nuevo-y-muy-bueno-2104183",
-   "title": "Selección Cazachollos Amazon Segunda Mano 30 (Descuentos del 81% al 51% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-30-descuentos-del-81-al-51-como-nuevo-y-muy-bueno-2104183",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/RlUVg/2104183_1/re/150x150/qt/55/2104183_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 246,
-   "discount": 81,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "81% off"
-   ],
-   "posted": "2026-12-05T14:37:55+00:00",
-   "snippet": "Amazon ¡Nueva entrega #30 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -81% hasta el -51%! Guía rápida de comp...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-05T12:52:12.885403+00:00",
    "alerted": false
   }
  ]
