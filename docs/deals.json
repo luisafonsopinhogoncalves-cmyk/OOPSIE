@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:48:51.851042+00:00",
+ "updated": "2026-12-08T20:48:38.435165+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Auto & Motorrad",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 328,
+   "temperature": 335,
    "discount": 70,
    "price_value": 568.44,
    "was_price": 1894.8,
@@ -29,7 +29,7 @@
    "watchlist": false,
    "reasons": [
     "70% off",
-    "328° hot"
+    "335° hot"
    ],
    "posted": "2026-12-08T16:06:36+00:00",
    "snippet": "568,44€ Hallo zusammen Ich darf meinen ersten Deal erstellen und den Fokus direkt auf eure Rohre richten. Bei Remus gibt es aktuell bis 31.12.2026 auf ...",
@@ -457,6 +457,63 @@
    "saving": 52.01,
    "saving_eur": 52.01,
    "first_seen": "2026-12-07T09:57:42.127835+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-33-descuentos-del-84-al-50-como-nuevo-y-muy-bueno-2108371",
+   "title": "Selección Cazachollos Amazon Segunda Mano 33 (Descuentos del 84% al 50% · Como Nuevo y Muy Bueno)",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-33-descuentos-del-84-al-50-como-nuevo-y-muy-bueno-2108371",
+   "price": "",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/zakmj/2108371_1/re/150x150/qt/55/2108371_1.jpg",
+   "category": "Electrónica",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": 314,
+   "discount": 84,
+   "price_value": null,
+   "was_price": null,
+   "score": 40,
+   "watchlist": false,
+   "reasons": [
+    "84% off",
+    "314° hot"
+   ],
+   "posted": "2026-12-08T20:05:29+00:00",
+   "snippet": "Amazon ¡Nueva entrega #33 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -84% hasta el -50%! Guía rápida de comp...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-08T20:48:38.435165+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/makro-duiven-70-korting-op-sint-snoepgoed-431505",
+   "title": "Makro (duiven) 70% korting op sint snoepgoed",
+   "link": "https://nl.pepper.com/aanbiedingen/makro-duiven-70-korting-op-sint-snoepgoed-431505",
+   "price": "",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static.pepper.com/threads/raw/LNxT0/431505_1/re/150x150/qt/55/431505_1.jpg",
+   "category": "Boodschappen",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-08T19:51:02+00:00",
+   "snippet": "Op grootverpakkingen pepernoten maar ook suikerwerk en chocolade",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-08T20:48:38.435165+00:00",
    "alerted": false
   },
   {
