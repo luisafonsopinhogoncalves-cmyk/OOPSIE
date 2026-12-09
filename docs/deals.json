@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:04:19.706159+00:00",
+ "updated": "2026-12-09T19:18:37.367332+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1105,62 +1105,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-06T23:37:54.056257+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/scooper-energy-1x-spicy-cherry-xtra-strong-2890399",
-   "title": "Preisfehler - SCOOPER Energy 1x Spicy Cherry Xtra Strong",
-   "link": "https://www.mydealz.de/deals/scooper-energy-1x-spicy-cherry-xtra-strong-2890399",
-   "price": "7,79€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.mydealz.de/threads/raw/4GIlz/2890399_1/re/150x150/qt/55/2890399_1.jpg",
-   "category": "Lebensmittel & Haushalt",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": null,
-   "price_value": 7.79,
-   "was_price": null,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-12-06T19:08:04+00:00",
-   "snippet": "7,79€ - Amazon Achtung es könnte Scam sein! Schnelle Wirkung: Unsere 80 mg Scooper Energy Pouches entfalten ihre Wirkung schneller als jeder Energy Drink. Einfach unter der Oberlippe oder in der Backentasche platzieren u",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-06T19:14:46.325357+00:00",
-   "alerted": true
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/via-app-mcdo-menu-golden-ligue-1-mcdonalds-secret-santa-mcdonalds-lisle-jourdain-32-3479758",
-   "title": "[Via App McDo+] Menu Golden Ligue 1 McDonald’s Secret Santa - McDonald’s L’Isle-Jourdain (32)",
-   "link": "https://www.dealabs.com/bons-plans/via-app-mcdo-menu-golden-ligue-1-mcdonalds-secret-santa-mcdonalds-lisle-jourdain-32-3479758",
-   "price": "4,22€",
-   "currency": "€",
-   "merchant": "McDonald's",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Ni1no/3479758_1/re/150x150/qt/55/3479758_1.jpg",
-   "category": "Épicerie & Courses",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 151,
-   "discount": null,
-   "price_value": 4.22,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"erreur de prix\""
-   ],
-   "posted": "2026-12-07T09:01:06+00:00",
-   "snippet": "4,22€ - McDonald's Erreur de prix sur le Secret Santa Beef Burger constaté sur l’application McDo+",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-06T19:14:46.325357+00:00",
    "alerted": false
   }
  ]
