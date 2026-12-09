@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:14:09.807240+00:00",
+ "updated": "2026-12-09T12:52:00.623175+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -152,34 +152,6 @@
    "alerted": true
   },
   {
-   "id": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
-   "title": "Flash Furniture Vilstol & Fotpall i konstläder – 79% rabatt",
-   "link": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
-   "price": "735,62kr",
-   "currency": "kr",
-   "merchant": "Amazon.se",
-   "image": "https://static.pepperdeals.se/threads/raw/XS9Kd/22450_1/re/150x150/qt/55/22450_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 150,
-   "discount": 79,
-   "price_value": 735.62,
-   "was_price": 3502.95,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "79% off"
-   ],
-   "posted": "2026-12-07T11:56:16+00:00",
-   "snippet": "735,62kr - Amazon.se Galet lågt pris på en vilstol med tillhörande fotpall från Flash Furniture (modell BT-7862-PALIMINO-GG) i färgen Palomino hos Amazon.se. Tro...",
-   "currency_code": "SEK",
-   "saving": 2767.33,
-   "saving_eur": 246.39,
-   "first_seen": "2026-12-06T12:18:03.401361+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
    "title": "77 % Rabatt auf Gutscheinbuch.de Schlemmerblöcke, Freizeitblöcke 2026/2027, Ab 7 Blöcken nur 9,99 €/Stk. (statt 44,90 €)",
    "link": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
@@ -205,6 +177,34 @@
    "saving": 234.11,
    "saving_eur": 234.11,
    "first_seen": "2026-12-07T21:51:50.268477+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/doudoune-adidas-essentials-climawarm-jx7799-80-duvet-taille-xl-3481929",
+   "title": "Doudoune Adidas Essentials ClimaWarm JX7799 - 80 % duvet, Taille XL",
+   "link": "https://www.dealabs.com/bons-plans/doudoune-adidas-essentials-climawarm-jx7799-80-duvet-taille-xl-3481929",
+   "price": "39,99€",
+   "currency": "€",
+   "merchant": "Sport-Outlet",
+   "image": "https://static-pepper.dealabs.com/threads/raw/gQBgT/3481929_1/re/150x150/qt/55/3481929_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 39.99,
+   "was_price": 199.95,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-09T12:32:00+00:00",
+   "snippet": "39,99€ - Sport-Outlet Doudoune adidas Essentials ClimaWarm pour homme à 39,99 € chez Sport-Outlet, soit 47,99 € avec les 8 € de livraison en France. Attention, seule la taille XL est proposée au moment de la vérification",
+   "currency_code": "EUR",
+   "saving": 159.96,
+   "saving_eur": 159.96,
+   "first_seen": "2026-12-09T12:52:00.623175+00:00",
    "alerted": false
   },
   {
@@ -376,34 +376,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepper.pl/promocje/wododporny-plasz-damski-mckinley-slup-wody-10-000-mm-2499-euro-1409758",
-   "title": "Wododporny Płasz damski McKINLEY - słup wody: 10 000 mm -24,99 euro r. 36-46",
-   "link": "https://www.pepper.pl/promocje/wododporny-plasz-damski-mckinley-slup-wody-10-000-mm-2499-euro-1409758",
-   "price": "110zł",
-   "currency": "zł",
-   "merchant": "Picksport",
-   "image": "https://static.pepper.pl/threads/raw/xob1M/1409758_1/re/150x150/qt/55/1409758_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 72,
-   "price_value": 110.0,
-   "was_price": 392.86,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "72% off"
-   ],
-   "posted": "2026-12-06T11:38:41+00:00",
-   "snippet": "110zł - Picksport Przejdź do strony głównej Pomiń galerię zdjęć slide 0 -72% Pomiń galerię zdjęć slide 3 PŁASZCZ DAMSKI BALDRY MOUNTAIN II W (4102118-102) PŁASZCZ DAMSKI BALDRY MOUNTAIN II W (4102118-102) PŁASZCZ DAMSKI ",
-   "currency_code": "PLN",
-   "saving": 282.86,
-   "saving_eur": 63.58,
-   "first_seen": "2026-12-06T12:18:03.401361+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://nl.pepper.com/aanbiedingen/manfield-sale-tot-60-korting-op-boots-laarzen-en-sneakers-voor-dames-en-heren-431231",
    "title": "Manfield sale: tot 60% korting op boots, laarzen en sneakers voor dames en heren",
    "link": "https://nl.pepper.com/aanbiedingen/manfield-sale-tot-60-korting-op-boots-laarzen-en-sneakers-voor-dames-en-heren-431231",
@@ -429,6 +401,62 @@
    "saving": 52.01,
    "saving_eur": 52.01,
    "first_seen": "2026-12-07T09:57:42.127835+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-34-descuentos-del-80-al-50-como-nuevo-y-muy-bueno-2109208",
+   "title": "Selección Cazachollos Amazon Segunda Mano 34 (Descuentos del 80% al 50% · Como Nuevo y Muy Bueno)",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-34-descuentos-del-80-al-50-como-nuevo-y-muy-bueno-2109208",
+   "price": "",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/fN6yg/2109208_1/re/150x150/qt/55/2109208_1.jpg",
+   "category": "Jardín y bricolaje",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-09T12:42:08+00:00",
+   "snippet": "Amazon ¡Nueva entrega #34 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -80% hasta el -50%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-09T12:52:00.623175+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/matsmart-nattrea-upp-till-90-rabatt-allt-for-1-9-kr-22580",
+   "title": "Matsmart - NATTREA: Upp till 90% rabatt, ALLT för 1-9 kr",
+   "link": "https://www.pepperdeals.se/deals/matsmart-nattrea-upp-till-90-rabatt-allt-for-1-9-kr-22580",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Matsmart",
+   "image": "https://static.pepperdeals.se/threads/raw/iUo9H/22580_1/re/150x150/qt/55/22580_1.jpg",
+   "category": "Mat & Livsmedel",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-09T12:49:38+00:00",
+   "snippet": "Matsmart Bunkra upp i vår bästa rea! Här fyndar du ALLT för 1-9 kr. Passa på att klicka hem massor med mat, snacks, dryck och mer med upp till -90% rabatt. Men skynda, rean pågår endast till kl. 9 på morgonen! * Erbjudan",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-09T12:52:00.623175+00:00",
    "alerted": false
   },
   {
