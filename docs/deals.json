@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:50:18.017292+00:00",
+ "updated": "2026-12-09T16:37:44.325418+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -175,7 +175,7 @@
    "snippet": "735,62kr - Amazon.se Galet lågt pris på en vilstol med tillhörande fotpall från Flash Furniture (modell BT-7862-PALIMINO-GG) i färgen Palomino hos Amazon.se. Tro...",
    "currency_code": "SEK",
    "saving": 2767.33,
-   "saving_eur": 246.39,
+   "saving_eur": 246.14,
    "first_seen": "2026-12-09T14:50:18.017292+00:00",
    "alerted": false
   },
@@ -264,31 +264,31 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepperdeals.se/deals/eglo-lobatia-takpendel-med-4-lampor-svartgravit-925-cm-199-kr-ord-pris-1-499-kr-87-rabatt-22466",
-   "title": "Eglo Lobatia Takpendel med 4 lampor (Svart/Grå/Vit, 92,5 cm) – 199 kr (Ord. pris 1 499 kr) – 87% rabatt!",
-   "link": "https://www.pepperdeals.se/deals/eglo-lobatia-takpendel-med-4-lampor-svartgravit-925-cm-199-kr-ord-pris-1-499-kr-87-rabatt-22466",
-   "price": "199kr",
+   "id": "https://www.pepperdeals.se/deals/markslojd-norrsken-pendellampa-svartvit-5-lampor-299-kr-ord-pris-1-795-kr-83-rabatt-22465",
+   "title": "Markslöjd Norrsken Pendellampa (Svart/Vit, 5 lampor) – 299 kr (Ord. pris 1 795 kr) – 83% rabatt!",
+   "link": "https://www.pepperdeals.se/deals/markslojd-norrsken-pendellampa-svartvit-5-lampor-299-kr-ord-pris-1-795-kr-83-rabatt-22465",
+   "price": "299kr",
    "currency": "kr",
-   "merchant": "Bygghemma",
-   "image": "https://static.pepperdeals.se/threads/raw/bSkH9/22466_1/re/150x150/qt/55/22466_1.jpg",
+   "merchant": "Bauhaus",
+   "image": "https://static.pepperdeals.se/threads/raw/wGpbi/22465_1/re/150x150/qt/55/22465_1.jpg",
    "category": "Hem & Inredning",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
-   "discount": 87,
-   "price_value": 199.0,
-   "was_price": 1530.77,
+   "temperature": 113,
+   "discount": 83,
+   "price_value": 299.0,
+   "was_price": 1758.82,
    "score": 30,
    "watchlist": false,
    "reasons": [
-    "87% off"
+    "83% off"
    ],
-   "posted": "2026-12-06T14:29:45+00:00",
-   "snippet": "199kr - Bygghemma Rejäl lagerrensning hos Bygghemma på den stilrena takpendeln Eglo Lobatia (modell 99532) med fyra hängande ljuspunkter i svart metall, svart trä och terrazzo. Passar utmärkt över ett matbord eller en kö",
+   "posted": "2026-12-07T11:53:45+00:00",
+   "snippet": "299kr - Bauhaus Riktigt bra kampanjpris hos Bauhaus på den moderna takpendeln Markslöjd Norrsken i svart metall med fem vita glaskupor. Perfekt över exempel...",
    "currency_code": "SEK",
-   "saving": 1331.77,
-   "saving_eur": 118.53,
-   "first_seen": "2026-12-06T15:17:48.069858+00:00",
+   "saving": 1459.82,
+   "saving_eur": 129.84,
+   "first_seen": "2026-12-09T16:37:44.325418+00:00",
    "alerted": false
   },
   {
@@ -371,13 +371,13 @@
    "snippet": "329kr - Boozt.com 70% rabatt på adidas takewondo skor nu hos boozt Rabatten gäller när du handlar minst 2 varor för 699 kr eller mer. Kampanjen varar från 2026-12-...",
    "currency_code": "SEK",
    "saving": 767.67,
-   "saving_eur": 68.35,
+   "saving_eur": 68.28,
    "first_seen": "2026-12-07T01:55:55.524190+00:00",
    "alerted": false
   },
   {
    "id": "https://nl.pepper.com/aanbiedingen/azerty-koptelefoons-sale-bijna-prijfout-sommige-modellen-88-korting-431623",
-   "title": "Azerty koptelefoons sale bijna prij$fout? sommige modellen 88% korting.",
+   "title": "Azerty koptelefoons sale sommige modellen 88% korting.",
    "link": "https://nl.pepper.com/aanbiedingen/azerty-koptelefoons-sale-bijna-prijfout-sommige-modellen-88-korting-431623",
    "price": "€9",
    "currency": "€",
@@ -1189,34 +1189,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-06T17:16:56.407482+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/80-de-remise-cagnottee-sur-les-pates-a-tartiner-biscuits-et-confiseries-chocolatees-de-marques-partenaires-3479673",
-   "title": "80% de remise cagnottée sur les pates a tartiner, biscuits et confiseries chocolatées de marques partenaires",
-   "link": "https://www.dealabs.com/bons-plans/80-de-remise-cagnottee-sur-les-pates-a-tartiner-biscuits-et-confiseries-chocolatees-de-marques-partenaires-3479673",
-   "price": "",
-   "currency": "€",
-   "merchant": "Casino",
-   "image": "https://static-pepper.dealabs.com/threads/raw/nu4L7/3479673_1/re/150x150/qt/55/3479673_1.jpg",
-   "category": "Épicerie & Courses",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-06T16:03:54+00:00",
-   "snippet": "Casino -80% de remise cagnottée sur les pâtes à tartiner, biscuits et confiseries chocolatées de marques partenaires ! C'est l'offre folle du moment grâce à votre carte Coup de Pouce Offre valable jusqu'au 3 janvier 2027",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-06T16:18:40.003297+00:00",
    "alerted": false
   }
  ]
