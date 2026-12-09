@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:27:27.540570+00:00",
+ "updated": "2026-12-09T03:57:07.677409+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -429,6 +429,34 @@
    "saving": 52.01,
    "saving_eur": 52.01,
    "first_seen": "2026-12-07T09:57:42.127835+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/jollyroom-jollylet-upp-till-80-rabatt-pa-leksaker-vinterklader-vinterskor-akpasar-barnrum-22432",
+   "title": "Jollyroom Jollylet: Upp till 80% rabatt på leksaker, vinterkläder, vinterskor, åkpåsar & barnrum",
+   "link": "https://www.pepperdeals.se/deals/jollyroom-jollylet-upp-till-80-rabatt-pa-leksaker-vinterklader-vinterskor-akpasar-barnrum-22432",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Jollyroom",
+   "image": "https://static.pepperdeals.se/threads/raw/7TLly/22432_1/re/150x150/qt/55/22432_1.jpg",
+   "category": "Familj & Barn",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 103,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-07T11:53:42+00:00",
+   "snippet": "Jollyroom Jollyroom har fyllt på sin outletavdelning med upp till 80 % rabatt på ett brett sortiment för barn och baby.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-09T03:57:07.677409+00:00",
    "alerted": false
   },
   {
@@ -1075,34 +1103,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-06T16:18:40.003297+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/cariqa-app-schnellladen-an-ua-schnellladestationen-bis-360kw-deutschlandweit-for-free-zb-bremen-kassel-viele-weitere-stadte-2890015",
-   "title": "Cariqa-App: Schnellladen an u.a. Schnellladestationen (bis 360kW) deutschlandweit for FREE - z.B. Bremen, Kassel + viele weitere Städte!",
-   "link": "https://www.mydealz.de/deals/cariqa-app-schnellladen-an-ua-schnellladestationen-bis-360kw-deutschlandweit-for-free-zb-bremen-kassel-viele-weitere-stadte-2890015",
-   "price": "",
-   "currency": "€",
-   "merchant": "Cariqa",
-   "image": "https://static.mydealz.de/threads/raw/WHZtA/2890015_1/re/150x150/qt/55/2890015_1.jpg",
-   "category": "Elektronik",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 232,
-   "discount": null,
-   "price_value": null,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-12-06T06:19:38+00:00",
-   "snippet": "Cariqa Moin liebe Elektroautofahrer-Gemeinde, passend zum zweiten Advent hat sich in der Elektroauto-Ladeapp CARIQA offenbar ein Preisfehler...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-06T03:39:46.495818+00:00",
    "alerted": false
   }
  ]
