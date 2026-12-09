@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:17:04.518796+00:00",
+ "updated": "2026-12-09T11:14:09.807240+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -612,7 +612,7 @@
    "category": "Boodschappen",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 199,
+   "temperature": 206,
    "discount": 70,
    "price_value": null,
    "was_price": null,
