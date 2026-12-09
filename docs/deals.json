@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:26:44.156333+00:00",
+ "updated": "2026-12-09T07:11:41.121747+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Auto & Motorrad",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 390,
+   "temperature": 401,
    "discount": 70,
    "price_value": 568.44,
    "was_price": 1894.8,
@@ -29,7 +29,7 @@
    "watchlist": false,
    "reasons": [
     "70% off",
-    "390° hot"
+    "401° hot"
    ],
    "posted": "2026-12-08T16:06:36+00:00",
    "snippet": "568,44€ Hallo zusammen Ich darf meinen ersten Deal erstellen und den Fokus direkt auf eure Rohre richten. Bei Remus gibt es aktuell bis 31.12.2026 auf ...",
@@ -432,6 +432,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567",
+   "title": "Ditur • Xmas Sale är här! Superrea Upp till 89% Rabatt",
+   "link": "https://www.pepperdeals.se/deals/ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Ditur",
+   "image": "https://static.pepperdeals.se/threads/raw/Ed0A8/22567_1/re/150x150/qt/55/22567_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 89,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "89% off"
+   ],
+   "posted": "2026-12-09T06:13:22+00:00",
+   "snippet": "Ditur En stor julrea på klockor, smycken, smartwatches, klockarmband, förvaring och accessoarer (med välkända märken som Tissot, Seiko, Garmin, Casio, Maanesten m.fl.).",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-09T07:11:41.121747+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/jollyroom-jollylet-upp-till-80-rabatt-pa-leksaker-vinterklader-vinterskor-akpasar-barnrum-22432",
    "title": "Jollyroom Jollylet: Upp till 80% rabatt på leksaker, vinterkläder, vinterskor, åkpåsar & barnrum",
    "link": "https://www.pepperdeals.se/deals/jollyroom-jollylet-upp-till-80-rabatt-pa-leksaker-vinterklader-vinterskor-akpasar-barnrum-22432",
@@ -555,7 +583,7 @@
    "category": "Boodschappen",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 179,
+   "temperature": 200,
    "discount": 70,
    "price_value": null,
    "was_price": null,
