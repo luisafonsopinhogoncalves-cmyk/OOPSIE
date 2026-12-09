@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:54:02.216664+00:00",
+ "updated": "2026-12-09T01:06:07.080545+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Auto & Motorrad",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 390,
+   "temperature": 396,
    "discount": 70,
    "price_value": 568.44,
    "was_price": 1894.8,
@@ -29,7 +29,7 @@
    "watchlist": false,
    "reasons": [
     "70% off",
-    "390° hot"
+    "396° hot"
    ],
    "posted": "2026-12-08T16:06:36+00:00",
    "snippet": "568,44€ Hallo zusammen Ich darf meinen ersten Deal erstellen und den Fokus direkt auf eure Rohre richten. Bei Remus gibt es aktuell bis 31.12.2026 auf ...",
