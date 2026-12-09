@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:18:37.367332+00:00",
+ "updated": "2026-12-09T20:42:58.037946+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -208,6 +208,34 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686",
+   "title": "(online voorraad klopt niet)[Lokaal] Bosch Professional GST 18V-LI B accudecoupeerzaag inclusief L-BOXX voor €34,83 bij Toolstation (-85%)",
+   "link": "https://nl.pepper.com/aanbiedingen/lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686",
+   "price": "€34,83",
+   "currency": "€",
+   "merchant": "ToolStation",
+   "image": "https://static.pepper.com/threads/raw/U3oys/431686_1/re/150x150/qt/55/431686_1.jpg",
+   "category": "Tuin & Doe-het-zelf",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 85,
+   "price_value": 34.83,
+   "was_price": 232.2,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-09T20:31:22+00:00",
+   "snippet": "€34,83 - ToolStation Bizar lage prijs voor deze blauwe Bosch Professional accudecoupeerzaag bij Toolstation. Inclusief L-BOXX en drie zaagbladen voor slechts €34,83! Elders kom ik hetzelfde model tegen voor €239 bij Bol ",
+   "currency_code": "EUR",
+   "saving": 197.37,
+   "saving_eur": 197.37,
+   "first_seen": "2026-12-09T20:42:58.037946+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.dealabs.com/bons-plans/doudoune-adidas-essentials-climawarm-jx7799-80-duvet-taille-xl-3481929",
    "title": "Doudoune Adidas Essentials ClimaWarm JX7799 - 80 % duvet, Taille XL",
    "link": "https://www.dealabs.com/bons-plans/doudoune-adidas-essentials-climawarm-jx7799-80-duvet-taille-xl-3481929",
@@ -233,34 +261,6 @@
    "saving": 159.96,
    "saving_eur": 159.96,
    "first_seen": "2026-12-09T12:52:00.623175+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/maska-ochronna-3m-8833-ffp3-nr-d-10-sztuk-1410012",
-   "title": "Maska ochronna 3M 8833 FFP3 NR D 10 SZTUK",
-   "link": "https://www.pepper.pl/promocje/maska-ochronna-3m-8833-ffp3-nr-d-10-sztuk-1410012",
-   "price": "9,20zł",
-   "currency": "zł",
-   "merchant": "Allegro",
-   "image": "https://static.pepper.pl/threads/raw/BQn7r/1410012_1/re/150x150/qt/55/1410012_1.jpg",
-   "category": "Ogród i majsterkowanie",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 99,
-   "price_value": 9.2,
-   "was_price": 717.0,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-12-06T20:07:17+00:00",
-   "snippet": "9,20zł - Allegro W opisie oraz tytule cena za 10 szt. Chyba błąd cenowy",
-   "currency_code": "PLN",
-   "saving": 707.8,
-   "saving_eur": 159.09,
-   "first_seen": "2026-12-06T20:11:07.806518+00:00",
    "alerted": false
   },
   {
