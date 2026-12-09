@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:52:00.623175+00:00",
+ "updated": "2026-12-09T14:50:18.017292+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -152,6 +152,34 @@
    "alerted": true
   },
   {
+   "id": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
+   "title": "Flash Furniture Vilstol & Fotpall i konstläder – 79% rabatt",
+   "link": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
+   "price": "735,62kr",
+   "currency": "kr",
+   "merchant": "Amazon.se",
+   "image": "https://static.pepperdeals.se/threads/raw/XS9Kd/22450_1/re/150x150/qt/55/22450_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 150,
+   "discount": 79,
+   "price_value": 735.62,
+   "was_price": 3502.95,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "79% off"
+   ],
+   "posted": "2026-12-07T11:56:16+00:00",
+   "snippet": "735,62kr - Amazon.se Galet lågt pris på en vilstol med tillhörande fotpall från Flash Furniture (modell BT-7862-PALIMINO-GG) i färgen Palomino hos Amazon.se. Tro...",
+   "currency_code": "SEK",
+   "saving": 2767.33,
+   "saving_eur": 246.39,
+   "first_seen": "2026-12-09T14:50:18.017292+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
    "title": "77 % Rabatt auf Gutscheinbuch.de Schlemmerblöcke, Freizeitblöcke 2026/2027, Ab 7 Blöcken nur 9,99 €/Stk. (statt 44,90 €)",
    "link": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
@@ -233,34 +261,6 @@
    "saving": 707.8,
    "saving_eur": 159.09,
    "first_seen": "2026-12-06T20:11:07.806518+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/markslojd-norrsken-pendellampa-svartvit-5-lampor-299-kr-ord-pris-1-795-kr-83-rabatt-22465",
-   "title": "Markslöjd Norrsken Pendellampa (Svart/Vit, 5 lampor) – 299 kr (Ord. pris 1 795 kr) – 83% rabatt!",
-   "link": "https://www.pepperdeals.se/deals/markslojd-norrsken-pendellampa-svartvit-5-lampor-299-kr-ord-pris-1-795-kr-83-rabatt-22465",
-   "price": "299kr",
-   "currency": "kr",
-   "merchant": "Bauhaus",
-   "image": "https://static.pepperdeals.se/threads/raw/wGpbi/22465_1/re/150x150/qt/55/22465_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 113,
-   "discount": 83,
-   "price_value": 299.0,
-   "was_price": 1758.82,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "83% off"
-   ],
-   "posted": "2026-12-07T11:53:45+00:00",
-   "snippet": "299kr - Bauhaus Riktigt bra kampanjpris hos Bauhaus på den moderna takpendeln Markslöjd Norrsken i svart metall med fem vita glaskupor. Perfekt över exempel...",
-   "currency_code": "SEK",
-   "saving": 1459.82,
-   "saving_eur": 129.98,
-   "first_seen": "2026-12-06T14:28:11.296448+00:00",
    "alerted": false
   },
   {
@@ -376,6 +376,34 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/azerty-koptelefoons-sale-bijna-prijfout-sommige-modellen-88-korting-431623",
+   "title": "Azerty koptelefoons sale bijna prij$fout? sommige modellen 88% korting.",
+   "link": "https://nl.pepper.com/aanbiedingen/azerty-koptelefoons-sale-bijna-prijfout-sommige-modellen-88-korting-431623",
+   "price": "€9",
+   "currency": "€",
+   "merchant": "Azerty",
+   "image": "https://static.pepper.com/threads/raw/nfZkG/431623_1/re/150x150/qt/55/431623_1.jpg",
+   "category": "Elektronica",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 88,
+   "price_value": 9.0,
+   "was_price": 75.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "88% off"
+   ],
+   "posted": "2026-12-09T14:46:56+00:00",
+   "snippet": "€9 - Azerty Bij Azerty zie je op dit moment een opvallend groot aanbod aan betaalbare headsets. Door de categorie te sorteren op prijs oplopend, valt meteen op dat er al vanaf een paar euro bruikbare opties te vinden zij",
+   "currency_code": "EUR",
+   "saving": 66.0,
+   "saving_eur": 66.0,
+   "first_seen": "2026-12-09T14:50:18.017292+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/manfield-sale-tot-60-korting-op-boots-laarzen-en-sneakers-voor-dames-en-heren-431231",
    "title": "Manfield sale: tot 60% korting op boots, laarzen en sneakers voor dames en heren",
    "link": "https://nl.pepper.com/aanbiedingen/manfield-sale-tot-60-korting-op-boots-laarzen-en-sneakers-voor-dames-en-heren-431231",
@@ -411,20 +439,21 @@
    "currency": "€",
    "merchant": "Amazon",
    "image": "https://static.chollometro.com/threads/raw/fN6yg/2109208_1/re/150x150/qt/55/2109208_1.jpg",
-   "category": "Jardín y bricolaje",
+   "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 683,
    "discount": 80,
    "price_value": null,
    "was_price": null,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "80% off"
+    "80% off",
+    "683° hot"
    ],
-   "posted": "2026-12-09T12:42:08+00:00",
-   "snippet": "Amazon ¡Nueva entrega #34 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -80% hasta el -50%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "posted": "2026-12-09T12:59:32+00:00",
+   "snippet": "Amazon ¡Nueva entrega #34 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -80% hasta el -50%! Guía rápida de comp...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
