@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:04:51.301269+00:00",
+ "updated": "2026-12-10T00:22:07.835752+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,6 +10,34 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
+  {
+   "id": "https://www.hotukdeals.com/deals/lake-pc-steam-steam-deck-verified-5060758",
+   "title": "Lake (PC / Steam) (Steam Deck Verified)",
+   "link": "https://www.hotukdeals.com/deals/lake-pc-steam-steam-deck-verified-5060758?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lake-pc-steam-steam-deck-verified-5060758",
+   "price": "£3.99",
+   "currency": "£",
+   "merchant": "Steam",
+   "image": "https://images.hotukdeals.com/threads/raw/0fIf7/5060758_1/re/150x150/qt/55/5060758_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 3.99,
+   "was_price": 1599.75,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-10T00:14:06+00:00",
+   "snippet": "£3.99 - Steam £3.99, was £15.99, 75% off It's 1986 - Meredith Weiss takes a break from her career in the big city to deliver mail in her hometown. How will she experience two weeks in beautiful Providence Oaks, with its ",
+   "currency_code": "GBP",
+   "saving": 1595.76,
+   "saving_eur": 1913.61,
+   "first_seen": "2026-12-10T00:22:07.835752+00:00",
+   "alerted": false
+  },
   {
    "id": "https://www.preisjaeger.at/deals/remus-auspuffanlagen-374133",
    "title": "Remus Auspuffanlagen -70%",
@@ -1078,34 +1106,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-07T09:57:42.127835+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
-   "title": "Elon • Jul kampanj - Upp till 75% Rabatt! Fynda från Elektronik, TV, hörlurar, hushållsprylar",
-   "link": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
-   "price": "",
-   "currency": "kr",
-   "merchant": "ELON",
-   "image": "https://static.pepperdeals.se/threads/raw/ErVBg/22475_1/re/150x150/qt/55/22475_1.jpg",
-   "category": "Elektronik",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 104,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-08T09:24:34+00:00",
-   "snippet": "ELON Elon kör sin julkampanj Julens favoriter t.o.m. 24 december 2026 (eller så långt lagret räcker) med kampanjpriser inom TV & ljud, hem & hushåll, vitvaro...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-06T23:37:54.056257+00:00",
-   "alerted": false
   }
  ]
 }
