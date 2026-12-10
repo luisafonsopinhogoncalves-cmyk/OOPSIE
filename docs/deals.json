@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:44:52.346934+00:00",
+ "updated": "2026-12-10T09:49:44.663514+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -386,7 +386,7 @@
    "category": "Gaming",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 148,
+   "temperature": 163,
    "discount": 90,
    "price_value": 8.49,
    "was_price": 84.99,
@@ -485,6 +485,34 @@
    "saving": 52.01,
    "saving_eur": 52.01,
    "first_seen": "2026-12-07T09:57:42.127835+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/prettylittlething-upp-till-75-rabatt-20-extra-pa-rean-22585",
+   "title": "PrettyLittleThing - Upp till 75% rabatt + 20% EXTRA på rean",
+   "link": "https://www.pepperdeals.se/deals/prettylittlething-upp-till-75-rabatt-20-extra-pa-rean-22585",
+   "price": "",
+   "currency": "kr",
+   "merchant": "",
+   "image": "https://static.pepperdeals.se/threads/raw/N6943/22585_1/re/150x150/qt/55/22585_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-10T09:25:49+00:00",
+   "snippet": "75% rabatt + 20% EXTRA! Looken du älskar, nu till rea. Ny outfit, men för mindre. Låter bra, eller hur? Shoppa rea på damkläder för bra stil bör inte tömma plånboken. Visst är priserna sänkta, men detaljerna - absolut in",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-10T09:49:44.663514+00:00",
    "alerted": false
   },
   {
@@ -640,7 +668,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 103,
    "discount": 89,
    "price_value": null,
    "was_price": null,
@@ -649,8 +677,8 @@
    "reasons": [
     "89% off"
    ],
-   "posted": "2026-12-09T06:13:22+00:00",
-   "snippet": "Ditur En stor julrea på klockor, smycken, smartwatches, klockarmband, förvaring och accessoarer (med välkända märken som Tissot, Seiko, Garmin, Casio, Maanesten m.fl.).",
+   "posted": "2026-12-10T09:16:32+00:00",
+   "snippet": "Ditur En stor julrea på klockor, smycken, smartwatches, klockarmband, förvaring och accessoarer (med välkända märken som Tissot, Seiko, Garmin, Casio, Maanesten m.fl....",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
@@ -696,7 +724,7 @@
    "category": "Kultur & Fritid",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 143,
    "discount": 81,
    "price_value": null,
    "was_price": null,
@@ -705,8 +733,8 @@
    "reasons": [
     "81% off"
    ],
-   "posted": "2026-12-08T23:19:54+00:00",
-   "snippet": "24.se Julklappsfynd under 100 kr! Vi rensar lagret inför jul! Fynd till julklappsspelet, smarta småsaker och roliga presenter till kollegan eller kompisen – allt för under 100 kr. När det är slut, är det slut! Upp till 8",
+   "posted": "2026-12-10T09:16:26+00:00",
+   "snippet": "24.se Julklappsfynd under 100 kr! Vi rensar lagret inför jul! Fynd till julklappsspelet, smarta småsaker och roliga presenter till kolleg...",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
