@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:49:44.663514+00:00",
+ "updated": "2026-12-10T11:36:43.627346+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -65,34 +65,6 @@
    "saving": 1326.36,
    "saving_eur": 1326.36,
    "first_seen": "2026-12-08T14:13:55.305848+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/lot-de-12-boxer-antonio-rossi-95-coton-ajustes-3480141",
-   "title": "Lot de 12 boxers Antonio Rossi - 95% coton, ajustés, S au XXL",
-   "link": "https://www.dealabs.com/bons-plans/lot-de-12-boxer-antonio-rossi-95-coton-ajustes-3480141",
-   "price": "30,48€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/2IiCn/3480141_1/re/150x150/qt/55/3480141_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 163,
-   "discount": 95,
-   "price_value": 30.48,
-   "was_price": 609.6,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "95% off"
-   ],
-   "posted": "2026-12-08T09:31:55+00:00",
-   "snippet": "30,48€ - Amazon RICHE EN COTON : Fabriqué à partir d'un riche mélange de coton, ce boxer pour homme est très doux sur la peau pour un confort tout au long de la jour...",
-   "currency_code": "EUR",
-   "saving": 579.12,
-   "saving_eur": 579.12,
-   "first_seen": "2026-12-07T09:57:42.127835+00:00",
    "alerted": false
   },
   {
@@ -386,7 +358,7 @@
    "category": "Gaming",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 163,
+   "temperature": 189,
    "discount": 90,
    "price_value": 8.49,
    "was_price": 84.99,
@@ -457,34 +429,6 @@
    "saving": 66.0,
    "saving_eur": 66.0,
    "first_seen": "2026-12-09T14:50:18.017292+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/manfield-sale-tot-60-korting-op-boots-laarzen-en-sneakers-voor-dames-en-heren-431231",
-   "title": "Manfield sale: tot 60% korting op boots, laarzen en sneakers voor dames en heren",
-   "link": "https://nl.pepper.com/aanbiedingen/manfield-sale-tot-60-korting-op-boots-laarzen-en-sneakers-voor-dames-en-heren-431231",
-   "price": "€167,99",
-   "currency": "€",
-   "merchant": "Manfield",
-   "image": "https://static.pepper.com/threads/raw/A5GyP/431231_1/re/150x150/qt/55/431231_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 167.99,
-   "was_price": 220.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-07T09:04:42+00:00",
-   "snippet": "€167,99 - Manfield Bij Manfield is een sale begonnen: ruim 1.200 schoenen, laarzen en tassen met tot 60% korting. De beige suède hoge laarzen met flap kosten nu €88 in plaats van €220 , en voor heren zijn de taupe suède ",
-   "currency_code": "EUR",
-   "saving": 52.01,
-   "saving_eur": 52.01,
-   "first_seen": "2026-12-07T09:57:42.127835+00:00",
    "alerted": false
   },
   {
@@ -1190,34 +1134,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-07T12:14:55.951512+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.preisjaeger.at/deals/preisfehler-shovel-knight-pocket-dungeon-kostenlos-ps4-playstation-store-nordamerikanisches-konto-erforderlich-374064",
-   "title": "(Preisfehler) Shovel Knight Pocket Dungeon Kostenlos | PS4 | PlayStation Store | Nordamerikanisches Konto erforderlich",
-   "link": "https://www.preisjaeger.at/deals/preisfehler-shovel-knight-pocket-dungeon-kostenlos-ps4-playstation-store-nordamerikanisches-konto-erforderlich-374064",
-   "price": "",
-   "currency": "€",
-   "merchant": "PlayStation Store",
-   "image": "https://static.preisjaeger.at/threads/raw/4EOZN/374064_1/re/150x150/qt/55/374064_1.jpg",
-   "category": "Gaming",
-   "source": "Preisjaeger",
-   "country": "Austria",
-   "temperature": 179,
-   "discount": null,
-   "price_value": null,
-   "was_price": null,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-12-07T09:11:43+00:00",
-   "snippet": "PlayStation Store Derzeit gibt es einen Preisfehler im nordamerikanischen PlayStation Store. Anleitung 1) Meldet euch bei eurem US-Konto ...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-07T09:57:42.127835+00:00",
-   "alerted": true
   }
  ]
 }
