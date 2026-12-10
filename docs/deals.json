@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:22:07.835752+00:00",
+ "updated": "2026-12-10T02:21:13.969842+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -376,34 +376,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
-   "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
-   "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
-   "price": "329kr",
-   "currency": "kr",
-   "merchant": "Boozt.com",
-   "image": "https://static.pepperdeals.se/threads/raw/llMpX/22477_1/re/150x150/qt/55/22477_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 106,
-   "discount": 70,
-   "price_value": 329.0,
-   "was_price": 1096.67,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-08T09:25:04+00:00",
-   "snippet": "329kr - Boozt.com 70% rabatt på adidas takewondo skor nu hos boozt Rabatten gäller när du handlar minst 2 varor för 699 kr eller mer. Kampanjen varar från 2026-12-...",
-   "currency_code": "SEK",
-   "saving": 767.67,
-   "saving_eur": 68.28,
-   "first_seen": "2026-12-07T01:55:55.524190+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://nl.pepper.com/aanbiedingen/azerty-koptelefoons-sale-bijna-prijfout-sommige-modellen-88-korting-431623",
    "title": "Azerty koptelefoons sale sommige modellen 88% korting.",
    "link": "https://nl.pepper.com/aanbiedingen/azerty-koptelefoons-sale-bijna-prijfout-sommige-modellen-88-korting-431623",
@@ -457,6 +429,34 @@
    "saving": 52.01,
    "saving_eur": 52.01,
    "first_seen": "2026-12-07T09:57:42.127835+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
+   "title": "Elon • Jul kampanj - Upp till 75% Rabatt! Fynda från Elektronik, TV, hörlurar, hushållsprylar",
+   "link": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
+   "price": "",
+   "currency": "kr",
+   "merchant": "ELON",
+   "image": "https://static.pepperdeals.se/threads/raw/ErVBg/22475_1/re/150x150/qt/55/22475_1.jpg",
+   "category": "Elektronik",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 104,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-08T09:24:34+00:00",
+   "snippet": "ELON Elon kör sin julkampanj Julens favoriter t.o.m. 24 december 2026 (eller så långt lagret räcker) med kampanjpriser inom TV & ljud, hem & hushåll, vitvaro...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-10T02:21:13.969842+00:00",
    "alerted": false
   },
   {
