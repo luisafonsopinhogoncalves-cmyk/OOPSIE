@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:21:13.969842+00:00",
+ "updated": "2026-12-10T04:10:10.586875+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -373,6 +373,34 @@
    "saving": 97.57,
    "saving_eur": 97.57,
    "first_seen": "2026-12-07T18:13:19.813733+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
+   "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
+   "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
+   "price": "329kr",
+   "currency": "kr",
+   "merchant": "Boozt.com",
+   "image": "https://static.pepperdeals.se/threads/raw/llMpX/22477_1/re/150x150/qt/55/22477_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 106,
+   "discount": 70,
+   "price_value": 329.0,
+   "was_price": 1096.67,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-08T09:25:04+00:00",
+   "snippet": "329kr - Boozt.com 70% rabatt på adidas takewondo skor nu hos boozt Rabatten gäller när du handlar minst 2 varor för 699 kr eller mer. Kampanjen varar från 2026-12-...",
+   "currency_code": "SEK",
+   "saving": 767.67,
+   "saving_eur": 68.28,
+   "first_seen": "2026-12-10T04:10:10.586875+00:00",
    "alerted": false
   },
   {
