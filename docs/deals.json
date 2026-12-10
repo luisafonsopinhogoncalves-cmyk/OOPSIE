@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:11:36.257128+00:00",
+ "updated": "2026-12-10T21:34:14.349858+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -134,7 +134,7 @@
    "category": "Hem & Inredning",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 150,
+   "temperature": 149,
    "discount": 79,
    "price_value": 735.62,
    "was_price": 3502.95,
@@ -205,6 +205,34 @@
    "saving": 197.37,
    "saving_eur": 197.37,
    "first_seen": "2026-12-09T20:42:58.037946+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/erreur-de-prix-vacances-8-jours-a-majorque-en-suite-vue-mer-vols-hotel-demi-pension-en-septembre-prix-pp-ou-15-jours-a-295eur-3482575",
+   "title": "Séjour 8J/7N à Majorque pour 2 personnes en Suite d'Hôtel, Vue Mer, Vols & Demi Pension - Ex : Du 22/09 au 29/09 (ou 15 jours à 590€)",
+   "link": "https://www.dealabs.com/bons-plans/erreur-de-prix-vacances-8-jours-a-majorque-en-suite-vue-mer-vols-hotel-demi-pension-en-septembre-prix-pp-ou-15-jours-a-295eur-3482575?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=erreur-de-prix-vacances-8-jours-a-majorque-en-suite-vue-mer-vols-hotel-demi-pension-en-septembre-prix-pp-ou-15-jours-a-295eur-3482575",
+   "price": "436€",
+   "currency": "€",
+   "merchant": "Voyages E.Leclerc",
+   "image": "https://static-pepper.dealabs.com/threads/raw/mFPIV/3482575_1/re/150x150/qt/55/3482575_1.jpg",
+   "category": "Voyages",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": 103,
+   "discount": 29,
+   "price_value": 436.0,
+   "was_price": 612.9,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"erreur de prix\""
+   ],
+   "posted": "2026-12-10T20:09:57+00:00",
+   "snippet": "436€ - Voyages E.Leclerc Attention probablement une erreur de prix. Partez à 218€ par personne 8 jours en septembre avec vols, hôtel en demi pension en suite vue mer, départ de 9 villes...",
+   "currency_code": "EUR",
+   "saving": 176.9,
+   "saving_eur": 176.9,
+   "first_seen": "2026-12-10T21:34:14.349858+00:00",
    "alerted": false
   },
   {
@@ -289,6 +317,34 @@
    "saving": 499.6,
    "saving_eur": 112.31,
    "first_seen": "2026-12-08T23:54:02.216664+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/seidensticker-quarter-zip-herentrui-van-100-katoen-431894",
+   "title": "Seidensticker quarter-zip herentrui van 100% katoen",
+   "link": "https://nl.pepper.com/aanbiedingen/seidensticker-quarter-zip-herentrui-van-100-katoen-431894?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seidensticker-quarter-zip-herentrui-van-100-katoen-431894",
+   "price": "€29,95",
+   "currency": "€",
+   "merchant": "iBOOD",
+   "image": "https://static.pepper.com/threads/raw/KaNgy/431894_1/re/150x150/qt/55/431894_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 29.95,
+   "was_price": 119.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-10T20:20:33+00:00",
+   "snippet": "€29,95 - iBOOD Bij iBOOD is deze Seidensticker Quarter Zip Pullover afgeprijsd van €119,99 naar slechts €29,95. Dat is maar liefst 75% korting ten opzichte van de adviesprijs! Een stijlvolle, tijdloze herentrui met korte",
+   "currency_code": "EUR",
+   "saving": 90.04,
+   "saving_eur": 90.04,
+   "first_seen": "2026-12-10T21:34:14.349858+00:00",
    "alerted": false
   },
   {
@@ -429,6 +485,34 @@
    "saving": 55.0,
    "saving_eur": 55.0,
    "first_seen": "2026-12-10T20:11:36.257128+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/capsules-lave-vaisselle-finish-ultimate-3483223",
+   "title": "2 Paquets de 57 Capsules lave vaisselle Finish Ultimate",
+   "link": "https://www.dealabs.com/bons-plans/capsules-lave-vaisselle-finish-ultimate-3483223?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=capsules-lave-vaisselle-finish-ultimate-3483223",
+   "price": "13,06€",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static-pepper.dealabs.com/threads/raw/spf27/3483223_1/re/150x150/qt/55/3483223_1.jpg",
+   "category": "Maison & Habitat",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 13.06,
+   "was_price": 65.3,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-10T21:25:44+00:00",
+   "snippet": "13,06€ Offre -80% sur le 2eme 114 lavages sont 0,115 par lavage Panachage possible Leclerc drive Avec Finish Ultimate All in 1 Citron, obtenez une brillance ultime et une propreté exceptionnelle du 1er coup, à chaque lav",
+   "currency_code": "EUR",
+   "saving": 52.24,
+   "saving_eur": 52.24,
+   "first_seen": "2026-12-10T21:34:14.349858+00:00",
    "alerted": false
   },
   {
