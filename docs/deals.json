@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:34:14.349858+00:00",
+ "updated": "2026-12-10T22:56:57.434646+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -152,34 +152,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
-   "title": "77 % Rabatt auf Gutscheinbuch.de Schlemmerblöcke, Freizeitblöcke 2026/2027, Ab 7 Blöcken nur 9,99 €/Stk. (statt 44,90 €)",
-   "link": "https://www.mydealz.de/deals/77-rabatt-auf-die-gutscheinbuchde-schlemmerblocke-freizeitblocke-und-gutscheinkarten-20262027-ab-7-blocken-nur-999-eur-statt-4490-eur-2887303",
-   "price": "69,93€",
-   "currency": "€",
-   "merchant": "Gutscheinbuch.de",
-   "image": "https://static.mydealz.de/threads/raw/b32qF/2887303_1/re/150x150/qt/55/2887303_1.jpg",
-   "category": "Dienstleistungen & Verträge",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 123,
-   "discount": 77,
-   "price_value": 69.93,
-   "was_price": 304.04,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "77% off"
-   ],
-   "posted": "2026-12-07T20:57:35+00:00",
-   "snippet": "69,93€ - Gutscheinbuch.de Bei Bestellung ab 7 Blöcken zahlt man keine Versandkosten und jeder Block kostet dann nur 9,99€. Aktionsbedingungen Vorteil: bis zu 77 % R...",
-   "currency_code": "EUR",
-   "saving": 234.11,
-   "saving_eur": 234.11,
-   "first_seen": "2026-12-07T21:51:50.268477+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://nl.pepper.com/aanbiedingen/lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686",
    "title": "[Lokaal] Bosch Professional GST 18V-LI B accudecoupeerzaag incl. L-BOXX voor €34,83 bij Toolstation (-85%)",
    "link": "https://nl.pepper.com/aanbiedingen/lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686",
@@ -205,6 +177,34 @@
    "saving": 197.37,
    "saving_eur": 197.37,
    "first_seen": "2026-12-09T20:42:58.037946+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/kurtka-puchowa-z-kapturem-adidas-terrex-multi-climawarm-80-kaczy-puch-20-piora-m-xxl-1413112",
+   "title": "Kurtka puchowa z kapturem adidas Terrex Multi Climawarm - 80% kaczy puch, 20% pióra (M-XXL)",
+   "link": "https://www.pepper.pl/promocje/kurtka-puchowa-z-kapturem-adidas-terrex-multi-climawarm-80-kaczy-puch-20-piora-m-xxl-1413112?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kurtka-puchowa-z-kapturem-adidas-terrex-multi-climawarm-80-kaczy-puch-20-piora-m-xxl-1413112",
+   "price": "220zł",
+   "currency": "zł",
+   "merchant": "BestSecret",
+   "image": "https://static.pepper.pl/threads/raw/q4LUB/1413112_1/re/150x150/qt/55/1413112_1.jpg",
+   "category": "Moda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 220.0,
+   "was_price": 1100.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-10T21:37:02+00:00",
+   "snippet": "220zł - BestSecret Informacje o produkcie i design * Model i marka: Lekka, pikowana kurtka puchowa z kapturem marki adidas (linia adidas TERREX), model Multi Light Down CLIMAWARM Hooded Jacket (kod producenta: JZ9969) w ",
+   "currency_code": "PLN",
+   "saving": 880.0,
+   "saving_eur": 197.33,
+   "first_seen": "2026-12-10T22:56:57.434646+00:00",
    "alerted": false
   },
   {
@@ -1246,63 +1246,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-08T00:57:44.277075+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/blad-cenowy-douglas-na-wszystko-50-zl-bez-mwz-rzeczy-do-50-zl-za-darmo-1410822",
-   "title": "BŁĄD CENOWY DOUGLAS NA WSZYSTKO (-50 zł bez MWZ, rzeczy do 50 zł za darmo)",
-   "link": "https://www.pepper.pl/promocje/blad-cenowy-douglas-na-wszystko-50-zl-bez-mwz-rzeczy-do-50-zl-za-darmo-1410822",
-   "price": "",
-   "currency": "zł",
-   "merchant": "Douglas",
-   "image": "https://static.pepper.pl/threads/raw/k0o2w/1410822_1/re/150x150/qt/55/1410822_1.jpg",
-   "category": "Zdrowie i uroda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": null,
-   "price_value": null,
-   "was_price": null,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-12-07T22:19:14+00:00",
-   "snippet": "Douglas Rozwinięcie poprzedniej wstawki z piankami Rituals — błąd działa znacznie szerzej i obejmuje cały asortyment Douglas , a nie tylko wybrane produkty. Kod ŚWIĘTA zamiast odjąć 50 zł od całego zamówienia, odejmuje 5",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-07T22:55:27.148677+00:00",
-   "alerted": true
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/5-pianek-rituals-blad-cenowy-1410801",
-   "title": "5 pianek rituals (błąd cenowy?)",
-   "link": "https://www.pepper.pl/promocje/5-pianek-rituals-blad-cenowy-1410801",
-   "price": "",
-   "currency": "zł",
-   "merchant": "Douglas",
-   "image": "https://static.pepper.pl/threads/raw/WgG9k/1410801_1/re/150x150/qt/55/1410801_1.jpg",
-   "category": "Zdrowie i uroda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 3057,
-   "discount": null,
-   "price_value": null,
-   "was_price": null,
-   "score": 80,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\"",
-    "3057° hot"
-   ],
-   "posted": "2026-12-07T21:39:22+00:00",
-   "snippet": "Douglas Do koszyka dodajecie 5 pianek do mycia rituals, następnie kod Święta i pięknie rabatuje na okrągłe 0 zł. Pewnie anulują, ale cóż szkodzi spróbować. Jeszcze l...",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-07T21:51:50.268477+00:00",
-   "alerted": true
   }
  ]
 }
