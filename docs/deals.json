@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:36:43.627346+00:00",
+ "updated": "2026-12-10T13:15:43.633232+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -358,7 +358,7 @@
    "category": "Gaming",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 189,
+   "temperature": 200,
    "discount": 90,
    "price_value": 8.49,
    "was_price": 84.99,
@@ -429,6 +429,62 @@
    "saving": 66.0,
    "saving_eur": 66.0,
    "first_seen": "2026-12-09T14:50:18.017292+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/now-up-to-85-off-levis-sale-extra-20-off-selected-lines-with-code-over-890-lines-new-lines-added-5061208",
+   "title": "Now Up to 85% Off Levis Sale + Extra 20% Off Selected lines With Code (Over 890 Lines, New Lines Added)",
+   "link": "https://www.hotukdeals.com/deals/now-up-to-85-off-levis-sale-extra-20-off-selected-lines-with-code-over-890-lines-new-lines-added-5061208?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=now-up-to-85-off-levis-sale-extra-20-off-selected-lines-with-code-over-890-lines-new-lines-added-5061208",
+   "price": "",
+   "currency": "£",
+   "merchant": "",
+   "image": "https://images.hotukdeals.com/threads/raw/fBcbN/5061208_1/re/150x150/qt/55/5061208_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 85,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-10T12:36:35+00:00",
+   "snippet": "Now Up to 85% Off Levis Sale + Extra 20% Off Selected lines With Code 20OFF Over 890 Lines, New Lines Added). Some absolute bargains and loads of sizes available. Examples below LEVI'S MEN'S DARK BLUE 555 RELAXED STRAIGH",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-10T13:15:43.633232+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/sammelthread-ps5-spiele-shooter-genre-im-angebot-update-10122026-2892904",
+   "title": "[Sammelthread] PS5 Spiele (Shooter Genre) im Angebot [Update 10.12.2026]",
+   "link": "https://www.mydealz.de/deals/sammelthread-ps5-spiele-shooter-genre-im-angebot-update-10122026-2892904?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-ps5-spiele-shooter-genre-im-angebot-update-10122026-2892904",
+   "price": "",
+   "currency": "€",
+   "merchant": "PlayStation",
+   "image": "https://static.mydealz.de/threads/raw/3PC7w/2892904_1/re/150x150/qt/55/2892904_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-10T12:41:24+00:00",
+   "snippet": "PlayStation Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 10.12.2026 - 13:59 Uhr Aktuell laufen im PlayStation Store wieder starke Angebote für PS5 (inkl. Cross",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-10T13:15:43.633232+00:00",
    "alerted": false
   },
   {
@@ -1105,34 +1161,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-07T13:44:23.984633+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/selection-de-couettes-en-duvet-haussling-et-balette-en-promotion-3480270",
-   "title": "Sélection de couettes en duvet Häussling et Balette en promotion",
-   "link": "https://www.dealabs.com/bons-plans/selection-de-couettes-en-duvet-haussling-et-balette-en-promotion-3480270",
-   "price": "",
-   "currency": "€",
-   "merchant": "Lidl",
-   "image": "https://static-pepper.dealabs.com/threads/raw/FY6k4/3480270_1/re/150x150/qt/55/3480270_1.jpg",
-   "category": "Maison & Habitat",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 73,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "73% off"
-   ],
-   "posted": "2026-12-07T12:06:34+00:00",
-   "snippet": "Lidl Sélection de couettes en duvet Häussling et Balette dès 53,99 € chez Lidl Neuf couettes garnies de duvet naturel, avec une housse en coton, pour toutes les saisons et du lit simple au grand lit. ️ Häussling d'été, 9",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-07T12:14:55.951512+00:00",
    "alerted": false
   }
  ]
