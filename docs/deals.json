@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:18:40.827958+00:00",
+ "updated": "2026-12-10T17:03:25.600818+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -429,6 +429,34 @@
    "saving": 66.0,
    "saving_eur": 66.0,
    "first_seen": "2026-12-09T14:50:18.017292+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852",
+   "title": "Zalando Lounge | Tot 76% korting op Columbia (kleding, schoenen & accessoires)",
+   "link": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852",
+   "price": "",
+   "currency": "€",
+   "merchant": "Lounge by Zalando",
+   "image": "https://static.pepper.com/threads/raw/kRFCc/431852_1/re/150x150/qt/55/431852_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 76,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "76% off"
+   ],
+   "posted": "2026-12-10T16:33:53+00:00",
+   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je nu tot 76% korting op kleding, schoenen en accessoires van Columbia. Combineer je bestelling met 10% extra korting met code 10GIFTING26 : Zalando Lounge : 10% extra korting (",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-10T17:03:25.600818+00:00",
    "alerted": false
   },
   {
@@ -1079,90 +1107,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-07T21:51:50.268477+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/steamvr-forever-festival-2026-pc-pcvr-meta-quest-2-meta-quest-3-meta-quest-pro-oculus-pc-steam-vr-431314",
-   "title": "SteamVR Forever Festival 2026 | PC | PCVR / Meta Quest 2 / Meta Quest 3 / Meta Quest Pro / Oculus PC | Steam VR",
-   "link": "https://nl.pepper.com/aanbiedingen/steamvr-forever-festival-2026-pc-pcvr-meta-quest-2-meta-quest-3-meta-quest-pro-oculus-pc-steam-vr-431314",
-   "price": "",
-   "currency": "€",
-   "merchant": "Steam",
-   "image": "https://static.pepper.com/threads/raw/33WK4/431314_1/re/150x150/qt/55/431314_1.jpg",
-   "category": "Gaming",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-07T16:05:38+00:00",
-   "snippet": "Steam Steam heeft het nieuwe VR Forever Festival gelanceerd, hier vind je Arizona Sunshine VR 2 • Ondersteuning: SteamVR, Quest, Rift, Rift S, Valve Index, WMR HP Reverb G2, HTC Vive, Vive Pro • Prijs: 39,99 € → 9,99 € (",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-07T17:02:07.237476+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-sneakers-voor-dames-en-heren-oa-adidas-new-balance-en-nike-431307",
-   "title": "Zalando Lounge | Tot 76% korting op sneakers voor dames en heren (o.a. Adidas, New Balance en Nike)",
-   "link": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-sneakers-voor-dames-en-heren-oa-adidas-new-balance-en-nike-431307",
-   "price": "",
-   "currency": "€",
-   "merchant": "Lounge by Zalando",
-   "image": "https://static.pepper.com/threads/raw/AyPn6/431307_1/re/150x150/qt/55/431307_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 202,
-   "discount": 76,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "76% off"
-   ],
-   "posted": "2026-12-07T19:55:27+00:00",
-   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je tot 76% korting op sneakers voor dames en heren. Je vindt hier merken als Adidas, ASICS, New Balance en Nike. Van sommige sneaker...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-07T15:59:03.223745+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/lampan-upp-till-76-rabatt-pa-julbelysning-22515",
-   "title": "Lampan - Upp till 76% rabatt på julbelysning",
-   "link": "https://www.pepperdeals.se/deals/lampan-upp-till-76-rabatt-pa-julbelysning-22515",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Lampan",
-   "image": "https://static.pepperdeals.se/threads/raw/7uKX6/22515_1/re/150x150/qt/55/22515_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 111,
-   "discount": 76,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "76% off"
-   ],
-   "posted": "2026-12-08T09:24:37+00:00",
-   "snippet": "Lampan För den som vill komplettera julbelysningen där hemma finns det just nu en hel del fynd att göra hos Lampan. På deras sida finns det 126 produkter med ...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-07T15:59:03.223745+00:00",
-   "alerted": false
   }
  ]
 }
