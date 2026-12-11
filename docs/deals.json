@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:09:37.631321+00:00",
+ "updated": "2026-12-11T21:23:09.849996+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -345,6 +345,34 @@
    "saving": 110.44,
    "saving_eur": 110.44,
    "first_seen": "2026-12-11T17:17:45.956583+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/vogue-jahresabo-95-2893826",
+   "title": "Vogue Jahresabo -95%",
+   "link": "https://www.mydealz.de/deals/vogue-jahresabo-95-2893826?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vogue-jahresabo-95-2893826",
+   "price": "4,90€",
+   "currency": "€",
+   "merchant": "PresseShop.news",
+   "image": "https://static.mydealz.de/threads/raw/TNAr5/2893826_1/re/150x150/qt/55/2893826_1.jpg",
+   "category": "Kultur & Freizeit",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 95,
+   "price_value": 4.9,
+   "was_price": 98.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "95% off"
+   ],
+   "posted": "2026-12-11T20:19:47+00:00",
+   "snippet": "4,90€ - PresseShop.news Guter Rabatt \" Als Leser der \"VOGUE\" erfahren Sie exklusiv, was in der Fashion-Welt gerade angesagt ist und bekommen außerdem nützliche Tipps für Bereiche wie Reisen, Wohnen, Kunst oder Wellness. ",
+   "currency_code": "EUR",
+   "saving": 93.1,
+   "saving_eur": 93.1,
+   "first_seen": "2026-12-11T21:23:09.849996+00:00",
    "alerted": false
   },
   {
@@ -1247,7 +1275,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/mango-outlet-tot-70-korting-op-truien-en-vesten-voor-heren-431816",
    "title": "Mango Outlet | Tot 70% korting op truien en vesten voor heren",
-   "link": "https://nl.pepper.com/aanbiedingen/mango-outlet-tot-70-korting-op-truien-en-vesten-voor-heren-431816?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mango-outlet-tot-70-korting-op-truien-en-vesten-voor-heren-431816",
+   "link": "https://nl.pepper.com/aanbiedingen/mango-outlet-tot-70-korting-op-truien-en-vesten-voor-heren-431816?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mango-outlet-tot-70-korting-op-truien-en-vesten-voor-heren-431816",
    "price": "",
    "currency": "€",
    "merchant": "Mango Outlet",
@@ -1255,7 +1283,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 101,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1264,8 +1292,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-10T13:41:25+00:00",
-   "snippet": "Mango Outlet Bij Mango Outlet krijg je tot 70% korting op vesten en truien voor heren. Een goed moment om je wintergarderobe aan te vullen! Bekijk hier het aanbod. Voorbeelden: Donkergrijze trui van stretch jersey met st",
+   "posted": "2026-12-11T21:13:41+00:00",
+   "snippet": "Mango Outlet Bij Mango Outlet krijg je tot 70% korting op vesten en truien voor heren. Een goed moment om je wintergarderobe aan te vullen! Bekijk <a href=\"https://...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1609,63 +1637,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-08T22:52:25.095552+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-33-descuentos-del-84-al-50-como-nuevo-y-muy-bueno-2108371",
-   "title": "Selección Cazachollos Amazon Segunda Mano 33 (Descuentos del 84% al 50% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-33-descuentos-del-84-al-50-como-nuevo-y-muy-bueno-2108371",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/zakmj/2108371_1/re/150x150/qt/55/2108371_1.jpg",
-   "category": "Electrónica",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 314,
-   "discount": 84,
-   "price_value": null,
-   "was_price": null,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "84% off",
-    "314° hot"
-   ],
-   "posted": "2026-12-08T20:05:29+00:00",
-   "snippet": "Amazon ¡Nueva entrega #33 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -84% hasta el -50%! Guía rápida de comp...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-08T20:48:38.435165+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/makro-duiven-70-korting-op-sint-snoepgoed-431505",
-   "title": "Makro (duiven) 70% korting op sint snoepgoed",
-   "link": "https://nl.pepper.com/aanbiedingen/makro-duiven-70-korting-op-sint-snoepgoed-431505",
-   "price": "",
-   "currency": "€",
-   "merchant": "Makro",
-   "image": "https://static.pepper.com/threads/raw/LNxT0/431505_1/re/150x150/qt/55/431505_1.jpg",
-   "category": "Boodschappen",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 206,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-08T21:23:06+00:00",
-   "snippet": "Makro Op grootverpakkingen pepernoten maar ook suikerwerk en chocolade",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-08T20:48:38.435165+00:00",
-   "alerted": false
   }
  ]
 }
