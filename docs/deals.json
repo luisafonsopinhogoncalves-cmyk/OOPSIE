@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:18:27.944300+00:00",
+ "updated": "2026-12-11T14:12:20.093107+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -93,34 +93,6 @@
    "saving": 1326.36,
    "saving_eur": 1326.36,
    "first_seen": "2026-12-08T14:13:55.305848+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/lyko-lovables-the-jingle-ladies-kit-85-rabatt-22540",
-   "title": "Lyko Lovables The Jingle Ladies Kit - 85% rabatt",
-   "link": "https://www.pepperdeals.se/deals/lyko-lovables-the-jingle-ladies-kit-85-rabatt-22540",
-   "price": "599kr",
-   "currency": "kr",
-   "merchant": "Lyko",
-   "image": "https://static.pepperdeals.se/threads/raw/n7O7n/22540_1/re/150x150/qt/55/22540_1.jpg",
-   "category": "Hälsa & Skönhet",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 85,
-   "price_value": 599.0,
-   "was_price": 3993.33,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-12-08T12:40:32+00:00",
-   "snippet": "599kr - Lyko Lyko har precis släppt sitt nya Lyko Lovables The Jingle Ladies Kit för 599 kr. Den röda necessären innehåller 16 skönhetsprodukter till ett sammanlagt värde av cirka 4 038 kr, vilket motsvarar en besparing ",
-   "currency_code": "SEK",
-   "saving": 3394.33,
-   "saving_eur": 302.22,
-   "first_seen": "2026-12-08T12:49:36.415479+00:00",
    "alerted": false
   },
   {
@@ -628,9 +600,93 @@
    "alerted": false
   },
   {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-bench-y-scotch-soda-en-prive-by-zalando-camisetas-sudaderas-shorts-chaquetas-y-zapatillas-hasta-78-desde-11-eur-2112130",
+   "title": "Recopilación Bench y Scotch & Soda en Privé by Zalando: camisetas, sudaderas, shorts, chaquetas y zapatillas (hasta -78 %, desde 11 €)",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-bench-y-scotch-soda-en-prive-by-zalando-camisetas-sudaderas-shorts-chaquetas-y-zapatillas-hasta-78-desde-11-eur-2112130?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-bench-y-scotch-soda-en-prive-by-zalando-camisetas-sudaderas-shorts-chaquetas-y-zapatillas-hasta-78-desde-11-eur-2112130",
+   "price": "",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/yQrnA/2112130_1/re/150x150/qt/55/2112130_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 78,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "78% off"
+   ],
+   "posted": "2026-12-11T13:50:52+00:00",
+   "snippet": "Privé by Zalando Campaña de Bench y Scotch & Soda en Privé by Zalando con descuentos de hasta el 78 % sobre el PVP indicado por Privé: camisetas, jerséis, sudaderas, chaquetas, pantalones y zapatillas, ordenados del artí",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T14:12:20.093107+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-melvin-hamilton-en-prive-by-zalando-zapatillas-zapatos-de-vestir-sandalias-y-bailarinas-hasta-72-desde-5290-eur-2112120",
+   "title": "Recopilación Melvin & Hamilton en Privé by Zalando: zapatillas, zapatos de vestir, sandalias y bailarinas (hasta -72 %, desde 52,90 €)",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-melvin-hamilton-en-prive-by-zalando-zapatillas-zapatos-de-vestir-sandalias-y-bailarinas-hasta-72-desde-5290-eur-2112120?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-melvin-hamilton-en-prive-by-zalando-zapatillas-zapatos-de-vestir-sandalias-y-bailarinas-hasta-72-desde-5290-eur-2112120",
+   "price": "",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/AtMAC/2112120_1/re/150x150/qt/55/2112120_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 72,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "72% off"
+   ],
+   "posted": "2026-12-11T13:32:29+00:00",
+   "snippet": "Privé by Zalando Campaña de Melvin & Hamilton en Privé by Zalando con descuentos de hasta el 72 % sobre el PVP indicado por Privé: zapatillas, zapatos de vestir, zapatos sin cordones, sandalias, bailarinas y náuticos, or",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T14:12:20.093107+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/outnorth-julrea-pa-utvalda-produkter-med-upp-till-85-rabatt-minst-kop-av-2-produkter-22616",
+   "title": "Outnorth • Julrea på utvalda produkter! Med upp till 85% Rabatt (vid köp av 2)",
+   "link": "https://www.pepperdeals.se/deals/outnorth-julrea-pa-utvalda-produkter-med-upp-till-85-rabatt-minst-kop-av-2-produkter-22616?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=outnorth-julrea-pa-utvalda-produkter-med-upp-till-85-rabatt-minst-kop-av-2-produkter-22616",
+   "price": "",
+   "currency": "kr",
+   "merchant": "",
+   "image": "https://static.pepperdeals.se/threads/raw/9SzZq/22616_1/re/150x150/qt/55/22616_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 85,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-11T12:27:23+00:00",
+   "snippet": "Kampanjen innehåller utvalda produkter med sänkt pris samt produkter märkta med \"kod\". Kodrabatt gäller vid köp av minst 2 produkter. Giltigt t.o.m. 2026.12.21",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T14:12:20.093107+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984",
    "title": "Selección Cazachollos Amazon Segunda Mano 36 (Descuentos del 83% al 40% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984",
    "price": "",
    "currency": "€",
    "merchant": "Amazon",
@@ -638,7 +694,7 @@
    "category": "Electrónica",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 250,
    "discount": 83,
    "price_value": null,
    "was_price": null,
@@ -647,8 +703,8 @@
    "reasons": [
     "83% off"
    ],
-   "posted": "2026-12-11T11:50:57+00:00",
-   "snippet": "Amazon ¡Nueva entrega #36 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -83% hasta el -40%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "posted": "2026-12-11T13:33:13+00:00",
+   "snippet": "Amazon ¡Nueva entrega #36 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -83% hasta el -40%! Guía rápida de comp...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -713,7 +769,7 @@
   },
   {
    "id": "https://www.pepperdeals.se/deals/matsmart-sista-minuten-rea-upp-till-80-rabatt-22615",
-   "title": "Matsmart • Sista-minuten-rea Upp till 80% Rabatt!",
+   "title": "Matsmart • Sista-minuten-rea Upp till 80% Rabatt",
    "link": "https://www.pepperdeals.se/deals/matsmart-sista-minuten-rea-upp-till-80-rabatt-22615?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=matsmart-sista-minuten-rea-upp-till-80-rabatt-22615",
    "price": "",
    "currency": "kr",
@@ -1442,34 +1498,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-08T17:38:20.483967+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/nattrea-hos-matsmart-allt-for-1-9kr-med-upp-till-90-rabatt-22533",
-   "title": "Nattrea hos Matsmart – allt för 1–9kr med upp till 90 % rabatt",
-   "link": "https://www.pepperdeals.se/deals/nattrea-hos-matsmart-allt-for-1-9kr-med-upp-till-90-rabatt-22533",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Matsmart",
-   "image": "https://static.pepperdeals.se/threads/raw/3xEAc/22533_1/re/150x150/qt/55/22533_1.jpg",
-   "category": "Mat & Livsmedel",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-08T11:55:22+00:00",
-   "snippet": "Matsmart Just nu pågår en nattrea hos Matsmart där allt i kampanjen kostar mellan 1 och 9 kr, med rabatter på upp till 90%. Det finns bland annat mat, snacks, dryck och mycket annat att välja mellan. Ett bra tillfälle at",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-08T12:49:36.415479+00:00",
-   "alerted": false
   }
  ]
 }
