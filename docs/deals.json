@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:12:20.093107+00:00",
+ "updated": "2026-12-11T15:51:01.064572+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -64,35 +64,6 @@
    "saving": 1595.76,
    "saving_eur": 1913.61,
    "first_seen": "2026-12-10T00:22:07.835752+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.preisjaeger.at/deals/remus-auspuffanlagen-374133",
-   "title": "Remus Auspuffanlagen -70%",
-   "link": "https://www.preisjaeger.at/deals/remus-auspuffanlagen-374133",
-   "price": "568,44€",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.preisjaeger.at/threads/raw/nXfJ8/374133_1/re/150x150/qt/55/374133_1.jpg",
-   "category": "Auto & Motorrad",
-   "source": "Preisjaeger",
-   "country": "Austria",
-   "temperature": 401,
-   "discount": 70,
-   "price_value": 568.44,
-   "was_price": 1894.8,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "70% off",
-    "401° hot"
-   ],
-   "posted": "2026-12-08T16:06:36+00:00",
-   "snippet": "568,44€ Hallo zusammen Ich darf meinen ersten Deal erstellen und den Fokus direkt auf eure Rohre richten. Bei Remus gibt es aktuell bis 31.12.2026 auf ...",
-   "currency_code": "EUR",
-   "saving": 1326.36,
-   "saving_eur": 1326.36,
-   "first_seen": "2026-12-08T14:13:55.305848+00:00",
    "alerted": false
   },
   {
@@ -483,7 +454,7 @@
    "snippet": "329kr - Boozt.com 70% rabatt på adidas takewondo skor nu hos boozt Rabatten gäller när du handlar minst 2 varor för 699 kr eller mer. Kampanjen varar från 2026-12-...",
    "currency_code": "SEK",
    "saving": 767.67,
-   "saving_eur": 68.09,
+   "saving_eur": 68.06,
    "first_seen": "2026-12-10T04:10:10.586875+00:00",
    "alerted": false
   },
@@ -597,6 +568,62 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/now-up-to-70-off-liverpool-fc-store-sale-extra-10-off-for-red-members-including-202627-season-5062332",
+   "title": "Now Up to 70% Off Liverpool FC Store Sale + Extra 10% Off For Red Members (Including 2026/27 Season)",
+   "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-liverpool-fc-store-sale-extra-10-off-for-red-members-including-202627-season-5062332?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=now-up-to-70-off-liverpool-fc-store-sale-extra-10-off-for-red-members-including-202627-season-5062332",
+   "price": "",
+   "currency": "£",
+   "merchant": "Liverpool FC",
+   "image": "https://images.hotukdeals.com/threads/raw/mXuNA/5062332_1/re/150x150/qt/55/5062332_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-11T15:45:18+00:00",
+   "snippet": "Liverpool FC Now Up to 70% Off Liverpool FC Store Sale + Extra 10% Off For Red Members (Including 2026/27 Season) Examples below LFC Adults Fairisle Christmas Jumper Was £38 Now £19 (£17.10 Red Members) LFC Mens Windbrea",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T15:51:01.064572+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-hackett-london-y-lyle-scott-en-prive-by-zalando-chaquetas-pantalones-camisas-y-abrigos-hasta-79-desde-2990-eur-2112238",
+   "title": "Recopilación Hackett London y Lyle & Scott en Privé by Zalando: chaquetas, pantalones, camisas y abrigos (hasta -79 %, desde 29,90 €)",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-hackett-london-y-lyle-scott-en-prive-by-zalando-chaquetas-pantalones-camisas-y-abrigos-hasta-79-desde-2990-eur-2112238?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-hackett-london-y-lyle-scott-en-prive-by-zalando-chaquetas-pantalones-camisas-y-abrigos-hasta-79-desde-2990-eur-2112238",
+   "price": "",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/aHSqh/2112238_1/re/150x150/qt/55/2112238_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 79,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "79% off"
+   ],
+   "posted": "2026-12-11T15:24:39+00:00",
+   "snippet": "Privé by Zalando Campaña de Hackett London y Lyle & Scott en Privé by Zalando con descuentos de hasta el 79 % sobre el PVP indicado por Privé: vaqueros, pantalones, camisas, sudaderas, chalecos, chaquetas, polo, american",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T15:51:01.064572+00:00",
    "alerted": false
   },
   {
@@ -750,7 +777,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 111,
+   "temperature": 116,
    "discount": 85,
    "price_value": null,
    "was_price": null,
