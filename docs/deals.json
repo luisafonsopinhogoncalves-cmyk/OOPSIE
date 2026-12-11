@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:04:47.369154+00:00",
+ "updated": "2026-12-11T10:52:14.279338+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -628,6 +628,34 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/sacha-sale-tot-70-korting-op-sneakers-laarzen-en-clogs-voor-dames-431967",
+   "title": "Sacha sale: tot 70% korting op sneakers, laarzen en clogs voor dames",
+   "link": "https://nl.pepper.com/aanbiedingen/sacha-sale-tot-70-korting-op-sneakers-laarzen-en-clogs-voor-dames-431967?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sacha-sale-tot-70-korting-op-sneakers-laarzen-en-clogs-voor-dames-431967",
+   "price": "",
+   "currency": "€",
+   "merchant": "Sacha",
+   "image": "https://static.pepper.com/threads/raw/sNJnr/431967_1/re/150x150/qt/55/431967_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-11T10:22:32+00:00",
+   "snippet": "Sacha Sacha heeft zijn wintersale online gezet: ruim 500 damesschoenen in de aanbieding, en bijna de helft heeft 60% korting of meer. De beige suède sneakers kosten nu €36 in plaats van €120 , en de beige suède cowboylaa",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T10:52:14.279338+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
    "title": "Upp till 85% rabatt på utvalda varor hos Intersport! Fynda från 25kr",
    "link": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
@@ -862,7 +890,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 121,
+   "temperature": 120,
    "discount": 76,
    "price_value": null,
    "was_price": null,
