@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:52:14.279338+00:00",
+ "updated": "2026-12-11T12:18:27.944300+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -13,7 +13,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/bioshock-the-collection-pc-steam-key-5061719",
    "title": "BioShock The Collection (PC / Steam Key)",
-   "link": "https://www.hotukdeals.com/deals/bioshock-the-collection-pc-steam-key-5061719?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bioshock-the-collection-pc-steam-key-5061719",
+   "link": "https://www.hotukdeals.com/deals/bioshock-the-collection-pc-steam-key-5061719?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=bioshock-the-collection-pc-steam-key-5061719",
    "price": "£4.99",
    "currency": "£",
    "merchant": "Loaded",
@@ -21,7 +21,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 119,
    "discount": 88,
    "price_value": 4.99,
    "was_price": 3999.88,
@@ -30,8 +30,8 @@
    "reasons": [
     "88% off"
    ],
-   "posted": "2026-12-11T00:19:04+00:00",
-   "snippet": "£4.99 - Loaded £4.99, was £39.99, 88% OFF All 3 games and add-ons BioShock: The Collection includes the base game, all single-player content and all single-player add-on content. BioShock Remastered BioShock 2 Remastered",
+   "posted": "2026-12-11T12:10:26+00:00",
+   "snippet": "£4.99 - Loaded £4.99, was £39.99, 88% OFF All 3 games and add-ons BioShock: The Collection includes the base g...",
    "currency_code": "GBP",
    "saving": 3994.89,
    "saving_eur": 4789.0,
@@ -490,7 +490,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
    "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
-   "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
+   "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
    "price": "329kr",
    "currency": "kr",
    "merchant": "Boozt.com",
@@ -628,6 +628,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984",
+   "title": "Selección Cazachollos Amazon Segunda Mano 36 (Descuentos del 83% al 40% · Como Nuevo y Muy Bueno)",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984",
+   "price": "",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/6o7my/2111984_1/re/150x150/qt/55/2111984_1.jpg",
+   "category": "Electrónica",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 83,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "83% off"
+   ],
+   "posted": "2026-12-11T11:50:57+00:00",
+   "snippet": "Amazon ¡Nueva entrega #36 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -83% hasta el -40%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T12:18:27.944300+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/sacha-sale-tot-70-korting-op-sneakers-laarzen-en-clogs-voor-dames-431967",
    "title": "Sacha sale: tot 70% korting op sneakers, laarzen en clogs voor dames",
    "link": "https://nl.pepper.com/aanbiedingen/sacha-sale-tot-70-korting-op-sneakers-laarzen-en-clogs-voor-dames-431967?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sacha-sale-tot-70-korting-op-sneakers-laarzen-en-clogs-voor-dames-431967",
@@ -658,7 +686,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
    "title": "Upp till 85% rabatt på utvalda varor hos Intersport! Fynda från 25kr",
-   "link": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
+   "link": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
    "price": "",
    "currency": "kr",
    "merchant": "Intersport",
@@ -666,7 +694,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 111,
    "discount": 85,
    "price_value": null,
    "was_price": null,
@@ -675,8 +703,8 @@
    "reasons": [
     "85% off"
    ],
-   "posted": "2026-12-11T08:07:06+00:00",
-   "snippet": "Intersport Reatips hos Intersport! Just nu är det upp till 85 % rabatt på massor av utvalda varor – med priser från otroliga 25 kr! Perfekt läge att uppdatera träningsgarderoben eller fynda julklappar. Passa på innan sto",
+   "posted": "2026-12-11T12:06:04+00:00",
+   "snippet": "Intersport Reatips hos Intersport! Just nu är det upp till 85 % rabatt på massor av utvalda varor – med priser från otroliga 25 kr! Perfekt läge att ...",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
@@ -686,7 +714,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/matsmart-sista-minuten-rea-upp-till-80-rabatt-22615",
    "title": "Matsmart • Sista-minuten-rea Upp till 80% Rabatt!",
-   "link": "https://www.pepperdeals.se/deals/matsmart-sista-minuten-rea-upp-till-80-rabatt-22615",
+   "link": "https://www.pepperdeals.se/deals/matsmart-sista-minuten-rea-upp-till-80-rabatt-22615?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=matsmart-sista-minuten-rea-upp-till-80-rabatt-22615",
    "price": "",
    "currency": "kr",
    "merchant": "Matsmart",
@@ -714,7 +742,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
    "title": "Lekmer - Vinter-Rea upp till 72% Rabatt + 16% EXTRA på utvalda produkter!",
-   "link": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
+   "link": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
    "price": "",
    "currency": "kr",
    "merchant": "Lekmer",
@@ -742,7 +770,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
    "title": "Gina Tricot • Outlet All Rea 70% Rabatt! Över 130 Artiklar",
-   "link": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
+   "link": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
    "price": "",
    "currency": "kr",
    "merchant": "Gina Tricot",
@@ -770,7 +798,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/oob-helgklipp-80-rabatt-pa-ljusslingor-22602",
    "title": "ÖoB - Helgklipp! 80% rabatt på ljusslingor",
-   "link": "https://www.pepperdeals.se/deals/oob-helgklipp-80-rabatt-pa-ljusslingor-22602",
+   "link": "https://www.pepperdeals.se/deals/oob-helgklipp-80-rabatt-pa-ljusslingor-22602?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=oob-helgklipp-80-rabatt-pa-ljusslingor-22602",
    "price": "",
    "currency": "kr",
    "merchant": "ÖoB",
@@ -778,7 +806,7 @@
    "category": "Hem & Inredning",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 103,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -787,7 +815,7 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-10T23:10:05+00:00",
+   "posted": "2026-12-11T12:05:59+00:00",
    "snippet": "ÖoB Helgklipp! 80% rabatt på ljusslingor Gäller endast fredag-söndag! Exempel:",
    "currency_code": "SEK",
    "saving": null,
@@ -854,7 +882,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/lampan-upp-till-76-rabatt-pa-julbelysning-22515",
    "title": "Lampan - Upp till 76% rabatt på julbelysning",
-   "link": "https://www.pepperdeals.se/deals/lampan-upp-till-76-rabatt-pa-julbelysning-22515",
+   "link": "https://www.pepperdeals.se/deals/lampan-upp-till-76-rabatt-pa-julbelysning-22515?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lampan-upp-till-76-rabatt-pa-julbelysning-22515",
    "price": "",
    "currency": "kr",
    "merchant": "Lampan",
@@ -890,7 +918,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 120,
+   "temperature": 125,
    "discount": 76,
    "price_value": null,
    "was_price": null,
@@ -1079,7 +1107,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589",
    "title": "Mango Outlet • Mer Än 70% Rabatt För Kvinnor! Fynda från 19kr",
-   "link": "https://www.pepperdeals.se/deals/mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589",
+   "link": "https://www.pepperdeals.se/deals/mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589",
    "price": "",
    "currency": "kr",
    "merchant": "Mango Outlet",
@@ -1087,7 +1115,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 103,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1096,8 +1124,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-10T05:11:29+00:00",
-   "snippet": "Mango Outlet Upptäck utvalda damplagg till kraftigt nedsatta priser – från vardagsfavoriter till festligare alternativ som klänningar och skjortor. Ett smidigt tillfälle att uppdatera garderoben med Mango Outlet-plagg ti",
+   "posted": "2026-12-11T12:05:55+00:00",
+   "snippet": "Mango Outlet Upptäck utvalda damplagg till kraftigt nedsatta priser – från vardagsfavoriter till festligare alternativ som klänningar och skjortor. Ett smidigt tillfälle att...",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
@@ -1107,7 +1135,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
    "title": "Elon • Jul kampanj - Upp till 75% Rabatt! Fynda från Elektronik, TV, hörlurar, hushållsprylar",
-   "link": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
+   "link": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
    "price": "",
    "currency": "kr",
    "merchant": "ELON",
@@ -1221,7 +1249,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567",
    "title": "Ditur • Xmas Sale är här! Superrea Upp till 89% Rabatt",
-   "link": "https://www.pepperdeals.se/deals/ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567",
+   "link": "https://www.pepperdeals.se/deals/ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567",
    "price": "",
    "currency": "kr",
    "merchant": "Ditur",
@@ -1277,7 +1305,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560",
    "title": "Upp till 81 % rabatt, Julklappsfynd under 100 kr hos 24.se",
-   "link": "https://www.pepperdeals.se/deals/upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560",
+   "link": "https://www.pepperdeals.se/deals/upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560",
    "price": "",
    "currency": "kr",
    "merchant": "24.se",
