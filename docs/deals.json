@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:08:44.581567+00:00",
+ "updated": "2026-12-11T09:04:47.369154+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -460,6 +460,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-sorel-y-pajar-en-prive-by-zalando-botas-botines-zapatillas-pantuflas-y-zuecos-hasta-76-desde-2190-eur-2111662",
+   "title": "Recopilación Sorel y Pajar en Privé by Zalando: botas, botines, zapatillas, pantuflas y zuecos (hasta -76 %, desde 21,90 €)",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-sorel-y-pajar-en-prive-by-zalando-botas-botines-zapatillas-pantuflas-y-zuecos-hasta-76-desde-2190-eur-2111662?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-sorel-y-pajar-en-prive-by-zalando-botas-botines-zapatillas-pantuflas-y-zuecos-hasta-76-desde-2190-eur-2111662",
+   "price": "21,90€",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/HTrXX/2111662_1/re/150x150/qt/55/2111662_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 76,
+   "price_value": 21.9,
+   "was_price": 91.25,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "76% off"
+   ],
+   "posted": "2026-12-11T09:02:10+00:00",
+   "snippet": "21,90€ - Privé by Zalando Campaña de Sorel y Pajar en Privé by Zalando con descuentos de hasta el 76 % sobre el PVP indicado por Privé: botas, botines, zapatillas, pantuflas, zuecos y sandalias, ordenados del artículo má",
+   "currency_code": "EUR",
+   "saving": 69.35,
+   "saving_eur": 69.35,
+   "first_seen": "2026-12-11T09:04:47.369154+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
    "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
    "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
@@ -597,6 +625,34 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
+   "title": "Upp till 85% rabatt på utvalda varor hos Intersport! Fynda från 25kr",
+   "link": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Intersport",
+   "image": "https://static.pepperdeals.se/threads/raw/4oBbU/22620_1/re/150x150/qt/55/22620_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 85,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-11T08:07:06+00:00",
+   "snippet": "Intersport Reatips hos Intersport! Just nu är det upp till 85 % rabatt på massor av utvalda varor – med priser från otroliga 25 kr! Perfekt läge att uppdatera träningsgarderoben eller fynda julklappar. Passa på innan sto",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T09:04:47.369154+00:00",
    "alerted": false
   },
   {
@@ -806,7 +862,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 115,
+   "temperature": 121,
    "discount": 76,
    "price_value": null,
    "was_price": null,
