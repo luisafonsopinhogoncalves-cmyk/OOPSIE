@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:44:16.907132+00:00",
+ "updated": "2026-12-11T20:09:37.631321+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -597,6 +597,34 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/gog-winter-sale-hasta-90-kingdom-come-ii-final-fantasy-xii-cyberpunk-2077-fallout-metro-doom-tomb-raider-blasphemous-y-mas-2112206",
+   "title": "GOG Winter Sale (hasta -90%): Kingdom Come II, Final Fantasy XII, Fallout, DOOM, Disco Elysium, Control, Warhammer 40K y más",
+   "link": "https://www.chollometro.com/ofertas/gog-winter-sale-hasta-90-kingdom-come-ii-final-fantasy-xii-cyberpunk-2077-fallout-metro-doom-tomb-raider-blasphemous-y-mas-2112206?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gog-winter-sale-hasta-90-kingdom-come-ii-final-fantasy-xii-cyberpunk-2077-fallout-metro-doom-tomb-raider-blasphemous-y-mas-2112206",
+   "price": "",
+   "currency": "€",
+   "merchant": "GOG.COM",
+   "image": "https://static.chollometro.com/threads/raw/YUZR6/2112206_1/re/150x150/qt/55/2112206_1.jpg",
+   "category": "Juguetes, familia e hijos",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": 248,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-11T19:02:12+00:00",
+   "snippet": "GOG.COM GOG está celebrando su Winter Sale con miles de juegos rebajados, incluyendo grandes RPG, aventuras, estrategia, clásicos y bastantes novedades que acaban de...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T20:09:37.631321+00:00",
    "alerted": false
   },
   {
