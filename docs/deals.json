@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:56:57.434646+00:00",
+ "updated": "2026-12-11T00:03:49.332672+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -488,6 +488,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315",
+   "title": "Recopilación Napapijri en Privé by Zalando: camisetas, polos, camisas, sudaderas y chaquetas (hasta -79 %, desde 14,50 €)",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315",
+   "price": "14,50€",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/XfGQB/2111315_1/re/150x150/qt/55/2111315_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 79,
+   "price_value": 14.5,
+   "was_price": 69.05,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "79% off"
+   ],
+   "posted": "2026-12-10T23:52:40+00:00",
+   "snippet": "14,50€ - Privé by Zalando Campaña de Napapijri en Privé by Zalando con descuentos de hasta el 79 % sobre el PVP indicado por Privé: camisetas, polos, camisas, sudaderas, jersey, pantalones y chaquetas, ordenados del artí",
+   "currency_code": "EUR",
+   "saving": 54.55,
+   "saving_eur": 54.55,
+   "first_seen": "2026-12-11T00:03:49.332672+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.dealabs.com/bons-plans/capsules-lave-vaisselle-finish-ultimate-3483223",
    "title": "2 Paquets de 57 Capsules lave vaisselle Finish Ultimate",
    "link": "https://www.dealabs.com/bons-plans/capsules-lave-vaisselle-finish-ultimate-3483223?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=capsules-lave-vaisselle-finish-ultimate-3483223",
@@ -535,7 +563,7 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-10T19:10:45+00:00",
+   "posted": "2026-12-10T23:10:05+00:00",
    "snippet": "ÖoB Helgklipp! 80% rabatt på ljusslingor Gäller endast fredag-söndag! Exempel:",
    "currency_code": "SEK",
    "saving": null,
