@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:17:45.956583+00:00",
+ "updated": "2026-12-11T18:44:16.907132+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -95,34 +95,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepper.pl/promocje/lidl-sosy-heinz-blad-cenowy-1411424",
-   "title": "Lidl - sosy HEINZ - blad cenowy",
-   "link": "https://www.pepper.pl/promocje/lidl-sosy-heinz-blad-cenowy-1411424",
-   "price": "1,57zł",
-   "currency": "zł",
-   "merchant": "",
-   "image": "https://static.pepper.pl/threads/raw/uPYB4/1411424_1/re/150x150/qt/55/1411424_1.jpg",
-   "category": "Artykuły spożywcze",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 100,
-   "price_value": 1.57,
-   "was_price": 1100.0,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-12-08T18:32:59+00:00",
-   "snippet": "1,57zł Błąd cenowy - sosy Heinz - lokalizacja Komorniki - uwaga, nie wszystkie sosy w tej cenie. Data ważności luty 2027",
-   "currency_code": "PLN",
-   "saving": 1098.43,
-   "saving_eur": 246.93,
-   "first_seen": "2026-12-08T18:35:38.824631+00:00",
-   "alerted": true
-  },
-  {
    "id": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
    "title": "Flash Furniture Vilstol & Fotpall i konstläder – 79% rabatt",
    "link": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
@@ -189,14 +161,15 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 234,
+   "temperature": 311,
    "discount": 80,
    "price_value": 220.0,
    "was_price": 1100.0,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "80% off"
+    "80% off",
+    "311° hot"
    ],
    "posted": "2026-12-11T16:21:31+00:00",
    "snippet": "220zł - BestSecret Informacje o produkcie i design * Model i marka: Lekka, pikowana kurtka puchowa z kapturem marki adidas (linia adidas TERREX), model Multi Light Down CLIM...",
@@ -624,6 +597,34 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/now-up-to-70-off-jewellery-sale-extra-20-off-with-code-including-kate-spade-over-7000-lines-5061198",
+   "title": "Now Up to 70% Off Jewellery Sale + Extra 20% Off With Code (Including Kate Spade, Over 7000 Lines)",
+   "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-jewellery-sale-extra-20-off-with-code-including-kate-spade-over-7000-lines-5061198?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=now-up-to-70-off-jewellery-sale-extra-20-off-with-code-including-kate-spade-over-7000-lines-5061198",
+   "price": "",
+   "currency": "£",
+   "merchant": "Secret Sales",
+   "image": "https://images.hotukdeals.com/threads/raw/HuHQw/5061198_1/re/150x150/qt/55/5061198_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 116,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-11T17:45:37+00:00",
+   "snippet": "Secret Sales Now Up to 70% Off Jewellery Sale + Extra 20% Off With Code SAVE20 (Including Kate Spade, Over 7000 Lines) Example...",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T18:44:16.907132+00:00",
    "alerted": false
   },
   {
@@ -1637,34 +1638,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-08T20:48:38.435165+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/pc-wraith-185-gaming-pc-ryzen-7-7800x3d-rtx-5070-12gb-16gb-ram-1tb-ssd-4k-gaming-1411389",
-   "title": "PC - Wraith 185 Gaming PC - Ryzen 7 7800X3D RTX 5070 12GB 16GB RAM 1TB SSD - BŁĄD CENOWY?",
-   "link": "https://www.pepper.pl/promocje/pc-wraith-185-gaming-pc-ryzen-7-7800x3d-rtx-5070-12gb-16gb-ram-1tb-ssd-4k-gaming-1411389",
-   "price": "2 349zł",
-   "currency": "zł",
-   "merchant": "Sports Direct",
-   "image": "https://static.pepper.pl/threads/raw/dyS6p/1411389_1/re/150x150/qt/55/1411389_1.jpg",
-   "category": "Gaming",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": null,
-   "price_value": 2349.0,
-   "was_price": null,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-12-08T17:32:00+00:00",
-   "snippet": "2 349zł - Sports Direct BŁĄD CENOWY ? Specyfikacja produktu: Procesor AMD Ryzen 7 7800X3D Karta graficzna NVIDIA GeForce RTX 5070 Obsługa ray tracingu i DLSS Przeznaczony do gier w 1440p na ustawieniach ultra i w 4K Skła",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-08T17:38:20.483967+00:00",
-   "alerted": true
   }
  ]
 }
