@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:54:59.303314+00:00",
+ "updated": "2026-12-11T03:31:27.564600+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -526,7 +526,7 @@
    "category": "Moda y accesorios",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 181,
+   "temperature": 211,
    "discount": 79,
    "price_value": 14.5,
    "was_price": 69.05,
@@ -569,6 +569,62 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
+   "title": "Lekmer - Vinter-Rea upp till 72% Rabatt + 16% EXTRA på utvalda produkter!",
+   "link": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Lekmer",
+   "image": "https://static.pepperdeals.se/threads/raw/mknMm/22521_1/re/150x150/qt/55/22521_1.jpg",
+   "category": "Familj & Barn",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 141,
+   "discount": 72,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "72% off"
+   ],
+   "posted": "2026-12-08T11:52:55+00:00",
+   "snippet": "Lekmer 16% EXTRA på utvalda produkter med koden FINAL16. Gäller 26 november–10 december 2026 på produkter märkta med erbjudandet. Minsta ordervärde 399 kr. Rabatte...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T03:31:27.564600+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
+   "title": "Gina Tricot • Outlet All Rea 70% Rabatt! Över 130 Artiklar",
+   "link": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Gina Tricot",
+   "image": "https://static.pepperdeals.se/threads/raw/DLlvF/22523_1/re/150x150/qt/55/22523_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 118,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-08T09:24:41+00:00",
+   "snippet": "Gina Tricot Kan inte kombineras med andra erbjudanden och rabatter.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T03:31:27.564600+00:00",
    "alerted": false
   },
   {
