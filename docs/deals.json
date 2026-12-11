@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:19:09.495143+00:00",
+ "updated": "2026-12-11T07:08:44.581567+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -121,6 +121,34 @@
    "saving": 3394.33,
    "saving_eur": 302.22,
    "first_seen": "2026-12-08T12:49:36.415479+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/selection-darticle-maje-en-promotion-exemple-robe-fuschia-3483382",
+   "title": "Selection d’article Maje en promotion, exemple Robe Fuschia",
+   "link": "https://www.dealabs.com/bons-plans/selection-darticle-maje-en-promotion-exemple-robe-fuschia-3483382?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=selection-darticle-maje-en-promotion-exemple-robe-fuschia-3483382",
+   "price": "31,90€",
+   "currency": "€",
+   "merchant": "Showroomprivé",
+   "image": "https://static-pepper.dealabs.com/threads/raw/4usat/3483382_1/re/150x150/qt/55/3483382_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 31.9,
+   "was_price": 319.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-11T06:58:00+00:00",
+   "snippet": "31,90€ - Showroomprivé Sélection de 90 articles Maje jusqu’à -90%. Plusieurs tailles disponibles pour les modèles. Livraison à partir de 5,70€ et avant Noël (17 décembre).",
+   "currency_code": "EUR",
+   "saving": 287.1,
+   "saving_eur": 287.1,
+   "first_seen": "2026-12-11T07:08:44.581567+00:00",
    "alerted": false
   },
   {
@@ -526,7 +554,7 @@
    "category": "Moda y accesorios",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 222,
+   "temperature": 237,
    "discount": 79,
    "price_value": 14.5,
    "was_price": 69.05,
@@ -569,6 +597,34 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/matsmart-sista-minuten-rea-upp-till-80-rabatt-22615",
+   "title": "Matsmart • Sista-minuten-rea Upp till 80% Rabatt!",
+   "link": "https://www.pepperdeals.se/deals/matsmart-sista-minuten-rea-upp-till-80-rabatt-22615",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Matsmart",
+   "image": "https://static.pepperdeals.se/threads/raw/Zs0v9/22615_1/re/150x150/qt/55/22615_1.jpg",
+   "category": "Familj & Barn",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-11T06:48:51+00:00",
+   "snippet": "Matsmart Ute i sista sekunden? Vi har klapparna som räddar julen! Stressa inte över tomma platser under granen. Här hittar du grymma julklappar till hela familjen till extra låga priser. * Erbjudandet gäller fram till 20",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-11T07:08:44.581567+00:00",
    "alerted": false
   },
   {
@@ -742,7 +798,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852",
    "title": "Zalando Lounge | Tot 76% korting op Columbia (kleding, schoenen & accessoires)",
-   "link": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852",
+   "link": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852",
    "price": "",
    "currency": "€",
    "merchant": "Lounge by Zalando",
@@ -750,7 +806,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 115,
    "discount": 76,
    "price_value": null,
    "was_price": null,
@@ -759,8 +815,8 @@
    "reasons": [
     "76% off"
    ],
-   "posted": "2026-12-10T16:33:53+00:00",
-   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je nu tot 76% korting op kleding, schoenen en accessoires van Columbia. Combineer je bestelling met 10% extra korting met code 10GIFTING26 : Zalando Lounge : 10% extra korting (",
+   "posted": "2026-12-11T06:48:15+00:00",
+   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je nu tot 76% korting op kleding, schoenen en accessoires van Columbia. Combineer je bestelling met 10% extra korting met ...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
