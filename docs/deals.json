@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:03:49.332672+00:00",
+ "updated": "2026-12-11T01:54:59.303314+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,6 +10,34 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
+  {
+   "id": "https://www.hotukdeals.com/deals/bioshock-the-collection-pc-steam-key-5061719",
+   "title": "BioShock The Collection (PC / Steam Key)",
+   "link": "https://www.hotukdeals.com/deals/bioshock-the-collection-pc-steam-key-5061719?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bioshock-the-collection-pc-steam-key-5061719",
+   "price": "£4.99",
+   "currency": "£",
+   "merchant": "Loaded",
+   "image": "https://images.hotukdeals.com/threads/raw/czdmk/5061719_1/re/150x150/qt/55/5061719_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 88,
+   "price_value": 4.99,
+   "was_price": 3999.88,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "88% off"
+   ],
+   "posted": "2026-12-11T00:19:04+00:00",
+   "snippet": "£4.99 - Loaded £4.99, was £39.99, 88% OFF All 3 games and add-ons BioShock: The Collection includes the base game, all single-player content and all single-player add-on content. BioShock Remastered BioShock 2 Remastered",
+   "currency_code": "GBP",
+   "saving": 3994.89,
+   "saving_eur": 4789.0,
+   "first_seen": "2026-12-11T01:54:59.303314+00:00",
+   "alerted": false
+  },
   {
    "id": "https://www.hotukdeals.com/deals/lake-pc-steam-steam-deck-verified-5060758",
    "title": "Lake (PC / Steam) (Steam Deck Verified)",
@@ -490,7 +518,7 @@
   {
    "id": "https://www.chollometro.com/ofertas/recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315",
    "title": "Recopilación Napapijri en Privé by Zalando: camisetas, polos, camisas, sudaderas y chaquetas (hasta -79 %, desde 14,50 €)",
-   "link": "https://www.chollometro.com/ofertas/recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315",
    "price": "14,50€",
    "currency": "€",
    "merchant": "Privé by Zalando",
@@ -498,7 +526,7 @@
    "category": "Moda y accesorios",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 181,
    "discount": 79,
    "price_value": 14.5,
    "was_price": 69.05,
@@ -507,8 +535,8 @@
    "reasons": [
     "79% off"
    ],
-   "posted": "2026-12-10T23:52:40+00:00",
-   "snippet": "14,50€ - Privé by Zalando Campaña de Napapijri en Privé by Zalando con descuentos de hasta el 79 % sobre el PVP indicado por Privé: camisetas, polos, camisas, sudaderas, jersey, pantalones y chaquetas, ordenados del artí",
+   "posted": "2026-12-11T01:34:41+00:00",
+   "snippet": "14,50€ - Privé by Zalando Campaña de Napapijri en Privé by Zalando con descuentos de hasta el 79 % sobre el PVP indicado por Privé: camisetas, polos, camisas, sudaderas, jersey, panta...",
    "currency_code": "EUR",
    "saving": 54.55,
    "saving_eur": 54.55,
@@ -1217,62 +1245,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-08T12:49:36.415479+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
-   "title": "Gina Tricot • Outlet All Rea 70% Rabatt! Över 130 Artiklar",
-   "link": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Gina Tricot",
-   "image": "https://static.pepperdeals.se/threads/raw/DLlvF/22523_1/re/150x150/qt/55/22523_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 118,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-08T09:24:41+00:00",
-   "snippet": "Gina Tricot Kan inte kombineras med andra erbjudanden och rabatter.",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-08T00:57:44.277075+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
-   "title": "Lekmer - Vinter-Rea upp till 72% Rabatt + 16% EXTRA på utvalda produkter!",
-   "link": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Lekmer",
-   "image": "https://static.pepperdeals.se/threads/raw/mknMm/22521_1/re/150x150/qt/55/22521_1.jpg",
-   "category": "Familj & Barn",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 141,
-   "discount": 72,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "72% off"
-   ],
-   "posted": "2026-12-08T11:52:55+00:00",
-   "snippet": "Lekmer 16% EXTRA på utvalda produkter med koden FINAL16. Gäller 26 november–10 december 2026 på produkter märkta med erbjudandet. Minsta ordervärde 399 kr. Rabatte...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-08T00:57:44.277075+00:00",
    "alerted": false
   }
  ]
