@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:37:08.576534+00:00",
+ "updated": "2026-12-11T23:43:57.831434+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1609,34 +1609,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-08T23:54:02.216664+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.preisjaeger.at/deals/preisfehler-back-then-kostenlos-ps5-playstation-store-374154",
-   "title": "(Preisfehler?) \"Back Then\" kostenlos | PS5| PlayStation Store",
-   "link": "https://www.preisjaeger.at/deals/preisfehler-back-then-kostenlos-ps5-playstation-store-374154",
-   "price": "",
-   "currency": "€",
-   "merchant": "PlayStation Store",
-   "image": "https://static.preisjaeger.at/threads/raw/XpmhP/374154_1/re/150x150/qt/55/374154_1.jpg",
-   "category": "Gaming",
-   "source": "Preisjaeger",
-   "country": "Austria",
-   "temperature": null,
-   "discount": null,
-   "price_value": null,
-   "was_price": null,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-12-08T22:50:50+00:00",
-   "snippet": "PlayStation Store Handelt es sich um einen Preisfehler? Das PS4-Spiel Back Then ist derzeit kostenlos erhältlich. Noch gestern hat das Spiel 14,99 € gekostet. Wie auch immer: Fügt es am besten gleich eurer Bibliothek hin",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-08T22:52:25.095552+00:00",
-   "alerted": true
   }
  ]
 }
