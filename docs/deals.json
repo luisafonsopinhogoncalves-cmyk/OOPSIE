@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:43:57.831434+00:00",
+ "updated": "2026-12-12T00:45:07.735904+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -289,34 +289,6 @@
    "saving": 96.6,
    "saving_eur": 115.68,
    "first_seen": "2026-12-11T17:17:45.956583+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/letherman-40-1411578",
-   "title": "Letherman -40% na oficjalnej stronie",
-   "link": "https://www.pepper.pl/promocje/letherman-40-1411578",
-   "price": "749,40zł",
-   "currency": "zł",
-   "merchant": "",
-   "image": "https://static.pepper.pl/threads/raw/eZhp6/1411578_1/re/150x150/qt/55/1411578_1.jpg",
-   "category": "Ogród i majsterkowanie",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 40,
-   "price_value": 749.4,
-   "was_price": 1249.0,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-12-08T23:07:37+00:00",
-   "snippet": "749,40zł Chyba historyczna promocja,albo błąd cenowy. Każdy produkt ktory sprawdzilem wchodzi z kodem -40%. Kod dodaje sie automatycznie do koszyka.",
-   "currency_code": "PLN",
-   "saving": 499.6,
-   "saving_eur": 112.31,
-   "first_seen": "2026-12-08T23:54:02.216664+00:00",
    "alerted": false
   },
   {
@@ -1580,34 +1552,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-09T03:57:07.677409+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560",
-   "title": "Upp till 81 % rabatt, Julklappsfynd under 100 kr hos 24.se",
-   "link": "https://www.pepperdeals.se/deals/upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560",
-   "price": "",
-   "currency": "kr",
-   "merchant": "24.se",
-   "image": "https://static.pepperdeals.se/threads/raw/ioaaw/22560_1/re/150x150/qt/55/22560_1.jpg",
-   "category": "Kultur & Fritid",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 143,
-   "discount": 81,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "81% off"
-   ],
-   "posted": "2026-12-10T09:16:26+00:00",
-   "snippet": "24.se Julklappsfynd under 100 kr! Vi rensar lagret inför jul! Fynd till julklappsspelet, smarta småsaker och roliga presenter till kolleg...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-08T23:54:02.216664+00:00",
    "alerted": false
   }
  ]
