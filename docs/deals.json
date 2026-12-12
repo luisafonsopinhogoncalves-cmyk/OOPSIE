@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:35:01.336092+00:00",
+ "updated": "2026-12-12T12:38:25.103857+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -683,6 +683,62 @@
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-vaude-en-prive-by-zalando-chaquetas-impermeables-y-ropa-de-ciclismo-y-montana-hasta-70-2113323",
+   "title": "Recopilación Vaude en Privé by Zalando: chaquetas, impermeables y ropa de ciclismo y montaña, hasta -70%",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-vaude-en-prive-by-zalando-chaquetas-impermeables-y-ropa-de-ciclismo-y-montana-hasta-70-2113323?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-vaude-en-prive-by-zalando-chaquetas-impermeables-y-ropa-de-ciclismo-y-montana-hasta-70-2113323",
+   "price": "",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/1hsCW/2113323_1/re/150x150/qt/55/2113323_1.jpg",
+   "category": "Deportes y aire libre",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-12T12:10:26+00:00",
+   "snippet": "Privé by Zalando Ropa de montaña y ciclismo Vaude rebajada en Privé by Zalando (club de ventas, hay que registrarse gratis). La campaña termina la noche del lunes 14 de diciembre y quedan pocas unidades de muchas tallas.",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-12T12:38:25.103857+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.preisjaeger.at/deals/preisfehler-orientteppich-bei-xxxlutz-374369",
+   "title": "PREISFEHLER - Orientteppich bei XXXLutz",
+   "link": "https://www.preisjaeger.at/deals/preisfehler-orientteppich-bei-xxxlutz-374369?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=preisfehler-orientteppich-bei-xxxlutz-374369",
+   "price": "6,31€",
+   "currency": "€",
+   "merchant": "XXXLutz",
+   "image": "https://static.preisjaeger.at/threads/raw/ERD5o/374369_1/re/150x150/qt/55/374369_1.jpg",
+   "category": "Home & Living",
+   "source": "Preisjaeger",
+   "country": "Austria",
+   "temperature": null,
+   "discount": null,
+   "price_value": 6.31,
+   "was_price": null,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-12T12:35:51+00:00",
+   "snippet": "6,31€ - XXXLutz Mehrere Orientteppiche sind derzeit mit Preisfehlern versehen: https://www.xxxlutz.at/p/theko-orientteppich-beatrice-mir-240x290-cm-800001153161 https://www.xxxlutz.at/p/theko-orientteppich-beatrice-mir-2",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-12T12:38:25.103857+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.pepperdeals.se/deals/epic-games-holiday-sale-upp-till-90-rabatt-pa-pc-spel-22656",
