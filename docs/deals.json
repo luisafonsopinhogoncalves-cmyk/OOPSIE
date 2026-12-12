@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:45:07.735904+00:00",
+ "updated": "2026-12-12T02:37:44.417932+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -597,6 +597,34 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560",
+   "title": "Upp till 81 % rabatt, Julklappsfynd under 100 kr hos 24.se",
+   "link": "https://www.pepperdeals.se/deals/upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560",
+   "price": "",
+   "currency": "kr",
+   "merchant": "24.se",
+   "image": "https://static.pepperdeals.se/threads/raw/ioaaw/22560_1/re/150x150/qt/55/22560_1.jpg",
+   "category": "Kultur & Fritid",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 143,
+   "discount": 81,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "81% off"
+   ],
+   "posted": "2026-12-10T09:16:26+00:00",
+   "snippet": "24.se Julklappsfynd under 100 kr! Vi rensar lagret inför jul! Fynd till julklappsspelet, smarta småsaker och roliga presenter till kolleg...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-12T02:37:44.417932+00:00",
    "alerted": false
   },
   {
@@ -1255,7 +1283,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 103,
+   "temperature": 107,
    "discount": 70,
    "price_value": null,
    "was_price": null,
