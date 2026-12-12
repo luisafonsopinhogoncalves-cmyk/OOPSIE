@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:43:05.150127+00:00",
+ "updated": "2026-12-12T18:38:50.436834+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -598,6 +598,34 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761",
+   "title": "Selección Cazachollos Amazon Segunda Mano 37 (Descuentos del 72% al 50% · Como Nuevo y Muy Bueno)",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761",
+   "price": "",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/ohfn8/2113761_1/re/150x150/qt/55/2113761_1.jpg",
+   "category": "Hogar, vivienda y oficina",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 72,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "72% off"
+   ],
+   "posted": "2026-12-12T18:30:47+00:00",
+   "snippet": "Amazon ¡Nueva entrega #37 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -72% hasta el -50%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-12T18:38:50.436834+00:00",
    "alerted": false
   },
   {
