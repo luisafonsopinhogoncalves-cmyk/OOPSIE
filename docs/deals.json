@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:34:53.372503+00:00",
+ "updated": "2026-12-12T17:43:05.150127+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -205,34 +205,6 @@
    "saving": 144.0,
    "saving_eur": 144.0,
    "first_seen": "2026-12-12T15:17:52.084257+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/markslojd-norrsken-pendellampa-svartvit-5-lampor-299-kr-ord-pris-1-795-kr-83-rabatt-22465",
-   "title": "Markslöjd Norrsken Pendellampa (Svart/Vit, 5 lampor) – 299 kr (Ord. pris 1 795 kr) – 83% rabatt!",
-   "link": "https://www.pepperdeals.se/deals/markslojd-norrsken-pendellampa-svartvit-5-lampor-299-kr-ord-pris-1-795-kr-83-rabatt-22465",
-   "price": "299kr",
-   "currency": "kr",
-   "merchant": "Bauhaus",
-   "image": "https://static.pepperdeals.se/threads/raw/wGpbi/22465_1/re/150x150/qt/55/22465_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 113,
-   "discount": 83,
-   "price_value": 299.0,
-   "was_price": 1758.82,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "83% off"
-   ],
-   "posted": "2026-12-07T11:53:45+00:00",
-   "snippet": "299kr - Bauhaus Riktigt bra kampanjpris hos Bauhaus på den moderna takpendeln Markslöjd Norrsken i svart metall med fem vita glaskupor. Perfekt över exempel...",
-   "currency_code": "SEK",
-   "saving": 1459.82,
-   "saving_eur": 129.48,
-   "first_seen": "2026-12-09T16:37:44.325418+00:00",
    "alerted": false
   },
   {
@@ -626,6 +598,34 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/charlotte-tilbury-airbrush-flawless-setting-spray-200ml-zum-preis-der-100-ml-flasche-2894270",
+   "title": "Charlotte Tilbury Airbrush Flawless Setting Spray 200ml zum Preis der 100ml Sprühflasche",
+   "link": "https://www.mydealz.de/deals/charlotte-tilbury-airbrush-flawless-setting-spray-200ml-zum-preis-der-100-ml-flasche-2894270?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=charlotte-tilbury-airbrush-flawless-setting-spray-200ml-zum-preis-der-100-ml-flasche-2894270",
+   "price": "37,65€",
+   "currency": "€",
+   "merchant": "Zalando",
+   "image": "https://static.mydealz.de/threads/raw/jOsmc/2894270_1/re/150x150/qt/55/2894270_1.jpg",
+   "category": "Beauty & Gesundheit",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": null,
+   "price_value": 37.65,
+   "was_price": null,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-12T17:31:38+00:00",
+   "snippet": "37,65€ - Zalando Auf der Suche nach einem Geschenk bin ich über folgenden Preisfehler gestolpert. Offenbar hat sich Zalando hier beim Preis vertan und bietet das Charlotte Tilbury Airbrush Flawless Setting Spray sowohl m",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-12T17:43:05.150127+00:00",
    "alerted": false
   },
   {
