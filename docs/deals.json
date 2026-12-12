@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:04:49.736181+00:00",
+ "updated": "2026-12-12T15:17:52.084257+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -95,34 +95,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
-   "title": "Flash Furniture Vilstol & Fotpall i konstläder – 79% rabatt",
-   "link": "https://www.pepperdeals.se/deals/flash-furniture-vilstol-fotpall-i-konstlader-79-rabatt-ord-pris-3-548-kr-22450",
-   "price": "735,62kr",
-   "currency": "kr",
-   "merchant": "Amazon.se",
-   "image": "https://static.pepperdeals.se/threads/raw/XS9Kd/22450_1/re/150x150/qt/55/22450_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 149,
-   "discount": 79,
-   "price_value": 735.62,
-   "was_price": 3502.95,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "79% off"
-   ],
-   "posted": "2026-12-07T11:56:16+00:00",
-   "snippet": "735,62kr - Amazon.se Galet lågt pris på en vilstol med tillhörande fotpall från Flash Furniture (modell BT-7862-PALIMINO-GG) i färgen Palomino hos Amazon.se. Tro...",
-   "currency_code": "SEK",
-   "saving": 2767.33,
-   "saving_eur": 245.45,
-   "first_seen": "2026-12-09T14:50:18.017292+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://nl.pepper.com/aanbiedingen/lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686",
    "title": "[Lokaal] Bosch Professional GST 18V-LI B accudecoupeerzaag incl. L-BOXX voor €34,83 bij Toolstation (-85%)",
    "link": "https://nl.pepper.com/aanbiedingen/lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686",
@@ -205,6 +177,34 @@
    "saving": 176.9,
    "saving_eur": 176.9,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/grosser-playmobil-lagerverkauf-mit-70-2894149",
+   "title": "Großer Playmobil Lagerverkauf mit - Beispiel 71327",
+   "link": "https://www.mydealz.de/deals/grosser-playmobil-lagerverkauf-mit-70-2894149?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=grosser-playmobil-lagerverkauf-mit-70-2894149",
+   "price": "36€",
+   "currency": "€",
+   "merchant": "Outletcity Metzingen",
+   "image": "https://static.mydealz.de/threads/raw/BBTyW/2894149_1/re/150x150/qt/55/2894149_1.jpg",
+   "category": "Family & Kids",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 146,
+   "discount": 80,
+   "price_value": 36.0,
+   "was_price": 180.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-12T14:44:05+00:00",
+   "snippet": "36€ - Outletcity Metzingen In der Outletcity Metzingen gibt es einen Lagerverkauf auf Playmobil mit bis zu -80% und mindestens 70% auf den UVP. Wichtig, auf den UVP! Das Beisp...",
+   "currency_code": "EUR",
+   "saving": 144.0,
+   "saving_eur": 144.0,
+   "first_seen": "2026-12-12T15:17:52.084257+00:00",
    "alerted": false
   },
   {
@@ -489,34 +489,6 @@
    "alerted": false
   },
   {
-   "id": "https://nl.pepper.com/aanbiedingen/azerty-koptelefoons-sale-bijna-prijfout-sommige-modellen-88-korting-431623",
-   "title": "Azerty koptelefoons sale sommige modellen 88% korting.",
-   "link": "https://nl.pepper.com/aanbiedingen/azerty-koptelefoons-sale-bijna-prijfout-sommige-modellen-88-korting-431623",
-   "price": "€9",
-   "currency": "€",
-   "merchant": "Azerty",
-   "image": "https://static.pepper.com/threads/raw/nfZkG/431623_1/re/150x150/qt/55/431623_1.jpg",
-   "category": "Elektronica",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 88,
-   "price_value": 9.0,
-   "was_price": 75.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "88% off"
-   ],
-   "posted": "2026-12-09T14:46:56+00:00",
-   "snippet": "€9 - Azerty Bij Azerty zie je op dit moment een opvallend groot aanbod aan betaalbare headsets. Door de categorie te sorteren op prijs oplopend, valt meteen op dat er al vanaf een paar euro bruikbare opties te vinden zij",
-   "currency_code": "EUR",
-   "saving": 66.0,
-   "saving_eur": 66.0,
-   "first_seen": "2026-12-09T14:50:18.017292+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.chollometro.com/ofertas/springfield-cazadora-algodon-lavada-2113009",
    "title": "Springfield Cazadora algodón lavada",
    "link": "https://www.chollometro.com/ofertas/springfield-cazadora-algodon-lavada-2113009?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=springfield-cazadora-algodon-lavada-2113009",
@@ -555,7 +527,7 @@
    "category": "Famille & Enfants",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 117,
+   "temperature": 124,
    "discount": 67,
    "price_value": 29.99,
    "was_price": 89.99,
@@ -654,6 +626,34 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/purificateur-dair-fellowes-aeramax-sv-3484449",
+   "title": "Purificateur d'air Fellowes AeraMax SV",
+   "link": "https://www.dealabs.com/bons-plans/purificateur-dair-fellowes-aeramax-sv-3484449?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=purificateur-dair-fellowes-aeramax-sv-3484449",
+   "price": "139,99€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static-pepper.dealabs.com/threads/raw/NJfMY/3484449_1/re/150x150/qt/55/3484449_1.jpg",
+   "category": "Maison & Habitat",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": null,
+   "price_value": 139.99,
+   "was_price": null,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"erreur de prix\""
+   ],
+   "posted": "2026-12-12T14:21:39+00:00",
+   "snippet": "139,99€ - Amazon Erreur de prix ou déstockage, ce purificateur d'air conçu pour un usage professionnel est vendu habituellement plus de 5 fois ce prix. Exemple: Cedeo , Climplus: 755.23 euros Manomano: 549.90 euros en pr",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-12T15:17:52.084257+00:00",
    "alerted": false
   },
   {
@@ -1395,7 +1395,7 @@
    "category": "Hem & Inredning",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 103,
+   "temperature": 104,
    "discount": 80,
    "price_value": null,
    "was_price": null,
