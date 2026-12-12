@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:59:45.348923+00:00",
+ "updated": "2026-12-12T10:21:50.876210+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -573,6 +573,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.dealabs.com/bons-plans/la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267",
+   "title": "[Précommande] Lego Harry Potter 76482 - La salle commune de Gryffondor",
+   "link": "https://www.dealabs.com/bons-plans/la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267",
+   "price": "29,99€",
+   "currency": "€",
+   "merchant": "KingDultes",
+   "image": "https://static-pepper.dealabs.com/threads/raw/5Yx14/3484267_1/re/150x150/qt/55/3484267_1.jpg",
+   "category": "Famille & Enfants",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 67,
+   "price_value": 29.99,
+   "was_price": 89.99,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"erreur de prix\""
+   ],
+   "posted": "2026-12-12T10:04:41+00:00",
+   "snippet": "29,99€ - KingDultes Une belle erreur de prix ici (lol) À 89.99 € chez LEGO Et vous avez 10% de vos achats crédités sur votre compte Vous avez aussi : PRIVET DRIVE LEGO Harry Potter 76481 Description : Plongez dans le quo",
+   "currency_code": "EUR",
+   "saving": 60.0,
+   "saving_eur": 60.0,
+   "first_seen": "2026-12-12T10:21:50.876210+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/recopilacion-oakley-en-prive-by-zalando-camisetas-polos-pantalones-sudaderas-zapatillas-y-cascos-hasta-77-desde-10-eur-2111074",
    "title": "Recopilación Oakley en Privé by Zalando: camisetas, polos, pantalones, sudaderas, zapatillas y cascos (hasta -77 %, desde 10 €)",
    "link": "https://www.chollometro.com/ofertas/recopilacion-oakley-en-prive-by-zalando-camisetas-polos-pantalones-sudaderas-zapatillas-y-cascos-hasta-77-desde-10-eur-2111074?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-oakley-en-prive-by-zalando-camisetas-polos-pantalones-sudaderas-zapatillas-y-cascos-hasta-77-desde-10-eur-2111074",
@@ -657,6 +685,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/epic-games-holiday-sale-upp-till-90-rabatt-pa-pc-spel-22656",
+   "title": "Epic Games Holiday Sale - Upp till 90% rabatt på PC-spel",
+   "link": "https://www.pepperdeals.se/deals/epic-games-holiday-sale-upp-till-90-rabatt-pa-pc-spel-22656?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=epic-games-holiday-sale-upp-till-90-rabatt-pa-pc-spel-22656",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Epic Games Store",
+   "image": "https://static.pepperdeals.se/threads/raw/qGecr/22656_1/re/150x150/qt/55/22656_1.jpg",
+   "category": "Spel & Gaming",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-12T09:58:10+00:00",
+   "snippet": "Epic Games Store Epic Games har dragit igång sin årliga Holiday Sale med rabatter på upp till 90% på utvalda PC-spel! Bland erbjudandena hittar vi allt från stora AAA-titlar som Battlefield 6 , Cyberpunk 2077 och Red Dea",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-12T10:21:50.876210+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/recopilacion-outdoor-de-invierno-en-prive-by-zalando-berghaus-bergans-rains-under-armour-y-mas-hasta-76-2113033",
    "title": "Recopilación outdoor de invierno en Privé by Zalando: Berghaus, Bergans, Rains, Under Armour y más (hasta -76 %)",
    "link": "https://www.chollometro.com/ofertas/recopilacion-outdoor-de-invierno-en-prive-by-zalando-berghaus-bergans-rains-under-armour-y-mas-hasta-76-2113033?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-outdoor-de-invierno-en-prive-by-zalando-berghaus-bergans-rains-under-armour-y-mas-hasta-76-2113033",
@@ -687,7 +743,7 @@
   {
    "id": "https://www.chollometro.com/ofertas/recopilacion-deportiva-mujer-en-prive-by-zalando-nike-adidas-terrex-the-north-face-puma-y-mas-hasta-72-2113015",
    "title": "Recopilación deportiva mujer en Privé by Zalando: Nike, adidas Terrex, The North Face, Puma y más (hasta -72 %)",
-   "link": "https://www.chollometro.com/ofertas/recopilacion-deportiva-mujer-en-prive-by-zalando-nike-adidas-terrex-the-north-face-puma-y-mas-hasta-72-2113015?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-deportiva-mujer-en-prive-by-zalando-nike-adidas-terrex-the-north-face-puma-y-mas-hasta-72-2113015",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-deportiva-mujer-en-prive-by-zalando-nike-adidas-terrex-the-north-face-puma-y-mas-hasta-72-2113015?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=recopilacion-deportiva-mujer-en-prive-by-zalando-nike-adidas-terrex-the-north-face-puma-y-mas-hasta-72-2113015",
    "price": "",
    "currency": "€",
    "merchant": "Privé by Zalando",
@@ -695,7 +751,7 @@
    "category": "Moda y accesorios",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 229,
    "discount": 72,
    "price_value": null,
    "was_price": null,
@@ -704,8 +760,8 @@
    "reasons": [
     "72% off"
    ],
-   "posted": "2026-12-12T08:33:31+00:00",
-   "snippet": "Privé by Zalando Ropa deportiva de mujer en Privé by Zalando (hace falta cuenta). Precios y tallas pueden cambiar; el descuento es sobre el PVP indicado por Privé. Gastos de envío aparte. (1⁠). ONLY Play camiseta de mang",
+   "posted": "2026-12-12T09:52:56+00:00",
+   "snippet": "Privé by Zalando Ropa deportiva de mujer en Privé by Zalando (hace falta cuenta). Precios y tallas pueden cambiar; el descuento es sobre el PVP indicado por Privé. Gastos de ...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1720,35 +1776,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-09T12:52:00.623175+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/kupony/letherman-40-1411578",
-   "title": "Letherman -40% na oficjalnej stronie",
-   "link": "https://www.pepper.pl/kupony/letherman-40-1411578",
-   "price": "",
-   "currency": "zł",
-   "merchant": "",
-   "image": "https://www.pepper.pl/assets/img/default-voucher_ee5e5.svg",
-   "category": "Ogród i majsterkowanie",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 851,
-   "discount": 40,
-   "price_value": null,
-   "was_price": null,
-   "score": 55,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\"",
-    "851° hot"
-   ],
-   "posted": "2026-12-09T07:11:45+00:00",
-   "snippet": "Chyba historyczna promocja,albo błąd cenowy. Każdy produkt ktory sprawdzilem wchodzi z kodem -40%. Kod dodaje sie automatycznie do koszyka.",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-09T09:17:04.518796+00:00",
    "alerted": false
   }
  ]
