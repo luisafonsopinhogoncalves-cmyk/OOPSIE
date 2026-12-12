@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:14:48.612597+00:00",
+ "updated": "2026-12-12T05:52:43.144860+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -7,8 +7,7 @@
  },
  "errors": [
   "Pepper Italia: https://www.pepper.it/rss/new -> mismatched tag: line 152, column 2",
-  "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2",
-  "Preispirat: https://www.preispirat.ch/feed/ -> 500 Server Error: Internal Server Error for url: https://www.preispirat.ch/feed/"
+  "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
   {
@@ -1284,7 +1283,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 107,
+   "temperature": 108,
    "discount": 70,
    "price_value": null,
    "was_price": null,
