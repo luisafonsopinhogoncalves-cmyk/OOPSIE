@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:59:57.204262+00:00",
+ "updated": "2026-12-12T21:01:13.142486+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -92,34 +92,6 @@
    "saving": 287.1,
    "saving_eur": 287.1,
    "first_seen": "2026-12-11T07:08:44.581567+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686",
-   "title": "[Lokaal] Bosch Professional GST 18V-LI B accudecoupeerzaag incl. L-BOXX voor €34,83 bij Toolstation (-85%)",
-   "link": "https://nl.pepper.com/aanbiedingen/lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lokaal-bosch-professional-gst-18v-li-b-accudecoupeerzaag-inclusief-l-boxx-voor-eur3483-bij-toolstation-85-431686",
-   "price": "€34,83",
-   "currency": "€",
-   "merchant": "ToolStation",
-   "image": "https://static.pepper.com/threads/raw/U3oys/431686_1/re/150x150/qt/55/431686_1.jpg",
-   "category": "Tuin & Doe-het-zelf",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 85,
-   "price_value": 34.83,
-   "was_price": 232.2,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-12-09T20:31:22+00:00",
-   "snippet": "€34,83 - ToolStation LET OP: de online voorraadindicatie geeft momenteel geen beschikbaarheid aan. Mogelijk hebben enkele vestigingen nog restvoorraad. Informeer daarom telefonisch voordat je naar een vestiging gaat. Bij",
-   "currency_code": "EUR",
-   "saving": 197.37,
-   "saving_eur": 197.37,
-   "first_seen": "2026-12-09T20:42:58.037946+00:00",
    "alerted": false
   },
   {
@@ -639,14 +611,15 @@
    "category": "Artykuły spożywcze",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 273,
+   "temperature": 339,
    "discount": null,
    "price_value": 12.64,
    "was_price": null,
-   "score": 45,
+   "score": 55,
    "watchlist": false,
    "reasons": [
-    "mentions \"blad cenowy\""
+    "mentions \"blad cenowy\"",
+    "339° hot"
    ],
    "posted": "2026-12-12T19:21:33+00:00",
    "snippet": "12,64zł - Amazon.pl Znalazlem jak przerazilem sie cenami w sklepie. Wyglada na blad cenowy. Ktos pewnie skorzysta. Uniwersalny pokarm wielogatunkowy: Ichtio-vit to pokar...",
