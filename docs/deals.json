@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:01:13.142486+00:00",
+ "updated": "2026-12-12T22:26:19.464748+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -233,6 +233,34 @@
    "saving": 110.44,
    "saving_eur": 110.44,
    "first_seen": "2026-12-11T17:17:45.956583+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366",
+   "title": "[PS4/PS5] 6 Partyspiele für zusammen 9,54€ statt 95,94€ (-90%) | Bis zu 4 Spieler lokal | Perfekt für Weihnachten & Silvester",
+   "link": "https://www.mydealz.de/deals/ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366",
+   "price": "1,29€",
+   "currency": "€",
+   "merchant": "PlayStation",
+   "image": "https://static.mydealz.de/threads/raw/y0wtF/2894366_1/re/150x150/qt/55/2894366_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 1.29,
+   "was_price": 95.94,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-12T21:57:01+00:00",
+   "snippet": "1,29€ - PlayStation Im PlayStation Store bekommt ihr aktuell 6 Partyspiele mit jeweils 90 % Rabatt. Alle lassen sich mit bis zu 4 Spielern an einer Konsole spielen (zombie) Kein PS-Plus-Abo für den lokalen Multiplayer er",
+   "currency_code": "EUR",
+   "saving": 94.65,
+   "saving_eur": 94.65,
+   "first_seen": "2026-12-12T22:26:19.464748+00:00",
    "alerted": false
   },
   {
