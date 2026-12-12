@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:26:19.464748+00:00",
+ "updated": "2026-12-12T23:28:11.587075+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -93,6 +93,34 @@
    "saving_eur": 287.1,
    "first_seen": "2026-12-11T07:08:44.581567+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/szafa-2-drzwiowa-hana-blad-cenowy-1414273",
+   "title": "Szafa 2 drzwiowa HANA - błąd cenowy",
+   "link": "https://www.pepper.pl/promocje/szafa-2-drzwiowa-hana-blad-cenowy-1414273?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=szafa-2-drzwiowa-hana-blad-cenowy-1414273",
+   "price": "159zł",
+   "currency": "zł",
+   "merchant": "Merkury Market",
+   "image": "https://static.pepper.pl/threads/raw/GOksV/1414273_1/re/150x150/qt/55/1414273_1.jpg",
+   "category": "Dom i mieszkanie",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 87,
+   "price_value": 159.0,
+   "was_price": 1199.0,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\""
+   ],
+   "posted": "2026-12-12T22:47:11+00:00",
+   "snippet": "159zł - Merkury Market • Wymiary: 225,5 × 100 × 55,5 cm Prawdopodobnie błąd cenowy, można wybrać odbiór z punktów Abra meble na terenie całego kraju",
+   "currency_code": "PLN",
+   "saving": 1040.0,
+   "saving_eur": 232.79,
+   "first_seen": "2026-12-12T23:28:11.587075+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.pepper.pl/promocje/kurtka-puchowa-z-kapturem-adidas-terrex-multi-climawarm-80-kaczy-puch-20-piora-m-xxl-1413112",
