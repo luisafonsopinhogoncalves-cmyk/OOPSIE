@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:52:43.144860+00:00",
+ "updated": "2026-12-12T07:18:32.796494+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -597,6 +597,90 @@
    "saving": 52.24,
    "saving_eur": 52.24,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-chaquetas-y-abrigos-en-prive-by-zalando-superdry-rains-daily-paper-karl-kani-reebok-y-mas-hasta-78-2112882",
+   "title": "Recopilación chaquetas y abrigos en Privé by Zalando: Superdry, Rains, Daily Paper, Karl Kani, Reebok y más (hasta -78 %)",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-chaquetas-y-abrigos-en-prive-by-zalando-superdry-rains-daily-paper-karl-kani-reebok-y-mas-hasta-78-2112882?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-chaquetas-y-abrigos-en-prive-by-zalando-superdry-rains-daily-paper-karl-kani-reebok-y-mas-hasta-78-2112882",
+   "price": "",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/bOnEk/2112882_1/re/150x150/qt/55/2112882_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 78,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "78% off"
+   ],
+   "posted": "2026-12-12T07:01:38+00:00",
+   "snippet": "Privé by Zalando Chaquetas, abrigos, chalecos e impermeables de la campaña de regalos de Privé by Zalando, con descuentos sobre el PVP indicado por Privé. Cada artículo lleva su enlace directo. Hace falta cuenta gratuita",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-12T07:18:32.796494+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-valentino-en-prive-by-zalando-bolsos-cinturones-clutches-mochila-y-zapatillas-hasta-75-2112872",
+   "title": "Recopilación Valentino en Privé by Zalando: bolsos, cinturones, clutches, mochila y zapatillas (hasta -75 %)",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-valentino-en-prive-by-zalando-bolsos-cinturones-clutches-mochila-y-zapatillas-hasta-75-2112872?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-valentino-en-prive-by-zalando-bolsos-cinturones-clutches-mochila-y-zapatillas-hasta-75-2112872",
+   "price": "",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/BgVdU/2112872_1/re/150x150/qt/55/2112872_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-12T07:01:18+00:00",
+   "snippet": "Privé by Zalando Bolsos, cinturones, mochila y zapatillas Valentino en Privé by Zalando, con descuentos sobre el PVP indicado por Privé. Cada artículo lleva su enlace directo. Hace falta cuenta gratuita en Privé y los ga",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-12T07:18:32.796494+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-poc-en-prive-by-zalando-cascos-gafas-protecciones-y-ropa-de-ciclismo-y-esqui-hasta-76-2112862",
+   "title": "Recopilación POC en Privé by Zalando: cascos, gafas, protecciones y ropa de ciclismo y esquí (hasta -76 %)",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-poc-en-prive-by-zalando-cascos-gafas-protecciones-y-ropa-de-ciclismo-y-esqui-hasta-76-2112862?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-poc-en-prive-by-zalando-cascos-gafas-protecciones-y-ropa-de-ciclismo-y-esqui-hasta-76-2112862",
+   "price": "",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/qYTV7/2112862_1/re/150x150/qt/55/2112862_1.jpg",
+   "category": "Deportes y aire libre",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 76,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "76% off"
+   ],
+   "posted": "2026-12-12T07:00:50+00:00",
+   "snippet": "Privé by Zalando Campaña de POC (marca sueca de cascos, gafas y protecciones para esquí y ciclismo) en Privé by Zalando. Cada artículo lleva su enlace directo. Hace falta cuenta gratuita en Privé y los gastos de envío no",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-12T07:18:32.796494+00:00",
    "alerted": false
   },
   {
@@ -1524,34 +1608,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-09T09:17:04.518796+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567",
-   "title": "Ditur • Xmas Sale är här! Superrea Upp till 89% Rabatt",
-   "link": "https://www.pepperdeals.se/deals/ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Ditur",
-   "image": "https://static.pepperdeals.se/threads/raw/Ed0A8/22567_1/re/150x150/qt/55/22567_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 103,
-   "discount": 89,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "89% off"
-   ],
-   "posted": "2026-12-10T09:16:32+00:00",
-   "snippet": "Ditur En stor julrea på klockor, smycken, smartwatches, klockarmband, förvaring och accessoarer (med välkända märken som Tissot, Seiko, Garmin, Casio, Maanesten m.fl....",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-09T07:11:41.121747+00:00",
    "alerted": false
   }
  ]
