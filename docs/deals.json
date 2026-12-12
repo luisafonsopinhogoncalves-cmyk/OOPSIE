@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:38:25.103857+00:00",
+ "updated": "2026-12-12T14:04:49.736181+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -205,34 +205,6 @@
    "saving": 176.9,
    "saving_eur": 176.9,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/doudoune-adidas-essentials-climawarm-jx7799-80-duvet-taille-xl-3481929",
-   "title": "Doudoune Adidas Essentials ClimaWarm JX7799 - 80 % duvet, Taille XL",
-   "link": "https://www.dealabs.com/bons-plans/doudoune-adidas-essentials-climawarm-jx7799-80-duvet-taille-xl-3481929",
-   "price": "39,99€",
-   "currency": "€",
-   "merchant": "Sport-Outlet",
-   "image": "https://static-pepper.dealabs.com/threads/raw/gQBgT/3481929_1/re/150x150/qt/55/3481929_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 39.99,
-   "was_price": 199.95,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-09T12:32:00+00:00",
-   "snippet": "39,99€ - Sport-Outlet Doudoune adidas Essentials ClimaWarm pour homme à 39,99 € chez Sport-Outlet, soit 47,99 € avec les 8 € de livraison en France. Attention, seule la taille XL est proposée au moment de la vérification",
-   "currency_code": "EUR",
-   "saving": 159.96,
-   "saving_eur": 159.96,
-   "first_seen": "2026-12-09T12:52:00.623175+00:00",
    "alerted": false
   },
   {
@@ -575,7 +547,7 @@
   {
    "id": "https://www.dealabs.com/bons-plans/la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267",
    "title": "[Précommande] Lego Harry Potter 76482 - La salle commune de Gryffondor",
-   "link": "https://www.dealabs.com/bons-plans/la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267",
+   "link": "https://www.dealabs.com/bons-plans/la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267",
    "price": "29,99€",
    "currency": "€",
    "merchant": "KingDultes",
@@ -583,7 +555,7 @@
    "category": "Famille & Enfants",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 117,
    "discount": 67,
    "price_value": 29.99,
    "was_price": 89.99,
@@ -592,8 +564,8 @@
    "reasons": [
     "mentions \"erreur de prix\""
    ],
-   "posted": "2026-12-12T10:04:41+00:00",
-   "snippet": "29,99€ - KingDultes Une belle erreur de prix ici (lol) À 89.99 € chez LEGO Et vous avez 10% de vos achats crédités sur votre compte Vous avez aussi : PRIVET DRIVE LEGO Harry Potter 76481 Description : Plongez dans le quo",
+   "posted": "2026-12-12T13:07:51+00:00",
+   "snippet": "29,99€ - KingDultes Une belle erreur de prix ici (lol) À 89.99 € chez LEGO Et vous avez 10% de vos achats crédités sur votre compte </p...",
    "currency_code": "EUR",
    "saving": 60.0,
    "saving_eur": 60.0,
@@ -1775,63 +1747,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-10T02:21:13.969842+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-34-descuentos-del-80-al-50-como-nuevo-y-muy-bueno-2109208",
-   "title": "Selección Cazachollos Amazon Segunda Mano 34 (Descuentos del 80% al 50% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-34-descuentos-del-80-al-50-como-nuevo-y-muy-bueno-2109208",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/fN6yg/2109208_1/re/150x150/qt/55/2109208_1.jpg",
-   "category": "Hogar, vivienda y oficina",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 683,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "80% off",
-    "683° hot"
-   ],
-   "posted": "2026-12-09T12:59:32+00:00",
-   "snippet": "Amazon ¡Nueva entrega #34 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -80% hasta el -50%! Guía rápida de comp...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-09T12:52:00.623175+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/matsmart-nattrea-upp-till-90-rabatt-allt-for-1-9-kr-22580",
-   "title": "Matsmart - NATTREA: Upp till 90% rabatt, ALLT för 1-9 kr",
-   "link": "https://www.pepperdeals.se/deals/matsmart-nattrea-upp-till-90-rabatt-allt-for-1-9-kr-22580",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Matsmart",
-   "image": "https://static.pepperdeals.se/threads/raw/iUo9H/22580_1/re/150x150/qt/55/22580_1.jpg",
-   "category": "Mat & Livsmedel",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-09T12:49:38+00:00",
-   "snippet": "Matsmart Bunkra upp i vår bästa rea! Här fyndar du ALLT för 1-9 kr. Passa på att klicka hem massor med mat, snacks, dryck och mer med upp till -90% rabatt. Men skynda, rean pågår endast till kl. 9 på morgonen! * Erbjudan",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-09T12:52:00.623175+00:00",
    "alerted": false
   }
  ]
