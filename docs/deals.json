@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:33:35.148780+00:00",
+ "updated": "2026-12-13T17:42:08.625168+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1749,34 +1749,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-10T18:37:07.979265+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852",
-   "title": "Zalando Lounge | Tot 76% korting op Columbia (kleding, schoenen & accessoires)",
-   "link": "https://nl.pepper.com/aanbiedingen/zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=zalando-lounge-tot-76-korting-op-columbia-kleding-schoenen-accessoires-431852",
-   "price": "",
-   "currency": "€",
-   "merchant": "Lounge by Zalando",
-   "image": "https://static.pepper.com/threads/raw/kRFCc/431852_1/re/150x150/qt/55/431852_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 125,
-   "discount": 76,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "76% off"
-   ],
-   "posted": "2026-12-11T06:48:15+00:00",
-   "snippet": "Lounge by Zalando Bij Zalando Lounge krijg je nu tot 76% korting op kleding, schoenen en accessoires van Columbia. Combineer je bestelling met 10% extra korting met ...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T17:03:25.600818+00:00",
    "alerted": false
   }
  ]
