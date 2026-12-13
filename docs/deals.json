@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:42:08.625168+00:00",
+ "updated": "2026-12-13T18:39:48.312326+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -36,6 +36,34 @@
    "saving": 3994.89,
    "saving_eur": 4789.0,
    "first_seen": "2026-12-11T01:54:59.303314+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/ghd-lisseur-cheveux-ghd-max-fer-a-lisser-professionnel-noir-3485198",
+   "title": "Fer à lisser professionnel GHD Max - Noir, Plaques larges",
+   "link": "https://www.dealabs.com/bons-plans/ghd-lisseur-cheveux-ghd-max-fer-a-lisser-professionnel-noir-3485198?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ghd-lisseur-cheveux-ghd-max-fer-a-lisser-professionnel-noir-3485198",
+   "price": "187,98€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static-pepper.dealabs.com/threads/raw/mcO9J/3485198_1/re/150x150/qt/55/3485198_1.jpg",
+   "category": "Santé & Cosmétiques",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 187.98,
+   "was_price": 939.9,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-13T17:55:16+00:00",
+   "snippet": "187,98€ - Amazon ghd - Lisseur cheveux ghd Max - Fer à lisser professionnel (Noir) Plaques larges 43mm - Cheveux longs, épais, bouclés - Sans chaleur extrême - L'essentiel du coiffage - 80% plus brillants À propos de ce ",
+   "currency_code": "EUR",
+   "saving": 751.92,
+   "saving_eur": 751.92,
+   "first_seen": "2026-12-13T18:39:48.312326+00:00",
    "alerted": false
   },
   {
@@ -156,7 +184,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/andrelon-conditioner-perfecte-krul-6-x-200-ml-432200",
    "title": "Andrélon Conditioner Perfecte Krul 6 x 200 ml",
-   "link": "https://nl.pepper.com/aanbiedingen/andrelon-conditioner-perfecte-krul-6-x-200-ml-432200?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=andrelon-conditioner-perfecte-krul-6-x-200-ml-432200",
+   "link": "https://nl.pepper.com/aanbiedingen/andrelon-conditioner-perfecte-krul-6-x-200-ml-432200?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=andrelon-conditioner-perfecte-krul-6-x-200-ml-432200",
    "price": "€5,89",
    "currency": "€",
    "merchant": "Jumbo",
@@ -164,7 +192,7 @@
    "category": "Beauty & Gezondheid",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 105,
    "discount": 97,
    "price_value": 5.89,
    "was_price": 200.0,
@@ -173,8 +201,8 @@
    "reasons": [
     "mentions \"prijsfout\""
    ],
-   "posted": "2026-12-13T15:18:54+00:00",
-   "snippet": "€5,89 - Jumbo • Conditioner • 6 verpakkingen van 200 ml elk Toevallig nodig, ik denk een prijsfoutje en dat de prijs per stuk had moeten zijn. Heb zelf een voorraad voor komende 3 jaar ingeslagen.",
+   "posted": "2026-12-13T18:22:27+00:00",
+   "snippet": "€5,89 - Jumbo • Conditioner • 6 verpakkingen van 200 ml elk Toevallig nodig, ik denk een prijsfoutje en dat de prijs per stuk had moeten zijn. Heb zelf een vo...",
    "currency_code": "EUR",
    "saving": 194.11,
    "saving_eur": 194.11,
@@ -375,34 +403,6 @@
    "saving": 90.04,
    "saving_eur": 90.04,
    "first_seen": "2026-12-10T21:34:14.349858+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/danish-endurance-t-shirtpodkoszulkakoszulka-meska-z-welny-merino-180-gm2-1412978",
-   "title": "DANISH ENDURANCE - T-shirt/podkoszulka/koszulka męska z Wełny Merino (180 g/m²)",
-   "link": "https://www.pepper.pl/promocje/danish-endurance-t-shirtpodkoszulkakoszulka-meska-z-welny-merino-180-gm2-1412978?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=danish-endurance-t-shirtpodkoszulkakoszulka-meska-z-welny-merino-180-gm2-1412978",
-   "price": "95,94zł",
-   "currency": "zł",
-   "merchant": "Amazon.pl",
-   "image": "https://static.pepper.pl/threads/raw/thbiM/1412978_1/re/150x150/qt/55/1412978_1.jpg",
-   "category": "Sport i turystyka",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 95.94,
-   "was_price": 479.7,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-10T17:52:06+00:00",
-   "snippet": "95,94zł - Amazon.pl Koszulka z wełny merino 180 g/m², termoregulująca, miękka i hamująca zapach, dla wędrówek, kolarstwa i codziennego użytku. Skład materiału - 80% Wełna (Merino), 20% Polyamid Rodzaj materiału - Dżersej",
-   "currency_code": "PLN",
-   "saving": 383.76,
-   "saving_eur": 86.05,
-   "first_seen": "2026-12-10T18:37:07.979265+00:00",
    "alerted": false
   },
   {
@@ -1693,62 +1693,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-10T20:11:36.257128+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/g-star-outlet-winter-clearance-tot-80-korting-15-extra-met-code-aff15-pepperoutlet26-heren-en-dames-431848",
-   "title": "G-Star Outlet heren T-shirts tot 70% korting + 15% extra met code",
-   "link": "https://nl.pepper.com/aanbiedingen/g-star-outlet-winter-clearance-tot-80-korting-15-extra-met-code-aff15-pepperoutlet26-heren-en-dames-431848?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=g-star-outlet-winter-clearance-tot-80-korting-15-extra-met-code-aff15-pepperoutlet26-heren-en-dames-431848",
-   "price": "",
-   "currency": "€",
-   "merchant": "G-Star Outlet",
-   "image": "https://static.pepper.com/threads/raw/VWBme/431848_1/re/150x150/qt/55/431848_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-10T18:30:00+00:00",
-   "snippet": "G-Star Outlet Bij de G-Star Outlet zijn heren T-shirts nu tot 70% afgeprijsd in de Winter Clearance, waaronder het zwarte Originals T-Shirt met G-Star-print op de borst. Met de code AFF15-PEPPEROUTLET26 krijg je bij het ",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T18:37:07.979265+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/lampan-upp-till-76-rabatt-pa-julbelysning-22515",
-   "title": "Lampan - Upp till 76% rabatt på julbelysning",
-   "link": "https://www.pepperdeals.se/deals/lampan-upp-till-76-rabatt-pa-julbelysning-22515?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lampan-upp-till-76-rabatt-pa-julbelysning-22515",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Lampan",
-   "image": "https://static.pepperdeals.se/threads/raw/7uKX6/22515_1/re/150x150/qt/55/22515_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 111,
-   "discount": 76,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "76% off"
-   ],
-   "posted": "2026-12-08T09:24:37+00:00",
-   "snippet": "Lampan För den som vill komplettera julbelysningen där hemma finns det just nu en hel del fynd att göra hos Lampan. På deras sida finns det 126 produkter med ...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T18:37:07.979265+00:00",
    "alerted": false
   }
  ]
