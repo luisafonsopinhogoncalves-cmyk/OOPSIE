@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:55:30.369702+00:00",
+ "updated": "2026-12-13T21:56:18.760675+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -192,7 +192,7 @@
    "category": "Beauty & Gezondheid",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 182,
+   "temperature": 190,
    "discount": 97,
    "price_value": 5.89,
    "was_price": 200.0,
@@ -207,34 +207,6 @@
    "saving": 194.11,
    "saving_eur": 194.11,
    "first_seen": "2026-12-13T15:22:44.642502+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/erreur-de-prix-vacances-8-jours-a-majorque-en-suite-vue-mer-vols-hotel-demi-pension-en-septembre-prix-pp-ou-15-jours-a-295eur-3482575",
-   "title": "Séjour 8J/7N à Majorque pour 2 personnes en Suite d'Hôtel, Vue Mer, Vols & Demi Pension - Ex : Du 22/09 au 29/09 (ou 15 jours à 590€)",
-   "link": "https://www.dealabs.com/bons-plans/erreur-de-prix-vacances-8-jours-a-majorque-en-suite-vue-mer-vols-hotel-demi-pension-en-septembre-prix-pp-ou-15-jours-a-295eur-3482575?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=erreur-de-prix-vacances-8-jours-a-majorque-en-suite-vue-mer-vols-hotel-demi-pension-en-septembre-prix-pp-ou-15-jours-a-295eur-3482575",
-   "price": "436€",
-   "currency": "€",
-   "merchant": "Voyages E.Leclerc",
-   "image": "https://static-pepper.dealabs.com/threads/raw/mFPIV/3482575_1/re/150x150/qt/55/3482575_1.jpg",
-   "category": "Voyages",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 103,
-   "discount": 29,
-   "price_value": 436.0,
-   "was_price": 612.9,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"erreur de prix\""
-   ],
-   "posted": "2026-12-10T20:09:57+00:00",
-   "snippet": "436€ - Voyages E.Leclerc Attention probablement une erreur de prix. Partez à 218€ par personne 8 jours en septembre avec vols, hôtel en demi pension en suite vue mer, départ de 9 villes...",
-   "currency_code": "EUR",
-   "saving": 176.9,
-   "saving_eur": 176.9,
-   "first_seen": "2026-12-10T21:34:14.349858+00:00",
    "alerted": false
   },
   {
@@ -403,34 +375,6 @@
    "saving": 93.1,
    "saving_eur": 93.1,
    "first_seen": "2026-12-11T21:23:09.849996+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/seidensticker-quarter-zip-herentrui-van-100-katoen-431894",
-   "title": "Seidensticker quarter-zip herentrui van 100% katoen",
-   "link": "https://nl.pepper.com/aanbiedingen/seidensticker-quarter-zip-herentrui-van-100-katoen-431894?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seidensticker-quarter-zip-herentrui-van-100-katoen-431894",
-   "price": "€29,95",
-   "currency": "€",
-   "merchant": "iBOOD",
-   "image": "https://static.pepper.com/threads/raw/KaNgy/431894_1/re/150x150/qt/55/431894_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 75,
-   "price_value": 29.95,
-   "was_price": 119.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-10T20:20:33+00:00",
-   "snippet": "€29,95 - iBOOD Bij iBOOD is deze Seidensticker Quarter Zip Pullover afgeprijsd van €119,99 naar slechts €29,95. Dat is maar liefst 75% korting ten opzichte van de adviesprijs! Een stijlvolle, tijdloze herentrui met korte",
-   "currency_code": "EUR",
-   "saving": 90.04,
-   "saving_eur": 90.04,
-   "first_seen": "2026-12-10T21:34:14.349858+00:00",
    "alerted": false
   },
   {
@@ -631,34 +575,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/capsules-lave-vaisselle-finish-ultimate-3483223",
-   "title": "2 Paquets de 57 Capsules lave vaisselle Finish Ultimate",
-   "link": "https://www.dealabs.com/bons-plans/capsules-lave-vaisselle-finish-ultimate-3483223?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=capsules-lave-vaisselle-finish-ultimate-3483223",
-   "price": "13,06€",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static-pepper.dealabs.com/threads/raw/spf27/3483223_1/re/150x150/qt/55/3483223_1.jpg",
-   "category": "Maison & Habitat",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 13.06,
-   "was_price": 65.3,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-10T21:25:44+00:00",
-   "snippet": "13,06€ Offre -80% sur le 2eme 114 lavages sont 0,115 par lavage Panachage possible Leclerc drive Avec Finish Ultimate All in 1 Citron, obtenez une brillance ultime et une propreté exceptionnelle du 1er coup, à chaque lav",
-   "currency_code": "EUR",
-   "saving": 52.24,
-   "saving_eur": 52.24,
-   "first_seen": "2026-12-10T21:34:14.349858+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208",
    "title": "Battlefield 6 (PC) za 74,97 zł (-75%) – historycznie najniższa cena @ Epic Games Store",
    "link": "https://www.pepper.pl/promocje/battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208",
@@ -684,6 +600,62 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-farah-knowledgecotton-y-revolution-en-prive-by-zalando-parkas-impermeables-jerseis-y-vaqueros-hasta-80-2115414",
+   "title": "Recopilación Farah, KnowledgeCotton y Revolution en Privé by Zalando: parkas, impermeables, jerséis y vaqueros (hasta -80 %)",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-farah-knowledgecotton-y-revolution-en-prive-by-zalando-parkas-impermeables-jerseis-y-vaqueros-hasta-80-2115414?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-farah-knowledgecotton-y-revolution-en-prive-by-zalando-parkas-impermeables-jerseis-y-vaqueros-hasta-80-2115414",
+   "price": "",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/eeAFi/2115414_1/re/150x150/qt/55/2115414_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-13T21:44:15+00:00",
+   "snippet": "Privé by Zalando Campaña de Farah, KnowledgeCotton Apparel y Revolution en Privé by Zalando con descuentos de hasta el 80 % sobre el PVP indicado por Privé: gorra, pantalones, vaqueros, sobrecamisa, jerséis, sudaderas, c",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-13T21:56:18.760675+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/oob-helgklipp-80-rabatt-pa-ljusslingor-22602",
+   "title": "ÖoB - Helgklipp! 80% rabatt på ljusslingor",
+   "link": "https://www.pepperdeals.se/deals/oob-helgklipp-80-rabatt-pa-ljusslingor-22602?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=oob-helgklipp-80-rabatt-pa-ljusslingor-22602",
+   "price": "",
+   "currency": "kr",
+   "merchant": "ÖoB",
+   "image": "https://static.pepperdeals.se/threads/raw/nETEe/22602_1/re/150x150/qt/55/22602_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 104,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-11T12:05:59+00:00",
+   "snippet": "ÖoB Helgklipp! 80% rabatt på ljusslingor Gäller endast fredag-söndag! Exempel:",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-13T21:56:18.760675+00:00",
    "alerted": false
   },
   {
