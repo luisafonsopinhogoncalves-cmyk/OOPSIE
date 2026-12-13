@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:33:29.079936+00:00",
+ "updated": "2026-12-13T10:07:26.308183+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -431,6 +431,34 @@
    "saving": 767.67,
    "saving_eur": 68.06,
    "first_seen": "2026-12-13T06:22:59.009714+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/meak-kurtka-softshell-mckinley-slupem-wody-10-000-mm-1799-euro-1414426",
+   "title": "Meak kurtka Softshell McKINLEY - słup wody: 10 000 mm -17,99 euro",
+   "link": "https://www.pepper.pl/promocje/meak-kurtka-softshell-mckinley-slupem-wody-10-000-mm-1799-euro-1414426?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=meak-kurtka-softshell-mckinley-slupem-wody-10-000-mm-1799-euro-1414426",
+   "price": "80zł",
+   "currency": "zł",
+   "merchant": "Picksport",
+   "image": "https://static.pepper.pl/threads/raw/ax5nw/1414426_1/re/150x150/qt/55/1414426_1.jpg",
+   "category": "Moda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 78,
+   "price_value": 80.0,
+   "was_price": 363.64,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "78% off"
+   ],
+   "posted": "2026-12-13T09:56:58+00:00",
+   "snippet": "80zł - Picksport Pomiń galerię zdjęć slide 0 -78% Pomiń galerię zdjęć slide 2 MĘSKA KURTKA SOFTSHELL MT. WATANA M (4101572-102) MĘSKA KURTKA SOFTSHELL MT. WATANA M (4101572-102) MĘSKA KURTKA SOFTSHELL MT. WATANA M (41015",
+   "currency_code": "PLN",
+   "saving": 283.64,
+   "saving_eur": 63.49,
+   "first_seen": "2026-12-13T10:07:26.308183+00:00",
    "alerted": false
   },
   {
@@ -1777,34 +1805,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-10T13:15:43.633232+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/prettylittlething-upp-till-75-rabatt-20-extra-pa-rean-22585",
-   "title": "PrettyLittleThing - Upp till 75% rabatt + 20% EXTRA på rean",
-   "link": "https://www.pepperdeals.se/deals/prettylittlething-upp-till-75-rabatt-20-extra-pa-rean-22585",
-   "price": "",
-   "currency": "kr",
-   "merchant": "",
-   "image": "https://static.pepperdeals.se/threads/raw/N6943/22585_1/re/150x150/qt/55/22585_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-10T09:25:49+00:00",
-   "snippet": "75% rabatt + 20% EXTRA! Looken du älskar, nu till rea. Ny outfit, men för mindre. Låter bra, eller hur? Shoppa rea på damkläder för bra stil bör inte tömma plånboken. Visst är priserna sänkta, men detaljerna - absolut in",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T09:49:44.663514+00:00",
    "alerted": false
   }
  ]
