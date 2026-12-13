@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:58:43.874293+00:00",
+ "updated": "2026-12-13T20:55:30.369702+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -192,7 +192,7 @@
    "category": "Beauty & Gezondheid",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 158,
+   "temperature": 182,
    "discount": 97,
    "price_value": 5.89,
    "was_price": 200.0,
@@ -347,6 +347,34 @@
    "saving": 94.65,
    "saving_eur": 94.65,
    "first_seen": "2026-12-12T22:26:19.464748+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/fur-sie-jahresabo-1790eur-bei-bankeinzug-1290eur-2894896",
+   "title": "FÜR SIE Jahresabo 17,90€ (bei Bankeinzug 12,90€)",
+   "link": "https://www.mydealz.de/deals/fur-sie-jahresabo-1790eur-bei-bankeinzug-1290eur-2894896?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=fur-sie-jahresabo-1790eur-bei-bankeinzug-1290eur-2894896",
+   "price": "17,90€",
+   "currency": "€",
+   "merchant": "Aboheld",
+   "image": "https://static.mydealz.de/threads/raw/sRYLU/2894896_1/re/150x150/qt/55/2894896_1.jpg",
+   "category": "Dienstleistungen & Verträge",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 84,
+   "price_value": 17.9,
+   "was_price": 111.87,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "84% off"
+   ],
+   "posted": "2026-12-13T20:19:59+00:00",
+   "snippet": "17,90€ - Aboheld FÜR SIE 24 Hefte zum Aktionspreis Sehr hohe Ersparnis (-84%) Erscheint 24x pro Jahr Optional inkl. 5,00-€-BestChoice-Gutschein: Ihr startet zunächst mit der Zahlung auf Rechnung. Auf der Rechnung findet ",
+   "currency_code": "EUR",
+   "saving": 93.97,
+   "saving_eur": 93.97,
+   "first_seen": "2026-12-13T20:55:30.369702+00:00",
    "alerted": false
   },
   {
@@ -572,34 +600,6 @@
    "saving": 60.0,
    "saving_eur": 60.0,
    "first_seen": "2026-12-12T10:21:50.876210+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/recopilacion-oakley-en-prive-by-zalando-camisetas-polos-pantalones-sudaderas-zapatillas-y-cascos-hasta-77-desde-10-eur-2111074",
-   "title": "Recopilación Oakley en Privé by Zalando: camisetas, polos, pantalones, sudaderas, zapatillas y cascos (hasta -77 %, desde 10 €)",
-   "link": "https://www.chollometro.com/ofertas/recopilacion-oakley-en-prive-by-zalando-camisetas-polos-pantalones-sudaderas-zapatillas-y-cascos-hasta-77-desde-10-eur-2111074?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-oakley-en-prive-by-zalando-camisetas-polos-pantalones-sudaderas-zapatillas-y-cascos-hasta-77-desde-10-eur-2111074",
-   "price": "10€",
-   "currency": "€",
-   "merchant": "Privé by Zalando",
-   "image": "https://static.chollometro.com/threads/raw/A69IE/2111074_1/re/150x150/qt/55/2111074_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 77,
-   "price_value": 10.0,
-   "was_price": 65.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "77% off"
-   ],
-   "posted": "2026-12-10T20:08:30+00:00",
-   "snippet": "10€ - Privé by Zalando (1). Oakley Golf Broken Glass (camiseta deportiva): 10,00 € (antes 35,00 €, -71 %) (2). Oakley Berm (camiseta básica): 12,50 € (antes 55,00 €, -77 %) (3). Oakley Roam (camiseta básica): 12,50 € (an",
-   "currency_code": "EUR",
-   "saving": 55.0,
-   "saving_eur": 55.0,
-   "first_seen": "2026-12-10T20:11:36.257128+00:00",
    "alerted": false
   },
   {
@@ -1693,62 +1693,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-11T03:31:27.564600+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/oob-helgklipp-80-rabatt-pa-ljusslingor-22602",
-   "title": "ÖoB - Helgklipp! 80% rabatt på ljusslingor",
-   "link": "https://www.pepperdeals.se/deals/oob-helgklipp-80-rabatt-pa-ljusslingor-22602?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=oob-helgklipp-80-rabatt-pa-ljusslingor-22602",
-   "price": "",
-   "currency": "kr",
-   "merchant": "ÖoB",
-   "image": "https://static.pepperdeals.se/threads/raw/nETEe/22602_1/re/150x150/qt/55/22602_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 104,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-11T12:05:59+00:00",
-   "snippet": "ÖoB Helgklipp! 80% rabatt på ljusslingor Gäller endast fredag-söndag! Exempel:",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T20:11:36.257128+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.preispirat.ch/?p=795212",
-   "title": "Sporthilfe Ausverkauf: bis zu 90% Rabatt",
-   "link": "https://www.preispirat.ch/sporthilfe-ausverkauf-bis-zu-90-rabatt/",
-   "price": "",
-   "currency": "CHF",
-   "merchant": "",
-   "image": "",
-   "category": "Sport & Outdoor",
-   "source": "Preispirat",
-   "country": "Switzerland",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-10T19:11:30+00:00",
-   "snippet": "Im Onlineshop der Schweizer Sporthilfe gibt es aktuell bis zu 90% Rabatt auf Restposten. Drei Highlights: Puma Velocity Nitro 2 Laufschuhe für CHF 25 Vergleichspreis: CHF 43.44 auf eBay (Versand aus UK) PACK EASY ReNew G",
-   "currency_code": "CHF",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T20:11:36.257128+00:00",
    "alerted": false
   }
  ]
