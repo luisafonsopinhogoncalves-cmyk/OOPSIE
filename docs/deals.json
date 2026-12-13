@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:14:18.334048+00:00",
+ "updated": "2026-12-13T06:22:59.009714+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -77,7 +77,7 @@
    "category": "Dom i mieszkanie",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 224,
+   "temperature": 295,
    "discount": 87,
    "price_value": 159.0,
    "was_price": 1199.0,
@@ -348,34 +348,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.preisjaeger.at/deals/xbox-store-hogwarts-legacy-digitale-deluxe-edition-xbox-play-anywhere-xbox-one-series-xs-pc-374222",
-   "title": "[Xbox Store] Hogwarts Legacy: Digitale Deluxe Edition – Xbox Play Anywhere (Xbox One / Series X|S / PC)",
-   "link": "https://www.preisjaeger.at/deals/xbox-store-hogwarts-legacy-digitale-deluxe-edition-xbox-play-anywhere-xbox-one-series-xs-pc-374222?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=xbox-store-hogwarts-legacy-digitale-deluxe-edition-xbox-play-anywhere-xbox-one-series-xs-pc-374222",
-   "price": "8,49€",
-   "currency": "€",
-   "merchant": "Xbox Store",
-   "image": "https://static.preisjaeger.at/threads/raw/dUaqn/374222_1/re/150x150/qt/55/374222_1.jpg",
-   "category": "Gaming",
-   "source": "Preisjaeger",
-   "country": "Austria",
-   "temperature": 200,
-   "discount": 90,
-   "price_value": 8.49,
-   "was_price": 84.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-10T07:18:07+00:00",
-   "snippet": "8,49€ - Xbox Store Im österreichischen Xbox Store gibt es aktuell die Hogwarts Legacy: Digitale Deluxe Edition um 8,49 € statt 84,99 € (-90 %). Der nächste Vergleichspreis i...",
-   "currency_code": "EUR",
-   "saving": 76.5,
-   "saving_eur": 76.5,
-   "first_seen": "2026-12-10T05:56:04.844793+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.chollometro.com/ofertas/megarecopilatorio-de-mas-de-80-juegos-fisicos-de-ps5-rebajados-spider-man-2-tekken-8-nioh-3-yakuza-y-mas-hasta-87-2112822",
    "title": "Megarecopilatorio de Más de 80 Juegos Físicos de PS5 Rebajados: Spider-Man 2, Tekken 8, Nioh 3, Yakuza y más (hasta -87 %)",
    "link": "https://www.chollometro.com/ofertas/megarecopilatorio-de-mas-de-80-juegos-fisicos-de-ps5-rebajados-spider-man-2-tekken-8-nioh-3-yakuza-y-mas-hasta-87-2112822?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=megarecopilatorio-de-mas-de-80-juegos-fisicos-de-ps5-rebajados-spider-man-2-tekken-8-nioh-3-yakuza-y-mas-hasta-87-2112822",
@@ -430,6 +402,34 @@
    "saving": 69.35,
    "saving_eur": 69.35,
    "first_seen": "2026-12-11T09:04:47.369154+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
+   "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
+   "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
+   "price": "329kr",
+   "currency": "kr",
+   "merchant": "Boozt.com",
+   "image": "https://static.pepperdeals.se/threads/raw/llMpX/22477_1/re/150x150/qt/55/22477_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 106,
+   "discount": 70,
+   "price_value": 329.0,
+   "was_price": 1096.67,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-08T09:25:04+00:00",
+   "snippet": "329kr - Boozt.com 70% rabatt på adidas takewondo skor nu hos boozt Rabatten gäller när du handlar minst 2 varor för 699 kr eller mer. Kampanjen varar från 2026-12-...",
+   "currency_code": "SEK",
+   "saving": 767.67,
+   "saving_eur": 68.06,
+   "first_seen": "2026-12-13T06:22:59.009714+00:00",
    "alerted": false
   },
   {
@@ -668,7 +668,7 @@
    "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 202,
+   "temperature": 216,
    "discount": 72,
    "price_value": null,
    "was_price": null,
@@ -1776,34 +1776,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-10T09:49:44.663514+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589",
-   "title": "Mango Outlet • Mer Än 70% Rabatt För Kvinnor! Fynda från 19kr",
-   "link": "https://www.pepperdeals.se/deals/mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Mango Outlet",
-   "image": "https://static.pepperdeals.se/threads/raw/nZWLT/22589_1/re/150x150/qt/55/22589_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 104,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-11T12:05:55+00:00",
-   "snippet": "Mango Outlet Upptäck utvalda damplagg till kraftigt nedsatta priser – från vardagsfavoriter till festligare alternativ som klänningar och skjortor. Ett smidigt tillfälle att...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T05:56:04.844793+00:00",
    "alerted": false
   }
  ]
