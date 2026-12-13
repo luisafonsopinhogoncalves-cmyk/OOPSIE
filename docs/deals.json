@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:10:52.763918+00:00",
+ "updated": "2026-12-13T15:22:44.642502+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -151,6 +151,34 @@
    "saving": 880.0,
    "saving_eur": 196.98,
    "first_seen": "2026-12-10T22:56:57.434646+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/andrelon-conditioner-perfecte-krul-6-x-200-ml-432200",
+   "title": "Andrélon Conditioner Perfecte Krul 6 x 200 ml",
+   "link": "https://nl.pepper.com/aanbiedingen/andrelon-conditioner-perfecte-krul-6-x-200-ml-432200?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=andrelon-conditioner-perfecte-krul-6-x-200-ml-432200",
+   "price": "€5,89",
+   "currency": "€",
+   "merchant": "Jumbo",
+   "image": "https://static.pepper.com/threads/raw/Bkfao/432200_1/re/150x150/qt/55/432200_1.jpg",
+   "category": "Beauty & Gezondheid",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 97,
+   "price_value": 5.89,
+   "was_price": 200.0,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"prijsfout\""
+   ],
+   "posted": "2026-12-13T15:18:54+00:00",
+   "snippet": "€5,89 - Jumbo • Conditioner • 6 verpakkingen van 200 ml elk Toevallig nodig, ik denk een prijsfoutje en dat de prijs per stuk had moeten zijn. Heb zelf een voorraad voor komende 3 jaar ingeslagen.",
+   "currency_code": "EUR",
+   "saving": 194.11,
+   "saving_eur": 194.11,
+   "first_seen": "2026-12-13T15:22:44.642502+00:00",
    "alerted": false
   },
   {
@@ -1693,91 +1721,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-10T17:03:25.600818+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/up-to-70-off-trainers-sale-extra-20-off-with-code-inc-puma-converse-adidas-nike-and-more-5061309",
-   "title": "Up To 70% Off Trainers Sale + Extra 20% Off With Code (Inc. Puma, Converse, Adidas, Nike and more)",
-   "link": "https://www.hotukdeals.com/deals/up-to-70-off-trainers-sale-extra-20-off-with-code-inc-puma-converse-adidas-nike-and-more-5061309?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=up-to-70-off-trainers-sale-extra-20-off-with-code-inc-puma-converse-adidas-nike-and-more-5061309",
-   "price": "",
-   "currency": "£",
-   "merchant": "Secret Sales",
-   "image": "https://images.hotukdeals.com/threads/raw/w9fkV/5061309_1/re/150x150/qt/55/5061309_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-10T14:49:19+00:00",
-   "snippet": "Secret Sales You can find trainers up to 70% off in the sale PUMA Womens Cali Trainers £26.40 Converse Chuck 70 Hi Unisex Blue Plimsolls £39.99 Asics Gel-Kyrios Mens Grey Trainers £35.39",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T15:18:40.827958+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-lokal-super-e10-in-greven-157-eur-2892981",
-   "title": "Preisfehler, Lokal: Super E10 in Greven 1,57 €",
-   "link": "https://www.mydealz.de/deals/preisfehler-lokal-super-e10-in-greven-157-eur-2892981?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=preisfehler-lokal-super-e10-in-greven-157-eur-2892981",
-   "price": "1,57€",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.mydealz.de/threads/raw/QpMdk/2892981_1/re/150x150/qt/55/2892981_1.jpg",
-   "category": "Auto & Motorrad",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 432,
-   "discount": null,
-   "price_value": 1.57,
-   "was_price": null,
-   "score": 80,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\"",
-    "432° hot"
-   ],
-   "posted": "2026-12-10T14:45:19+00:00",
-   "snippet": "1,57€ Hier wird gerade Super E10 zum unschlagbaren Preis raus gehauen Tankstelle Christian Badouin Grevener Landstr. 30 48268 Greven",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T15:18:40.827958+00:00",
-   "alerted": true
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/mango-outlet-tot-70-korting-op-truien-en-vesten-voor-heren-431816",
-   "title": "Mango Outlet | Tot 70% korting op truien en vesten voor heren",
-   "link": "https://nl.pepper.com/aanbiedingen/mango-outlet-tot-70-korting-op-truien-en-vesten-voor-heren-431816?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mango-outlet-tot-70-korting-op-truien-en-vesten-voor-heren-431816",
-   "price": "",
-   "currency": "€",
-   "merchant": "Mango Outlet",
-   "image": "https://static.pepper.com/threads/raw/T8CEi/431816_1/re/150x150/qt/55/431816_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 108,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-11T21:13:41+00:00",
-   "snippet": "Mango Outlet Bij Mango Outlet krijg je tot 70% korting op vesten en truien voor heren. Een goed moment om je wintergarderobe aan te vullen! Bekijk <a href=\"https://...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T15:18:40.827958+00:00",
    "alerted": false
   }
  ]
