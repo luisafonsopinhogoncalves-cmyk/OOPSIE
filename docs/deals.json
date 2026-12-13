@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:28:11.587075+00:00",
+ "updated": "2026-12-13T00:35:24.279825+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -36,34 +36,6 @@
    "saving": 3994.89,
    "saving_eur": 4789.0,
    "first_seen": "2026-12-11T01:54:59.303314+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/lake-pc-steam-steam-deck-verified-5060758",
-   "title": "Lake (PC / Steam) (Steam Deck Verified)",
-   "link": "https://www.hotukdeals.com/deals/lake-pc-steam-steam-deck-verified-5060758?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lake-pc-steam-steam-deck-verified-5060758",
-   "price": "£3.99",
-   "currency": "£",
-   "merchant": "Steam",
-   "image": "https://images.hotukdeals.com/threads/raw/0fIf7/5060758_1/re/150x150/qt/55/5060758_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 75,
-   "price_value": 3.99,
-   "was_price": 1599.75,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-10T00:14:06+00:00",
-   "snippet": "£3.99 - Steam £3.99, was £15.99, 75% off It's 1986 - Meredith Weiss takes a break from her career in the big city to deliver mail in her hometown. How will she experience two weeks in beautiful Providence Oaks, with its ",
-   "currency_code": "GBP",
-   "saving": 1595.76,
-   "saving_eur": 1913.61,
-   "first_seen": "2026-12-10T00:22:07.835752+00:00",
    "alerted": false
   },
   {
@@ -266,7 +238,7 @@
   {
    "id": "https://www.mydealz.de/deals/ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366",
    "title": "[PS4/PS5] 6 Partyspiele für zusammen 9,54€ statt 95,94€ (-90%) | Bis zu 4 Spieler lokal | Perfekt für Weihnachten & Silvester",
-   "link": "https://www.mydealz.de/deals/ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366",
+   "link": "https://www.mydealz.de/deals/ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366",
    "price": "1,29€",
    "currency": "€",
    "merchant": "PlayStation",
@@ -274,7 +246,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 117,
    "discount": 90,
    "price_value": 1.29,
    "was_price": 95.94,
@@ -283,8 +255,8 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-12-12T21:57:01+00:00",
-   "snippet": "1,29€ - PlayStation Im PlayStation Store bekommt ihr aktuell 6 Partyspiele mit jeweils 90 % Rabatt. Alle lassen sich mit bis zu 4 Spielern an einer Konsole spielen (zombie) Kein PS-Plus-Abo für den lokalen Multiplayer er",
+   "posted": "2026-12-13T00:24:40+00:00",
+   "snippet": "1,29€ - PlayStation Im PlayStation Store bekommt ihr aktuell 6 Partyspiele mit jeweils 90 % Rabatt. Alle lassen sich mit bis zu 4 Spielern an einer Konsole spielen (zombie) <...",
    "currency_code": "EUR",
    "saving": 94.65,
    "saving_eur": 94.65,
