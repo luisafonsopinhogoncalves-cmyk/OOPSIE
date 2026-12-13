@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:35:24.279825+00:00",
+ "updated": "2026-12-13T02:26:14.776499+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -246,7 +246,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 117,
+   "temperature": 148,
    "discount": 90,
    "price_value": 1.29,
    "was_price": 95.94,
@@ -660,7 +660,7 @@
   {
    "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761",
    "title": "Selección Cazachollos Amazon Segunda Mano 37 (Descuentos del 72% al 50% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761",
    "price": "",
    "currency": "€",
    "merchant": "Amazon",
@@ -668,7 +668,7 @@
    "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 195,
    "discount": 72,
    "price_value": null,
    "was_price": null,
@@ -677,8 +677,8 @@
    "reasons": [
     "72% off"
    ],
-   "posted": "2026-12-12T18:30:47+00:00",
-   "snippet": "Amazon ¡Nueva entrega #37 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -72% hasta el -50%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "posted": "2026-12-13T01:34:51+00:00",
+   "snippet": "Amazon ¡Nueva entrega #37 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -72% hasta el -50%! Guía rápida de co...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1804,34 +1804,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-10T05:56:04.844793+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
-   "title": "Elon • Jul kampanj - Upp till 75% Rabatt! Fynda från Elektronik, TV, hörlurar, hushållsprylar",
-   "link": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
-   "price": "",
-   "currency": "kr",
-   "merchant": "ELON",
-   "image": "https://static.pepperdeals.se/threads/raw/ErVBg/22475_1/re/150x150/qt/55/22475_1.jpg",
-   "category": "Elektronik",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 104,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-08T09:24:34+00:00",
-   "snippet": "ELON Elon kör sin julkampanj Julens favoriter t.o.m. 24 december 2026 (eller så långt lagret räcker) med kampanjpriser inom TV & ljud, hem & hushåll, vitvaro...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T02:21:13.969842+00:00",
    "alerted": false
   }
  ]
