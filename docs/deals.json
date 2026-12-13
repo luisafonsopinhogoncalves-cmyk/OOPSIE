@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:22:44.642502+00:00",
+ "updated": "2026-12-13T16:33:35.148780+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -684,6 +684,62 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/70-na-druga-pare-butow-1414635",
+   "title": "-70% na drugą parę butów w CCC - Stacjonarnie",
+   "link": "https://www.pepper.pl/promocje/70-na-druga-pare-butow-1414635?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-na-druga-pare-butow-1414635",
+   "price": "",
+   "currency": "zł",
+   "merchant": "",
+   "image": "https://static.pepper.pl/threads/raw/QH4MP/1414635_1/re/150x150/qt/55/1414635_1.jpg",
+   "category": "Moda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-13T16:17:37+00:00",
+   "snippet": "-70% na drugą parę butów. Oferta tylko stacjonarnie do 23.12",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-13T16:33:35.148780+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/smartfon-apple-iphone-18-pro-512gb-czarny-w-neonet-na-allegro-1414621",
+   "title": "Smartfon Apple iPhone 18 Pro 512GB czarny w NeoNet na Allegro",
+   "link": "https://www.pepper.pl/promocje/smartfon-apple-iphone-18-pro-512gb-czarny-w-neonet-na-allegro-1414621?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=smartfon-apple-iphone-18-pro-512gb-czarny-w-neonet-na-allegro-1414621",
+   "price": "6 299zł",
+   "currency": "zł",
+   "merchant": "Allegro",
+   "image": "https://static.pepper.pl/threads/raw/oYU72/1414621_1/re/150x150/qt/55/1414621_1.jpg",
+   "category": "Elektronika",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": null,
+   "price_value": 6299.0,
+   "was_price": null,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\""
+   ],
+   "posted": "2026-12-13T15:52:26+00:00",
+   "snippet": "6 299zł - Allegro W Neonet na Allegro czarny iPhone 18 Pro 512 GB kosztuje 6 299 zł, czyli tyle, ile u nich wersja 256 GB. Inne kolory 512 GB mają po 7 299 zł, więc wygląda to na promocję tylko na czarny albo błąd cenowy",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-13T16:33:35.148780+00:00",
    "alerted": false
   },
   {
