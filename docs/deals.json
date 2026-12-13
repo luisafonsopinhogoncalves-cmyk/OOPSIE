@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:56:18.760675+00:00",
+ "updated": "2026-12-13T22:59:08.472584+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -153,35 +153,6 @@
    "alerted": true
   },
   {
-   "id": "https://www.pepper.pl/promocje/kurtka-puchowa-z-kapturem-adidas-terrex-multi-climawarm-80-kaczy-puch-20-piora-m-xxl-1413112",
-   "title": "Kurtka puchowa z kapturem adidas Terrex Multi Climawarm - 80% kaczy puch, 20% pióra (M-XXL)",
-   "link": "https://www.pepper.pl/promocje/kurtka-puchowa-z-kapturem-adidas-terrex-multi-climawarm-80-kaczy-puch-20-piora-m-xxl-1413112?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kurtka-puchowa-z-kapturem-adidas-terrex-multi-climawarm-80-kaczy-puch-20-piora-m-xxl-1413112",
-   "price": "220zł",
-   "currency": "zł",
-   "merchant": "BestSecret",
-   "image": "https://static.pepper.pl/threads/raw/q4LUB/1413112_1/re/150x150/qt/55/1413112_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 311,
-   "discount": 80,
-   "price_value": 220.0,
-   "was_price": 1100.0,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "80% off",
-    "311° hot"
-   ],
-   "posted": "2026-12-11T16:21:31+00:00",
-   "snippet": "220zł - BestSecret Informacje o produkcie i design * Model i marka: Lekka, pikowana kurtka puchowa z kapturem marki adidas (linia adidas TERREX), model Multi Light Down CLIM...",
-   "currency_code": "PLN",
-   "saving": 880.0,
-   "saving_eur": 196.98,
-   "first_seen": "2026-12-10T22:56:57.434646+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://nl.pepper.com/aanbiedingen/andrelon-conditioner-perfecte-krul-6-x-200-ml-432200",
    "title": "Andrélon Conditioner Perfecte Krul 6 x 200 ml",
    "link": "https://nl.pepper.com/aanbiedingen/andrelon-conditioner-perfecte-krul-6-x-200-ml-432200?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=andrelon-conditioner-perfecte-krul-6-x-200-ml-432200",
@@ -192,7 +163,7 @@
    "category": "Beauty & Gezondheid",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 190,
+   "temperature": 205,
    "discount": 97,
    "price_value": 5.89,
    "was_price": 200.0,
