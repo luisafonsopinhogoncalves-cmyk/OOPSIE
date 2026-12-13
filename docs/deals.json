@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:07:26.308183+00:00",
+ "updated": "2026-12-13T11:33:50.924424+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -37,6 +37,34 @@
    "saving_eur": 4789.0,
    "first_seen": "2026-12-11T01:54:59.303314+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/mymediamarkt-miele-hx-fdf-20-feinstaubfilter-miele-hx-hct-20-hartboden-soft-walze-fur-miele-duoflex-staubsauger-preisfehler-2894592",
+   "title": "[ myMediamarkt ] MIELE HX-FDF 20, Feinstaubfilter // MIELE HX-HCT 20, Hartboden-Soft-Walze für Miele Duoflex Staubsauger - Preisfehler",
+   "link": "https://www.mydealz.de/deals/mymediamarkt-miele-hx-fdf-20-feinstaubfilter-miele-hx-hct-20-hartboden-soft-walze-fur-miele-duoflex-staubsauger-preisfehler-2894592?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mymediamarkt-miele-hx-fdf-20-feinstaubfilter-miele-hx-hct-20-hartboden-soft-walze-fur-miele-duoflex-staubsauger-preisfehler-2894592",
+   "price": "4,49€",
+   "currency": "€",
+   "merchant": "MediaMarkt",
+   "image": "https://static.mydealz.de/threads/raw/AvK7v/2894592_1/re/150x150/qt/55/2894592_1.jpg",
+   "category": "Home & Living",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 214,
+   "discount": 99,
+   "price_value": 4.49,
+   "was_price": 498.0,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-13T10:30:15+00:00",
+   "snippet": "4,49€ - MediaMarkt Hallo zusammen, ich möchte euch heute auf 2 Preisfehler aufmerksam machen. Sehr viele von euch haben beim Miele Duoflex Deal 2025 zugeschlagen. Heute be...",
+   "currency_code": "EUR",
+   "saving": 493.51,
+   "saving_eur": 493.51,
+   "first_seen": "2026-12-13T11:33:50.924424+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.dealabs.com/bons-plans/selection-darticle-maje-en-promotion-exemple-robe-fuschia-3483382",
