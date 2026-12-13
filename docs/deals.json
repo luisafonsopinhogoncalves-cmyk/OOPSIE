@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:22:59.009714+00:00",
+ "updated": "2026-12-13T08:33:29.079936+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -77,14 +77,15 @@
    "category": "Dom i mieszkanie",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 295,
+   "temperature": 524,
    "discount": 87,
    "price_value": 159.0,
    "was_price": 1199.0,
-   "score": 70,
+   "score": 80,
    "watchlist": false,
    "reasons": [
-    "mentions \"błąd cenowy\""
+    "mentions \"błąd cenowy\"",
+    "524° hot"
    ],
    "posted": "2026-12-13T03:50:42+00:00",
    "snippet": "159zł - Merkury Market • Wymiary: 225,5 × 100 × 55,5 cm Prawdopodobnie błąd cenowy, można wybrać odbiór z punktów Abra meble na terenie całego kraju",
@@ -575,7 +576,7 @@
   {
    "id": "https://www.pepper.pl/promocje/battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208",
    "title": "Battlefield 6 (PC) za 74,97 zł (-75%) – historycznie najniższa cena @ Epic Games Store",
-   "link": "https://www.pepper.pl/promocje/battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208",
+   "link": "https://www.pepper.pl/promocje/battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208",
    "price": "74,97zł",
    "currency": "zł",
    "merchant": "Epic Games",
@@ -583,7 +584,7 @@
    "category": "Gaming",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": null,
+   "temperature": 259,
    "discount": 75,
    "price_value": 74.97,
    "was_price": 299.9,
@@ -592,12 +593,40 @@
    "reasons": [
     "75% off"
    ],
-   "posted": "2026-12-12T18:46:36+00:00",
-   "snippet": "74,97zł - Epic Games W ramach świątecznej wyprzedaży Epic Games Store można kupić Battlefield 6 za jedyne 74,97 zł zamiast 299,90 zł (-75%) . Według PSprices jest to najniższa dotychczasowa cena na platformie Epic. Dodat",
+   "posted": "2026-12-13T07:36:24+00:00",
+   "snippet": "74,97zł - Epic Games W ramach świątecznej wyprzedaży Epic Games Store można kupić Battlefield 6 za jedyne 74,97 zł zamiast 299,90 zł (-75%) . Według PSprice...",
    "currency_code": "PLN",
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589",
+   "title": "Mango Outlet • Mer Än 70% Rabatt För Kvinnor! Fynda från 19kr",
+   "link": "https://www.pepperdeals.se/deals/mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Mango Outlet",
+   "image": "https://static.pepperdeals.se/threads/raw/nZWLT/22589_1/re/150x150/qt/55/22589_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 104,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-11T12:05:55+00:00",
+   "snippet": "Mango Outlet Upptäck utvalda damplagg till kraftigt nedsatta priser – från vardagsfavoriter till festligare alternativ som klänningar och skjortor. Ett smidigt tillfälle att...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-13T08:33:29.079936+00:00",
    "alerted": false
   },
   {
@@ -668,7 +697,7 @@
    "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 216,
+   "temperature": 251,
    "discount": 72,
    "price_value": null,
    "was_price": null,
