@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:39:48.312326+00:00",
+ "updated": "2026-12-13T19:58:43.874293+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -192,7 +192,7 @@
    "category": "Beauty & Gezondheid",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 105,
+   "temperature": 158,
    "discount": 97,
    "price_value": 5.89,
    "was_price": 200.0,
@@ -684,6 +684,62 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/google-ai-plus-za-darmo-na-12-miesiecy-dla-studentow-gemini-400-gb-i-inne-korzysci-lub-ai-pro-z-youtube-75-przez-4-lata-1414718",
+   "title": "Google AI Plus za darmo na 12 miesięcy dla studentów - Gemini, 400 GB i inne korzyści (lub AI Pro z YouTube -75% przez 4 lata)",
+   "link": "https://www.pepper.pl/promocje/google-ai-plus-za-darmo-na-12-miesiecy-dla-studentow-gemini-400-gb-i-inne-korzysci-lub-ai-pro-z-youtube-75-przez-4-lata-1414718?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=google-ai-plus-za-darmo-na-12-miesiecy-dla-studentow-gemini-400-gb-i-inne-korzysci-lub-ai-pro-z-youtube-75-przez-4-lata-1414718",
+   "price": "",
+   "currency": "zł",
+   "merchant": "",
+   "image": "https://static.pepper.pl/threads/raw/RTnaE/1414718_1/re/150x150/qt/55/1414718_1.jpg",
+   "category": "Usługi i subskrypcje",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-13T19:13:14+00:00",
+   "snippet": "Bardzo fajna oferta dla studentów, bo co za darmo, to uczciwe. Dostępne są takie plany: 1 Mogą obowiązywać ograniczenia wiekowe i językowe, wymagania systemowe oraz inne ograniczenia . Maksymalny limit 4 lat dotyczy subs",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-13T19:58:43.874293+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/lampan-upp-till-76-rabatt-pa-julbelysning-22515",
+   "title": "Lampan - Upp till 76% rabatt på julbelysning",
+   "link": "https://www.pepperdeals.se/deals/lampan-upp-till-76-rabatt-pa-julbelysning-22515?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lampan-upp-till-76-rabatt-pa-julbelysning-22515",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Lampan",
+   "image": "https://static.pepperdeals.se/threads/raw/7uKX6/22515_1/re/150x150/qt/55/22515_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 111,
+   "discount": 76,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "76% off"
+   ],
+   "posted": "2026-12-08T09:24:37+00:00",
+   "snippet": "Lampan För den som vill komplettera julbelysningen där hemma finns det just nu en hel del fynd att göra hos Lampan. På deras sida finns det 126 produkter med ...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-13T19:58:43.874293+00:00",
    "alerted": false
   },
   {
