@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:44:31.138086+00:00",
+ "updated": "2026-12-13T14:10:52.763918+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1778,62 +1778,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-10T15:18:40.827958+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/now-up-to-85-off-levis-sale-extra-20-off-selected-lines-with-code-over-890-lines-new-lines-added-5061208",
-   "title": "Now Up to 85% Off Levis Sale + Extra 20% Off Selected lines With Code (Over 890 Lines, New Lines Added)",
-   "link": "https://www.hotukdeals.com/deals/now-up-to-85-off-levis-sale-extra-20-off-selected-lines-with-code-over-890-lines-new-lines-added-5061208?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=now-up-to-85-off-levis-sale-extra-20-off-selected-lines-with-code-over-890-lines-new-lines-added-5061208",
-   "price": "",
-   "currency": "£",
-   "merchant": "",
-   "image": "https://images.hotukdeals.com/threads/raw/fBcbN/5061208_1/re/150x150/qt/55/5061208_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 85,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-12-10T12:36:35+00:00",
-   "snippet": "Now Up to 85% Off Levis Sale + Extra 20% Off Selected lines With Code 20OFF Over 890 Lines, New Lines Added). Some absolute bargains and loads of sizes available. Examples below LEVI'S MEN'S DARK BLUE 555 RELAXED STRAIGH",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T13:15:43.633232+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammelthread-ps5-spiele-shooter-genre-im-angebot-update-10122026-2892904",
-   "title": "[Sammelthread] PS5 Spiele (Shooter Genre) im Angebot [Update 10.12.2026]",
-   "link": "https://www.mydealz.de/deals/sammelthread-ps5-spiele-shooter-genre-im-angebot-update-10122026-2892904?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-ps5-spiele-shooter-genre-im-angebot-update-10122026-2892904",
-   "price": "",
-   "currency": "€",
-   "merchant": "PlayStation",
-   "image": "https://static.mydealz.de/threads/raw/3PC7w/2892904_1/re/150x150/qt/55/2892904_1.jpg",
-   "category": "Gaming",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-10T12:41:24+00:00",
-   "snippet": "PlayStation Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 10.12.2026 - 13:59 Uhr Aktuell laufen im PlayStation Store wieder starke Angebote für PS5 (inkl. Cross",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-10T13:15:43.633232+00:00",
    "alerted": false
   }
  ]
