@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:33:50.924424+00:00",
+ "updated": "2026-12-13T12:44:31.138086+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -49,14 +49,15 @@
    "category": "Home & Living",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 214,
+   "temperature": 305,
    "discount": 99,
    "price_value": 4.49,
    "was_price": 498.0,
-   "score": 70,
+   "score": 80,
    "watchlist": false,
    "reasons": [
-    "mentions \"preisfehler\""
+    "mentions \"preisfehler\"",
+    "305° hot"
    ],
    "posted": "2026-12-13T10:30:15+00:00",
    "snippet": "4,49€ - MediaMarkt Hallo zusammen, ich möchte euch heute auf 2 Preisfehler aufmerksam machen. Sehr viele von euch haben beim Miele Duoflex Deal 2025 zugeschlagen. Heute be...",
