@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:26:14.776499+00:00",
+ "updated": "2026-12-13T04:14:18.334048+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -69,7 +69,7 @@
   {
    "id": "https://www.pepper.pl/promocje/szafa-2-drzwiowa-hana-blad-cenowy-1414273",
    "title": "Szafa 2 drzwiowa HANA - błąd cenowy",
-   "link": "https://www.pepper.pl/promocje/szafa-2-drzwiowa-hana-blad-cenowy-1414273?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=szafa-2-drzwiowa-hana-blad-cenowy-1414273",
+   "link": "https://www.pepper.pl/promocje/szafa-2-drzwiowa-hana-blad-cenowy-1414273?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=szafa-2-drzwiowa-hana-blad-cenowy-1414273",
    "price": "159zł",
    "currency": "zł",
    "merchant": "Merkury Market",
@@ -77,7 +77,7 @@
    "category": "Dom i mieszkanie",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": null,
+   "temperature": 224,
    "discount": 87,
    "price_value": 159.0,
    "was_price": 1199.0,
@@ -86,7 +86,7 @@
    "reasons": [
     "mentions \"błąd cenowy\""
    ],
-   "posted": "2026-12-12T22:47:11+00:00",
+   "posted": "2026-12-13T03:50:42+00:00",
    "snippet": "159zł - Merkury Market • Wymiary: 225,5 × 100 × 55,5 cm Prawdopodobnie błąd cenowy, można wybrać odbiór z punktów Abra meble na terenie całego kraju",
    "currency_code": "PLN",
    "saving": 1040.0,
@@ -246,7 +246,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 148,
+   "temperature": 151,
    "discount": 90,
    "price_value": 1.29,
    "was_price": 95.94,
@@ -433,34 +433,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
-   "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
-   "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
-   "price": "329kr",
-   "currency": "kr",
-   "merchant": "Boozt.com",
-   "image": "https://static.pepperdeals.se/threads/raw/llMpX/22477_1/re/150x150/qt/55/22477_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 106,
-   "discount": 70,
-   "price_value": 329.0,
-   "was_price": 1096.67,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-08T09:25:04+00:00",
-   "snippet": "329kr - Boozt.com 70% rabatt på adidas takewondo skor nu hos boozt Rabatten gäller när du handlar minst 2 varor för 699 kr eller mer. Kampanjen varar från 2026-12-...",
-   "currency_code": "SEK",
-   "saving": 767.67,
-   "saving_eur": 68.06,
-   "first_seen": "2026-12-10T04:10:10.586875+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.chollometro.com/ofertas/springfield-cazadora-algodon-lavada-2113009",
    "title": "Springfield Cazadora algodón lavada",
    "link": "https://www.chollometro.com/ofertas/springfield-cazadora-algodon-lavada-2113009?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=springfield-cazadora-algodon-lavada-2113009",
@@ -629,6 +601,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
+   "title": "Elon • Jul kampanj - Upp till 75% Rabatt! Fynda från Elektronik, TV, hörlurar, hushållsprylar",
+   "link": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
+   "price": "",
+   "currency": "kr",
+   "merchant": "ELON",
+   "image": "https://static.pepperdeals.se/threads/raw/ErVBg/22475_1/re/150x150/qt/55/22475_1.jpg",
+   "category": "Elektronik",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 104,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-08T09:24:34+00:00",
+   "snippet": "ELON Elon kör sin julkampanj Julens favoriter t.o.m. 24 december 2026 (eller så långt lagret räcker) med kampanjpriser inom TV & ljud, hem & hushåll, vitvaro...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-13T04:14:18.334048+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepper.pl/promocje/tropical-ichtio-vit-1000ml200g-1414161",
    "title": "Pokarm dla ryb Tropical Ichtio-vit 1000ml/200g",
    "link": "https://www.pepper.pl/promocje/tropical-ichtio-vit-1000ml200g-1414161?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tropical-ichtio-vit-1000ml200g-1414161",
@@ -668,7 +668,7 @@
    "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 195,
+   "temperature": 202,
    "discount": 72,
    "price_value": null,
    "was_price": null,
