@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:02:57.974636+00:00",
+ "updated": "2026-12-14T14:04:44.071056+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -234,6 +234,34 @@
    "saving": 110.44,
    "saving_eur": 110.44,
    "first_seen": "2026-12-11T17:17:45.956583+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ultimate-edition-ps4ps5-ps1999-at-playstation-store-80-off-ends-tonight-1412-5064629",
+   "title": "Red Dead Redemption 2: Ultimate Edition (PS4/PS5)",
+   "link": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ultimate-edition-ps4ps5-ps1999-at-playstation-store-80-off-ends-tonight-1412-5064629?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=red-dead-redemption-2-ultimate-edition-ps4ps5-ps1999-at-playstation-store-80-off-ends-tonight-1412-5064629",
+   "price": "£19.99",
+   "currency": "£",
+   "merchant": "Playstation Store",
+   "image": "https://images.hotukdeals.com/threads/raw/UIBP5/5064629_1/re/150x150/qt/55/5064629_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 128,
+   "discount": 80,
+   "price_value": 19.99,
+   "was_price": 99.95,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-14T13:50:50+00:00",
+   "snippet": "£19.99 - Playstation Store Back down to £19.99 in the PlayStation End of Year Discounts - 80% off the £99.99 list price, and the offer ends tonight (14/12 at 11:59pm GMT), so don't sit...",
+   "currency_code": "GBP",
+   "saving": 79.96,
+   "saving_eur": 95.75,
+   "first_seen": "2026-12-14T14:04:44.071056+00:00",
    "alerted": false
   },
   {
@@ -515,6 +543,62 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/bol-tot-86-korting-op-sierkussens-en-plaids-voor-kerst-oa-vtwonen-kaat-amsterdam-en-kerstplaids-432279",
+   "title": "Bol tot 80% korting op sierkussens en plaids voor kerst (o.a. vtwonen, KAAT Amsterdam en kerstplaids)",
+   "link": "https://nl.pepper.com/aanbiedingen/bol-tot-86-korting-op-sierkussens-en-plaids-voor-kerst-oa-vtwonen-kaat-amsterdam-en-kerstplaids-432279?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bol-tot-86-korting-op-sierkussens-en-plaids-voor-kerst-oa-vtwonen-kaat-amsterdam-en-kerstplaids-432279",
+   "price": "",
+   "currency": "€",
+   "merchant": "Bol",
+   "image": "https://static.pepper.com/threads/raw/iFXjO/432279_1/re/150x150/qt/55/432279_1.jpg",
+   "category": "Home & Living",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-14T14:02:00+00:00",
+   "snippet": "Bol Maak het huis klaar voor de feestdagen: bij Bol krijg je nu korting op sierkussens en plaids, met uitschieters tot 86%. Denk aan warme fleeceplaids in kerstrood, een kerstdeken met rendieren en sterren en sierkussens",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-14T14:04:44.071056+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.preispirat.ch/?p=793378",
+   "title": "Dealübersicht zu den Livique Cyber Weeks mit bis zu 70% Rabatt auf Möbel, Wohnaccessoires & mehr",
+   "link": "https://www.preispirat.ch/livique-cyber-weeks-bis-zu-70-rabatt-auf-moebel-wohnaccessoires-mehr-sammeldeal/",
+   "price": "",
+   "currency": "CHF",
+   "merchant": "",
+   "image": "",
+   "category": "Wohnen & Haushalt",
+   "source": "Preispirat",
+   "country": "Switzerland",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-14T13:00:00+00:00",
+   "snippet": "Bei Livique laufen aktuell die Cyber Weeks, bei denen ihr von 30% Rabatt auf fast alles sowie bis zu 70% Rabatt auf über 1’000 ausgewählte Artikel profitieren könnt. Darunter findet ihr diverse Möbel, Wohnaccessoires, Le",
+   "currency_code": "CHF",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-14T14:04:44.071056+00:00",
    "alerted": false
   },
   {
@@ -1524,34 +1608,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-11T14:12:20.093107+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984",
-   "title": "Selección Cazachollos Amazon Segunda Mano 36 (Descuentos del 83% al 40% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=seleccion-cazachollos-amazon-segunda-mano-36-descuentos-del-83-al-40-como-nuevo-y-muy-bueno-2111984",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/6o7my/2111984_1/re/150x150/qt/55/2111984_1.jpg",
-   "category": "Electrónica",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 250,
-   "discount": 83,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "83% off"
-   ],
-   "posted": "2026-12-11T13:33:13+00:00",
-   "snippet": "Amazon ¡Nueva entrega #36 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -83% hasta el -40%! Guía rápida de comp...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-11T12:18:27.944300+00:00",
    "alerted": false
   }
  ]
