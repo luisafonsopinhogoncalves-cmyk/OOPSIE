@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:06:34.252386+00:00",
+ "updated": "2026-12-14T12:02:57.974636+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -515,6 +515,34 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
+   "title": "Upp till 85% rabatt på utvalda varor hos Intersport! Fynda från 25kr",
+   "link": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Intersport",
+   "image": "https://static.pepperdeals.se/threads/raw/4oBbU/22620_1/re/150x150/qt/55/22620_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 115,
+   "discount": 85,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-11T12:06:04+00:00",
+   "snippet": "Intersport Reatips hos Intersport! Just nu är det upp till 85 % rabatt på massor av utvalda varor – med priser från otroliga 25 kr! Perfekt läge att ...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-14T12:02:57.974636+00:00",
    "alerted": false
   },
   {
@@ -1524,34 +1552,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-11T12:18:27.944300+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/sacha-sale-tot-70-korting-op-sneakers-laarzen-en-clogs-voor-dames-431967",
-   "title": "Sacha sale: tot 70% korting op sneakers, laarzen en clogs voor dames",
-   "link": "https://nl.pepper.com/aanbiedingen/sacha-sale-tot-70-korting-op-sneakers-laarzen-en-clogs-voor-dames-431967?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sacha-sale-tot-70-korting-op-sneakers-laarzen-en-clogs-voor-dames-431967",
-   "price": "",
-   "currency": "€",
-   "merchant": "Sacha",
-   "image": "https://static.pepper.com/threads/raw/sNJnr/431967_1/re/150x150/qt/55/431967_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-11T10:22:32+00:00",
-   "snippet": "Sacha Sacha heeft zijn wintersale online gezet: ruim 500 damesschoenen in de aanbieding, en bijna de helft heeft 60% korting of meer. De beige suède sneakers kosten nu €36 in plaats van €120 , en de beige suède cowboylaa",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-11T10:52:14.279338+00:00",
    "alerted": false
   }
  ]
