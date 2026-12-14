@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:59:20.212478+00:00",
+ "updated": "2026-12-14T01:35:28.489014+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -163,7 +163,7 @@
    "category": "Beauty & Gezondheid",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 211,
+   "temperature": 226,
    "discount": 97,
    "price_value": 5.89,
    "was_price": 200.0,
@@ -490,6 +490,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.hotukdeals.com/deals/ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303",
+   "title": "UGREEN 45W USB C Charger 3 Port GaN Fast Charger Plug USB C charger - UGREEN Group FBA",
+   "link": "https://www.hotukdeals.com/deals/ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303",
+   "price": "£12.61",
+   "currency": "£",
+   "merchant": "Amazon",
+   "image": "https://images.hotukdeals.com/threads/raw/GVWxI/5064303_1/re/150x150/qt/55/5064303_1.jpg",
+   "category": "Electronics",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 12.61,
+   "was_price": 63.05,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-14T01:09:15+00:00",
+   "snippet": "£12.61 - Amazon UGREEN 45W USB C Charger 3 Port GaN Fast Charger Plug USB C charger 45W Fast Usb C Charger: 30 min juice up your iPhone 18 0-80%, or power your MacBook anywhere. Whether quick boosts or busy mornings, thi",
+   "currency_code": "GBP",
+   "saving": 50.44,
+   "saving_eur": 60.4,
+   "first_seen": "2026-12-14T01:35:28.489014+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.dealabs.com/bons-plans/la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267",
    "title": "[Précommande] Lego Harry Potter 76482 - La salle commune de Gryffondor",
    "link": "https://www.dealabs.com/bons-plans/la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267",
@@ -515,34 +543,6 @@
    "saving": 60.0,
    "saving_eur": 60.0,
    "first_seen": "2026-12-12T10:21:50.876210+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315",
-   "title": "Recopilación Napapijri en Privé by Zalando: camisetas, polos, camisas, sudaderas y chaquetas (hasta -79 %, desde 14,50 €)",
-   "link": "https://www.chollometro.com/ofertas/recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=recopilacion-napapijri-en-prive-by-zalando-camisetas-polos-camisas-sudaderas-y-chaquetas-hasta-79-desde-1450-eur-2111315",
-   "price": "14,50€",
-   "currency": "€",
-   "merchant": "Privé by Zalando",
-   "image": "https://static.chollometro.com/threads/raw/XfGQB/2111315_1/re/150x150/qt/55/2111315_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 237,
-   "discount": 79,
-   "price_value": 14.5,
-   "was_price": 69.05,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "79% off"
-   ],
-   "posted": "2026-12-11T01:34:41+00:00",
-   "snippet": "14,50€ - Privé by Zalando Campaña de Napapijri en Privé by Zalando con descuentos de hasta el 79 % sobre el PVP indicado por Privé: camisetas, polos, camisas, sudaderas, jersey, panta...",
-   "currency_code": "EUR",
-   "saving": 54.55,
-   "saving_eur": 54.55,
-   "first_seen": "2026-12-11T00:03:49.332672+00:00",
    "alerted": false
   },
   {
