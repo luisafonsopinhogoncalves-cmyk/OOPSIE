@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:34:46.588498+00:00",
+ "updated": "2026-12-14T21:44:01.660390+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -377,34 +377,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.mydealz.de/deals/vogue-jahresabo-95-2893826",
-   "title": "Vogue Jahresabo -95%",
-   "link": "https://www.mydealz.de/deals/vogue-jahresabo-95-2893826?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=vogue-jahresabo-95-2893826",
-   "price": "4,90€",
-   "currency": "€",
-   "merchant": "PresseShop.news",
-   "image": "https://static.mydealz.de/threads/raw/TNAr5/2893826_1/re/150x150/qt/55/2893826_1.jpg",
-   "category": "Kultur & Freizeit",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 129,
-   "discount": 95,
-   "price_value": 4.9,
-   "was_price": 98.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "95% off"
-   ],
-   "posted": "2026-12-12T07:44:10+00:00",
-   "snippet": "4,90€ - PresseShop.news Guter Rabatt \" Als Leser der \"VOGUE\" erfahren Sie exklusiv, was in der Fashion-Welt gerade angesagt ist und bekommen außerdem nützliche Tipps für B...",
-   "currency_code": "EUR",
-   "saving": 93.1,
-   "saving_eur": 93.1,
-   "first_seen": "2026-12-11T21:23:09.849996+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.chollometro.com/ofertas/megarecopilatorio-de-mas-de-80-juegos-fisicos-de-ps5-rebajados-spider-man-2-tekken-8-nioh-3-yakuza-y-mas-hasta-87-2112822",
    "title": "Megarecopilatorio de Más de 80 Juegos Físicos de PS5 Rebajados: Spider-Man 2, Tekken 8, Nioh 3, Yakuza y más (hasta -87 %)",
    "link": "https://www.chollometro.com/ofertas/megarecopilatorio-de-mas-de-80-juegos-fisicos-de-ps5-rebajados-spider-man-2-tekken-8-nioh-3-yakuza-y-mas-hasta-87-2112822?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=megarecopilatorio-de-mas-de-80-juegos-fisicos-de-ps5-rebajados-spider-man-2-tekken-8-nioh-3-yakuza-y-mas-hasta-87-2112822",
@@ -668,7 +640,7 @@
    "category": "Electrónica",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 202,
+   "temperature": 299,
    "discount": 78,
    "price_value": null,
    "was_price": null,
