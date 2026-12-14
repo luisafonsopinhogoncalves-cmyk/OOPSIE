@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:38:56.441513+00:00",
+ "updated": "2026-12-14T19:00:39.259297+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,6 +10,34 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
+  {
+   "id": "https://www.mydealz.de/deals/jan-kurtz-sale-fur-drinnen-und-draussen-mit-bis-zu-79-rabatt-z-b-alois-sitzgruppe-von-eva-marguerre-marcel-besau-aus-2010-galaxus-2895519",
+   "title": "Jan-Kurtz-Sale für drinnen und draußen mit bis zu 79% Rabatt: z. B. Alois Sitzgruppe von Eva Marguerre & Marcel Besau aus 2010 [Galaxus]",
+   "link": "https://www.mydealz.de/deals/jan-kurtz-sale-fur-drinnen-und-draussen-mit-bis-zu-79-rabatt-z-b-alois-sitzgruppe-von-eva-marguerre-marcel-besau-aus-2010-galaxus-2895519?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=jan-kurtz-sale-fur-drinnen-und-draussen-mit-bis-zu-79-rabatt-z-b-alois-sitzgruppe-von-eva-marguerre-marcel-besau-aus-2010-galaxus-2895519",
+   "price": "589€",
+   "currency": "€",
+   "merchant": "Galaxus",
+   "image": "https://static.mydealz.de/threads/raw/rPA40/2895519_1/re/150x150/qt/55/2895519_1.jpg",
+   "category": "Home & Living",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 79,
+   "price_value": 589.0,
+   "was_price": 2804.76,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "79% off"
+   ],
+   "posted": "2026-12-14T18:14:56+00:00",
+   "snippet": "589€ - Galaxus Bei Galaxus gibt es gerade ziemlich viele Möbel von Jan Kurtz im Angebot. Und auch wenn Weihnachten gerade näher ist als der nächste Gartenabend: Bei einigen Preisen lohnt sich vielleicht der antizyklische",
+   "currency_code": "EUR",
+   "saving": 2215.76,
+   "saving_eur": 2215.76,
+   "first_seen": "2026-12-14T19:00:39.259297+00:00",
+   "alerted": false
+  },
   {
    "id": "https://www.dealabs.com/bons-plans/ghd-lisseur-cheveux-ghd-max-fer-a-lisser-professionnel-noir-3485198",
    "title": "Fer à lisser professionnel GHD Max - Noir, Plaques larges",
@@ -191,7 +219,7 @@
    "category": "Sports & Plein air",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 119,
+   "temperature": 189,
    "discount": 95,
    "price_value": 9.99,
    "was_price": 199.8,
@@ -234,6 +262,34 @@
    "saving": 144.0,
    "saving_eur": 144.0,
    "first_seen": "2026-12-12T15:17:52.084257+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/blink-outdoor-2k-beveiligingscamera-2k-videodeurbel-sync-module-core-voor-eur3499-elders-eur65-adviesprijs-eur16998-at-amazonde-432375",
+   "title": "Blink Outdoor 2K+ beveiligingscamera + 2K+ videodeurbel + Sync Module Core voor €34,99 (elders €65, ADVIESPIJRS €169,98) @ Amazon.de",
+   "link": "https://nl.pepper.com/aanbiedingen/blink-outdoor-2k-beveiligingscamera-2k-videodeurbel-sync-module-core-voor-eur3499-elders-eur65-adviesprijs-eur16998-at-amazonde-432375?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=blink-outdoor-2k-beveiligingscamera-2k-videodeurbel-sync-module-core-voor-eur3499-elders-eur65-adviesprijs-eur16998-at-amazonde-432375",
+   "price": "€34,99",
+   "currency": "€",
+   "merchant": "Amazon.de",
+   "image": "https://static.pepper.com/threads/raw/z826r/432375_1/re/150x150/qt/55/432375_1.jpg",
+   "category": "Elektronica",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 34.99,
+   "was_price": 174.95,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-14T18:56:08+00:00",
+   "snippet": "€34,99 - Amazon.de Extreem goede aanbieding bij Amazon Duitsland! Voor slechts €34,99 krijg je zowel de Blink Outdoor 2K+ beveiligingscamera als de draadloze Blink 2K+ videodeurbel, inclusief Sync Module Core. De totale ",
+   "currency_code": "EUR",
+   "saving": 139.96,
+   "saving_eur": 139.96,
+   "first_seen": "2026-12-14T19:00:39.259297+00:00",
    "alerted": false
   },
   {
@@ -462,6 +518,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.dealabs.com/bons-plans/kingdom-come-deliverance-ii-pc-epic-games-a-1799eur-3485942",
+   "title": "Kingdom Come: Deliverance II sur PC (Dématérialisé - Epic Games)",
+   "link": "https://www.dealabs.com/bons-plans/kingdom-come-deliverance-ii-pc-epic-games-a-1799eur-3485942?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kingdom-come-deliverance-ii-pc-epic-games-a-1799eur-3485942",
+   "price": "17,99€",
+   "currency": "€",
+   "merchant": "Epic Games Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/08H20/3485942_1/re/150x150/qt/55/3485942_1.jpg",
+   "category": "Consoles & Jeux vidéo",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 17.99,
+   "was_price": 79.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-14T18:17:10+00:00",
+   "snippet": "17,99€ - Epic Games Store Soldes des fêtes Epic Games : Kingdom Come: Deliverance II (édition standard, PC) passe à 17,99€ au lieu de 59,99€, soit -70%. L'édition Royal est aussi à 23,99€ au lieu de 79,99€ sur la même pa",
+   "currency_code": "EUR",
+   "saving": 62.0,
+   "saving_eur": 62.0,
+   "first_seen": "2026-12-14T19:00:39.259297+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303",
    "title": "UGREEN 45W USB C Charger 3 Port GaN Fast Charger Plug USB C Charger - Sold by UGREEN GROUP LIMITED UK / FBA",
    "link": "https://www.hotukdeals.com/deals/ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303",
@@ -544,6 +628,34 @@
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/preisfehler-lokal-medjool-datteln-500g-knuspr-xtra-deal-2895521",
+   "title": "Preisfehler Lokal? Medjool Datteln 500g (Knuspr Xtra Deal)",
+   "link": "https://www.mydealz.de/deals/preisfehler-lokal-medjool-datteln-500g-knuspr-xtra-deal-2895521?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=preisfehler-lokal-medjool-datteln-500g-knuspr-xtra-deal-2895521",
+   "price": "1,92€",
+   "currency": "€",
+   "merchant": "Knuspr",
+   "image": "https://static.mydealz.de/threads/raw/ierKo/2895521_1/re/150x150/qt/55/2895521_1.jpg",
+   "category": "Lebensmittel & Haushalt",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 175,
+   "discount": null,
+   "price_value": 1.92,
+   "was_price": null,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-14T18:49:09+00:00",
+   "snippet": "1,92€ - Knuspr Lokaler Preisfehler? Die Datteln bestelle ich sonst immer für 5,99€. Versandkosten kommen falls kein Knuspr Xtra vorhanden ist noch hinzu. Loka...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-14T19:00:39.259297+00:00",
+   "alerted": true
   },
   {
    "id": "https://nl.pepper.com/aanbiedingen/bol-tot-86-korting-op-sierkussens-en-plaids-voor-kerst-oa-vtwonen-kaat-amsterdam-en-kerstplaids-432279",
@@ -1356,34 +1468,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-11T20:09:37.631321+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/now-up-to-70-off-jewellery-sale-extra-20-off-with-code-including-kate-spade-over-7000-lines-5061198",
-   "title": "Now Up to 70% Off Jewellery Sale + Extra 20% Off With Code (Including Kate Spade, Over 7000 Lines)",
-   "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-jewellery-sale-extra-20-off-with-code-including-kate-spade-over-7000-lines-5061198?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=now-up-to-70-off-jewellery-sale-extra-20-off-with-code-including-kate-spade-over-7000-lines-5061198",
-   "price": "",
-   "currency": "£",
-   "merchant": "Secret Sales",
-   "image": "https://images.hotukdeals.com/threads/raw/HuHQw/5061198_1/re/150x150/qt/55/5061198_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 116,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-11T17:45:37+00:00",
-   "snippet": "Secret Sales Now Up to 70% Off Jewellery Sale + Extra 20% Off With Code SAVE20 (Including Kate Spade, Over 7000 Lines) Example...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-11T18:44:16.907132+00:00",
    "alerted": false
   }
  ]
