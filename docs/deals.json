@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:21:08.265698+00:00",
+ "updated": "2026-12-14T07:31:23.566177+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -66,34 +66,6 @@
    "saving_eur": 493.51,
    "first_seen": "2026-12-13T11:33:50.924424+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/selection-darticle-maje-en-promotion-exemple-robe-fuschia-3483382",
-   "title": "Selection d’article Maje en promotion, exemple Robe Fuschia",
-   "link": "https://www.dealabs.com/bons-plans/selection-darticle-maje-en-promotion-exemple-robe-fuschia-3483382?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=selection-darticle-maje-en-promotion-exemple-robe-fuschia-3483382",
-   "price": "31,90€",
-   "currency": "€",
-   "merchant": "Showroomprivé",
-   "image": "https://static-pepper.dealabs.com/threads/raw/4usat/3483382_1/re/150x150/qt/55/3483382_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 90,
-   "price_value": 31.9,
-   "was_price": 319.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-11T06:58:00+00:00",
-   "snippet": "31,90€ - Showroomprivé Sélection de 90 articles Maje jusqu’à -90%. Plusieurs tailles disponibles pour les modèles. Livraison à partir de 5,70€ et avant Noël (17 décembre).",
-   "currency_code": "EUR",
-   "saving": 287.1,
-   "saving_eur": 287.1,
-   "first_seen": "2026-12-11T07:08:44.581567+00:00",
-   "alerted": false
   },
   {
    "id": "https://www.pepper.pl/promocje/szafa-2-drzwiowa-hana-blad-cenowy-1414273",
@@ -543,6 +515,62 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
+   "title": "Lekmer - Vinter-Rea upp till 72% Rabatt + 16% EXTRA på utvalda produkter!",
+   "link": "https://www.pepperdeals.se/deals/lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lekmer-winter-favorites-rea-upp-till-72-rabatt-16-extra-pa-utvalda-produkter-22521",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Lekmer",
+   "image": "https://static.pepperdeals.se/threads/raw/mknMm/22521_1/re/150x150/qt/55/22521_1.jpg",
+   "category": "Familj & Barn",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 141,
+   "discount": 72,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "72% off"
+   ],
+   "posted": "2026-12-08T11:52:55+00:00",
+   "snippet": "Lekmer 16% EXTRA på utvalda produkter med koden FINAL16. Gäller 26 november–10 december 2026 på produkter märkta med erbjudandet. Minsta ordervärde 399 kr. Rabatte...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-14T07:31:23.566177+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
+   "title": "Gina Tricot • Outlet All Rea 70% Rabatt! Över 130 Artiklar",
+   "link": "https://www.pepperdeals.se/deals/gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gian-tricot-outlet-all-rea-70-rabatt-over-130-artiklar-22523",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Gina Tricot",
+   "image": "https://static.pepperdeals.se/threads/raw/DLlvF/22523_1/re/150x150/qt/55/22523_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 118,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-08T09:24:41+00:00",
+   "snippet": "Gina Tricot Kan inte kombineras med andra erbjudanden och rabatter.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-14T07:31:23.566177+00:00",
    "alerted": false
   },
   {
@@ -1524,34 +1552,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-11T09:04:47.369154+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/matsmart-sista-minuten-rea-upp-till-80-rabatt-22615",
-   "title": "Matsmart • Sista-minuten-rea Upp till 80% Rabatt",
-   "link": "https://www.pepperdeals.se/deals/matsmart-sista-minuten-rea-upp-till-80-rabatt-22615?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=matsmart-sista-minuten-rea-upp-till-80-rabatt-22615",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Matsmart",
-   "image": "https://static.pepperdeals.se/threads/raw/Zs0v9/22615_1/re/150x150/qt/55/22615_1.jpg",
-   "category": "Familj & Barn",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-11T06:48:51+00:00",
-   "snippet": "Matsmart Ute i sista sekunden? Vi har klapparna som räddar julen! Stressa inte över tomma platser under granen. Här hittar du grymma julklappar till hela familjen till extra låga priser. * Erbjudandet gäller fram till 20",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-11T07:08:44.581567+00:00",
    "alerted": false
   }
  ]
