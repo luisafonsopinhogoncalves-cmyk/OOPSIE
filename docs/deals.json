@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:00:39.259297+00:00",
+ "updated": "2026-12-14T20:34:46.588498+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -13,7 +13,7 @@
   {
    "id": "https://www.mydealz.de/deals/jan-kurtz-sale-fur-drinnen-und-draussen-mit-bis-zu-79-rabatt-z-b-alois-sitzgruppe-von-eva-marguerre-marcel-besau-aus-2010-galaxus-2895519",
    "title": "Jan-Kurtz-Sale für drinnen und draußen mit bis zu 79% Rabatt: z. B. Alois Sitzgruppe von Eva Marguerre & Marcel Besau aus 2010 [Galaxus]",
-   "link": "https://www.mydealz.de/deals/jan-kurtz-sale-fur-drinnen-und-draussen-mit-bis-zu-79-rabatt-z-b-alois-sitzgruppe-von-eva-marguerre-marcel-besau-aus-2010-galaxus-2895519?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=jan-kurtz-sale-fur-drinnen-und-draussen-mit-bis-zu-79-rabatt-z-b-alois-sitzgruppe-von-eva-marguerre-marcel-besau-aus-2010-galaxus-2895519",
+   "link": "https://www.mydealz.de/deals/jan-kurtz-sale-fur-drinnen-und-draussen-mit-bis-zu-79-rabatt-z-b-alois-sitzgruppe-von-eva-marguerre-marcel-besau-aus-2010-galaxus-2895519?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=jan-kurtz-sale-fur-drinnen-und-draussen-mit-bis-zu-79-rabatt-z-b-alois-sitzgruppe-von-eva-marguerre-marcel-besau-aus-2010-galaxus-2895519",
    "price": "589€",
    "currency": "€",
    "merchant": "Galaxus",
@@ -21,7 +21,7 @@
    "category": "Home & Living",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 136,
    "discount": 79,
    "price_value": 589.0,
    "was_price": 2804.76,
@@ -30,8 +30,8 @@
    "reasons": [
     "79% off"
    ],
-   "posted": "2026-12-14T18:14:56+00:00",
-   "snippet": "589€ - Galaxus Bei Galaxus gibt es gerade ziemlich viele Möbel von Jan Kurtz im Angebot. Und auch wenn Weihnachten gerade näher ist als der nächste Gartenabend: Bei einigen Preisen lohnt sich vielleicht der antizyklische",
+   "posted": "2026-12-14T19:46:55+00:00",
+   "snippet": "589€ - Galaxus Bei Galaxus gibt es gerade ziemlich viele Möbel von Jan Kurtz im Angebot. Und auch wenn Weihnachten gerade näher ist als der nächste Gartenabend: Bei einigen...",
    "currency_code": "EUR",
    "saving": 2215.76,
    "saving_eur": 2215.76,
@@ -627,6 +627,62 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/codes-promo/15-de-reduction-sur-le-site-emp-3486037",
+   "title": "15% de réduction dès 49.99€ (hors promotions)",
+   "link": "https://www.dealabs.com/codes-promo/15-de-reduction-sur-le-site-emp-3486037?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=15-de-reduction-sur-le-site-emp-3486037",
+   "price": "",
+   "currency": "€",
+   "merchant": "EMP",
+   "image": "https://static-pepper.dealabs.com/merchants/raw/avatar/1468_2/re/352x352/qt/60/1468_2.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-14T20:18:34+00:00",
+   "snippet": "EMP Cette page présente les promotions en cours de la boutique en ligne EMP France avec des réductions allant jusqu'à -70 % sur plus de 8 000 articles (vêtements alternatifs, pulls de Noël, musique, cinéma et gaming) val",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-14T20:34:46.588498+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-39-descuentos-del-78-al-50-como-nuevo-y-muy-bueno-2116732",
+   "title": "Selección Cazachollos Amazon Segunda Mano 39 (Descuentos del 78% al 50% · Como Nuevo y Muy Bueno)",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-39-descuentos-del-78-al-50-como-nuevo-y-muy-bueno-2116732?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=seleccion-cazachollos-amazon-segunda-mano-39-descuentos-del-78-al-50-como-nuevo-y-muy-bueno-2116732",
+   "price": "",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/VhbXh/2116732_1/re/150x150/qt/55/2116732_1.jpg",
+   "category": "Electrónica",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": 202,
+   "discount": 78,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "78% off"
+   ],
+   "posted": "2026-12-14T20:24:50+00:00",
+   "snippet": "Amazon ¡Nueva entrega #39 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -78% hasta el -50%! Guía rápida de comp...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-14T20:34:46.588498+00:00",
    "alerted": false
   },
   {
@@ -1440,34 +1496,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-12T02:37:44.417932+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/gog-winter-sale-hasta-90-kingdom-come-ii-final-fantasy-xii-cyberpunk-2077-fallout-metro-doom-tomb-raider-blasphemous-y-mas-2112206",
-   "title": "GOG Winter Sale (hasta -90%): Kingdom Come II, Final Fantasy XII, Fallout, DOOM, Disco Elysium, Control, Warhammer 40K y más",
-   "link": "https://www.chollometro.com/ofertas/gog-winter-sale-hasta-90-kingdom-come-ii-final-fantasy-xii-cyberpunk-2077-fallout-metro-doom-tomb-raider-blasphemous-y-mas-2112206?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gog-winter-sale-hasta-90-kingdom-come-ii-final-fantasy-xii-cyberpunk-2077-fallout-metro-doom-tomb-raider-blasphemous-y-mas-2112206",
-   "price": "",
-   "currency": "€",
-   "merchant": "GOG.COM",
-   "image": "https://static.chollometro.com/threads/raw/YUZR6/2112206_1/re/150x150/qt/55/2112206_1.jpg",
-   "category": "Juguetes, familia e hijos",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 248,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-11T19:02:12+00:00",
-   "snippet": "GOG.COM GOG está celebrando su Winter Sale con miles de juegos rebajados, incluyendo grandes RPG, aventuras, estrategia, clásicos y bastantes novedades que acaban de...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-11T20:09:37.631321+00:00",
    "alerted": false
   }
  ]
