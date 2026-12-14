@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:31:23.566177+00:00",
+ "updated": "2026-12-14T10:06:34.252386+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -66,6 +66,34 @@
    "saving_eur": 493.51,
    "first_seen": "2026-12-13T11:33:50.924424+00:00",
    "alerted": true
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/garnitur-meski-white-bros-luca-100-dziewicza-welna-antracytowy-za-380-zl-z-kodem-w-bestsecret-rozne-rozmiary-1414999",
+   "title": "Garnitur męski White Bros. Luca (100% dziewicza wełna, antracytowy) za 380 zł z kodem w BestSecret Różne rozmiary",
+   "link": "https://www.pepper.pl/promocje/garnitur-meski-white-bros-luca-100-dziewicza-welna-antracytowy-za-380-zl-z-kodem-w-bestsecret-rozne-rozmiary-1414999?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=garnitur-meski-white-bros-luca-100-dziewicza-welna-antracytowy-za-380-zl-z-kodem-w-bestsecret-rozne-rozmiary-1414999",
+   "price": "380zł",
+   "currency": "zł",
+   "merchant": "BestSecret",
+   "image": "https://static.pepper.pl/threads/raw/P3gv1/1414999_1/re/150x150/qt/55/1414999_1.jpg",
+   "category": "Moda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 78,
+   "price_value": 380.0,
+   "was_price": 1727.27,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "78% off"
+   ],
+   "posted": "2026-12-14T09:40:52+00:00",
+   "snippet": "380zł - BestSecret Bardzo dobra cena jak za garnitur uszyty w 100% z dziewiczej wełny (bez domieszek plastiku w tkaninie wierzchniej). W sklepie BestSecret model White Bros. Luca w kolorze antracytowym jest przeceniony z",
+   "currency_code": "PLN",
+   "saving": 1347.27,
+   "saving_eur": 301.57,
+   "first_seen": "2026-12-14T10:06:34.252386+00:00",
+   "alerted": false
   },
   {
    "id": "https://www.pepper.pl/promocje/szafa-2-drzwiowa-hana-blad-cenowy-1414273",
@@ -322,34 +350,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.chollometro.com/ofertas/recopilacion-sorel-y-pajar-en-prive-by-zalando-botas-botines-zapatillas-pantuflas-y-zuecos-hasta-76-desde-2190-eur-2111662",
-   "title": "Recopilación Sorel y Pajar en Privé by Zalando: botas, botines, zapatillas, pantuflas y zuecos (hasta -76 %, desde 21,90 €)",
-   "link": "https://www.chollometro.com/ofertas/recopilacion-sorel-y-pajar-en-prive-by-zalando-botas-botines-zapatillas-pantuflas-y-zuecos-hasta-76-desde-2190-eur-2111662?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-sorel-y-pajar-en-prive-by-zalando-botas-botines-zapatillas-pantuflas-y-zuecos-hasta-76-desde-2190-eur-2111662",
-   "price": "21,90€",
-   "currency": "€",
-   "merchant": "Privé by Zalando",
-   "image": "https://static.chollometro.com/threads/raw/HTrXX/2111662_1/re/150x150/qt/55/2111662_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 76,
-   "price_value": 21.9,
-   "was_price": 91.25,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "76% off"
-   ],
-   "posted": "2026-12-11T09:02:10+00:00",
-   "snippet": "21,90€ - Privé by Zalando Campaña de Sorel y Pajar en Privé by Zalando con descuentos de hasta el 76 % sobre el PVP indicado por Privé: botas, botines, zapatillas, pantuflas, zuecos y sandalias, ordenados del artículo má",
-   "currency_code": "EUR",
-   "saving": 69.35,
-   "saving_eur": 69.35,
-   "first_seen": "2026-12-11T09:04:47.369154+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
    "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
    "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
@@ -435,16 +435,16 @@
   },
   {
    "id": "https://www.hotukdeals.com/deals/ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303",
-   "title": "UGREEN 45W USB C Charger 3 Port GaN Fast Charger Plug USB C charger - UGREEN Group FBA",
-   "link": "https://www.hotukdeals.com/deals/ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303",
+   "title": "UGREEN 45W USB C Charger 3 Port GaN Fast Charger Plug USB C Charger - Sold by UGREEN GROUP LIMITED UK / FBA",
+   "link": "https://www.hotukdeals.com/deals/ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ugreen-45w-usb-c-charger-3-port-gan-fast-charger-plug-usb-c-charger-ugreen-group-fba-5064303",
    "price": "£12.61",
    "currency": "£",
    "merchant": "Amazon",
-   "image": "https://images.hotukdeals.com/threads/raw/GVWxI/5064303_1/re/150x150/qt/55/5064303_1.jpg",
+   "image": "https://images.hotukdeals.com/threads/raw/JBTZl/5064303_1/re/150x150/qt/55/5064303_1.jpg",
    "category": "Electronics",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 229,
    "discount": 80,
    "price_value": 12.61,
    "was_price": 63.05,
@@ -453,8 +453,8 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-14T01:09:15+00:00",
-   "snippet": "£12.61 - Amazon UGREEN 45W USB C Charger 3 Port GaN Fast Charger Plug USB C charger 45W Fast Usb C Charger: 30 min juice up your iPhone 18 0-80%, or power your MacBook anywhere. Whether quick boosts or busy mornings, thi",
+   "posted": "2026-12-14T08:54:34+00:00",
+   "snippet": "£12.61 - Amazon UGREEN 45W USB C Charger 3 Port GaN Fast Charger Plug USB C charger 45W Fast Usb C Charger: 30 min juice up your iPhone 18 0-80%, or power your M...",
    "currency_code": "GBP",
    "saving": 50.44,
    "saving_eur": 60.4,
@@ -515,6 +515,34 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/steam-weekend-deal-astroneer-och-spyro-reignited-trilogy-med-90-rabatt-22697",
+   "title": "Steam Weekend Deal - ASTRONEER och Spyro Reignited Trilogy med 90% rabatt",
+   "link": "https://www.pepperdeals.se/deals/steam-weekend-deal-astroneer-och-spyro-reignited-trilogy-med-90-rabatt-22697?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-weekend-deal-astroneer-och-spyro-reignited-trilogy-med-90-rabatt-22697",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Steam",
+   "image": "https://static.pepperdeals.se/threads/raw/oI8Kz/22697_1/re/150x150/qt/55/22697_1.jpg",
+   "category": "Spel & Gaming",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-14T07:53:52+00:00",
+   "snippet": "Steam Steam har just nu 90% rabatt på både ASTRONEER och Spyro Reignited Trilogy som en del av sina helgerbjudanden. ASTRONEER - 2,99€ (ord. 29,99€) Ett rymdäventyr där man utforskar sju olika himlakroppar, samlar resurs",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-14T10:06:34.252386+00:00",
    "alerted": false
   },
   {
@@ -1061,7 +1089,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 103,
+   "temperature": 102,
    "discount": 89,
    "price_value": null,
    "was_price": null,
@@ -1524,34 +1552,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-11T10:52:14.279338+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
-   "title": "Upp till 85% rabatt på utvalda varor hos Intersport! Fynda från 25kr",
-   "link": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Intersport",
-   "image": "https://static.pepperdeals.se/threads/raw/4oBbU/22620_1/re/150x150/qt/55/22620_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 115,
-   "discount": 85,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-12-11T12:06:04+00:00",
-   "snippet": "Intersport Reatips hos Intersport! Just nu är det upp till 85 % rabatt på massor av utvalda varor – med priser från otroliga 25 kr! Perfekt läge att ...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-11T09:04:47.369154+00:00",
    "alerted": false
   }
  ]
