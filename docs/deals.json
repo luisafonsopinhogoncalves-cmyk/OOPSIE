@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:55:03.017509+00:00",
+ "updated": "2026-12-15T19:11:29.290735+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Elektronik",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 220,
+   "temperature": 224,
    "discount": 83,
    "price_value": 600.0,
    "was_price": 3428.9,
@@ -318,6 +318,34 @@
    "saving": 1947.0,
    "saving_eur": 171.59,
    "first_seen": "2026-12-15T12:44:06.341106+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
+   "title": "Abonnement Proton VPN (2 ans) à 2,99€/mois (soit 71,76€ pour 24 mois)",
+   "link": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
+   "price": "71,76€",
+   "currency": "€",
+   "merchant": "Proton VPN",
+   "image": "https://static-pepper.dealabs.com/threads/raw/2sNIg/3486736_1/re/150x150/qt/55/3486736_1.jpg",
+   "category": "High-Tech",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 71.76,
+   "was_price": 239.2,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-15T18:21:40+00:00",
+   "snippet": "71,76€ - Proton VPN Salut la communauté, Petite offre sympa en ce moment chez Proton VPN avec -70% sur l'abonnement de 2 ans, ce qui revient à 2,99€/mois au lieu de 9,99€ (soit 168€ d'économie). C'est l'un des VPN les pl",
+   "currency_code": "EUR",
+   "saving": 167.44,
+   "saving_eur": 167.44,
+   "first_seen": "2026-12-15T19:11:29.290735+00:00",
    "alerted": false
   },
   {
@@ -683,6 +711,34 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/wehkamp-sale-tot-77-korting-extra-20-korting-432533",
+   "title": "[wehkamp] Sale tot 77% korting + extra 10% / 20% korting!",
+   "link": "https://nl.pepper.com/aanbiedingen/wehkamp-sale-tot-77-korting-extra-20-korting-432533?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wehkamp-sale-tot-77-korting-extra-20-korting-432533",
+   "price": "",
+   "currency": "€",
+   "merchant": "Wehkamp",
+   "image": "https://static.pepper.com/threads/raw/6CJ0o/432533_1/re/150x150/qt/55/432533_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 77,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-15T18:37:32+00:00",
+   "snippet": "Wehkamp Bij de wehkamp: Sale tot 77% korting + extra 10% / 20% korting! tot -20% extra op sale Profiteer nu van extra korting op geselecteerde fashion items. shop sale voor het hele gezin! Verzendkosten: Ophalen bij een ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-15T19:11:29.290735+00:00",
    "alerted": false
   },
   {
@@ -1384,34 +1440,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761",
-   "title": "Selección Cazachollos Amazon Segunda Mano 37 (Descuentos del 72% al 50% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=seleccion-cazachollos-amazon-segunda-mano-37-descuentos-del-72-al-50-como-nuevo-y-muy-bueno-2113761",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/ohfn8/2113761_1/re/150x150/qt/55/2113761_1.jpg",
-   "category": "Hogar, vivienda y oficina",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 251,
-   "discount": 72,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "72% off"
-   ],
-   "posted": "2026-12-13T01:34:51+00:00",
-   "snippet": "Amazon ¡Nueva entrega #37 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -72% hasta el -50%! Guía rápida de co...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-12T18:38:50.436834+00:00",
    "alerted": false
   }
  ]
