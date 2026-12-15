@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:17:52.338596+00:00",
+ "updated": "2026-12-15T17:55:03.017509+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Elektronik",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 209,
+   "temperature": 220,
    "discount": 83,
    "price_value": 600.0,
    "was_price": 3428.9,
@@ -518,6 +518,34 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/vila-sale-tot-70-432518",
+   "title": "VILA Sale tot 70%",
+   "link": "https://nl.pepper.com/aanbiedingen/vila-sale-tot-70-432518?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vila-sale-tot-70-432518",
+   "price": "€29,95",
+   "currency": "€",
+   "merchant": "VILA",
+   "image": "https://static.pepper.com/threads/raw/KGahM/432518_1/re/150x150/qt/55/432518_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 29.95,
+   "was_price": 99.83,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-15T17:12:18+00:00",
+   "snippet": "€29,95 - VILA Bij VILA hebben ze nu leuke sale tot wel 70% korting. Jassen die normaal rond de 90 euro kosten voor €29,95 of €26,95. Maar ook truien, vesten en rokken. Kortom een leuke wintersale. Alles is nog beschikbaa",
+   "currency_code": "EUR",
+   "saving": 69.88,
+   "saving_eur": 69.88,
+   "first_seen": "2026-12-15T17:55:03.017509+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
    "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
    "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
@@ -655,6 +683,34 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/overhemdencom-tot-76-korting-op-geselecteerde-producten-20-extra-korting-op-alles-oa-overhemden-truien-broeken-432520",
+   "title": "Tot 76% korting op geselecteerde producten + 20% extra korting op alles (o.a. overhemden, truien & broeken) | Overhemden.com",
+   "link": "https://nl.pepper.com/aanbiedingen/overhemdencom-tot-76-korting-op-geselecteerde-producten-20-extra-korting-op-alles-oa-overhemden-truien-broeken-432520?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=overhemdencom-tot-76-korting-op-geselecteerde-producten-20-extra-korting-op-alles-oa-overhemden-truien-broeken-432520",
+   "price": "",
+   "currency": "€",
+   "merchant": "Overhemden.com",
+   "image": "https://static.pepper.com/threads/raw/10yHV/432520_1/re/150x150/qt/55/432520_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 76,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "76% off"
+   ],
+   "posted": "2026-12-15T17:23:17+00:00",
+   "snippet": "Overhemden.com Bij Overhemden.com krijg je nu tot 76% korting op last-minute cadeaus. Je vindt hier o.a. overhemden, truien, broeken en jassen. Met de kortingscode LMG26 krijg je bovendien 20% extra korting op alles! De ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-15T17:55:03.017509+00:00",
    "alerted": false
   },
   {
@@ -1356,34 +1412,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-12T18:38:50.436834+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/charlotte-tilbury-airbrush-flawless-setting-spray-200ml-zum-preis-der-100-ml-flasche-2894270",
-   "title": "Charlotte Tilbury Airbrush Flawless Setting Spray 200ml zum Preis der 100ml Sprühflasche",
-   "link": "https://www.mydealz.de/deals/charlotte-tilbury-airbrush-flawless-setting-spray-200ml-zum-preis-der-100-ml-flasche-2894270?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=charlotte-tilbury-airbrush-flawless-setting-spray-200ml-zum-preis-der-100-ml-flasche-2894270",
-   "price": "37,65€",
-   "currency": "€",
-   "merchant": "Zalando",
-   "image": "https://static.mydealz.de/threads/raw/jOsmc/2894270_1/re/150x150/qt/55/2894270_1.jpg",
-   "category": "Beauty & Gesundheit",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": null,
-   "price_value": 37.65,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-12-12T17:31:38+00:00",
-   "snippet": "37,65€ - Zalando Auf der Suche nach einem Geschenk bin ich über folgenden Preisfehler gestolpert. Offenbar hat sich Zalando hier beim Preis vertan und bietet das Charlotte Tilbury Airbrush Flawless Setting Spray sowohl m",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-12T17:43:05.150127+00:00",
    "alerted": false
   }
  ]
