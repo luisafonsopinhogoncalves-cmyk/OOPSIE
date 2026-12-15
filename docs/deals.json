@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:16:32.390181+00:00",
+ "updated": "2026-12-15T11:07:03.458005+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -517,34 +517,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267",
-   "title": "[Précommande] Lego Harry Potter 76482 - La salle commune de Gryffondor",
-   "link": "https://www.dealabs.com/bons-plans/la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=la-salle-commune-de-gryffondor-lego-harry-potter-76482-3484267",
-   "price": "29,99€",
-   "currency": "€",
-   "merchant": "KingDultes",
-   "image": "https://static-pepper.dealabs.com/threads/raw/5Yx14/3484267_1/re/150x150/qt/55/3484267_1.jpg",
-   "category": "Famille & Enfants",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 124,
-   "discount": 67,
-   "price_value": 29.99,
-   "was_price": 89.99,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"erreur de prix\""
-   ],
-   "posted": "2026-12-12T13:07:51+00:00",
-   "snippet": "29,99€ - KingDultes Une belle erreur de prix ici (lol) À 89.99 € chez LEGO Et vous avez 10% de vos achats crédités sur votre compte </p...",
-   "currency_code": "EUR",
-   "saving": 60.0,
-   "saving_eur": 60.0,
-   "first_seen": "2026-12-12T10:21:50.876210+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208",
    "title": "Battlefield 6 (PC) za 74,97 zł (-75%) – historycznie najniższa cena @ Epic Games Store",
    "link": "https://www.pepper.pl/promocje/battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208",
@@ -570,6 +542,34 @@
    "saving": 224.93,
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567",
+   "title": "Ditur • Xmas Sale är här! Superrea Upp till 89% Rabatt",
+   "link": "https://www.pepperdeals.se/deals/ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ditur-xmas-sale-ar-har-superrea-upp-till-89-rabatt-22567",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Ditur",
+   "image": "https://static.pepperdeals.se/threads/raw/Ed0A8/22567_1/re/150x150/qt/55/22567_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 102,
+   "discount": 89,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "89% off"
+   ],
+   "posted": "2026-12-10T09:16:32+00:00",
+   "snippet": "Ditur En stor julrea på klockor, smycken, smartwatches, klockarmband, förvaring och accessoarer (med välkända märken som Tissot, Seiko, Garmin, Casio, Maanesten m.fl....",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-15T11:07:03.458005+00:00",
    "alerted": false
   },
   {
@@ -1300,34 +1300,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-12T12:38:25.103857+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/epic-games-holiday-sale-upp-till-90-rabatt-pa-pc-spel-22656",
-   "title": "Epic Games Holiday Sale - Upp till 90% rabatt på PC-spel",
-   "link": "https://www.pepperdeals.se/deals/epic-games-holiday-sale-upp-till-90-rabatt-pa-pc-spel-22656?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=epic-games-holiday-sale-upp-till-90-rabatt-pa-pc-spel-22656",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Epic Games Store",
-   "image": "https://static.pepperdeals.se/threads/raw/qGecr/22656_1/re/150x150/qt/55/22656_1.jpg",
-   "category": "Spel & Gaming",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-12T09:58:10+00:00",
-   "snippet": "Epic Games Store Epic Games har dragit igång sin årliga Holiday Sale med rabatter på upp till 90% på utvalda PC-spel! Bland erbjudandena hittar vi allt från stora AAA-titlar som Battlefield 6 , Cyberpunk 2077 och Red Dea",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-12T10:21:50.876210+00:00",
-   "alerted": false
   }
  ]
 }
