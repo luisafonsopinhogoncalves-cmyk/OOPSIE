@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:36:41.822089+00:00",
+ "updated": "2026-12-15T16:17:52.338596+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Elektronik",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 208,
+   "temperature": 209,
    "discount": 83,
    "price_value": 600.0,
    "was_price": 3428.9,
@@ -316,7 +316,7 @@
    "snippet": "649kr - Jotex Jotex har sänkt priset på den gröna OLLI-bädden till 649kr från ursprungliga 2 599kr. Den rymliga bädden har mjuk sammetsklädsel i polyester, skumstoppning och rundad kant längs tre sidor. Måtten är 106 x 8",
    "currency_code": "SEK",
    "saving": 1947.0,
-   "saving_eur": 172.43,
+   "saving_eur": 171.59,
    "first_seen": "2026-12-15T12:44:06.341106+00:00",
    "alerted": false
   },
@@ -346,34 +346,6 @@
    "saving": 151.64,
    "saving_eur": 151.64,
    "first_seen": "2026-12-15T00:05:39.274697+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/grosser-playmobil-lagerverkauf-mit-70-2894149",
-   "title": "Großer Playmobil Lagerverkauf mit - Beispiel 71327",
-   "link": "https://www.mydealz.de/deals/grosser-playmobil-lagerverkauf-mit-70-2894149?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=grosser-playmobil-lagerverkauf-mit-70-2894149",
-   "price": "36€",
-   "currency": "€",
-   "merchant": "Outletcity Metzingen",
-   "image": "https://static.mydealz.de/threads/raw/BBTyW/2894149_1/re/150x150/qt/55/2894149_1.jpg",
-   "category": "Family & Kids",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 195,
-   "discount": 80,
-   "price_value": 36.0,
-   "was_price": 180.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-12T14:44:05+00:00",
-   "snippet": "36€ - Outletcity Metzingen In der Outletcity Metzingen gibt es einen Lagerverkauf auf Playmobil mit bis zu -80% und mindestens 70% auf den UVP. Wichtig, auf den UVP! Das Beisp...",
-   "currency_code": "EUR",
-   "saving": 144.0,
-   "saving_eur": 144.0,
-   "first_seen": "2026-12-12T15:17:52.084257+00:00",
    "alerted": false
   },
   {
@@ -428,7 +400,7 @@
    "snippet": "509kr - Jotex Jotex har sänkt priset på den svarta taklampan REGENCY VELVET till 509kr, från ursprungliga 1699kr. Lampan är klädd i sammet med fransar i två etage och har en svart metallstomme. Den är 40 cm hög och 38 cm",
    "currency_code": "SEK",
    "saving": 1187.67,
-   "saving_eur": 105.18,
+   "saving_eur": 104.67,
    "first_seen": "2026-12-15T12:44:06.341106+00:00",
    "alerted": false
   },
@@ -514,6 +486,35 @@
    "saving": 93.97,
    "saving_eur": 93.97,
    "first_seen": "2026-12-13T20:55:30.369702+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/g-tech-bombilla-led-e14-b45-luz-blanca-calida-3000k-bajo-consumo-30w-2117939",
+   "title": "G-TECH Bombilla LED E14 B45, Luz Blanca Cálida 3000K, Bajo Consumo 3,0W",
+   "link": "https://www.chollometro.com/ofertas/g-tech-bombilla-led-e14-b45-luz-blanca-calida-3000k-bajo-consumo-30w-2117939?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=g-tech-bombilla-led-e14-b45-luz-blanca-calida-3000k-bajo-consumo-30w-2117939",
+   "price": "0,42€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.chollometro.com/threads/raw/Mao16/2117939_1/re/150x150/qt/55/2117939_1.jpg",
+   "category": "Hogar, vivienda y oficina",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": 664,
+   "discount": 99,
+   "price_value": 0.42,
+   "was_price": 79.9,
+   "score": 55,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"error de precio\"",
+    "664° hot"
+   ],
+   "posted": "2026-12-15T14:52:16+00:00",
+   "snippet": "0,42€ - Amazon Error de precio bombillas en amazon La bombilla LED G-TECH E14 B45 se ofrece en Amazon por un precio de 0,42 . E...",
+   "currency_code": "EUR",
+   "saving": 79.48,
+   "saving_eur": 79.48,
+   "first_seen": "2026-12-15T16:17:52.338596+00:00",
    "alerted": false
   },
   {
@@ -1383,34 +1384,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-12T17:43:05.150127+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/purificateur-dair-fellowes-aeramax-sv-3484449",
-   "title": "Purificateur d'air Fellowes AeraMax SV",
-   "link": "https://www.dealabs.com/bons-plans/purificateur-dair-fellowes-aeramax-sv-3484449?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=purificateur-dair-fellowes-aeramax-sv-3484449",
-   "price": "139,99€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/NJfMY/3484449_1/re/150x150/qt/55/3484449_1.jpg",
-   "category": "Maison & Habitat",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": null,
-   "price_value": 139.99,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"erreur de prix\""
-   ],
-   "posted": "2026-12-12T14:21:39+00:00",
-   "snippet": "139,99€ - Amazon Erreur de prix ou déstockage, ce purificateur d'air conçu pour un usage professionnel est vendu habituellement plus de 5 fois ce prix. Exemple: Cedeo , Climplus: 755.23 euros Manomano: 549.90 euros en pr",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-12T15:17:52.084257+00:00",
    "alerted": false
   }
  ]
