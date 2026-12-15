@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:51:51.081329+00:00",
+ "updated": "2026-12-15T23:07:09.787271+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -323,7 +323,7 @@
   {
    "id": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
    "title": "Abonnement Proton VPN (2 ans) à 2,99€/mois (soit 71,76€ pour 24 mois)",
-   "link": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
+   "link": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
    "price": "71,76€",
    "currency": "€",
    "merchant": "Proton VPN",
@@ -331,7 +331,7 @@
    "category": "High-Tech",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 145,
    "discount": 70,
    "price_value": 71.76,
    "was_price": 239.2,
@@ -340,8 +340,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-15T18:21:40+00:00",
-   "snippet": "71,76€ - Proton VPN Salut la communauté, Petite offre sympa en ce moment chez Proton VPN avec -70% sur l'abonnement de 2 ans, ce qui revient à 2,99€/mois au lieu de 9,99€ (soit 168€ d'économie). C'est l'un des VPN les pl",
+   "posted": "2026-12-15T22:16:10+00:00",
+   "snippet": "71,76€ - Proton VPN Salut la communauté, Petite offre sympa en ce moment chez Proton VPN avec -70% sur l'abonnement de 2 ans, ce qui revient à 2,99€/mois ...",
    "currency_code": "EUR",
    "saving": 167.44,
    "saving_eur": 167.44,
@@ -458,34 +458,6 @@
    "saving": 79.96,
    "saving_eur": 95.75,
    "first_seen": "2026-12-14T14:04:44.071056+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366",
-   "title": "[PS4/PS5] 6 Partyspiele für zusammen 9,54€ statt 95,94€ (-90%) | Bis zu 4 Spieler lokal | Perfekt für Weihnachten & Silvester",
-   "link": "https://www.mydealz.de/deals/ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps4ps5-6-partyspiele-fur-zusammen-954eur-statt-9594eur-90-bis-zu-4-spieler-lokal-perfekt-fur-weihnachten-silvester-2894366",
-   "price": "1,29€",
-   "currency": "€",
-   "merchant": "PlayStation",
-   "image": "https://static.mydealz.de/threads/raw/y0wtF/2894366_1/re/150x150/qt/55/2894366_1.jpg",
-   "category": "Gaming",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 151,
-   "discount": 90,
-   "price_value": 1.29,
-   "was_price": 95.94,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-13T00:24:40+00:00",
-   "snippet": "1,29€ - PlayStation Im PlayStation Store bekommt ihr aktuell 6 Partyspiele mit jeweils 90 % Rabatt. Alle lassen sich mit bis zu 4 Spielern an einer Konsole spielen (zombie) <...",
-   "currency_code": "EUR",
-   "saving": 94.65,
-   "saving_eur": 94.65,
-   "first_seen": "2026-12-12T22:26:19.464748+00:00",
    "alerted": false
   },
   {
@@ -752,7 +724,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 252,
+   "temperature": 291,
    "discount": 77,
    "price_value": null,
    "was_price": null,
