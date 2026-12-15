@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:05:39.274697+00:00",
+ "updated": "2026-12-15T01:53:39.926704+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -628,6 +628,34 @@
    "saving_eur": 50.35,
    "first_seen": "2026-12-12T19:59:57.204262+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/preisfehler-meta-adventurer-classic-tortoise-braun-ohne-tarif-fur-12599-eur-inkl-versand-eff-11099-eur-mit-topcashback-2895674",
+   "title": "[Preisfehler] Meta Adventurer (Classic Tortoise / Braun) ohne Tarif für 125,99 € inkl. Versand (eff. 110,99 € mit TopCashback)",
+   "link": "https://www.mydealz.de/deals/preisfehler-meta-adventurer-classic-tortoise-braun-ohne-tarif-fur-12599-eur-inkl-versand-eff-11099-eur-mit-topcashback-2895674?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=preisfehler-meta-adventurer-classic-tortoise-braun-ohne-tarif-fur-12599-eur-inkl-versand-eff-11099-eur-mit-topcashback-2895674",
+   "price": "125,99€",
+   "currency": "€",
+   "merchant": "o2",
+   "image": "https://static.mydealz.de/threads/raw/dU9xg/2895674_1/re/150x150/qt/55/2895674_1.jpg",
+   "category": "Elektronik",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": null,
+   "price_value": 125.99,
+   "was_price": null,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-15T01:01:23+00:00",
+   "snippet": "125,99€ - o2 Bei o2 gibt es die Meta Adventurer Smart Glasses (Classic Tortoise / Braun) aktuell ohne Mobilfunktarif für 119,00 € zzgl. 6,99 € Versand = 125,99 € – allem Anschein nach ein Preisfehler (regulärer o2-Ratenp",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-15T01:53:39.926704+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.dealabs.com/codes-promo/15-de-reduction-sur-le-site-emp-3486037",
