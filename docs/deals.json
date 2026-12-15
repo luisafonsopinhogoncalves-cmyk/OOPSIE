@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:11:29.290735+00:00",
+ "updated": "2026-12-15T20:33:51.768803+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Elektronik",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 224,
+   "temperature": 231,
    "discount": 83,
    "price_value": 600.0,
    "was_price": 3428.9,
@@ -547,7 +547,7 @@
   },
   {
    "id": "https://nl.pepper.com/aanbiedingen/vila-sale-tot-70-432518",
-   "title": "VILA Sale tot 70%",
+   "title": "VILA Sale tot 70% op o.a. (winter)jassen en truien",
    "link": "https://nl.pepper.com/aanbiedingen/vila-sale-tot-70-432518?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vila-sale-tot-70-432518",
    "price": "€29,95",
    "currency": "€",
@@ -686,37 +686,9 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepper.pl/promocje/battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208",
-   "title": "Battlefield 6 (PC) za 74,97 zł (-75%) – historycznie najniższa cena @ Epic Games Store",
-   "link": "https://www.pepper.pl/promocje/battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=battlefield-6-pc-za-7497-zl-75-historycznie-najnizsza-cena-at-epic-games-store-1414208",
-   "price": "74,97zł",
-   "currency": "zł",
-   "merchant": "Epic Games",
-   "image": "https://static.pepper.pl/threads/raw/AwXuC/1414208_1/re/150x150/qt/55/1414208_1.jpg",
-   "category": "Gaming",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 259,
-   "discount": 75,
-   "price_value": 74.97,
-   "was_price": 299.9,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-13T07:36:24+00:00",
-   "snippet": "74,97zł - Epic Games W ramach świątecznej wyprzedaży Epic Games Store można kupić Battlefield 6 za jedyne 74,97 zł zamiast 299,90 zł (-75%) . Według PSprice...",
-   "currency_code": "PLN",
-   "saving": 224.93,
-   "saving_eur": 50.35,
-   "first_seen": "2026-12-12T19:59:57.204262+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://nl.pepper.com/aanbiedingen/wehkamp-sale-tot-77-korting-extra-20-korting-432533",
    "title": "[wehkamp] Sale tot 77% korting + extra 10% / 20% korting!",
-   "link": "https://nl.pepper.com/aanbiedingen/wehkamp-sale-tot-77-korting-extra-20-korting-432533?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wehkamp-sale-tot-77-korting-extra-20-korting-432533",
+   "link": "https://nl.pepper.com/aanbiedingen/wehkamp-sale-tot-77-korting-extra-20-korting-432533?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=wehkamp-sale-tot-77-korting-extra-20-korting-432533",
    "price": "",
    "currency": "€",
    "merchant": "Wehkamp",
@@ -724,7 +696,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 210,
    "discount": 77,
    "price_value": null,
    "was_price": null,
@@ -733,8 +705,8 @@
    "reasons": [
     "77% off"
    ],
-   "posted": "2026-12-15T18:37:32+00:00",
-   "snippet": "Wehkamp Bij de wehkamp: Sale tot 77% korting + extra 10% / 20% korting! tot -20% extra op sale Profiteer nu van extra korting op geselecteerde fashion items. shop sale voor het hele gezin! Verzendkosten: Ophalen bij een ",
+   "posted": "2026-12-15T19:36:00+00:00",
+   "snippet": "Wehkamp Bij de wehkamp: Sale tot 77% korting + extra 10% / 20% korting! tot -20% extra op sale Profiteer nu van extra korting op geselecteerde<br ...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1411,35 +1383,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-13T04:14:18.334048+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/tropical-ichtio-vit-1000ml200g-1414161",
-   "title": "Pokarm dla ryb Tropical Ichtio-vit 1000ml/200g",
-   "link": "https://www.pepper.pl/promocje/tropical-ichtio-vit-1000ml200g-1414161?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tropical-ichtio-vit-1000ml200g-1414161",
-   "price": "12,64zł",
-   "currency": "zł",
-   "merchant": "Amazon.pl",
-   "image": "https://static.pepper.pl/threads/raw/yDLPD/1414161_1/re/150x150/qt/55/1414161_1.jpg",
-   "category": "Artykuły spożywcze",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 339,
-   "discount": null,
-   "price_value": 12.64,
-   "was_price": null,
-   "score": 55,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"blad cenowy\"",
-    "339° hot"
-   ],
-   "posted": "2026-12-12T19:21:33+00:00",
-   "snippet": "12,64zł - Amazon.pl Znalazlem jak przerazilem sie cenami w sklepie. Wyglada na blad cenowy. Ktos pewnie skorzysta. Uniwersalny pokarm wielogatunkowy: Ichtio-vit to pokar...",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-12T19:59:57.204262+00:00",
    "alerted": false
   }
  ]
