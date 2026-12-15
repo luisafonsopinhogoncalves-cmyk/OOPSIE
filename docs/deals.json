@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:57:29.185768+00:00",
+ "updated": "2026-12-15T00:05:39.274697+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -234,6 +234,34 @@
    "saving": 189.81,
    "saving_eur": 189.81,
    "first_seen": "2026-12-14T17:38:56.441513+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/canape-dangle-droit-4-places-tissu-polyester-marron-vintage-structure-en-pin-massif-dimensions-l-215-x-p-140-x-h-86-cm-3486145",
+   "title": "Canapé d'Angle Droit 4 places - Tissu polyester marron vintage, Structure en pin massif, Dimensions L 215 x P 140 x H 86 cm (Vendeur Icoza)",
+   "link": "https://www.dealabs.com/bons-plans/canape-dangle-droit-4-places-tissu-polyester-marron-vintage-structure-en-pin-massif-dimensions-l-215-x-p-140-x-h-86-cm-3486145?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=canape-dangle-droit-4-places-tissu-polyester-marron-vintage-structure-en-pin-massif-dimensions-l-215-x-p-140-x-h-86-cm-3486145",
+   "price": "29,81€",
+   "currency": "€",
+   "merchant": "ManoMano",
+   "image": "https://static-pepper.dealabs.com/threads/raw/l059L/3486145_1/re/150x150/qt/55/3486145_1.jpg",
+   "category": "Maison & Habitat",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 84,
+   "price_value": 29.81,
+   "was_price": 181.45,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"erreur de prix\""
+   ],
+   "posted": "2026-12-14T23:41:56+00:00",
+   "snippet": "29,81€ - ManoMano Bon plan pour ce canapé avec une erreur de prix. A voir si ça passe.",
+   "currency_code": "EUR",
+   "saving": 151.64,
+   "saving_eur": 151.64,
+   "first_seen": "2026-12-15T00:05:39.274697+00:00",
    "alerted": false
   },
   {
