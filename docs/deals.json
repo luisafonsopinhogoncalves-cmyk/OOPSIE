@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:15:08.802136+00:00",
+ "updated": "2026-12-16T20:57:28.769636+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -484,34 +484,6 @@
    "saving": 79.96,
    "saving_eur": 95.75,
    "first_seen": "2026-12-14T14:04:44.071056+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/fur-sie-jahresabo-1790eur-bei-bankeinzug-1290eur-2894896",
-   "title": "FÜR SIE Jahresabo 17,90€ (bei Bankeinzug 12,90€)",
-   "link": "https://www.mydealz.de/deals/fur-sie-jahresabo-1790eur-bei-bankeinzug-1290eur-2894896?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=fur-sie-jahresabo-1790eur-bei-bankeinzug-1290eur-2894896",
-   "price": "17,90€",
-   "currency": "€",
-   "merchant": "Aboheld",
-   "image": "https://static.mydealz.de/threads/raw/sRYLU/2894896_1/re/150x150/qt/55/2894896_1.jpg",
-   "category": "Dienstleistungen & Verträge",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 84,
-   "price_value": 17.9,
-   "was_price": 111.87,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "84% off"
-   ],
-   "posted": "2026-12-13T20:19:59+00:00",
-   "snippet": "17,90€ - Aboheld FÜR SIE 24 Hefte zum Aktionspreis Sehr hohe Ersparnis (-84%) Erscheint 24x pro Jahr Optional inkl. 5,00-€-BestChoice-Gutschein: Ihr startet zunächst mit der Zahlung auf Rechnung. Auf der Rechnung findet ",
-   "currency_code": "EUR",
-   "saving": 93.97,
-   "saving_eur": 93.97,
-   "first_seen": "2026-12-13T20:55:30.369702+00:00",
    "alerted": false
   },
   {
