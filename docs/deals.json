@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:06:58.425716+00:00",
+ "updated": "2026-12-16T16:52:37.736108+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -433,7 +433,7 @@
   {
    "id": "https://www.mydealz.de/deals/mango-outlet-jacken-hosen-pullover-etc-mit-bis-zu-80-rabatt-z-b-flanellhose-mit-bundfalten-2896607",
    "title": "[MANGO OUTLET] Jacken, Hosen, Pullover etc. mit bis zu 80 % Rabatt, z, B. Flanellhose mit Bundfalten",
-   "link": "https://www.mydealz.de/deals/mango-outlet-jacken-hosen-pullover-etc-mit-bis-zu-80-rabatt-z-b-flanellhose-mit-bundfalten-2896607?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mango-outlet-jacken-hosen-pullover-etc-mit-bis-zu-80-rabatt-z-b-flanellhose-mit-bundfalten-2896607",
+   "link": "https://www.mydealz.de/deals/mango-outlet-jacken-hosen-pullover-etc-mit-bis-zu-80-rabatt-z-b-flanellhose-mit-bundfalten-2896607?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mango-outlet-jacken-hosen-pullover-etc-mit-bis-zu-80-rabatt-z-b-flanellhose-mit-bundfalten-2896607",
    "price": "27,94€",
    "currency": "€",
    "merchant": "Mango Outlet",
@@ -441,7 +441,7 @@
    "category": "Fashion & Accessoires",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 141,
    "discount": 80,
    "price_value": 27.94,
    "was_price": 139.7,
@@ -450,8 +450,8 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-16T14:57:50+00:00",
-   "snippet": "27,94€ - Mango Outlet Ist das hier was für r/mensfashion ? :| Falls ja, könnt ihr euch bei MANGO OUTLET jetzt mit schickeren Herrenstyle-Sachen ausstatten. (nerd) Für die Office-Weihnachtsparty ist es sicher schon zu spä",
+   "posted": "2026-12-16T16:08:26+00:00",
+   "snippet": "27,94€ - Mango Outlet Ist das hier was für r/mensfashion ? :| Falls ja, könnt ihr euch bei <strong...",
    "currency_code": "EUR",
    "saving": 111.76,
    "saving_eur": 111.76,
@@ -630,7 +630,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/vila-sale-tot-70-432518",
    "title": "VILA Sale tot 70% op o.a. (winter)jassen en truien",
-   "link": "https://nl.pepper.com/aanbiedingen/vila-sale-tot-70-432518?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vila-sale-tot-70-432518",
+   "link": "https://nl.pepper.com/aanbiedingen/vila-sale-tot-70-432518?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=vila-sale-tot-70-432518",
    "price": "€29,95",
    "currency": "€",
    "merchant": "VILA",
@@ -638,7 +638,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 108,
    "discount": 70,
    "price_value": 29.95,
    "was_price": 99.83,
@@ -647,8 +647,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-15T17:12:18+00:00",
-   "snippet": "€29,95 - VILA Bij VILA hebben ze nu leuke sale tot wel 70% korting. Jassen die normaal rond de 90 euro kosten voor €29,95 of €26,95. Maar ook truien, vesten en rokken. Kortom een leuke wintersale. Alles is nog beschikbaa",
+   "posted": "2026-12-16T16:27:37+00:00",
+   "snippet": "€29,95 - VILA Bij VILA hebben ze nu leuke sale tot wel 70% korting. Jassen die normaal rond de 90 euro kosten voor €29,95 of €26,95. Maar ook truien, vesten en rokken. Kortom...",
    "currency_code": "EUR",
    "saving": 69.88,
    "saving_eur": 69.88,
@@ -778,7 +778,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 124,
+   "temperature": 166,
    "discount": 90,
    "price_value": 5.99,
    "was_price": 59.99,
@@ -1088,7 +1088,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 131,
+   "temperature": 139,
    "discount": 76,
    "price_value": null,
    "was_price": null,
@@ -1635,62 +1635,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-13T19:58:43.874293+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/70-na-druga-pare-butow-1414635",
-   "title": "-70% na drugą parę butów w CCC - Stacjonarnie",
-   "link": "https://www.pepper.pl/promocje/70-na-druga-pare-butow-1414635?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-na-druga-pare-butow-1414635",
-   "price": "",
-   "currency": "zł",
-   "merchant": "",
-   "image": "https://static.pepper.pl/threads/raw/QH4MP/1414635_1/re/150x150/qt/55/1414635_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-13T16:17:37+00:00",
-   "snippet": "-70% na drugą parę butów. Oferta tylko stacjonarnie do 23.12",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-13T16:33:35.148780+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/smartfon-apple-iphone-18-pro-512gb-czarny-w-neonet-na-allegro-1414621",
-   "title": "Smartfon Apple iPhone 18 Pro 512GB czarny w NeoNet na Allegro",
-   "link": "https://www.pepper.pl/promocje/smartfon-apple-iphone-18-pro-512gb-czarny-w-neonet-na-allegro-1414621?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=smartfon-apple-iphone-18-pro-512gb-czarny-w-neonet-na-allegro-1414621",
-   "price": "6 299zł",
-   "currency": "zł",
-   "merchant": "Allegro",
-   "image": "https://static.pepper.pl/threads/raw/oYU72/1414621_1/re/150x150/qt/55/1414621_1.jpg",
-   "category": "Elektronika",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": null,
-   "price_value": 6299.0,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-12-13T15:52:26+00:00",
-   "snippet": "6 299zł - Allegro W Neonet na Allegro czarny iPhone 18 Pro 512 GB kosztuje 6 299 zł, czyli tyle, ile u nich wersja 256 GB. Inne kolory 512 GB mają po 7 299 zł, więc wygląda to na promocję tylko na czarny albo błąd cenowy",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-13T16:33:35.148780+00:00",
    "alerted": false
   }
  ]
