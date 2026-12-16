@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:24:40.314206+00:00",
+ "updated": "2026-12-16T06:07:10.494039+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -376,6 +376,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299",
+   "title": "Dartpfeile RED DRAGON Darts - Javelin Spectron - 85% Wolfram - 24g - Dart",
+   "link": "https://www.mydealz.de/deals/dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299",
+   "price": "21,24€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.mydealz.de/threads/raw/UYX3A/2896299_1/re/150x150/qt/55/2896299_1.jpg",
+   "category": "Sport & Outdoor",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 85,
+   "price_value": 21.24,
+   "was_price": 141.6,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-16T05:28:33+00:00",
+   "snippet": "21,24€ - Amazon Guten Morgen Zusammen, passend zum Start der Dart WM hier ein Deal für Dartpfeile. Die Pfeile sind aus 85% Wolfram und nicht mit Messingpfeilen zu vergleichen. Dies sind die Pfeile mit PVD Beschichtung, d",
+   "currency_code": "EUR",
+   "saving": 120.36,
+   "saving_eur": 120.36,
+   "first_seen": "2026-12-16T06:07:10.494039+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-regency-velvet-taklampa-hos-jotex-22738",
    "title": "70% rabatt på REGENCY VELVET taklampa hos Jotex",
    "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-regency-velvet-taklampa-hos-jotex-22738?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-rabatt-pa-regency-velvet-taklampa-hos-jotex-22738",
@@ -657,6 +685,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/partykungen-x-mas-partydeals-med-upp-till-70-rabatt-22767",
+   "title": "Partykungen • X-Mas Partydeals - Med upp till 70% Rabatt!",
+   "link": "https://www.pepperdeals.se/deals/partykungen-x-mas-partydeals-med-upp-till-70-rabatt-22767?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=partykungen-x-mas-partydeals-med-upp-till-70-rabatt-22767",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Partykungen",
+   "image": "https://static.pepperdeals.se/threads/raw/d8oKe/22767_1/re/150x150/qt/55/22767_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-16T06:03:00+00:00",
+   "snippet": "Partykungen Letar du efter magiska priser på prylar till julfesten? Då har du kommit helt rätt! Här hos oss hittar du hundratals fantastiska erbjudanden som sprider julstämning och glädje utan att spräcka budgeten. Vi ha",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-16T06:07:10.494039+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/now-up-to-70-off-mclaren-sale-with-code-over-120-lines-5065579",
    "title": "Now Up to 70% Off McLaren Sale With Code (Over 120 Lines)",
    "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-mclaren-sale-with-code-over-120-lines-5065579?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=now-up-to-70-off-mclaren-sale-with-code-over-120-lines-5065579",
@@ -695,7 +751,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 314,
+   "temperature": 333,
    "discount": 77,
    "price_value": null,
    "was_price": null,
@@ -703,7 +759,7 @@
    "watchlist": false,
    "reasons": [
     "77% off",
-    "314° hot"
+    "333° hot"
    ],
    "posted": "2026-12-15T19:36:00+00:00",
    "snippet": "Wehkamp Bij de wehkamp: Sale tot 77% korting + extra 10% / 20% korting! tot -20% extra op sale Profiteer nu van extra korting op geselecteerde<br ...",
