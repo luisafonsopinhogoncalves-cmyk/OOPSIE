@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:43:55.322221+00:00",
+ "updated": "2026-12-16T12:28:12.140964+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -544,6 +544,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/gap-damen-hoodie-in-dunkelblau-bis-xxl-fur-1699-eur-versand-limango-family-exklusiv-2896505",
+   "title": "GAP Damen Hoodie in Dunkelblau (bis XXL) für 16,99 € + Versand | limango family exklusiv",
+   "link": "https://www.mydealz.de/deals/gap-damen-hoodie-in-dunkelblau-bis-xxl-fur-1699-eur-versand-limango-family-exklusiv-2896505?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gap-damen-hoodie-in-dunkelblau-bis-xxl-fur-1699-eur-versand-limango-family-exklusiv-2896505",
+   "price": "21,94€",
+   "currency": "€",
+   "merchant": "limango",
+   "image": "https://static.mydealz.de/threads/raw/RsQui/2896505_1/re/150x150/qt/55/2896505_1.jpg",
+   "category": "Fashion & Accessoires",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 77,
+   "price_value": 21.94,
+   "was_price": 95.39,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-16T11:45:54+00:00",
+   "snippet": "21,94€ - limango Nächstes Jahr gap year oder was?? Über limango könnt ihr euch diesen family exklusiv (also anmelden, um shoppen zu können) Deal mal anschauen. :) Der marineblaue GAP Hoodie mit Kapuze ist in den Größen X",
+   "currency_code": "EUR",
+   "saving": 73.45,
+   "saving_eur": 73.45,
+   "first_seen": "2026-12-16T12:28:12.140964+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/recopilacion-ofertas-hasta-80-descuento-dixit-carcassone-kitara-suburbia-clinic-rush-gods-of-rome-ticket-to-ride-africa-y-mas-2118217",
    "title": "Recopilación ofertas hasta -80% descuento: Dixit, Carcassone, Kitara, Suburbia, Clinic Rush, Gods of Rome, Ticket to Ride África y más",
    "link": "https://www.chollometro.com/ofertas/recopilacion-ofertas-hasta-80-descuento-dixit-carcassone-kitara-suburbia-clinic-rush-gods-of-rome-ticket-to-ride-africa-y-mas-2118217?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=recopilacion-ofertas-hasta-80-descuento-dixit-carcassone-kitara-suburbia-clinic-rush-gods-of-rome-ticket-to-ride-africa-y-mas-2118217",
@@ -686,7 +714,7 @@
   {
    "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-41-descuentos-del-89-al-50-como-nuevo-y-muy-bueno-2119263",
    "title": "Selección Cazachollos Amazon Segunda Mano 41 (Descuentos del 89% al 50% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-41-descuentos-del-89-al-50-como-nuevo-y-muy-bueno-2119263?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seleccion-cazachollos-amazon-segunda-mano-41-descuentos-del-89-al-50-como-nuevo-y-muy-bueno-2119263",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-41-descuentos-del-89-al-50-como-nuevo-y-muy-bueno-2119263?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=seleccion-cazachollos-amazon-segunda-mano-41-descuentos-del-89-al-50-como-nuevo-y-muy-bueno-2119263",
    "price": "",
    "currency": "€",
    "merchant": "Amazon",
@@ -694,7 +722,7 @@
    "category": "Electrónica",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 231,
    "discount": 89,
    "price_value": null,
    "was_price": null,
@@ -703,8 +731,8 @@
    "reasons": [
     "89% off"
    ],
-   "posted": "2026-12-16T11:36:57+00:00",
-   "snippet": "Amazon ¡Nueva entrega #41 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -89% hasta el -50%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "posted": "2026-12-16T12:11:54+00:00",
+   "snippet": "Amazon ¡Nueva entrega #41 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -89% hasta el -50%! Guía rápida de comp...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -863,7 +891,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 116,
+   "temperature": 115,
    "discount": 76,
    "price_value": null,
    "was_price": null,
