@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:09:37.780325+00:00",
+ "updated": "2026-12-16T08:06:12.144408+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Elektronik",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 238,
+   "temperature": 247,
    "discount": 83,
    "price_value": 600.0,
    "was_price": 3428.9,
@@ -386,7 +386,7 @@
    "category": "Sport & Outdoor",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 107,
+   "temperature": 193,
    "discount": 85,
    "price_value": 21.24,
    "was_price": 141.6,
