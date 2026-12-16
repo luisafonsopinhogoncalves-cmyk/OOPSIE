@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:30:48.398292+00:00",
+ "updated": "2026-12-16T15:25:18.715041+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -235,34 +235,6 @@
    "alerted": false
   },
   {
-   "id": "https://nl.pepper.com/aanbiedingen/andrelon-conditioner-perfecte-krul-6-x-200-ml-432200",
-   "title": "Andrélon Conditioner Perfecte Krul 6 x 200 ml",
-   "link": "https://nl.pepper.com/aanbiedingen/andrelon-conditioner-perfecte-krul-6-x-200-ml-432200?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=andrelon-conditioner-perfecte-krul-6-x-200-ml-432200",
-   "price": "€5,89",
-   "currency": "€",
-   "merchant": "Jumbo",
-   "image": "https://static.pepper.com/threads/raw/Bkfao/432200_1/re/150x150/qt/55/432200_1.jpg",
-   "category": "Beauty & Gezondheid",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 235,
-   "discount": 97,
-   "price_value": 5.89,
-   "was_price": 200.0,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"prijsfout\""
-   ],
-   "posted": "2026-12-13T18:22:27+00:00",
-   "snippet": "€5,89 - Jumbo • Conditioner • 6 verpakkingen van 200 ml elk Toevallig nodig, ik denk een prijsfoutje en dat de prijs per stuk had moeten zijn. Heb zelf een vo...",
-   "currency_code": "EUR",
-   "saving": 194.11,
-   "saving_eur": 194.11,
-   "first_seen": "2026-12-13T15:22:44.642502+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.dealabs.com/bons-plans/sous-vetement-thermique-manches-longues-homme-quechua-bl-500-seamless-noir-fume-95-polyamide-175gm2-sans-coutures-xss-au-xl2xl-3485520",
    "title": "Sous-Vêtement Thermique Manches Longues Quechua BL 500 Seamless - 95% Polyamide, 175g/m², Noir Fumé, Tailles du XS/S au XL/XXL",
    "link": "https://www.dealabs.com/bons-plans/sous-vetement-thermique-manches-longues-homme-quechua-bl-500-seamless-noir-fume-95-polyamide-175gm2-sans-coutures-xss-au-xl2xl-3485520?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sous-vetement-thermique-manches-longues-homme-quechua-bl-500-seamless-noir-fume-95-polyamide-175gm2-sans-coutures-xss-au-xl2xl-3485520",
@@ -484,6 +456,34 @@
    "saving": 120.36,
    "saving_eur": 120.36,
    "first_seen": "2026-12-16T06:07:10.494039+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/mango-outlet-jacken-hosen-pullover-etc-mit-bis-zu-80-rabatt-z-b-flanellhose-mit-bundfalten-2896607",
+   "title": "[MANGO OUTLET] Jacken, Hosen, Pullover etc. mit bis zu 80 % Rabatt, z, B. Flanellhose mit Bundfalten",
+   "link": "https://www.mydealz.de/deals/mango-outlet-jacken-hosen-pullover-etc-mit-bis-zu-80-rabatt-z-b-flanellhose-mit-bundfalten-2896607?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mango-outlet-jacken-hosen-pullover-etc-mit-bis-zu-80-rabatt-z-b-flanellhose-mit-bundfalten-2896607",
+   "price": "27,94€",
+   "currency": "€",
+   "merchant": "Mango Outlet",
+   "image": "https://static.mydealz.de/threads/raw/Acd9w/2896607_1/re/150x150/qt/55/2896607_1.jpg",
+   "category": "Fashion & Accessoires",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 27.94,
+   "was_price": 139.7,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-16T14:57:50+00:00",
+   "snippet": "27,94€ - Mango Outlet Ist das hier was für r/mensfashion ? :| Falls ja, könnt ihr euch bei MANGO OUTLET jetzt mit schickeren Herrenstyle-Sachen ausstatten. (nerd) Für die Office-Weihnachtsparty ist es sicher schon zu spä",
+   "currency_code": "EUR",
+   "saving": 111.76,
+   "saving_eur": 111.76,
+   "first_seen": "2026-12-16T15:25:18.715041+00:00",
    "alerted": false
   },
   {
@@ -768,6 +768,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.chollometro.com/ofertas/razer-blackshark-v2-x-auriculares-gaming-71-blancos-2119542",
+   "title": "Razer BlackShark V2 X Auriculares Gaming 7.1 Blancos",
+   "link": "https://www.chollometro.com/ofertas/razer-blackshark-v2-x-auriculares-gaming-71-blancos-2119542?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=razer-blackshark-v2-x-auriculares-gaming-71-blancos-2119542",
+   "price": "19,99€",
+   "currency": "€",
+   "merchant": "PcComponentes",
+   "image": "https://static.chollometro.com/threads/raw/YCQw1/2119542_1/re/150x150/qt/55/2119542_1.jpg",
+   "category": "Gaming",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 19.99,
+   "was_price": 79.96,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-16T15:17:14+00:00",
+   "snippet": "19,99€ - PcComponentes Razer BlackShark V2 X Auriculares Gaming 7.1 Blancos baja en PcComponentes hasta 19,99 € frente a los 79,99 € habituales (-75 %).",
+   "currency_code": "EUR",
+   "saving": 59.97,
+   "saving_eur": 59.97,
+   "first_seen": "2026-12-16T15:25:18.715041+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/up-to-80-off-mens-and-womens-last-minute-christmas-fashion-shopping-5066657",
    "title": "Up to 80% off Mens and Womens last minute christmas Fashion Shopping",
    "link": "https://www.hotukdeals.com/deals/up-to-80-off-mens-and-womens-last-minute-christmas-fashion-shopping-5066657?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=up-to-80-off-mens-and-womens-last-minute-christmas-fashion-shopping-5066657",
@@ -1032,7 +1060,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 124,
+   "temperature": 125,
    "discount": 76,
    "price_value": null,
    "was_price": null,
