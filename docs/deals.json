@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:04:17.641540+00:00",
+ "updated": "2026-12-16T18:55:32.574865+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -92,34 +92,6 @@
    "saving": 1120.0,
    "saving_eur": 1120.0,
    "first_seen": "2026-12-16T09:07:06.008422+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/ghd-lisseur-cheveux-ghd-max-fer-a-lisser-professionnel-noir-3485198",
-   "title": "Fer à lisser professionnel GHD Max - Noir, Plaques larges",
-   "link": "https://www.dealabs.com/bons-plans/ghd-lisseur-cheveux-ghd-max-fer-a-lisser-professionnel-noir-3485198?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ghd-lisseur-cheveux-ghd-max-fer-a-lisser-professionnel-noir-3485198",
-   "price": "187,98€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/mcO9J/3485198_1/re/150x150/qt/55/3485198_1.jpg",
-   "category": "Santé & Cosmétiques",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 187.98,
-   "was_price": 939.9,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-13T17:55:16+00:00",
-   "snippet": "187,98€ - Amazon ghd - Lisseur cheveux ghd Max - Fer à lisser professionnel (Noir) Plaques larges 43mm - Cheveux longs, épais, bouclés - Sans chaleur extrême - L'essentiel du coiffage - 80% plus brillants À propos de ce ",
-   "currency_code": "EUR",
-   "saving": 751.92,
-   "saving_eur": 751.92,
-   "first_seen": "2026-12-13T18:39:48.312326+00:00",
    "alerted": false
   },
   {
