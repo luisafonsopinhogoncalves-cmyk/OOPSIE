@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:55:32.574865+00:00",
+ "updated": "2026-12-16T19:31:43.442611+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -610,7 +610,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 113,
+   "temperature": 118,
    "discount": 70,
    "price_value": 29.95,
    "was_price": 99.83,
@@ -1424,7 +1424,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 116,
+   "temperature": 115,
    "discount": 85,
    "price_value": null,
    "was_price": null,
