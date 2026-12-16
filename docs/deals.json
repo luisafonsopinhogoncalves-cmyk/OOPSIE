@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:28:25.891445+00:00",
+ "updated": "2026-12-16T18:04:17.641540+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -441,7 +441,7 @@
    "category": "Fashion & Accessoires",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 162,
+   "temperature": 175,
    "discount": 80,
    "price_value": 27.94,
    "was_price": 139.7,
@@ -638,7 +638,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 109,
+   "temperature": 113,
    "discount": 70,
    "price_value": 29.95,
    "was_price": 99.83,
@@ -793,6 +793,34 @@
    "saving": 54.0,
    "saving_eur": 54.0,
    "first_seen": "2026-12-16T14:30:48.398292+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628",
+   "title": "Tot 80% korting op herenjassen, colberts en broeken @ Mango Outlet",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628",
+   "price": "",
+   "currency": "€",
+   "merchant": "Mango Outlet",
+   "image": "https://static.pepper.com/threads/raw/9T24C/432628_1/re/150x150/qt/55/432628_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-16T18:02:01+00:00",
+   "snippet": "Mango Outlet Bij Mango Outlet krijg je nu tot 80% korting op herenkleding, met o.a. jassen, colberts en broeken in een ruim aanbod aan maten. Je vindt er corduroy broeken, gewatteerde jasjes en wollen colberts voor de wi",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-16T18:04:17.641540+00:00",
    "alerted": false
   },
   {
@@ -1088,7 +1116,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 141,
+   "temperature": 146,
    "discount": 76,
    "price_value": null,
    "was_price": null,
