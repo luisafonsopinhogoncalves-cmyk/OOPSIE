@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:59:40.945718+00:00",
+ "updated": "2026-12-16T23:31:43.441842+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -261,6 +261,34 @@
    "saving_eur": 189.81,
    "first_seen": "2026-12-14T17:38:56.441513+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/prijsfout-springfield-rvs-telescoopstangdouchestang-at-amazonde-432676",
+   "title": "[prijsfout?] Springfield RVS telescoopstang/douchestang @amazon.de",
+   "link": "https://nl.pepper.com/aanbiedingen/prijsfout-springfield-rvs-telescoopstangdouchestang-at-amazonde-432676?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prijsfout-springfield-rvs-telescoopstangdouchestang-at-amazonde-432676",
+   "price": "€5,38",
+   "currency": "€",
+   "merchant": "Amazon.de",
+   "image": "https://static.pepper.com/threads/raw/ZuDVA/432676_1/re/150x150/qt/55/432676_1.jpg",
+   "category": "Tuin & Doe-het-zelf",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 97,
+   "price_value": 5.38,
+   "was_price": 192.03,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"prijsfout\""
+   ],
+   "posted": "2026-12-16T23:00:24+00:00",
+   "snippet": "€5,38 - Amazon.de Universeel en veelzijdig: de Springreen telescoopstang is niet alleen geschikt als gordijnroede of douchegordijnstang, maar ook als kledingstang. Het hecht stevig op verschillende oppervlakken en vervul",
+   "currency_code": "EUR",
+   "saving": 186.65,
+   "saving_eur": 186.65,
+   "first_seen": "2026-12-16T23:31:43.441842+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.pepperdeals.se/deals/75-rabatt-pa-olli-hund-och-kattbadd-hos-jotex-22751",
@@ -610,7 +638,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 120,
+   "temperature": 124,
    "discount": 70,
    "price_value": 29.95,
    "was_price": 99.83,
