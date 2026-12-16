@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:07:10.494039+00:00",
+ "updated": "2026-12-16T07:09:37.780325+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -293,7 +293,7 @@
   },
   {
    "id": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
-   "title": "Abonnement Proton VPN (2 ans) à 2,99€/mois (soit 71,76€ pour 24 mois)",
+   "title": "Abonnement de 2 Ans à Proton VPN (Dématérialisé)",
    "link": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
    "price": "71,76€",
    "currency": "€",
@@ -302,7 +302,7 @@
    "category": "High-Tech",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 203,
+   "temperature": 219,
    "discount": 70,
    "price_value": 71.76,
    "was_price": 239.2,
@@ -378,7 +378,7 @@
   {
    "id": "https://www.mydealz.de/deals/dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299",
    "title": "Dartpfeile RED DRAGON Darts - Javelin Spectron - 85% Wolfram - 24g - Dart",
-   "link": "https://www.mydealz.de/deals/dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299",
+   "link": "https://www.mydealz.de/deals/dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299",
    "price": "21,24€",
    "currency": "€",
    "merchant": "Amazon",
@@ -386,7 +386,7 @@
    "category": "Sport & Outdoor",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 107,
    "discount": 85,
    "price_value": 21.24,
    "was_price": 141.6,
@@ -395,8 +395,8 @@
    "reasons": [
     "85% off"
    ],
-   "posted": "2026-12-16T05:28:33+00:00",
-   "snippet": "21,24€ - Amazon Guten Morgen Zusammen, passend zum Start der Dart WM hier ein Deal für Dartpfeile. Die Pfeile sind aus 85% Wolfram und nicht mit Messingpfeilen zu vergleichen. Dies sind die Pfeile mit PVD Beschichtung, d",
+   "posted": "2026-12-16T07:05:38+00:00",
+   "snippet": "21,24€ - Amazon Guten Morgen Zusammen, passend zum Start der Dart WM hier ein Deal für Dartpfeile. Die Pfeile sind aus 85% Wolfram und nicht mit Messingpfeilen zu vergl...",
    "currency_code": "EUR",
    "saving": 120.36,
    "saving_eur": 120.36,
@@ -573,34 +573,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
-   "title": "Boozt: 70% Rabatt på adidas TAKEWONDO skor",
-   "link": "https://www.pepperdeals.se/deals/boozt-70-rabatt-pa-adidas-takewondo-skor-22477?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=boozt-70-rabatt-pa-adidas-takewondo-skor-22477",
-   "price": "329kr",
-   "currency": "kr",
-   "merchant": "Boozt.com",
-   "image": "https://static.pepperdeals.se/threads/raw/llMpX/22477_1/re/150x150/qt/55/22477_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 106,
-   "discount": 70,
-   "price_value": 329.0,
-   "was_price": 1096.67,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-08T09:25:04+00:00",
-   "snippet": "329kr - Boozt.com 70% rabatt på adidas takewondo skor nu hos boozt Rabatten gäller när du handlar minst 2 varor för 699 kr eller mer. Kampanjen varar från 2026-12-...",
-   "currency_code": "SEK",
-   "saving": 767.67,
-   "saving_eur": 67.99,
-   "first_seen": "2026-12-13T06:22:59.009714+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/meak-kurtka-softshell-mckinley-slupem-wody-10-000-mm-1799-euro-1414426",
    "title": "Meak kurtka Softshell McKINLEY - słup wody: 10 000 mm -17,99 euro",
    "link": "https://www.pepper.pl/promocje/meak-kurtka-softshell-mckinley-slupem-wody-10-000-mm-1799-euro-1414426?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=meak-kurtka-softshell-mckinley-slupem-wody-10-000-mm-1799-euro-1414426",
@@ -751,7 +723,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 333,
+   "temperature": 338,
    "discount": 77,
    "price_value": null,
    "was_price": null,
@@ -759,7 +731,7 @@
    "watchlist": false,
    "reasons": [
     "77% off",
-    "333° hot"
+    "338° hot"
    ],
    "posted": "2026-12-15T19:36:00+00:00",
    "snippet": "Wehkamp Bij de wehkamp: Sale tot 77% korting + extra 10% / 20% korting! tot -20% extra op sale Profiteer nu van extra korting op geselecteerde<br ...",
