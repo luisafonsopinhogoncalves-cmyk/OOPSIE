@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:28:12.140964+00:00",
+ "updated": "2026-12-16T13:31:35.614940+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -684,9 +684,37 @@
    "alerted": false
   },
   {
+   "id": "https://www.chollometro.com/ofertas/recopilatorio-adidas-en-deporte-outlet-hombre-y-mujer-2119349",
+   "title": "Recopilatorio Adidas en Deporte Outlet: hombre y mujer",
+   "link": "https://www.chollometro.com/ofertas/recopilatorio-adidas-en-deporte-outlet-hombre-y-mujer-2119349?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilatorio-adidas-en-deporte-outlet-hombre-y-mujer-2119349",
+   "price": "89,99€",
+   "currency": "€",
+   "merchant": "Deporte-Outlet",
+   "image": "https://static.chollometro.com/threads/raw/Gn7qs/2119349_1/re/150x150/qt/55/2119349_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 89.99,
+   "was_price": 150.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-16T13:06:54+00:00",
+   "snippet": "89,99€ - Deporte-Outlet Recopilatorio de Adidas en Deporte Outlet, solo hombre y mujer. Envío a España: 8€, gratis en pedidos a partir de 100€ según la tienda. Es outlet, así que las tallas son las que aparecían en cada ",
+   "currency_code": "EUR",
+   "saving": 60.01,
+   "saving_eur": 60.01,
+   "first_seen": "2026-12-16T13:31:35.614940+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.mydealz.de/deals/gog-winter-sale-2026-von-pc-spielen-klassikern-auf-gogcom-2896496",
    "title": "[GOG] – Winter Sale 2026 von PC Spielen / Klassikern auf GOG.com",
-   "link": "https://www.mydealz.de/deals/gog-winter-sale-2026-von-pc-spielen-klassikern-auf-gogcom-2896496?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gog-winter-sale-2026-von-pc-spielen-klassikern-auf-gogcom-2896496",
+   "link": "https://www.mydealz.de/deals/gog-winter-sale-2026-von-pc-spielen-klassikern-auf-gogcom-2896496?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=gog-winter-sale-2026-von-pc-spielen-klassikern-auf-gogcom-2896496",
    "price": "",
    "currency": "€",
    "merchant": "GOG",
@@ -694,7 +722,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 123,
    "discount": 95,
    "price_value": null,
    "was_price": null,
@@ -703,8 +731,8 @@
    "reasons": [
     "95% off"
    ],
-   "posted": "2026-12-16T11:27:46+00:00",
-   "snippet": "GOG bis zu 95 % Rabatt auf tausende DRM-freie Spiele bei GOG.com vom 11.12.'26 - 3.1.'27 Bspw.: Fallout-Reihe Legacy of Kain Elder Scrolls Reihe Rebel Galaxy Outlaw Final Fantasy Franchise In einem Tag startet auch der g",
+   "posted": "2026-12-16T13:12:13+00:00",
+   "snippet": "GOG bis zu 95 % Rabatt auf tausende DRM-freie Spiele bei GOG.com vom 11.12.'26 - 3.1.'27<br /...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -722,14 +750,15 @@
    "category": "Electrónica",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 231,
+   "temperature": 327,
    "discount": 89,
    "price_value": null,
    "was_price": null,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "89% off"
+    "89% off",
+    "327° hot"
    ],
    "posted": "2026-12-16T12:11:54+00:00",
    "snippet": "Amazon ¡Nueva entrega #41 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -89% hasta el -50%! Guía rápida de comp...",
@@ -891,7 +920,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 115,
+   "temperature": 123,
    "discount": 76,
    "price_value": null,
    "was_price": null,
