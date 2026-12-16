@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:00:59.284115+00:00",
+ "updated": "2026-12-16T10:58:37.589658+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -629,34 +629,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepper.pl/promocje/meak-kurtka-softshell-mckinley-slupem-wody-10-000-mm-1799-euro-1414426",
-   "title": "Meak kurtka Softshell McKINLEY - słup wody: 10 000 mm -17,99 euro",
-   "link": "https://www.pepper.pl/promocje/meak-kurtka-softshell-mckinley-slupem-wody-10-000-mm-1799-euro-1414426?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=meak-kurtka-softshell-mckinley-slupem-wody-10-000-mm-1799-euro-1414426",
-   "price": "80zł",
-   "currency": "zł",
-   "merchant": "Picksport",
-   "image": "https://static.pepper.pl/threads/raw/ax5nw/1414426_1/re/150x150/qt/55/1414426_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 78,
-   "price_value": 80.0,
-   "was_price": 363.64,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "78% off"
-   ],
-   "posted": "2026-12-13T09:56:58+00:00",
-   "snippet": "80zł - Picksport Pomiń galerię zdjęć slide 0 -78% Pomiń galerię zdjęć slide 2 MĘSKA KURTKA SOFTSHELL MT. WATANA M (4101572-102) MĘSKA KURTKA SOFTSHELL MT. WATANA M (4101572-102) MĘSKA KURTKA SOFTSHELL MT. WATANA M (41015",
-   "currency_code": "PLN",
-   "saving": 283.64,
-   "saving_eur": 63.49,
-   "first_seen": "2026-12-13T10:07:26.308183+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.dealabs.com/bons-plans/kingdom-come-deliverance-ii-pc-epic-games-a-1799eur-3485942",
    "title": "Kingdom Come: Deliverance II sur PC (Dématérialisé - Epic Games)",
    "link": "https://www.dealabs.com/bons-plans/kingdom-come-deliverance-ii-pc-epic-games-a-1799eur-3485942?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kingdom-come-deliverance-ii-pc-epic-games-a-1799eur-3485942",
@@ -711,6 +683,34 @@
    "saving_eur": 60.4,
    "first_seen": "2026-12-14T01:35:28.489014+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/zelesta-special-teddy-2-fur-1-preisfehler-2896447",
+   "title": "Zelesta Special Teddy Decke 2 für 1 Preisfehler / Größen Fehler",
+   "link": "https://www.mydealz.de/deals/zelesta-special-teddy-2-fur-1-preisfehler-2896447?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zelesta-special-teddy-2-fur-1-preisfehler-2896447",
+   "price": "79,95€",
+   "currency": "€",
+   "merchant": "Zelesta.de",
+   "image": "https://static.mydealz.de/threads/raw/szegm/2896447_1/re/150x150/qt/55/2896447_1.jpg",
+   "category": "Home & Living",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": null,
+   "price_value": 79.95,
+   "was_price": null,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-16T10:15:28+00:00",
+   "snippet": "79,95€ - Zelesta.de Der Preisfehler bezieht sich auf die verschiedenen Größen der Decken. Hier kostet die Größe 135 x 200 cm genauso viel wie die Größe 240 x 200 cm. Ansonsten handelt es sich hier um Decken mit integrier",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-16T10:58:37.589658+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.pepperdeals.se/deals/mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589",
