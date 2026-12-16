@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:53:26.685831+00:00",
+ "updated": "2026-12-16T04:38:37.105798+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Elektronik",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 239,
+   "temperature": 238,
    "discount": 83,
    "price_value": 600.0,
    "was_price": 3428.9,
@@ -302,7 +302,7 @@
    "category": "High-Tech",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 186,
+   "temperature": 193,
    "discount": 70,
    "price_value": 71.76,
    "was_price": 239.2,
@@ -1355,34 +1355,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-13T08:33:29.079936+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
-   "title": "Elon • Jul kampanj - Upp till 75% Rabatt! Fynda från Elektronik, TV, hörlurar, hushållsprylar",
-   "link": "https://www.pepperdeals.se/deals/elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=elon-jul-kampanj-upp-till-75-rabatt-fynda-fran-elektronik-tv-horlurar-hushallsprylar-22475",
-   "price": "",
-   "currency": "kr",
-   "merchant": "ELON",
-   "image": "https://static.pepperdeals.se/threads/raw/ErVBg/22475_1/re/150x150/qt/55/22475_1.jpg",
-   "category": "Elektronik",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 104,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-08T09:24:34+00:00",
-   "snippet": "ELON Elon kör sin julkampanj Julens favoriter t.o.m. 24 december 2026 (eller så långt lagret räcker) med kampanjpriser inom TV & ljud, hem & hushåll, vitvaro...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-13T04:14:18.334048+00:00",
    "alerted": false
   }
  ]
