@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:24:19.222195+00:00",
+ "updated": "2026-12-16T01:40:27.590384+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -302,7 +302,7 @@
    "category": "High-Tech",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 168,
+   "temperature": 177,
    "discount": 70,
    "price_value": 71.76,
    "was_price": 239.2,
@@ -695,14 +695,15 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 293,
+   "temperature": 301,
    "discount": 77,
    "price_value": null,
    "was_price": null,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "77% off"
+    "77% off",
+    "301° hot"
    ],
    "posted": "2026-12-15T19:36:00+00:00",
    "snippet": "Wehkamp Bij de wehkamp: Sale tot 77% korting + extra 10% / 20% korting! tot -20% extra op sale Profiteer nu van extra korting op geselecteerde<br ...",
