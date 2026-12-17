@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:42:07.243680+00:00",
+ "updated": "2026-12-17T14:30:15.446710+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -178,6 +178,34 @@
    "saving_eur": 221.56,
    "first_seen": "2026-12-16T10:00:59.284115+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187",
+   "title": "[Expert Freudenstadt] Preisfehler: HISENSE 116UXQ RGB MiniLED TV 116 Zoll (293 cm), 4K UHD, HDR, Smart TV, Dolby Atmos, RGB MiniLED, 165 Hz",
+   "link": "https://www.mydealz.de/deals/expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187",
+   "price": "448€",
+   "currency": "€",
+   "merchant": "expert",
+   "image": "https://static.mydealz.de/threads/raw/9eBQh/2897187_1/re/150x150/qt/55/2897187_1.jpg",
+   "category": "Elektronik",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 200,
+   "discount": 32,
+   "price_value": 448.0,
+   "was_price": 654.99,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-17T14:25:09+00:00",
+   "snippet": "448€ - expert RGB Mini-LED-TV mit 116 Zoll / 293 cm Bildschirmdiagonale 4K Ultra HD mit 3840 x 2160 Pixeln Local Dimming, 3D Colour M...",
+   "currency_code": "EUR",
+   "saving": 206.99,
+   "saving_eur": 206.99,
+   "first_seen": "2026-12-17T14:30:15.446710+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.mydealz.de/deals/footlocker-bis-70-rabatt-outlet-sale-2866154",
@@ -488,34 +516,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ultimate-edition-ps4ps5-ps1999-at-playstation-store-80-off-ends-tonight-1412-5064629",
-   "title": "Red Dead Redemption 2: Ultimate Edition (PS4/PS5)",
-   "link": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ultimate-edition-ps4ps5-ps1999-at-playstation-store-80-off-ends-tonight-1412-5064629?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=red-dead-redemption-2-ultimate-edition-ps4ps5-ps1999-at-playstation-store-80-off-ends-tonight-1412-5064629",
-   "price": "£19.99",
-   "currency": "£",
-   "merchant": "Playstation Store",
-   "image": "https://images.hotukdeals.com/threads/raw/UIBP5/5064629_1/re/150x150/qt/55/5064629_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 128,
-   "discount": 80,
-   "price_value": 19.99,
-   "was_price": 99.95,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-14T13:50:50+00:00",
-   "snippet": "£19.99 - Playstation Store Back down to £19.99 in the PlayStation End of Year Discounts - 80% off the £99.99 list price, and the offer ends tonight (14/12 at 11:59pm GMT), so don't sit...",
-   "currency_code": "GBP",
-   "saving": 79.96,
-   "saving_eur": 95.75,
-   "first_seen": "2026-12-14T14:04:44.071056+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.chollometro.com/ofertas/g-tech-bombilla-led-e14-b45-luz-blanca-calida-3000k-bajo-consumo-30w-2117939",
    "title": "G-TECH Bombilla LED E14 B45, Luz Blanca Cálida 3000K, Bajo Consumo 3,0W",
    "link": "https://www.chollometro.com/ofertas/g-tech-bombilla-led-e14-b45-luz-blanca-calida-3000k-bajo-consumo-30w-2117939?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=g-tech-bombilla-led-e14-b45-luz-blanca-calida-3000k-bajo-consumo-30w-2117939",
@@ -794,6 +794,62 @@
    "saving": 54.0,
    "saving_eur": 54.0,
    "first_seen": "2026-12-16T14:30:48.398292+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/now-up-to-70-off-tu-clothing-end-of-season-sale-including-christmas-clothing-pyjamas-further-reductions-free-cc-5067669",
+   "title": "Now Up to 70% Off TU Clothing End Of Season Sale (Including Christmas Clothing & Pyjamas, Further Reductions) + Free C&C",
+   "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-tu-clothing-end-of-season-sale-including-christmas-clothing-pyjamas-further-reductions-free-cc-5067669?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=now-up-to-70-off-tu-clothing-end-of-season-sale-including-christmas-clothing-pyjamas-further-reductions-free-cc-5067669",
+   "price": "",
+   "currency": "£",
+   "merchant": "Argos",
+   "image": "https://images.hotukdeals.com/threads/raw/P454R/5067669_1/re/150x150/qt/55/5067669_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-17T14:19:22+00:00",
+   "snippet": "Argos Now Up to 70% Off TU Clothing End Of Season Sale (Including Christmas Clothing & Pyjamas, Further Reductions) + Free C&C Examples below Grey Mr Men Mr Brave Crewneck Sweater Was £10 Now £3 Blue Spider-Man Retro Gra",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-17T14:30:15.446710+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/gog-good-old-games-spiele-aus-deutschland-sammeldeal-2889121",
+   "title": "GOG - Spiele aus Deutschland - Sammeldeal - Good old Games",
+   "link": "https://www.mydealz.de/deals/gog-good-old-games-spiele-aus-deutschland-sammeldeal-2889121?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gog-good-old-games-spiele-aus-deutschland-sammeldeal-2889121",
+   "price": "",
+   "currency": "€",
+   "merchant": "GOG",
+   "image": "https://static.mydealz.de/threads/raw/oaOoW/2889121_1/re/150x150/qt/55/2889121_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-17T13:46:21+00:00",
+   "snippet": "GOG Spiele von Deutschen Entwicklern/Publishern auf GOG - (hoffe ich hab da keine Fehler) - wenn Ihr noch weitere (im Sale) kennt - gerne melden. 1954 Alcatraz Preis: 9,99€ → 0,99€ (-90%) Spielbeschreibung: Ein düsteres ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-17T14:30:15.446710+00:00",
    "alerted": false
   },
   {
@@ -1581,62 +1637,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-14T19:00:39.259297+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/bol-tot-86-korting-op-sierkussens-en-plaids-voor-kerst-oa-vtwonen-kaat-amsterdam-en-kerstplaids-432279",
-   "title": "Bol tot 80% korting op sierkussens en plaids voor kerst (o.a. vtwonen, KAAT Amsterdam en kerstplaids)",
-   "link": "https://nl.pepper.com/aanbiedingen/bol-tot-86-korting-op-sierkussens-en-plaids-voor-kerst-oa-vtwonen-kaat-amsterdam-en-kerstplaids-432279?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bol-tot-86-korting-op-sierkussens-en-plaids-voor-kerst-oa-vtwonen-kaat-amsterdam-en-kerstplaids-432279",
-   "price": "",
-   "currency": "€",
-   "merchant": "Bol",
-   "image": "https://static.pepper.com/threads/raw/iFXjO/432279_1/re/150x150/qt/55/432279_1.jpg",
-   "category": "Home & Living",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-14T14:02:00+00:00",
-   "snippet": "Bol Maak het huis klaar voor de feestdagen: bij Bol krijg je nu korting op sierkussens en plaids, met uitschieters tot 86%. Denk aan warme fleeceplaids in kerstrood, een kerstdeken met rendieren en sterren en sierkussens",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-14T14:04:44.071056+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.preispirat.ch/?p=793378",
-   "title": "Dealübersicht zu den Livique Cyber Weeks mit bis zu 70% Rabatt auf Möbel, Wohnaccessoires & mehr",
-   "link": "https://www.preispirat.ch/livique-cyber-weeks-bis-zu-70-rabatt-auf-moebel-wohnaccessoires-mehr-sammeldeal/",
-   "price": "",
-   "currency": "CHF",
-   "merchant": "",
-   "image": "",
-   "category": "Wohnen & Haushalt",
-   "source": "Preispirat",
-   "country": "Switzerland",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-14T13:00:00+00:00",
-   "snippet": "Bei Livique laufen aktuell die Cyber Weeks, bei denen ihr von 30% Rabatt auf fast alles sowie bis zu 70% Rabatt auf über 1’000 ausgewählte Artikel profitieren könnt. Darunter findet ihr diverse Möbel, Wohnaccessoires, Le",
-   "currency_code": "CHF",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-14T14:04:44.071056+00:00",
-   "alerted": false
   }
  ]
 }
