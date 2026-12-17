@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:48:51.042583+00:00",
+ "updated": "2026-12-17T22:27:41.649238+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -779,7 +779,7 @@
    "category": "Gaming",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 316,
+   "temperature": 350,
    "discount": 75,
    "price_value": 74.97,
    "was_price": 299.88,
@@ -787,7 +787,7 @@
    "watchlist": false,
    "reasons": [
     "75% off",
-    "316° hot"
+    "350° hot"
    ],
    "posted": "2026-12-17T21:00:36+00:00",
    "snippet": "74,97zł - Steam Zimowa wyprzedaż na Steamie właśnie ruszyła i Battlefield 6 spadł z 299,90 zł do 74,97 zł, czyli -75%. Taniej w oficjalnych sklepach na PC jeszcze nie było, tyl...",
@@ -837,14 +837,15 @@
    "category": "Consoles & Jeux vidéo",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 253,
+   "temperature": 313,
    "discount": 85,
    "price_value": null,
    "was_price": null,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "85% off"
+    "85% off",
+    "313° hot"
    ],
    "posted": "2026-12-17T20:54:36+00:00",
    "snippet": "Nintendo Sélection de jeux Nintendo Switch et Switch 2 en promotion jusqu'à -85% sur le Nintendo eShop Les promotions de fin d'année sont lancé...",
