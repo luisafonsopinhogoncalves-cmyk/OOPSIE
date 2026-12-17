@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:43:20.817421+00:00",
+ "updated": "2026-12-17T09:30:31.096114+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -189,7 +189,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 212,
+   "temperature": 243,
    "discount": 90,
    "price_value": 110.0,
    "was_price": 1100.0,
@@ -793,6 +793,34 @@
    "saving": 54.0,
    "saving_eur": 54.0,
    "first_seen": "2026-12-16T14:30:48.398292+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/selection-darticles-hm-en-promotion-homme-femme-enfant-maison-3487869",
+   "title": "Sélection d’Articles H&M en promotion",
+   "link": "https://www.dealabs.com/bons-plans/selection-darticles-hm-en-promotion-homme-femme-enfant-maison-3487869?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=selection-darticles-hm-en-promotion-homme-femme-enfant-maison-3487869",
+   "price": "",
+   "currency": "€",
+   "merchant": "Veepee",
+   "image": "https://static-pepper.dealabs.com/threads/raw/t1So4/3487869_1/re/150x150/qt/55/3487869_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-17T09:00:04+00:00",
+   "snippet": "Veepee Vente privée H&M sur Veepee - Jusqu'à -80% (Femme, Homme, Enfant/Bébé & Maison) Vente privée H&M actuellement en ligne sur Veepee jusqu'au jeudi 24 décembre. Il y a pas mal de choix réparti dans plusieurs catégori",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-17T09:30:31.096114+00:00",
    "alerted": false
   },
   {
