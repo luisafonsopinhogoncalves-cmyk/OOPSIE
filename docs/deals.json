@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:49:54.448450+00:00",
+ "updated": "2026-12-17T12:38:59.111627+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1552,34 +1552,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-14T14:04:44.071056+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
-   "title": "Upp till 85% rabatt på utvalda varor hos Intersport! Fynda från 25kr",
-   "link": "https://www.pepperdeals.se/deals/upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=upp-till-85-rabatt-pa-utvalda-varor-hos-intersport-fynda-fran-25kr-22620",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Intersport",
-   "image": "https://static.pepperdeals.se/threads/raw/4oBbU/22620_1/re/150x150/qt/55/22620_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 115,
-   "discount": 85,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-12-11T12:06:04+00:00",
-   "snippet": "Intersport Reatips hos Intersport! Just nu är det upp till 85 % rabatt på massor av utvalda varor – med priser från otroliga 25 kr! Perfekt läge att ...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-14T12:02:57.974636+00:00",
    "alerted": false
   }
  ]
