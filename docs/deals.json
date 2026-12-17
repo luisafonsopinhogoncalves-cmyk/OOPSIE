@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:36:45.591871+00:00",
+ "updated": "2026-12-17T20:15:38.417842+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -769,6 +769,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.dealabs.com/bons-plans/selection-de-jeux-nintendo-switch-et-switch-2-en-promotion-3488301",
+   "title": "Sélection de jeux Nintendo Switch et Switch 2 en promotion",
+   "link": "https://www.dealabs.com/bons-plans/selection-de-jeux-nintendo-switch-et-switch-2-en-promotion-3488301?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=selection-de-jeux-nintendo-switch-et-switch-2-en-promotion-3488301",
+   "price": "",
+   "currency": "€",
+   "merchant": "Nintendo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/t09zG/3488301_1/re/150x150/qt/55/3488301_1.jpg",
+   "category": "Consoles & Jeux vidéo",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 85,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-17T19:50:21+00:00",
+   "snippet": "Nintendo Sélection de jeux Nintendo Switch et Switch 2 en promotion jusqu'à -85% sur le Nintendo eShop Les promotions de fin d'année sont lancées sur le Nintendo eShop ! Des milliers de jeux Nintendo Switch et Nintendo S",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-17T20:15:38.417842+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/now-up-to-70-off-michael-kors-sale-further-reductions-new-lines-free-delivery-on-all-orders-eg-signiture-logo-satchel-ps85-5067523",
    "title": "Now Up to 70% Off Michael Kors Sale (Further Reductions & New Lines) + Free Delivery On all orders (eg Signature Logo Satchel £85)",
    "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-michael-kors-sale-further-reductions-new-lines-free-delivery-on-all-orders-eg-signiture-logo-satchel-ps85-5067523?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=now-up-to-70-off-michael-kors-sale-further-reductions-new-lines-free-delivery-on-all-orders-eg-signiture-logo-satchel-ps85-5067523",
@@ -779,7 +807,7 @@
    "category": "Fashion & Accessories",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 120,
+   "temperature": 122,
    "discount": 70,
    "price_value": null,
    "was_price": null,
