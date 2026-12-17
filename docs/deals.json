@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:30:31.096114+00:00",
+ "updated": "2026-12-17T10:18:54.130418+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -123,34 +123,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepper.pl/promocje/garnitur-meski-white-bros-luca-100-dziewicza-welna-antracytowy-za-380-zl-z-kodem-w-bestsecret-rozne-rozmiary-1414999",
-   "title": "Garnitur męski White Bros. Luca (100% dziewicza wełna, antracytowy) za 380 zł z kodem w BestSecret Różne rozmiary",
-   "link": "https://www.pepper.pl/promocje/garnitur-meski-white-bros-luca-100-dziewicza-welna-antracytowy-za-380-zl-z-kodem-w-bestsecret-rozne-rozmiary-1414999?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=garnitur-meski-white-bros-luca-100-dziewicza-welna-antracytowy-za-380-zl-z-kodem-w-bestsecret-rozne-rozmiary-1414999",
-   "price": "380zł",
-   "currency": "zł",
-   "merchant": "BestSecret",
-   "image": "https://static.pepper.pl/threads/raw/P3gv1/1414999_1/re/150x150/qt/55/1414999_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 78,
-   "price_value": 380.0,
-   "was_price": 1727.27,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "78% off"
-   ],
-   "posted": "2026-12-14T09:40:52+00:00",
-   "snippet": "380zł - BestSecret Bardzo dobra cena jak za garnitur uszyty w 100% z dziewiczej wełny (bez domieszek plastiku w tkaninie wierzchniej). W sklepie BestSecret model White Bros. Luca w kolorze antracytowym jest przeceniony z",
-   "currency_code": "PLN",
-   "saving": 1347.27,
-   "saving_eur": 301.57,
-   "first_seen": "2026-12-14T10:06:34.252386+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/blad-cenowy-asus-karta-graficzna-amd-radeon-rx9070xt-pcie-50-16-gb-gddr6-prime-rx9070xt-o16g-1416855",
    "title": "Błąd cenowy ASUS Karta graficzna AMD Radeon RX9070XT PCIe 5.0 16 GB GDDR6 PRIME-RX9070XT-O16G",
    "link": "https://www.pepper.pl/promocje/blad-cenowy-asus-karta-graficzna-amd-radeon-rx9070xt-pcie-50-16-gb-gddr6-prime-rx9070xt-o16g-1416855?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=blad-cenowy-asus-karta-graficzna-amd-radeon-rx9070xt-pcie-50-16-gb-gddr6-prime-rx9070xt-o16g-1416855",
@@ -189,7 +161,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 243,
+   "temperature": 283,
    "discount": 90,
    "price_value": 110.0,
    "was_price": 1100.0,
@@ -1551,34 +1523,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-14T12:02:57.974636+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/steam-weekend-deal-astroneer-och-spyro-reignited-trilogy-med-90-rabatt-22697",
-   "title": "Steam Weekend Deal - ASTRONEER och Spyro Reignited Trilogy med 90% rabatt",
-   "link": "https://www.pepperdeals.se/deals/steam-weekend-deal-astroneer-och-spyro-reignited-trilogy-med-90-rabatt-22697?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-weekend-deal-astroneer-och-spyro-reignited-trilogy-med-90-rabatt-22697",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Steam",
-   "image": "https://static.pepperdeals.se/threads/raw/oI8Kz/22697_1/re/150x150/qt/55/22697_1.jpg",
-   "category": "Spel & Gaming",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-14T07:53:52+00:00",
-   "snippet": "Steam Steam har just nu 90% rabatt på både ASTRONEER och Spyro Reignited Trilogy som en del av sina helgerbjudanden. ASTRONEER - 2,99€ (ord. 29,99€) Ett rymdäventyr där man utforskar sju olika himlakroppar, samlar resurs",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-14T10:06:34.252386+00:00",
    "alerted": false
   }
  ]
