@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:09:55.215912+00:00",
+ "updated": "2026-12-17T11:49:54.448450+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -161,7 +161,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 314,
+   "temperature": 322,
    "discount": 90,
    "price_value": 110.0,
    "was_price": 1100.0,
@@ -169,7 +169,7 @@
    "watchlist": false,
    "reasons": [
     "90% off",
-    "314° hot"
+    "322° hot"
    ],
    "posted": "2026-12-17T08:21:24+00:00",
    "snippet": "110zł - AMW Nie tylko charakterystyczny, ale i charakterny sweter prosto z wojska. Dzięki wełnie w chłodne dni ogrzeje nawet tych, których ani ziębi ani grzeje w...",
@@ -710,6 +710,34 @@
    "saving": 59.97,
    "saving_eur": 59.97,
    "first_seen": "2026-12-16T15:25:18.715041+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/dragon-ball-fighterz-xbox-za-2899-zl-90-1417157",
+   "title": "Gra Dragon Ball FighterZ (Xbox) za 28,99 zł (-90%)",
+   "link": "https://www.pepper.pl/promocje/dragon-ball-fighterz-xbox-za-2899-zl-90-1417157?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dragon-ball-fighterz-xbox-za-2899-zl-90-1417157",
+   "price": "28,99zł",
+   "currency": "zł",
+   "merchant": "Xbox",
+   "image": "https://static.pepper.pl/threads/raw/bq7mF/1417157_1/re/150x150/qt/55/1417157_1.jpg",
+   "category": "Gaming",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 28.99,
+   "was_price": 289.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-17T11:23:54+00:00",
+   "snippet": "28,99zł - Xbox Bijatyka 2,5D z bohaterami Dragon Ball, wersja cyfrowa na Xbox Series X|S i Xbox One za 28,99 zł zamiast 289,99 zł. Promocja trwa jeszcze około 20 dni.",
+   "currency_code": "PLN",
+   "saving": 261.0,
+   "saving_eur": 58.41,
+   "first_seen": "2026-12-17T11:49:54.448450+00:00",
    "alerted": false
   },
   {
