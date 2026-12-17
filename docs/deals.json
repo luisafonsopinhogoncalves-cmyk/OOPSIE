@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:28:11.595022+00:00",
+ "updated": "2026-12-17T18:03:35.417705+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -233,34 +233,6 @@
    "saving": 198.31,
    "saving_eur": 198.31,
    "first_seen": "2026-12-15T14:36:41.822089+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/sous-vetement-thermique-manches-longues-homme-quechua-bl-500-seamless-noir-fume-95-polyamide-175gm2-sans-coutures-xss-au-xl2xl-3485520",
-   "title": "Sous-Vêtement Thermique Manches Longues Quechua BL 500 Seamless - 95% Polyamide, 175g/m², Noir Fumé, Tailles du XS/S au XL/XXL",
-   "link": "https://www.dealabs.com/bons-plans/sous-vetement-thermique-manches-longues-homme-quechua-bl-500-seamless-noir-fume-95-polyamide-175gm2-sans-coutures-xss-au-xl2xl-3485520?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sous-vetement-thermique-manches-longues-homme-quechua-bl-500-seamless-noir-fume-95-polyamide-175gm2-sans-coutures-xss-au-xl2xl-3485520",
-   "price": "9,99€",
-   "currency": "€",
-   "merchant": "Decathlon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/fAK8G/3485520_1/re/150x150/qt/55/3485520_1.jpg",
-   "category": "Sports & Plein air",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 189,
-   "discount": 95,
-   "price_value": 9.99,
-   "was_price": 199.8,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "95% off"
-   ],
-   "posted": "2026-12-14T17:32:03+00:00",
-   "snippet": "9,99€ - Decathlon Super bon plan première couche technique à moins de 10 € repéré chez Decathlon : le sous-vêtement thermique manches longues homme QU...",
-   "currency_code": "EUR",
-   "saving": 189.81,
-   "saving_eur": 189.81,
-   "first_seen": "2026-12-14T17:38:56.441513+00:00",
    "alerted": false
   },
   {
@@ -827,7 +799,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/now-up-to-70-off-tu-clothing-end-of-season-sale-including-christmas-clothing-pyjamas-further-reductions-free-cc-5067669",
    "title": "Now Up to 70% Off TU Clothing End Of Season Sale (Including Christmas Clothing & Pyjamas, Further Reductions) + Free C&C",
-   "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-tu-clothing-end-of-season-sale-including-christmas-clothing-pyjamas-further-reductions-free-cc-5067669?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=now-up-to-70-off-tu-clothing-end-of-season-sale-including-christmas-clothing-pyjamas-further-reductions-free-cc-5067669",
+   "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-tu-clothing-end-of-season-sale-including-christmas-clothing-pyjamas-further-reductions-free-cc-5067669?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=now-up-to-70-off-tu-clothing-end-of-season-sale-including-christmas-clothing-pyjamas-further-reductions-free-cc-5067669",
    "price": "",
    "currency": "£",
    "merchant": "Argos",
@@ -835,7 +807,7 @@
    "category": "Fashion & Accessories",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 152,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -844,8 +816,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-17T14:19:22+00:00",
-   "snippet": "Argos Now Up to 70% Off TU Clothing End Of Season Sale (Including Christmas Clothing & Pyjamas, Further Reductions) + Free C&C Examples below Grey Mr Men Mr Brave Crewneck Sweater Was £10 Now £3 Blue Spider-Man Retro Gra",
+   "posted": "2026-12-17T17:41:46+00:00",
+   "snippet": "Argos Now Up to 70% Off TU Clothing End Of Season Sale (Including Christmas Clothing & Pyjamas, Further Reductions) + Free C&C Examples...",
    "currency_code": "GBP",
    "saving": null,
    "saving_eur": null,
