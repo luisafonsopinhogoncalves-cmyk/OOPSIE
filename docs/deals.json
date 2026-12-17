@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:18:17.634266+00:00",
+ "updated": "2026-12-17T16:08:06.022757+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -95,34 +95,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/tondeuse-43-cm-40v-xgt-makita-sans-batterie-ni-chargeur-lm004gz-3485834",
-   "title": "Tondeuse à gazon Makita LM004GZ XGT 40 V - sans batterie, ni chargeur",
-   "link": "https://www.dealabs.com/bons-plans/tondeuse-43-cm-40v-xgt-makita-sans-batterie-ni-chargeur-lm004gz-3485834?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tondeuse-43-cm-40v-xgt-makita-sans-batterie-ni-chargeur-lm004gz-3485834",
-   "price": "254,48€",
-   "currency": "€",
-   "merchant": "Maxoutil",
-   "image": "https://static-pepper.dealabs.com/threads/raw/PQqCJ/3485834_1/re/150x150/qt/55/3485834_1.jpg",
-   "category": "Jardin & Bricolage",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 72,
-   "price_value": 254.48,
-   "was_price": 896.05,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "72% off"
-   ],
-   "posted": "2026-12-14T15:13:01+00:00",
-   "snippet": "254,48€ - Maxoutil Prix : 254,48 € au lieu de 896,05 € (-72 %) Livraison gratuite Lien direct : https://www.maxoutil.com/tondeuse-43-cm-40v-xgt-r-makita-sans-batterie-ni-chargeur-lm004gz.html",
-   "currency_code": "EUR",
-   "saving": 641.57,
-   "saving_eur": 641.57,
-   "first_seen": "2026-12-14T16:00:45.902797+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/blad-cenowy-asus-karta-graficzna-amd-radeon-rx9070xt-pcie-50-16-gb-gddr6-prime-rx9070xt-o16g-1416855",
    "title": "Błąd cenowy ASUS Karta graficzna AMD Radeon RX9070XT PCIe 5.0 16 GB GDDR6 PRIME-RX9070XT-O16G",
    "link": "https://www.pepper.pl/promocje/blad-cenowy-asus-karta-graficzna-amd-radeon-rx9070xt-pcie-50-16-gb-gddr6-prime-rx9070xt-o16g-1416855?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=blad-cenowy-asus-karta-graficzna-amd-radeon-rx9070xt-pcie-50-16-gb-gddr6-prime-rx9070xt-o16g-1416855",
@@ -177,6 +149,34 @@
    "saving": 990.0,
    "saving_eur": 221.56,
    "first_seen": "2026-12-16T10:00:59.284115+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/ventes-privees-pacific-peche-3488140",
+   "title": "Sélection de produits en promotion - Ex: Coffret détecteurs 4 + 1 Hoogendijk Ids Evo",
+   "link": "https://www.dealabs.com/bons-plans/ventes-privees-pacific-peche-3488140?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ventes-privees-pacific-peche-3488140",
+   "price": "89,70€",
+   "currency": "€",
+   "merchant": "Pacific pêche",
+   "image": "https://static-pepper.dealabs.com/threads/raw/xuFlg/3488140_1/re/150x150/qt/55/3488140_1.jpg",
+   "category": "Sports & Plein air",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 89.7,
+   "was_price": 299.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-17T15:33:57+00:00",
+   "snippet": "89,70€ - Pacific pêche Ventes privées chez Pacific Pêche : jusqu'à -70 % ! Pacific Pêche propose actuellement des ventes privées avec des réductions allant jusqu'à -70 % , en magasin comme en ligne. Seule condition : pos",
+   "currency_code": "EUR",
+   "saving": 209.3,
+   "saving_eur": 209.3,
+   "first_seen": "2026-12-17T16:08:06.022757+00:00",
    "alerted": false
   },
   {
@@ -799,7 +799,7 @@
   {
    "id": "https://www.dealabs.com/bons-plans/ordinateur-portable-alienware-18-area-51-intel-ultra-9-275hx-rtx-5080-gddr7-18-25k-qhd-300hz-vendeur-tiers-3488104",
    "title": "PC portable 18\" Alienware 18 Area-51 - Ultra 9 275HX, RTX 5080 GDDR7, 2,5K QHD+ 300Hz (vendeur Tiers)",
-   "link": "https://www.dealabs.com/bons-plans/ordinateur-portable-alienware-18-area-51-intel-ultra-9-275hx-rtx-5080-gddr7-18-25k-qhd-300hz-vendeur-tiers-3488104?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ordinateur-portable-alienware-18-area-51-intel-ultra-9-275hx-rtx-5080-gddr7-18-25k-qhd-300hz-vendeur-tiers-3488104",
+   "link": "https://www.dealabs.com/bons-plans/ordinateur-portable-alienware-18-area-51-intel-ultra-9-275hx-rtx-5080-gddr7-18-25k-qhd-300hz-vendeur-tiers-3488104?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ordinateur-portable-alienware-18-area-51-intel-ultra-9-275hx-rtx-5080-gddr7-18-25k-qhd-300hz-vendeur-tiers-3488104",
    "price": "1 735,14€",
    "currency": "€",
    "merchant": "Amazon",
@@ -807,7 +807,7 @@
    "category": "High-Tech",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 116,
    "discount": null,
    "price_value": 1735.14,
    "was_price": null,
@@ -816,8 +816,8 @@
    "reasons": [
     "mentions \"erreur de prix\""
    ],
-   "posted": "2026-12-17T14:50:26+00:00",
-   "snippet": "1 735,14€ - Amazon Ça ressemble à une erreur de prix mais je le poste quand même... Expédié et vendu par Icoza (vendeur Tiers) mais là protection Amazon est toujours là. A vous de voir si ça vaut le coup de tenter. À pro",
+   "posted": "2026-12-17T15:06:45+00:00",
+   "snippet": "1 735,14€ - Amazon Ça ressemble à une erreur de prix mais je le poste quand même... Expédié et vendu par Icoza (vendeur Tiers) mais là protection Amazon est toujours l...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
