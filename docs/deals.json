@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:18:54.130418+00:00",
+ "updated": "2026-12-17T11:09:55.215912+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -161,14 +161,15 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 283,
+   "temperature": 314,
    "discount": 90,
    "price_value": 110.0,
    "was_price": 1100.0,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "90% off"
+    "90% off",
+    "314° hot"
    ],
    "posted": "2026-12-17T08:21:24+00:00",
    "snippet": "110zł - AMW Nie tylko charakterystyczny, ale i charakterny sweter prosto z wojska. Dzięki wełnie w chłodne dni ogrzeje nawet tych, których ani ziębi ani grzeje w...",
@@ -765,6 +766,34 @@
    "saving": 54.0,
    "saving_eur": 54.0,
    "first_seen": "2026-12-16T14:30:48.398292+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/recopilacion-fila-y-reebok-en-prive-by-zalando-sudaderas-pantalones-chaquetas-y-zapatillas-hasta-79-2120633",
+   "title": "Recopilación Fila y Reebok en Privé by Zalando: sudaderas, pantalones, chaquetas y zapatillas (hasta -79 %)",
+   "link": "https://www.chollometro.com/ofertas/recopilacion-fila-y-reebok-en-prive-by-zalando-sudaderas-pantalones-chaquetas-y-zapatillas-hasta-79-2120633?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-fila-y-reebok-en-prive-by-zalando-sudaderas-pantalones-chaquetas-y-zapatillas-hasta-79-2120633",
+   "price": "",
+   "currency": "€",
+   "merchant": "Privé by Zalando",
+   "image": "https://static.chollometro.com/threads/raw/ZV1eX/2120633_1/re/150x150/qt/55/2120633_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 79,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "79% off"
+   ],
+   "posted": "2026-12-17T11:05:19+00:00",
+   "snippet": "Privé by Zalando Campaña de Fila y Reebok en Privé by Zalando con ropa y calzado deportivo, ordenada del artículo más barato al más caro. Cada enlace lleva a la ficha del producto; para comprar hay que iniciar sesión en ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-17T11:09:55.215912+00:00",
    "alerted": false
   },
   {
