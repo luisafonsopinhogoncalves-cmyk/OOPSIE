@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:51:38.772937+00:00",
+ "updated": "2026-12-17T08:43:20.817421+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -181,15 +181,15 @@
   {
    "id": "https://www.pepper.pl/promocje/sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428",
    "title": "Sweter wojsk lądowych - 90% Wełna - 3 kolory",
-   "link": "https://www.pepper.pl/promocje/sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428",
+   "link": "https://www.pepper.pl/promocje/sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428",
    "price": "110zł",
    "currency": "zł",
    "merchant": "AMW",
-   "image": "https://static.pepper.pl/threads/raw/wL4Nz/1416428_1/re/150x150/qt/55/1416428_1.jpg",
+   "image": "https://static.pepper.pl/threads/raw/SEPUZ/1416428_1/re/150x150/qt/55/1416428_1.jpg",
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": null,
+   "temperature": 212,
    "discount": 90,
    "price_value": 110.0,
    "was_price": 1100.0,
@@ -198,11 +198,11 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-12-16T09:43:39+00:00",
-   "snippet": "110zł - AMW Nie tylko charakterystyczny, ale i charakterny sweter prosto z wojska. Dzięki wełnie w chłodne dni ogrzeje nawet tych, których ani ziębi ani grzeje wojskowa moda. Chociaż nie noszą go trendsetterzy, to krawie",
+   "posted": "2026-12-17T08:21:24+00:00",
+   "snippet": "110zł - AMW Nie tylko charakterystyczny, ale i charakterny sweter prosto z wojska. Dzięki wełnie w chłodne dni ogrzeje nawet tych, których ani ziębi ani grzeje w...",
    "currency_code": "PLN",
    "saving": 990.0,
-   "saving_eur": 221.7,
+   "saving_eur": 221.56,
    "first_seen": "2026-12-16T10:00:59.284115+00:00",
    "alerted": false
   },
@@ -806,7 +806,7 @@
    "category": "Famille & Enfants",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 161,
+   "temperature": 206,
    "discount": 80,
    "price_value": null,
    "was_price": null,
