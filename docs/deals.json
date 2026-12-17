@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:00:03.725900+00:00",
+ "updated": "2026-12-17T23:31:13.383700+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -743,7 +743,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/total-war-warhammer-iii-pc-5067920",
    "title": "Total War: WARHAMMER III (PC)",
-   "link": "https://www.hotukdeals.com/deals/total-war-warhammer-iii-pc-5067920?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=total-war-warhammer-iii-pc-5067920",
+   "link": "https://www.hotukdeals.com/deals/total-war-warhammer-iii-pc-5067920?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=total-war-warhammer-iii-pc-5067920",
    "price": "£4.99",
    "currency": "£",
    "merchant": "Steam",
@@ -751,7 +751,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 118,
    "discount": 90,
    "price_value": 4.99,
    "was_price": 49.9,
@@ -760,8 +760,8 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-12-17T19:03:58+00:00",
-   "snippet": "£4.99 - Steam £4.99 at Steam in the Winter Sale - 90% off the usual £49.99. Offer ends 4 January. Cheaper than the £6.79 key price currently live elsewhere, and direct from Steam so no key site needed. The cataclysmic co",
+   "posted": "2026-12-17T22:57:46+00:00",
+   "snippet": "£4.99 - Steam £4.99 at Steam in the Winter Sale - 90% off the usual £49.99. Offer ends 4 January. Cheaper than the £6.79 key price currently live elsewhere, and dire...",
    "currency_code": "GBP",
    "saving": 44.91,
    "saving_eur": 53.56,
@@ -808,7 +808,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 124,
+   "temperature": 130,
    "discount": null,
    "price_value": 3.77,
    "was_price": null,
