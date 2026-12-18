@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:07:15.615384+00:00",
+ "updated": "2026-12-18T07:14:30.353050+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -626,6 +626,62 @@
    "saving": 69.88,
    "saving_eur": 69.88,
    "first_seen": "2026-12-15T17:55:03.017509+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-ps4-ps599-at-playstation-store-5068242",
+   "title": "Mass Effect Legendary Edition (PS4)",
+   "link": "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-ps4-ps599-at-playstation-store-5068242?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mass-effect-legendary-edition-ps4-ps599-at-playstation-store-5068242",
+   "price": "£5.99",
+   "currency": "£",
+   "merchant": "Playstation Store",
+   "image": "https://images.hotukdeals.com/threads/raw/wVKis/5068242_1/re/150x150/qt/55/5068242_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 5.99,
+   "was_price": 59.9,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-18T06:59:05+00:00",
+   "snippet": "£5.99 - Playstation Store Mass Effect Legendary Edition is £5.99 on PlayStation Store, down from £59.99 (90% off). It includes the remastered single-player content from Mass Effect, Mass Effect 2 and Mass Effect 3, plus ",
+   "currency_code": "GBP",
+   "saving": 53.91,
+   "saving_eur": 64.29,
+   "first_seen": "2026-12-18T07:14:30.353050+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/psn-mass-effect-edycja-legendarna-cala-trylogia-sheparda-na-ps4-90-1417644",
+   "title": "[PSN] Mass Effect Edycja legendarna – cała trylogia Sheparda na PS4 -90%",
+   "link": "https://www.pepper.pl/promocje/psn-mass-effect-edycja-legendarna-cala-trylogia-sheparda-na-ps4-90-1417644?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=psn-mass-effect-edycja-legendarna-cala-trylogia-sheparda-na-ps4-90-1417644",
+   "price": "29,99zł",
+   "currency": "zł",
+   "merchant": "PlayStation Store",
+   "image": "https://static.pepper.pl/threads/raw/GbNUm/1417644_1/re/150x150/qt/55/1417644_1.jpg",
+   "category": "Gaming",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 29.99,
+   "was_price": 299.9,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-18T07:11:22+00:00",
+   "snippet": "29,99zł - PlayStation Store Mass Effect Edycja legendarna za 29,99 zł zamiast 299,90 zł (-90%) do 09.01.2027. Cała trylogia komandora Sheparda w odświeżonej wersji, z polskim dubbingiem i napisami. Wersja na PS4, działa ",
+   "currency_code": "PLN",
+   "saving": 269.91,
+   "saving_eur": 60.57,
+   "first_seen": "2026-12-18T07:14:30.353050+00:00",
    "alerted": false
   },
   {
