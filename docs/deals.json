@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:09:44.993402+00:00",
+ "updated": "2026-12-18T01:08:30.557535+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -828,7 +828,7 @@
   {
    "id": "https://www.chollometro.com/ofertas/rebajas-de-invierno-steam-macro-recopilacion-con-las-200-mejores-ofertas-elden-ring-baldurs-gate-3-rdr2-cyberpunk-hasta-90-2121296",
    "title": "Rebajas de Invierno Steam: MACRO recopilación con las 200 mejores ofertas (ELDEN RING, Baldur's Gate 3, RDR2, Cyberpunk...) hasta -90%",
-   "link": "https://www.chollometro.com/ofertas/rebajas-de-invierno-steam-macro-recopilacion-con-las-200-mejores-ofertas-elden-ring-baldurs-gate-3-rdr2-cyberpunk-hasta-90-2121296?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=rebajas-de-invierno-steam-macro-recopilacion-con-las-200-mejores-ofertas-elden-ring-baldurs-gate-3-rdr2-cyberpunk-hasta-90-2121296",
+   "link": "https://www.chollometro.com/ofertas/rebajas-de-invierno-steam-macro-recopilacion-con-las-200-mejores-ofertas-elden-ring-baldurs-gate-3-rdr2-cyberpunk-hasta-90-2121296?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=rebajas-de-invierno-steam-macro-recopilacion-con-las-200-mejores-ofertas-elden-ring-baldurs-gate-3-rdr2-cyberpunk-hasta-90-2121296",
    "price": "",
    "currency": "€",
    "merchant": "Steam",
@@ -836,18 +836,17 @@
    "category": "Gaming",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 363,
+   "temperature": null,
    "discount": 90,
    "price_value": null,
    "was_price": null,
-   "score": 40,
+   "score": 30,
    "watchlist": false,
    "reasons": [
-    "90% off",
-    "363° hot"
+    "90% off"
    ],
-   "posted": "2026-12-17T21:04:17+00:00",
-   "snippet": "Steam Las Rebajas de Invierno de Steam ya están en marcha y duran hasta el 4 de enero de 2027 a las 19:00 . Me he pasado por las...",
+   "posted": "2026-12-18T00:29:25+00:00",
+   "snippet": "Steam Las Rebajas de Invierno de Steam ya están en marcha y duran hasta el 4 de enero de 2027 a las 19:00 . Me he pasado por las más vendidas en oferta y he filtrado las 200 que más merecen la pena: juegos con buenas val",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
