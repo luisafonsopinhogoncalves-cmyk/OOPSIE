@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:05:44.030350+00:00",
+ "updated": "2026-12-18T20:47:58.451664+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -401,6 +401,34 @@
    "saving": 78.63,
    "saving_eur": 93.78,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-deluxe-edition-digitale-sur-xbox-one-xbox-series-xs-et-pc-dematerialise-3489061",
+   "title": "Hogwarts Legacy : L'Héritage de Poudlard : Deluxe Edition digitale sur Xbox One, Xbox Series X|S et PC (Dématérialisé)",
+   "link": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-deluxe-edition-digitale-sur-xbox-one-xbox-series-xs-et-pc-dematerialise-3489061?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=hogwarts-legacy-lheritage-de-poudlard-deluxe-edition-digitale-sur-xbox-one-xbox-series-xs-et-pc-dematerialise-3489061",
+   "price": "8,49€",
+   "currency": "€",
+   "merchant": "Xbox Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/kFnXR/3489061_1/re/150x150/qt/55/3489061_1.jpg",
+   "category": "Consoles & Jeux vidéo",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 8.49,
+   "was_price": 84.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-18T20:08:27+00:00",
+   "snippet": "8,49€ - Xbox Store Prix : 8,49 € au lieu de 84,99 € (-90 %) Offre valable jusqu'au 07/01/2027 Présentation par Xbox Store : Hogwarts Legacy : L'Héritage de Poudlard est un RPG d'action-aventure en monde ouvert qui se dér",
+   "currency_code": "EUR",
+   "saving": 76.5,
+   "saving_eur": 76.5,
+   "first_seen": "2026-12-18T20:47:58.451664+00:00",
    "alerted": false
   },
   {
@@ -1060,7 +1088,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 116,
+   "temperature": 120,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1144,7 +1172,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 159,
+   "temperature": 169,
    "discount": 70,
    "price_value": null,
    "was_price": null,
