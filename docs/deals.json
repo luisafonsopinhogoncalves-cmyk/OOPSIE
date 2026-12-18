@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:44:35.065779+00:00",
+ "updated": "2026-12-18T18:18:09.801935+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -516,34 +516,6 @@
    "alerted": false
   },
   {
-   "id": "https://nl.pepper.com/aanbiedingen/vila-sale-tot-70-432518",
-   "title": "VILA Sale tot 70% op o.a. (winter)jassen en truien",
-   "link": "https://nl.pepper.com/aanbiedingen/vila-sale-tot-70-432518?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=vila-sale-tot-70-432518",
-   "price": "€29,95",
-   "currency": "€",
-   "merchant": "VILA",
-   "image": "https://static.pepper.com/threads/raw/KGahM/432518_1/re/150x150/qt/55/432518_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 124,
-   "discount": 70,
-   "price_value": 29.95,
-   "was_price": 99.83,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-16T16:27:37+00:00",
-   "snippet": "€29,95 - VILA Bij VILA hebben ze nu leuke sale tot wel 70% korting. Jassen die normaal rond de 90 euro kosten voor €29,95 of €26,95. Maar ook truien, vesten en rokken. Kortom...",
-   "currency_code": "EUR",
-   "saving": 69.88,
-   "saving_eur": 69.88,
-   "first_seen": "2026-12-15T17:55:03.017509+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-ps4-ps599-at-playstation-store-5068242",
    "title": "Mass Effect Legendary Edition (PS4)",
    "link": "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-ps4-ps599-at-playstation-store-5068242?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mass-effect-legendary-edition-ps4-ps599-at-playstation-store-5068242",
@@ -877,6 +849,34 @@
    "saving": 44.91,
    "saving_eur": 53.56,
    "first_seen": "2026-12-17T19:36:45.591871+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/winter-sale-pc-games-up-to-72-off-plus-free-bonus-game-or-coupon-5068774",
+   "title": "Winter Sale - PC Games Up To 72% Off - eg. Borderlands 4",
+   "link": "https://www.hotukdeals.com/deals/winter-sale-pc-games-up-to-72-off-plus-free-bonus-game-or-coupon-5068774?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=winter-sale-pc-games-up-to-72-off-plus-free-bonus-game-or-coupon-5068774",
+   "price": "£17.09",
+   "currency": "£",
+   "merchant": "Fanatical",
+   "image": "https://images.hotukdeals.com/threads/raw/GtXJw/5068774_1/re/150x150/qt/55/5068774_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 72,
+   "price_value": 17.09,
+   "was_price": 61.04,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "72% off"
+   ],
+   "posted": "2026-12-18T17:56:21+00:00",
+   "snippet": "£17.09 - Fanatical Fanatical's Winter Sale is live, with big drops on PC games and a free bonus game or coupon when you spend £15 or more on qualifying sale items (one bonus per order, while stocks last). Standouts I spo",
+   "currency_code": "GBP",
+   "saving": 43.95,
+   "saving_eur": 52.42,
+   "first_seen": "2026-12-18T18:18:09.801935+00:00",
    "alerted": false
   },
   {
@@ -2030,34 +2030,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-15T19:11:29.290735+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/overhemdencom-tot-76-korting-op-geselecteerde-producten-20-extra-korting-op-alles-oa-overhemden-truien-broeken-432520",
-   "title": "Overhemden.com | Tot 76% korting + 20% EXTRA korting op alles (o.a. OLYMP, Lacoste & BOSS)",
-   "link": "https://nl.pepper.com/aanbiedingen/overhemdencom-tot-76-korting-op-geselecteerde-producten-20-extra-korting-op-alles-oa-overhemden-truien-broeken-432520?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=overhemdencom-tot-76-korting-op-geselecteerde-producten-20-extra-korting-op-alles-oa-overhemden-truien-broeken-432520",
-   "price": "",
-   "currency": "€",
-   "merchant": "Overhemden.com",
-   "image": "https://static.pepper.com/threads/raw/0QiGx/432520_1/re/150x150/qt/55/432520_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 146,
-   "discount": 76,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "76% off"
-   ],
-   "posted": "2026-12-16T11:35:44+00:00",
-   "snippet": "Overhemden.com Bij Overhemden.com krijg je nu tot 76% korting op last-minute cadeaus. Je vindt ...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-15T17:55:03.017509+00:00",
    "alerted": false
   }
  ]
