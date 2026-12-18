@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:14:30.353050+00:00",
+ "updated": "2026-12-18T08:17:51.326356+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -825,6 +825,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.hotukdeals.com/deals/soulcalibur-vi-steam-90-off-ps499-5067873",
+   "title": "SOULCALIBUR VI - Steam",
+   "link": "https://www.hotukdeals.com/deals/soulcalibur-vi-steam-90-off-ps499-5067873?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=soulcalibur-vi-steam-90-off-ps499-5067873",
+   "price": "£4.99",
+   "currency": "£",
+   "merchant": "Steam",
+   "image": "https://images.hotukdeals.com/threads/raw/v6QSw/5067873_1/re/150x150/qt/55/5067873_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 108,
+   "discount": 90,
+   "price_value": 4.99,
+   "was_price": 49.9,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-18T07:32:30+00:00",
+   "snippet": "£4.99 - Steam SOULCALIBUR VI is 90% off on STEAM - £4.99 Amazing fighting game. Bring more than your fists to the fight! Featuring all-new battle mechanics and...",
+   "currency_code": "GBP",
+   "saving": 44.91,
+   "saving_eur": 53.56,
+   "first_seen": "2026-12-18T08:17:51.326356+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/total-war-warhammer-iii-pc-5067920",
    "title": "Total War: WARHAMMER III (PC)",
    "link": "https://www.hotukdeals.com/deals/total-war-warhammer-iii-pc-5067920?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=total-war-warhammer-iii-pc-5067920",
@@ -902,7 +930,7 @@
     "77% off"
    ],
    "posted": "2026-12-18T05:55:44+00:00",
-   "snippet": "Uniqlo Uniqlo har en stor rea för dam, herr, barn och baby med upp till 77 % rabatt på utvalda plagg (bl.a. jackor, kashmir, merinoull, jeans, PUFFERTECH och HEATTECH). Rabatterna gäller endast så länge lagret räcker, oc",
+   "snippet": "Uniqlo Uniqlo har en stor rea för dam , herr , barn och baby med upp till 77 % rabatt på utvalda plagg (bl.a. jackor, kashmir, merinoull, jeans, PUFFERTECH och HEATTECH). Rabatterna gäller endast så länge lagret räcker, ",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
@@ -1417,7 +1445,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628",
    "title": "Tot 80% korting op herenjassen, colberts en broeken @ Mango Outlet",
-   "link": "https://nl.pepper.com/aanbiedingen/tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628",
    "price": "",
    "currency": "€",
    "merchant": "Mango Outlet",
@@ -1425,7 +1453,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 100,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -1434,8 +1462,8 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-16T18:02:01+00:00",
-   "snippet": "Mango Outlet Bij Mango Outlet krijg je nu tot 80% korting op herenkleding, met o.a. jassen, colberts en broeken in een ruim aanbod aan maten. Je vindt er corduroy broeken, gewatteerde jasjes en wollen colberts voor de wi",
+   "posted": "2026-12-17T22:26:29+00:00",
+   "snippet": "Mango Outlet Bij Mango Outlet krijg je nu tot 80% korting op herenkleding, met o.a. jassen, colberts en broeken in een ruim aanbod aan maten. Je vindt er corduroy broeken...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
