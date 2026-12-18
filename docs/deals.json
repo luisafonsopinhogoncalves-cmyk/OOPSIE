@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:20:06.210904+00:00",
+ "updated": "2026-12-18T15:12:10.559475+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -178,34 +178,6 @@
    "saving_eur": 206.99,
    "first_seen": "2026-12-17T14:30:15.446710+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.mydealz.de/deals/footlocker-bis-70-rabatt-outlet-sale-2866154",
-   "title": "Asics Gel Kayano 14 - Footlocker bis 70% Rabatt Outlet Sale",
-   "link": "https://www.mydealz.de/deals/footlocker-bis-70-rabatt-outlet-sale-2866154?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=footlocker-bis-70-rabatt-outlet-sale-2866154",
-   "price": "84,99€",
-   "currency": "€",
-   "merchant": "Foot Locker",
-   "image": "https://static.mydealz.de/threads/raw/NFyYJ/2866154_1/re/150x150/qt/55/2866154_1.jpg",
-   "category": "Sport & Outdoor",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 107,
-   "discount": 70,
-   "price_value": 84.99,
-   "was_price": 283.3,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-15T13:48:50+00:00",
-   "snippet": "84,99€ - Foot Locker Bei Footlocker gibt's momentan einen Outlet Sale mit bis zu 70% Rabatt auf verschiedene Artikel. Zum Beispiel der <a href=\"https://www.footlocker.de/de...",
-   "currency_code": "EUR",
-   "saving": 198.31,
-   "saving_eur": 198.31,
-   "first_seen": "2026-12-15T14:36:41.822089+00:00",
-   "alerted": false
   },
   {
    "id": "https://nl.pepper.com/aanbiedingen/prijsfout-springfield-rvs-telescoopstangdouchestang-at-amazonde-432676",
@@ -779,7 +751,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 149,
+   "temperature": 168,
    "discount": 90,
    "price_value": 5.99,
    "was_price": 59.99,
@@ -907,6 +879,34 @@
    "saving": 224.91,
    "saving_eur": 50.47,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877",
+   "title": "Tot 70% korting op dames, heren en kidskleding bij Sissy-Boy (o.a. trenchcoats en jacks)",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877",
+   "price": "",
+   "currency": "€",
+   "merchant": "Sissy-Boy",
+   "image": "https://static.pepper.com/threads/raw/pNFL5/432877_1/re/150x150/qt/55/432877_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-18T14:30:00+00:00",
+   "snippet": "Sissy-Boy Bij Sissy-Boy loopt een flinke sale met ruim 1.300 artikelen voor dames, heren en kids, en ook items voor in huis van Homeland. Veel kleding is 40 tot 60% afgeprijsd en een deel zelfs 70%, zoals jassen, jacks, ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-18T15:12:10.559475+00:00",
    "alerted": false
   },
   {
@@ -1137,7 +1137,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/70-korting-op-alles-bij-karwei-beverwijk-432884",
    "title": "[lokaal] 70% korting op alles bij Karwei Beverwijk",
-   "link": "https://nl.pepper.com/aanbiedingen/70-korting-op-alles-bij-karwei-beverwijk-432884?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-korting-op-alles-bij-karwei-beverwijk-432884",
+   "link": "https://nl.pepper.com/aanbiedingen/70-korting-op-alles-bij-karwei-beverwijk-432884?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=70-korting-op-alles-bij-karwei-beverwijk-432884",
    "price": "",
    "currency": "€",
    "merchant": "Karwei",
@@ -1145,7 +1145,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 124,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1154,7 +1154,7 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-18T10:00:29+00:00",
+   "posted": "2026-12-18T14:27:05+00:00",
    "snippet": "Karwei Per direct ingegaan: 70% op alles bij de lokale Karwei in Beverwijk. Zolang de voorraad strekt zijn ze nog open.",
    "currency_code": "EUR",
    "saving": null,
