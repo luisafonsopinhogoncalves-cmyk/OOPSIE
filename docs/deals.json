@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:09:45.987119+00:00",
+ "updated": "2026-12-18T17:44:35.065779+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -429,6 +429,34 @@
    "saving": 78.63,
    "saving_eur": 93.78,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/for-honor-edition-ultimate-sur-ps4ps5-dematerialise-3488980",
+   "title": "For Honor – Édition Ultimate sur PS4 (Dématérialisé)",
+   "link": "https://www.dealabs.com/bons-plans/for-honor-edition-ultimate-sur-ps4ps5-dematerialise-3488980?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=for-honor-edition-ultimate-sur-ps4ps5-dematerialise-3488980",
+   "price": "13,49€",
+   "currency": "€",
+   "merchant": "PlayStation Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Xla88/3488980_1/re/150x150/qt/55/3488980_1.jpg",
+   "category": "Consoles & Jeux vidéo",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 85,
+   "price_value": 13.49,
+   "was_price": 89.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-18T17:29:28+00:00",
+   "snippet": "13,49€ - PlayStation Store FOR HONOR – Édition Ultimate est proposé à 13,49 € sur le PlayStation Store (version PS4), au lieu de 89,99 € habituellement, soit 85 % de réduction. Il s'agit de la version dématérialisée, ajo",
+   "currency_code": "EUR",
+   "saving": 76.5,
+   "saving_eur": 76.5,
+   "first_seen": "2026-12-18T17:44:35.065779+00:00",
    "alerted": false
   },
   {
@@ -947,7 +975,7 @@
    "category": "Elektronik",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 111,
+   "temperature": 127,
    "discount": null,
    "price_value": 750.0,
    "was_price": null,
@@ -1144,7 +1172,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 142,
+   "temperature": 144,
    "discount": 70,
    "price_value": null,
    "was_price": null,
