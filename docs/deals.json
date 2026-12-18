@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:17:51.326356+00:00",
+ "updated": "2026-12-18T09:16:11.312268+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1081,7 +1081,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dameslaarzen-en-enkellaarsjes-at-mango-outlet-432590",
    "title": "Tot 70% korting op dameslaarzen en enkellaarsjes @ Mango Outlet",
-   "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dameslaarzen-en-enkellaarsjes-at-mango-outlet-432590?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tot-70-korting-op-dameslaarzen-en-enkellaarsjes-at-mango-outlet-432590",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dameslaarzen-en-enkellaarsjes-at-mango-outlet-432590?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tot-70-korting-op-dameslaarzen-en-enkellaarsjes-at-mango-outlet-432590",
    "price": "",
    "currency": "€",
    "merchant": "Mango Outlet",
@@ -1089,7 +1089,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 100,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1098,8 +1098,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-17T18:02:01+00:00",
-   "snippet": "Mango Outlet Bij Mango Outlet loopt nu de actie \"Laatste aankopen\" met tot 70% korting op laarzen en enkellaarsjes voor dames. Je vindt er o.a. leren en suède laarzen, enkellaarsjes met blokhak en hoge laarzen, in zwart ",
+   "posted": "2026-12-18T08:32:57+00:00",
+   "snippet": "Mango Outlet Bij Mango Outlet loopt nu de actie \"Laatste aankopen\" met tot 70% korting op laarzen en enkellaarsjes voor dames. Je vindt er o.a. leren en suède laarzen, en...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1453,7 +1453,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 100,
+   "temperature": 109,
    "discount": 80,
    "price_value": null,
    "was_price": null,
