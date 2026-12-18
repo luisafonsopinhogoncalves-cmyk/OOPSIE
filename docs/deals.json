@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:29:05.819189+00:00",
+ "updated": "2026-12-18T17:09:45.987119+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -939,7 +939,7 @@
   {
    "id": "https://www.mydealz.de/deals/wharfedale-super-denton-3-wege-lautsprecher-2897769",
    "title": "Wharfedale Super Denton 3-Wege-Lautsprecher",
-   "link": "https://www.mydealz.de/deals/wharfedale-super-denton-3-wege-lautsprecher-2897769?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wharfedale-super-denton-3-wege-lautsprecher-2897769",
+   "link": "https://www.mydealz.de/deals/wharfedale-super-denton-3-wege-lautsprecher-2897769?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=wharfedale-super-denton-3-wege-lautsprecher-2897769",
    "price": "750€",
    "currency": "€",
    "merchant": "Stassen Hifi",
@@ -947,7 +947,7 @@
    "category": "Elektronik",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 111,
    "discount": null,
    "price_value": 750.0,
    "was_price": null,
@@ -956,8 +956,8 @@
    "reasons": [
     "mentions \"preisfehler\""
    ],
-   "posted": "2026-12-18T12:01:07+00:00",
-   "snippet": "750€ - Stassen Hifi Hallo zusammen, musste den Deal nochmal einstellen, da es erst einen Preisfehler gab. per Newsletter sind neue Angebote reingekommen, darunter sind diese Schmuckstücke: Wharfedale Super Denton für 750",
+   "posted": "2026-12-18T16:45:18+00:00",
+   "snippet": "750€ - Stassen Hifi Hallo zusammen, musste den Deal nochmal einstellen, da es erst einen Preisfehler gab. per Newsletter sind neue Angebote reingekommen, darunter si...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1144,7 +1144,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 134,
+   "temperature": 142,
    "discount": 70,
    "price_value": null,
    "was_price": null,
