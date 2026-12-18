@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:18:39.628073+00:00",
+ "updated": "2026-12-18T13:28:03.404039+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,34 +10,6 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
-  {
-   "id": "https://www.preisjaeger.at/deals/preisfehler-philips-50pqs908112-qled-fernseher-50-zoll-374484",
-   "title": "(Preisfehler?) Philips 50PQS9081/12 QLED-Fernseher, 50 Zoll",
-   "link": "https://www.preisjaeger.at/deals/preisfehler-philips-50pqs908112-qled-fernseher-50-zoll-374484?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=preisfehler-philips-50pqs908112-qled-fernseher-50-zoll-374484",
-   "price": "600€",
-   "currency": "€",
-   "merchant": "electronicshop24",
-   "image": "https://static.preisjaeger.at/threads/raw/JIr69/374484_1/re/150x150/qt/55/374484_1.jpg",
-   "category": "Elektronik",
-   "source": "Preisjaeger",
-   "country": "Austria",
-   "temperature": 247,
-   "discount": 83,
-   "price_value": 600.0,
-   "was_price": 3428.9,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-12-15T11:41:27+00:00",
-   "snippet": "600€ - electronicshop24 Hey PJ Hier scheint es sich um einen Preisfehler zu handeln. Bei Elektronikshop24 bekommt ihr gerade den Philips 50PQS9081/12 QLED-Fernseher für 600€ i...",
-   "currency_code": "EUR",
-   "saving": 2828.9,
-   "saving_eur": 2828.9,
-   "first_seen": "2026-12-15T12:44:06.341106+00:00",
-   "alerted": true
-  },
   {
    "id": "https://www.preisjaeger.at/deals/hagan-ski-lagerraumung-mit-bis-zu-70-rabatt-374518",
    "title": "Hagan Ski Lagerräumung mit bis zu 70% Rabatt",
@@ -264,34 +236,6 @@
    "alerted": true
   },
   {
-   "id": "https://www.pepperdeals.se/deals/75-rabatt-pa-olli-hund-och-kattbadd-hos-jotex-22751",
-   "title": "75% rabatt på OLLI hund- och kattbädd hos Jotex",
-   "link": "https://www.pepperdeals.se/deals/75-rabatt-pa-olli-hund-och-kattbadd-hos-jotex-22751?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=75-rabatt-pa-olli-hund-och-kattbadd-hos-jotex-22751",
-   "price": "649kr",
-   "currency": "kr",
-   "merchant": "Jotex",
-   "image": "https://static.pepperdeals.se/threads/raw/yk0gU/22751_1/re/150x150/qt/55/22751_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 75,
-   "price_value": 649.0,
-   "was_price": 2596.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-15T12:39:46+00:00",
-   "snippet": "649kr - Jotex Jotex har sänkt priset på den gröna OLLI-bädden till 649kr från ursprungliga 2 599kr. Den rymliga bädden har mjuk sammetsklädsel i polyester, skumstoppning och rundad kant längs tre sidor. Måtten är 106 x 8",
-   "currency_code": "SEK",
-   "saving": 1947.0,
-   "saving_eur": 171.59,
-   "first_seen": "2026-12-15T12:44:06.341106+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
    "title": "Abonnement de 2 Ans à Proton VPN (Dématérialisé)",
    "link": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
@@ -488,34 +432,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-regency-velvet-taklampa-hos-jotex-22738",
-   "title": "70% rabatt på REGENCY VELVET taklampa hos Jotex",
-   "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-regency-velvet-taklampa-hos-jotex-22738?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-rabatt-pa-regency-velvet-taklampa-hos-jotex-22738",
-   "price": "509kr",
-   "currency": "kr",
-   "merchant": "Jotex",
-   "image": "https://static.pepperdeals.se/threads/raw/jtipq/22738_1/re/150x150/qt/55/22738_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 509.0,
-   "was_price": 1696.67,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-15T11:54:05+00:00",
-   "snippet": "509kr - Jotex Jotex har sänkt priset på den svarta taklampan REGENCY VELVET till 509kr, från ursprungliga 1699kr. Lampan är klädd i sammet med fransar i två etage och har en svart metallstomme. Den är 40 cm hög och 38 cm",
-   "currency_code": "SEK",
-   "saving": 1187.67,
-   "saving_eur": 104.67,
-   "first_seen": "2026-12-15T12:44:06.341106+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/trine-ultimate-collection-87-off-on-steam-ps1175-5067896",
    "title": "Trine: Ultimate Collection - PC/Steam",
    "link": "https://www.hotukdeals.com/deals/trine-ultimate-collection-87-off-on-steam-ps1175-5067896?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=trine-ultimate-collection-87-off-on-steam-ps1175-5067896",
@@ -695,7 +611,7 @@
    "category": "Gaming",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 249,
+   "temperature": 287,
    "discount": 90,
    "price_value": 29.99,
    "was_price": 299.9,
@@ -822,6 +738,34 @@
    "saving": 242.91,
    "saving_eur": 54.36,
    "first_seen": "2026-12-17T07:51:38.772937+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/jurassic-world-evolution-complete-edition-sur-nintendo-switch-dematerialise-3488771",
+   "title": "Jurassic World Evolution: Complete Edition sur Nintendo Switch (Dématérialisé)",
+   "link": "https://www.dealabs.com/bons-plans/jurassic-world-evolution-complete-edition-sur-nintendo-switch-dematerialise-3488771?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=jurassic-world-evolution-complete-edition-sur-nintendo-switch-dematerialise-3488771",
+   "price": "5,99€",
+   "currency": "€",
+   "merchant": "Nintendo",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Umkb6/3488771_1/re/150x150/qt/55/3488771_1.jpg",
+   "category": "Consoles & Jeux vidéo",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 5.99,
+   "was_price": 59.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-18T12:46:59+00:00",
+   "snippet": "5,99€ - Nintendo Jurassic World Evolution: Complete Edition inkl. DLC est proposé à 5,99 € sur le Nintendo eShop (version Nintendo Switch), au lieu de 59,99 € habituellement, soit 90 % de réduction. Il s'agit de la versi",
+   "currency_code": "EUR",
+   "saving": 54.0,
+   "saving_eur": 54.0,
+   "first_seen": "2026-12-18T13:28:03.404039+00:00",
    "alerted": false
   },
   {
@@ -996,7 +940,7 @@
   {
    "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-43-descuentos-del-82-al-50-como-nuevo-y-muy-bueno-2121973",
    "title": "Selección Cazachollos Amazon Segunda Mano 43 (Descuentos del 82% al 50% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-43-descuentos-del-82-al-50-como-nuevo-y-muy-bueno-2121973?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seleccion-cazachollos-amazon-segunda-mano-43-descuentos-del-82-al-50-como-nuevo-y-muy-bueno-2121973",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-43-descuentos-del-82-al-50-como-nuevo-y-muy-bueno-2121973?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=seleccion-cazachollos-amazon-segunda-mano-43-descuentos-del-82-al-50-como-nuevo-y-muy-bueno-2121973",
    "price": "",
    "currency": "€",
    "merchant": "Amazon",
@@ -1004,7 +948,7 @@
    "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 298,
    "discount": 82,
    "price_value": null,
    "was_price": null,
@@ -1013,8 +957,8 @@
    "reasons": [
     "82% off"
    ],
-   "posted": "2026-12-18T11:51:32+00:00",
-   "snippet": "Amazon ¡Nueva entrega #43 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -82% hasta el -50%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "posted": "2026-12-18T12:23:33+00:00",
+   "snippet": "Amazon ¡Nueva entrega #43 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -82% hasta el -50%! Guía rápida de comp...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1370,7 +1314,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 125,
+   "temperature": 127,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2059,62 +2003,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-15T17:55:03.017509+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-40-descuentos-del-82-al-50-como-nuevo-y-muy-bueno-2117772",
-   "title": "Selección Cazachollos Amazon Segunda Mano 40 (Descuentos del 82% al 50% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-40-descuentos-del-82-al-50-como-nuevo-y-muy-bueno-2117772?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=seleccion-cazachollos-amazon-segunda-mano-40-descuentos-del-82-al-50-como-nuevo-y-muy-bueno-2117772",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/XYLeG/2117772_1/re/150x150/qt/55/2117772_1.jpg",
-   "category": "Jardín y bricolaje",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 298,
-   "discount": 82,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "82% off"
-   ],
-   "posted": "2026-12-15T11:51:31+00:00",
-   "snippet": "Amazon ¡Nueva entrega #40 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -82% hasta el -50%! Guía rápida de comp...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-15T12:44:06.341106+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/kupony/70-na-druga-pare-butow-1414635",
-   "title": "-70% na drugą parę butów w CCC - Stacjonarnie",
-   "link": "https://www.pepper.pl/kupony/70-na-druga-pare-butow-1414635?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=70-na-druga-pare-butow-1414635",
-   "price": "",
-   "currency": "zł",
-   "merchant": "CCC",
-   "image": "https://static.pepper.pl/merchants/raw/avatar/100_3/re/352x352/qt/60/100_3.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 297,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-15T11:32:47+00:00",
-   "snippet": "CCC -70% na drugą parę butów. Oferta tylko stacjonarnie do 23.12",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-15T12:44:06.341106+00:00",
    "alerted": false
   }
  ]
