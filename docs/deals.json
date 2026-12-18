@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:18:09.801935+00:00",
+ "updated": "2026-12-18T19:18:02.867139+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -206,34 +206,6 @@
    "saving_eur": 186.65,
    "first_seen": "2026-12-16T23:31:43.441842+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
-   "title": "Abonnement de 2 Ans à Proton VPN (Dématérialisé)",
-   "link": "https://www.dealabs.com/bons-plans/abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=abonnement-proton-vpn-2-ans-a-299eurmois-soit-7176eur-pour-24-mois-3486736",
-   "price": "71,76€",
-   "currency": "€",
-   "merchant": "Proton VPN",
-   "image": "https://static-pepper.dealabs.com/threads/raw/2sNIg/3486736_1/re/150x150/qt/55/3486736_1.jpg",
-   "category": "High-Tech",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 219,
-   "discount": 70,
-   "price_value": 71.76,
-   "was_price": 239.2,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-15T22:16:10+00:00",
-   "snippet": "71,76€ - Proton VPN Salut la communauté, Petite offre sympa en ce moment chez Proton VPN avec -70% sur l'abonnement de 2 ans, ce qui revient à 2,99€/mois ...",
-   "currency_code": "EUR",
-   "saving": 167.44,
-   "saving_eur": 167.44,
-   "first_seen": "2026-12-15T19:11:29.290735+00:00",
-   "alerted": false
   },
   {
    "id": "https://www.dealabs.com/bons-plans/menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703",
@@ -1080,7 +1052,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/lokaal-70-korting-op-alles-bij-hubo-rotterdam-432893",
    "title": "[Lokaal] 70% korting op alles bij Hubo Rotterdam",
-   "link": "https://nl.pepper.com/aanbiedingen/lokaal-70-korting-op-alles-bij-hubo-rotterdam-432893?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lokaal-70-korting-op-alles-bij-hubo-rotterdam-432893",
+   "link": "https://nl.pepper.com/aanbiedingen/lokaal-70-korting-op-alles-bij-hubo-rotterdam-432893?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lokaal-70-korting-op-alles-bij-hubo-rotterdam-432893",
    "price": "",
    "currency": "€",
    "merchant": "Hubo",
@@ -1088,7 +1060,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 105,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1097,7 +1069,7 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-18T10:25:03+00:00",
+   "posted": "2026-12-18T18:21:07+00:00",
    "snippet": "Hubo In verband met het stoppen van deze winkel vanaf nu 70% op het hele assortiment. Filiaal meidoornhof 7 in Rotterdam",
    "currency_code": "EUR",
    "saving": null,
@@ -1172,7 +1144,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 144,
+   "temperature": 159,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2001,35 +1973,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-15T21:51:51.081329+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/wehkamp-sale-tot-77-korting-extra-20-korting-432533",
-   "title": "[wehkamp] Sale tot 77% korting + extra 10% / 20% korting!",
-   "link": "https://nl.pepper.com/aanbiedingen/wehkamp-sale-tot-77-korting-extra-20-korting-432533?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=wehkamp-sale-tot-77-korting-extra-20-korting-432533",
-   "price": "",
-   "currency": "€",
-   "merchant": "Wehkamp",
-   "image": "https://static.pepper.com/threads/raw/6CJ0o/432533_1/re/150x150/qt/55/432533_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 338,
-   "discount": 77,
-   "price_value": null,
-   "was_price": null,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "77% off",
-    "338° hot"
-   ],
-   "posted": "2026-12-15T19:36:00+00:00",
-   "snippet": "Wehkamp Bij de wehkamp: Sale tot 77% korting + extra 10% / 20% korting! tot -20% extra op sale Profiteer nu van extra korting op geselecteerde<br ...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-15T19:11:29.290735+00:00",
    "alerted": false
   }
  ]
