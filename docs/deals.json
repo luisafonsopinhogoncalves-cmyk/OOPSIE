@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:28:03.404039+00:00",
+ "updated": "2026-12-18T14:20:06.210904+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -611,7 +611,7 @@
    "category": "Gaming",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 287,
+   "temperature": 293,
    "discount": 90,
    "price_value": 29.99,
    "was_price": 299.9,
@@ -771,7 +771,7 @@
   {
    "id": "https://www.mydealz.de/deals/total-war-warhammer-iii-fur-599-eur-90-neuer-tiefstpreis-pc-2897766",
    "title": "Total War: Warhammer III für 5,99 € (-90 %) | PC",
-   "link": "https://www.mydealz.de/deals/total-war-warhammer-iii-fur-599-eur-90-neuer-tiefstpreis-pc-2897766?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=total-war-warhammer-iii-fur-599-eur-90-neuer-tiefstpreis-pc-2897766",
+   "link": "https://www.mydealz.de/deals/total-war-warhammer-iii-fur-599-eur-90-neuer-tiefstpreis-pc-2897766?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=total-war-warhammer-iii-fur-599-eur-90-neuer-tiefstpreis-pc-2897766",
    "price": "5,99€",
    "currency": "€",
    "merchant": "Steam",
@@ -779,7 +779,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 149,
    "discount": 90,
    "price_value": 5.99,
    "was_price": 59.99,
@@ -788,8 +788,8 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-12-18T11:57:54+00:00",
-   "snippet": "5,99€ - Steam Im Steam Winter Sale gibt es Total War: Warhammer III für 5,99 € statt 59,99 €. Das ist ein neuer Tiefstpreis, in den letzten Sales waren es 8,99 €. Ihr verwaltet euer Reich rundenbasiert und schlagt die Sc",
+   "posted": "2026-12-18T13:47:12+00:00",
+   "snippet": "5,99€ - Steam Im Steam Winter Sale gibt es Total War: Warhammer III für 5,99 € statt 59,99 €. Das ist ein neuer Tiefstpreis, in den letzten Sales waren es 8,99 €. ...",
    "currency_code": "EUR",
    "saving": 54.0,
    "saving_eur": 54.0,
@@ -907,6 +907,34 @@
    "saving": 224.91,
    "saving_eur": 50.47,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/steam-winter-sale-2026-vinterrean-ar-igang-med-upp-over-90-rabatt-22865",
+   "title": "Steam Winter Sale 2026 - Vinterrean är igång med upp över 90% rabatt",
+   "link": "https://www.pepperdeals.se/deals/steam-winter-sale-2026-vinterrean-ar-igang-med-upp-over-90-rabatt-22865?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-winter-sale-2026-vinterrean-ar-igang-med-upp-over-90-rabatt-22865",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Steam",
+   "image": "https://static.pepperdeals.se/threads/raw/sk1x3/22865_1/re/150x150/qt/55/22865_1.jpg",
+   "category": "Spel & Gaming",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-18T13:32:46+00:00",
+   "snippet": "Steam Nu har Steam dragit igång sin stora årliga vinterrea, Steam Winter Sale , med rabatter på över 90% på vissa spel! Som vanligt finns det gott om fynd inom de flesta spelgenrer, från stora AAA-titlar till mindre indi",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-18T14:20:06.210904+00:00",
    "alerted": false
   },
   {
@@ -1314,7 +1342,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 127,
+   "temperature": 128,
    "discount": 70,
    "price_value": null,
    "was_price": null,
