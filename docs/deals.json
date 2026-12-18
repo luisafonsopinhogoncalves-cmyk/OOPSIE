@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:50:08.581380+00:00",
+ "updated": "2026-12-18T16:29:05.819189+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -432,35 +432,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.chollometro.com/ofertas/g-tech-bombilla-led-e14-b45-luz-blanca-calida-3000k-bajo-consumo-30w-2117939",
-   "title": "G-TECH Bombilla LED E14 B45, Luz Blanca Cálida 3000K, Bajo Consumo 3,0W",
-   "link": "https://www.chollometro.com/ofertas/g-tech-bombilla-led-e14-b45-luz-blanca-calida-3000k-bajo-consumo-30w-2117939?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=g-tech-bombilla-led-e14-b45-luz-blanca-calida-3000k-bajo-consumo-30w-2117939",
-   "price": "0,42€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/Mao16/2117939_1/re/150x150/qt/55/2117939_1.jpg",
-   "category": "Hogar, vivienda y oficina",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 664,
-   "discount": 99,
-   "price_value": 0.42,
-   "was_price": 79.9,
-   "score": 55,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"error de precio\"",
-    "664° hot"
-   ],
-   "posted": "2026-12-15T14:52:16+00:00",
-   "snippet": "0,42€ - Amazon Error de precio bombillas en amazon La bombilla LED G-TECH E14 B45 se ofrece en Amazon por un precio de 0,42 . E...",
-   "currency_code": "EUR",
-   "saving": 79.48,
-   "saving_eur": 79.48,
-   "first_seen": "2026-12-15T16:17:52.338596+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.mydealz.de/deals/gap-damen-hoodie-in-dunkelblau-bis-xxl-fur-1699-eur-versand-limango-family-exklusiv-2896505",
    "title": "GAP Damen Hoodie in Dunkelblau (bis XXL) für 16,99 € + Versand | limango family exklusiv",
    "link": "https://www.mydealz.de/deals/gap-damen-hoodie-in-dunkelblau-bis-xxl-fur-1699-eur-versand-limango-family-exklusiv-2896505?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gap-damen-hoodie-in-dunkelblau-bis-xxl-fur-1699-eur-versand-limango-family-exklusiv-2896505",
@@ -710,6 +681,34 @@
    "saving": 242.91,
    "saving_eur": 54.36,
    "first_seen": "2026-12-17T07:51:38.772937+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/steam-mass-effect-legendary-edition-fur-599eur-90-ea-konto-notig-2897915",
+   "title": "[Steam] Mass Effect Legendary Edition für 5,99€ (EA-Konto nötig)",
+   "link": "https://www.mydealz.de/deals/steam-mass-effect-legendary-edition-fur-599eur-90-ea-konto-notig-2897915?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-mass-effect-legendary-edition-fur-599eur-90-ea-konto-notig-2897915",
+   "price": "5,99€",
+   "currency": "€",
+   "merchant": "Steam",
+   "image": "https://static.mydealz.de/threads/raw/n36qA/2897915_1/re/150x150/qt/55/2897915_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 5.99,
+   "was_price": 59.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-18T16:21:26+00:00",
+   "snippet": "5,99€ - Steam Die Mass Effect Legendary Edition gibt es bei Steam aktuell für 5,99€ statt 59,99€ (-90%). PC-Version direkt bei Steam. Achtung: Ein EA-Konto ist erforderlich. Die Aktion endet am 4. Januar 2027.",
+   "currency_code": "EUR",
+   "saving": 54.0,
+   "saving_eur": 54.0,
+   "first_seen": "2026-12-18T16:29:05.819189+00:00",
    "alerted": false
   },
   {
@@ -1145,7 +1144,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 128,
+   "temperature": 134,
    "discount": 70,
    "price_value": null,
    "was_price": null,
