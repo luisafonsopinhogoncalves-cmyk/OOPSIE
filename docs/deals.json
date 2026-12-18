@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:03:15.224678+00:00",
+ "updated": "2026-12-18T22:44:32.878662+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -488,6 +488,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.dealabs.com/bons-plans/machine-multi-boissons-automatique-bosch-tassimo-happy-tas103e-07-l-1-400-w-technologie-intellibrew-3489111",
+   "title": "Machine multi-boissons automatique Bosch Tassimo Happy TAS103E - 0,7 L, 1 400 W, Technologie INTELLIBREW",
+   "link": "https://www.dealabs.com/bons-plans/machine-multi-boissons-automatique-bosch-tassimo-happy-tas103e-07-l-1-400-w-technologie-intellibrew-3489111?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=machine-multi-boissons-automatique-bosch-tassimo-happy-tas103e-07-l-1-400-w-technologie-intellibrew-3489111",
+   "price": "24,99€",
+   "currency": "€",
+   "merchant": "Boulanger",
+   "image": "https://static-pepper.dealabs.com/threads/raw/H1Cn0/3489111_1/re/150x150/qt/55/3489111_1.jpg",
+   "category": "Jardin & Bricolage",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 74,
+   "price_value": 24.99,
+   "was_price": 96.12,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "74% off"
+   ],
+   "posted": "2026-12-18T22:02:50+00:00",
+   "snippet": "24,99€ - Boulanger Offre repérée chez Boulanger (produit neuf vendu et expédié directement par Boulanger) sur la machine à dosettes multi-boissons automatique Bosch Tassimo Happy TAS103E en coloris Rouge (réf. Boulanger ",
+   "currency_code": "EUR",
+   "saving": 71.13,
+   "saving_eur": 71.13,
+   "first_seen": "2026-12-18T22:44:32.878662+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-ps4-ps599-at-playstation-store-5068242",
    "title": "Mass Effect Legendary Edition (PS4)",
    "link": "https://www.hotukdeals.com/deals/mass-effect-legendary-edition-ps4-ps599-at-playstation-store-5068242?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mass-effect-legendary-edition-ps4-ps599-at-playstation-store-5068242",
@@ -878,6 +906,34 @@
    "saving": 224.91,
    "saving_eur": 50.47,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/sammelthread-ps4-ps5-add-ons-dlcs-season-passes-im-angebot-update-18122026-2898085",
+   "title": "[Sammelthread] PS4 & PS5 Add-ons, DLCs & Season Passes im Angebot [Update 18.12.2026]",
+   "link": "https://www.mydealz.de/deals/sammelthread-ps4-ps5-add-ons-dlcs-season-passes-im-angebot-update-18122026-2898085?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-ps4-ps5-add-ons-dlcs-season-passes-im-angebot-update-18122026-2898085",
+   "price": "",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static.mydealz.de/threads/raw/xpIyW/2898085_1/re/150x150/qt/55/2898085_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-18T22:42:03+00:00",
+   "snippet": "Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 18.12.2026 - 23:40 Uhr Aktuell laufen im PlayStation Store wieder starke Angebote für PS4 & PS5 – Add-ons, DLCs & ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-18T22:44:32.878662+00:00",
    "alerted": false
   },
   {
