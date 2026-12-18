@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:15:35.457448+00:00",
+ "updated": "2026-12-18T06:07:15.615384+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -93,6 +93,34 @@
    "saving_eur": 300.13,
    "first_seen": "2026-12-16T22:17:13.816071+00:00",
    "alerted": true
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/rekord-cenowy-lego-ideas-21318-domek-na-drzewie-zestaw-wycofany-1417602",
+   "title": "Rekord cenowy - LEGO Ideas 21318 Domek Na Drzewie - zestaw wycofany",
+   "link": "https://www.pepper.pl/promocje/rekord-cenowy-lego-ideas-21318-domek-na-drzewie-zestaw-wycofany-1417602?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=rekord-cenowy-lego-ideas-21318-domek-na-drzewie-zestaw-wycofany-1417602",
+   "price": "360,95zł",
+   "currency": "zł",
+   "merchant": "Allegro",
+   "image": "https://static.pepper.pl/threads/raw/nFsVq/1417602_1/re/150x150/qt/55/1417602_1.jpg",
+   "category": "Rodzina i dzieci",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 79,
+   "price_value": 360.95,
+   "was_price": 1680.0,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"błąd cenowy\""
+   ],
+   "posted": "2026-12-18T05:58:39+00:00",
+   "snippet": "360,95zł - Allegro Dobra cena, możliwe, że błąd cenowy. Wysyłka 12 dni!",
+   "currency_code": "PLN",
+   "saving": 1319.05,
+   "saving_eur": 295.98,
+   "first_seen": "2026-12-18T06:07:15.615384+00:00",
+   "alerted": false
   },
   {
    "id": "https://www.pepper.pl/promocje/sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428",
@@ -795,6 +823,34 @@
    "saving": 224.91,
    "saving_eur": 50.47,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/uniqlo-rea-upp-till-77-rabatt-pa-dam-herr-barn-baby-bla-dunjackor-merinoull-kashmir-heattech-22850",
+   "title": "Uniqlo Rea: Upp till 77 % rabatt på dam, herr, barn & baby – bl.a. dunjackor, merinoull, kashmir & HEATTECH",
+   "link": "https://www.pepperdeals.se/deals/uniqlo-rea-upp-till-77-rabatt-pa-dam-herr-barn-baby-bla-dunjackor-merinoull-kashmir-heattech-22850?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=uniqlo-rea-upp-till-77-rabatt-pa-dam-herr-barn-baby-bla-dunjackor-merinoull-kashmir-heattech-22850",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Uniqlo",
+   "image": "https://static.pepperdeals.se/threads/raw/SXa9S/22850_1/re/150x150/qt/55/22850_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 77,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-18T05:55:44+00:00",
+   "snippet": "Uniqlo Uniqlo har en stor rea för dam, herr, barn och baby med upp till 77 % rabatt på utvalda plagg (bl.a. jackor, kashmir, merinoull, jeans, PUFFERTECH och HEATTECH). Rabatterna gäller endast så länge lagret räcker, oc",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-18T06:07:15.615384+00:00",
    "alerted": false
   },
   {
@@ -1750,34 +1806,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-15T09:16:32.390181+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560",
-   "title": "Upp till 81 % rabatt, Julklappsfynd under 100 kr hos 24.se",
-   "link": "https://www.pepperdeals.se/deals/upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=upp-till-81-rabatt-julklappsfynd-under-100-kr-hos-24se-22560",
-   "price": "",
-   "currency": "kr",
-   "merchant": "24.se",
-   "image": "https://static.pepperdeals.se/threads/raw/ioaaw/22560_1/re/150x150/qt/55/22560_1.jpg",
-   "category": "Kultur & Fritid",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 144,
-   "discount": 81,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "81% off"
-   ],
-   "posted": "2026-12-10T09:16:26+00:00",
-   "snippet": "24.se Julklappsfynd under 100 kr! Vi rensar lagret inför jul! Fynd till julklappsspelet, smarta småsaker och roliga presenter till kolleg...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-15T05:20:23.575723+00:00",
    "alerted": false
   }
  ]
