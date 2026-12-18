@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:27:34.405464+00:00",
+ "updated": "2026-12-18T22:03:15.224678+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -485,34 +485,6 @@
    "saving": 73.45,
    "saving_eur": 73.45,
    "first_seen": "2026-12-16T12:28:12.140964+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/recopilacion-ofertas-hasta-80-descuento-dixit-carcassone-kitara-suburbia-clinic-rush-gods-of-rome-ticket-to-ride-africa-y-mas-2118217",
-   "title": "Recopilación ofertas hasta -80% descuento: Dixit, Carcassone, Kitara, Suburbia, Clinic Rush, Gods of Rome, Ticket to Ride África y más",
-   "link": "https://www.chollometro.com/ofertas/recopilacion-ofertas-hasta-80-descuento-dixit-carcassone-kitara-suburbia-clinic-rush-gods-of-rome-ticket-to-ride-africa-y-mas-2118217?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=recopilacion-ofertas-hasta-80-descuento-dixit-carcassone-kitara-suburbia-clinic-rush-gods-of-rome-ticket-to-ride-africa-y-mas-2118217",
-   "price": "17,48€",
-   "currency": "€",
-   "merchant": "Philibertnet",
-   "image": "https://static.chollometro.com/threads/raw/jriTB/2118217_1/re/150x150/qt/55/2118217_1.jpg",
-   "category": "Juguetes, familia e hijos",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 196,
-   "discount": 80,
-   "price_value": 17.48,
-   "was_price": 87.4,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-15T21:19:36+00:00",
-   "snippet": "17,48€ - Philibertnet Buena tanda de ofertas flash en liquidaciones en Philibert con rebajas de hasta el 80 % en juegos de mesa, expansiones, inf...",
-   "currency_code": "EUR",
-   "saving": 69.92,
-   "saving_eur": 69.92,
-   "first_seen": "2026-12-15T21:51:51.081329+00:00",
    "alerted": false
   },
   {
@@ -1088,7 +1060,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 120,
+   "temperature": 121,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1973,34 +1945,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-16T06:07:10.494039+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/now-up-to-70-off-mclaren-sale-with-code-over-120-lines-5065579",
-   "title": "Now Up to 70% Off McLaren Sale With Code (Over 120 Lines)",
-   "link": "https://www.hotukdeals.com/deals/now-up-to-70-off-mclaren-sale-with-code-over-120-lines-5065579?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=now-up-to-70-off-mclaren-sale-with-code-over-120-lines-5065579",
-   "price": "",
-   "currency": "£",
-   "merchant": "F1 Store",
-   "image": "https://images.hotukdeals.com/threads/raw/XorLy/5065579_1/re/150x150/qt/55/5065579_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 167,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-15T20:58:36+00:00",
-   "snippet": "F1 Store Now Up to 70% Off McLaren Sale With Code MCL70 (Over 120 Lines) Examples below <a href=\"https://f1store.fo...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-15T21:51:51.081329+00:00",
    "alerted": false
   }
  ]
