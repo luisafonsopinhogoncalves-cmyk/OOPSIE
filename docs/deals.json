@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:43:42.258205+00:00",
+ "updated": "2026-12-19T23:11:46.765975+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -525,7 +525,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 165,
+   "temperature": 166,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -1229,7 +1229,7 @@
    "category": "Sport & Outdoor",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 164,
+   "temperature": 166,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -2198,34 +2198,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-17T05:57:13.061557+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/oob-helgklipp-80-rabatt-pa-ljusslingor-22602",
-   "title": "ÖoB - Helgklipp! 80% rabatt på ljusslingor",
-   "link": "https://www.pepperdeals.se/deals/oob-helgklipp-80-rabatt-pa-ljusslingor-22602?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=oob-helgklipp-80-rabatt-pa-ljusslingor-22602",
-   "price": "",
-   "currency": "kr",
-   "merchant": "ÖoB",
-   "image": "https://static.pepperdeals.se/threads/raw/nETEe/22602_1/re/150x150/qt/55/22602_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 104,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-11T12:05:59+00:00",
-   "snippet": "ÖoB Helgklipp! 80% rabatt på ljusslingor Gäller endast fredag-söndag! Exempel:",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-16T22:59:40.945718+00:00",
    "alerted": false
   }
  ]
