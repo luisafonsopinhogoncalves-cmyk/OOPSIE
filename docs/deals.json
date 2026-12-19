@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:07:54.643341+00:00",
+ "updated": "2026-12-19T18:51:03.415260+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -21,7 +21,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 118,
+   "temperature": 123,
    "discount": 90,
    "price_value": 2.09,
    "was_price": 2099.9,
@@ -525,7 +525,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 145,
+   "temperature": 152,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -693,7 +693,7 @@
    "category": "Consoles & Jeux vidéo",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 134,
+   "temperature": 159,
    "discount": 75,
    "price_value": 19.99,
    "was_price": 79.96,
@@ -708,6 +708,34 @@
    "saving": 59.97,
    "saving_eur": 59.97,
    "first_seen": "2026-12-19T14:31:49.756099+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/67-juegos-de-switch-con-mejora-gratis-para-nintendo-switch-2-hades-ii-silksong-red-dead-redemption-y-29-de-ellos-rebajados-2123594",
+   "title": "67 juegos de Switch con mejora GRATIS para Nintendo Switch 2 (Hades II, Silksong, Red Dead Redemption…) y 29 de ellos rebajados",
+   "link": "https://www.chollometro.com/ofertas/67-juegos-de-switch-con-mejora-gratis-para-nintendo-switch-2-hades-ii-silksong-red-dead-redemption-y-29-de-ellos-rebajados-2123594?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=67-juegos-de-switch-con-mejora-gratis-para-nintendo-switch-2-hades-ii-silksong-red-dead-redemption-y-29-de-ellos-rebajados-2123594",
+   "price": "5,79€",
+   "currency": "€",
+   "merchant": "Nintendo Store",
+   "image": "https://static.chollometro.com/threads/raw/v7O8N/2123594_1/re/150x150/qt/55/2123594_1.jpg",
+   "category": "Gaming",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": 245,
+   "discount": 91,
+   "price_value": 5.79,
+   "was_price": 64.33,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "91% off"
+   ],
+   "posted": "2026-12-19T18:37:20+00:00",
+   "snippet": "5,79€ - Nintendo Store # 67 juegos de Switch con mejora GRATIS a Switch 2 · 29 rebajados hasta -91 % (Hades II, Silksong, Red Dead Redemption, Cult of the Lamb, Stardew V...",
+   "currency_code": "EUR",
+   "saving": 58.54,
+   "saving_eur": 58.54,
+   "first_seen": "2026-12-19T18:51:03.415260+00:00",
    "alerted": false
   },
   {
