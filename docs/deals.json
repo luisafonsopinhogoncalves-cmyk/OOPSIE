@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:32:09.734100+00:00",
+ "updated": "2026-12-19T21:11:20.692123+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -461,7 +461,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/anti-diefstal-staalkabelslot-eur1-prijsfout-433026",
    "title": "Anti-diefstal staalkabelslot – €1 Prijsfout?",
-   "link": "https://nl.pepper.com/aanbiedingen/anti-diefstal-staalkabelslot-eur1-prijsfout-433026?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=anti-diefstal-staalkabelslot-eur1-prijsfout-433026",
+   "link": "https://nl.pepper.com/aanbiedingen/anti-diefstal-staalkabelslot-eur1-prijsfout-433026?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=anti-diefstal-staalkabelslot-eur1-prijsfout-433026",
    "price": "€1",
    "currency": "€",
    "merchant": "Bol",
@@ -469,7 +469,7 @@
    "category": "Sport & Outdoor",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 164,
    "discount": 99,
    "price_value": 1.0,
    "was_price": 100.98,
@@ -478,8 +478,8 @@
    "reasons": [
     "mentions \"prijsfout\""
    ],
-   "posted": "2026-12-19T20:25:38+00:00",
-   "snippet": "€1 - Bol Dit is wel héél goedkoop! Een JOOBIKE anti-diefstal staalkabelslot voor je fiets, scooter of e-bike staat bij bol.com momenteel voor slechts €1,00 . Inclusief 2 sleutels en een beschermende hoes. Handig als extr",
+   "posted": "2026-12-19T20:31:50+00:00",
+   "snippet": "€1 - Bol Dit is wel héél goedkoop! Een JOOBIKE anti-diefstal staalkabelslot voor je fiets, scooter of e-bike staat bij bol.com...",
    "currency_code": "EUR",
    "saving": 99.98,
    "saving_eur": 99.98,
@@ -553,7 +553,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 161,
+   "temperature": 163,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -1257,7 +1257,7 @@
    "category": "Sport & Outdoor",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 138,
+   "temperature": 144,
    "discount": 80,
    "price_value": null,
    "was_price": null,
