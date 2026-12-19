@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:31:49.756099+00:00",
+ "updated": "2026-12-19T15:12:42.707889+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -245,7 +245,7 @@
    "category": "Services",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 134,
+   "temperature": 140,
    "discount": 98,
    "price_value": 2.5,
    "was_price": 165.24,
@@ -260,6 +260,34 @@
    "saving": 162.74,
    "saving_eur": 162.74,
    "first_seen": "2026-12-18T11:31:01.943856+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509",
+   "title": "Płaszcz męski z wełną (50%) Selected Homme Jamie, szary – 191 zł (-77%) rozmiary L i XL",
+   "link": "https://www.pepper.pl/promocje/plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509",
+   "price": "191zł",
+   "currency": "zł",
+   "merchant": "BestSecret",
+   "image": "https://static.pepper.pl/threads/raw/fj5mh/1418509_1/re/150x150/qt/55/1418509_1.jpg",
+   "category": "Moda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 77,
+   "price_value": 191.0,
+   "was_price": 830.43,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-19T15:04:53+00:00",
+   "snippet": "191zł - BestSecret Klasyczny, jednorzędowy płaszcz męski z domieszką wełny duńskiej marki Selected Homme , model Jamie w kolorze szarym (na zdjęciu drobna faktura/melanż, w karcie sklepu oznaczony jako jednolity). Najważ",
+   "currency_code": "PLN",
+   "saving": 639.43,
+   "saving_eur": 144.07,
+   "first_seen": "2026-12-19T15:12:42.707889+00:00",
    "alerted": false
   },
   {
@@ -441,7 +469,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 121,
+   "temperature": 118,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -936,6 +964,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/junkyard-upp-till-70-rabatt-pa-klader-skor-och-accessoarer-22803",
+   "title": "Junkyard - Upp till 70% rabatt på kläder, skor och accessoarer",
+   "link": "https://www.pepperdeals.se/deals/junkyard-upp-till-70-rabatt-pa-klader-skor-och-accessoarer-22803?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=junkyard-upp-till-70-rabatt-pa-klader-skor-och-accessoarer-22803",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Junkyard",
+   "image": "https://static.pepperdeals.se/threads/raw/cQUEv/22803_1/re/150x150/qt/55/22803_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 121,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-17T13:19:29+00:00",
+   "snippet": "Junkyard Junkyard har dragit igång en stor rea med nästan 1 500 produkter och rabatter på upp till 70%. I rean hittar man bland annat jeans, hoodies, stickade t...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-19T15:12:42.707889+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/vila-rea-upp-till-70-rabatt-over-1-400-produkter-fynda-fran-90kr-22881",
    "title": "Vila • Rea Upp till 70 % rabatt Över 1 400 produkter! Fynda från 90kr",
    "link": "https://www.pepperdeals.se/deals/vila-rea-upp-till-70-rabatt-over-1-400-produkter-fynda-fran-90kr-22881?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vila-rea-upp-till-70-rabatt-over-1-400-produkter-fynda-fran-90kr-22881",
@@ -1060,7 +1116,7 @@
    "category": "Sport & Outdoor",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 123,
+   "temperature": 118,
    "discount": 80,
    "price_value": null,
    "was_price": null,
