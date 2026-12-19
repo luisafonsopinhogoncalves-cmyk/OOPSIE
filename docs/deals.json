@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:11:46.765975+00:00",
+ "updated": "2026-12-19T23:40:32.074805+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -235,34 +235,6 @@
    "alerted": false
   },
   {
-   "id": "https://nl.pepper.com/aanbiedingen/prijsfout-springfield-rvs-telescoopstangdouchestang-at-amazonde-432676",
-   "title": "[prijsfout?] Springfield RVS telescoopstang/douchestang @amazon.de",
-   "link": "https://nl.pepper.com/aanbiedingen/prijsfout-springfield-rvs-telescoopstangdouchestang-at-amazonde-432676?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prijsfout-springfield-rvs-telescoopstangdouchestang-at-amazonde-432676",
-   "price": "€5,38",
-   "currency": "€",
-   "merchant": "Amazon.de",
-   "image": "https://static.pepper.com/threads/raw/ZuDVA/432676_1/re/150x150/qt/55/432676_1.jpg",
-   "category": "Tuin & Doe-het-zelf",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": null,
-   "discount": 97,
-   "price_value": 5.38,
-   "was_price": 192.03,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"prijsfout\""
-   ],
-   "posted": "2026-12-16T23:00:24+00:00",
-   "snippet": "€5,38 - Amazon.de Universeel en veelzijdig: de Springreen telescoopstang is niet alleen geschikt als gordijnroede of douchegordijnstang, maar ook als kledingstang. Het hecht stevig op verschillende oppervlakken en vervul",
-   "currency_code": "EUR",
-   "saving": 186.65,
-   "saving_eur": 186.65,
-   "first_seen": "2026-12-16T23:31:43.441842+00:00",
-   "alerted": true
-  },
-  {
    "id": "https://www.dealabs.com/bons-plans/menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703",
    "title": "Menu Best Of Big Mac Secret Santa en Click-and-Collect - McDonald's Levallois Wilson (92)",
    "link": "https://www.dealabs.com/bons-plans/menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703",
@@ -293,7 +265,7 @@
   {
    "id": "https://www.pepper.pl/promocje/plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509",
    "title": "Płaszcz męski z wełną (50%) Selected Homme Jamie, szary – 191 zł (-77%) rozmiary L i XL",
-   "link": "https://www.pepper.pl/promocje/plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509",
+   "link": "https://www.pepper.pl/promocje/plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509",
    "price": "191zł",
    "currency": "zł",
    "merchant": "BestSecret",
@@ -301,7 +273,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": null,
+   "temperature": 227,
    "discount": 77,
    "price_value": 191.0,
    "was_price": 830.43,
@@ -310,8 +282,8 @@
    "reasons": [
     "77% off"
    ],
-   "posted": "2026-12-19T15:04:53+00:00",
-   "snippet": "191zł - BestSecret Klasyczny, jednorzędowy płaszcz męski z domieszką wełny duńskiej marki Selected Homme , model Jamie w kolorze szarym (na zdjęciu drobna faktura/melanż, w karcie sklepu oznaczony jako jednolity). Najważ",
+   "posted": "2026-12-19T23:13:59+00:00",
+   "snippet": "191zł - BestSecret Klasyczny, jednorzędowy płaszcz męski z domieszką wełny duńskiej marki Selected Homme , model Jamie w kolorze szarym...",
    "currency_code": "PLN",
    "saving": 639.43,
    "saving_eur": 144.07,
