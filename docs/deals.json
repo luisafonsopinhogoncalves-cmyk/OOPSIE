@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:46:21.983657+00:00",
+ "updated": "2026-12-19T10:25:31.948522+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -120,35 +120,6 @@
    "saving": 1319.05,
    "saving_eur": 295.98,
    "first_seen": "2026-12-18T06:07:15.615384+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428",
-   "title": "Sweter wojsk lądowych - 90% Wełna - 3 kolory",
-   "link": "https://www.pepper.pl/promocje/sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=sweter-oficerski-wojsk-ladowych-90-welna-3-kolory-1416428",
-   "price": "110zł",
-   "currency": "zł",
-   "merchant": "AMW",
-   "image": "https://static.pepper.pl/threads/raw/SEPUZ/1416428_1/re/150x150/qt/55/1416428_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 322,
-   "discount": 90,
-   "price_value": 110.0,
-   "was_price": 1100.0,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "90% off",
-    "322° hot"
-   ],
-   "posted": "2026-12-17T08:21:24+00:00",
-   "snippet": "110zł - AMW Nie tylko charakterystyczny, ale i charakterny sweter prosto z wojska. Dzięki wełnie w chłodne dni ogrzeje nawet tych, których ani ziębi ani grzeje w...",
-   "currency_code": "PLN",
-   "saving": 990.0,
-   "saving_eur": 221.56,
-   "first_seen": "2026-12-16T10:00:59.284115+00:00",
    "alerted": false
   },
   {
@@ -919,14 +890,15 @@
    "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 256,
+   "temperature": 415,
    "discount": 71,
    "price_value": null,
    "was_price": null,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "71% off"
+    "71% off",
+    "415° hot"
    ],
    "posted": "2026-12-19T09:23:45+00:00",
    "snippet": "Selección de oportunidades del Mercado Circular de IKEA (unidades repartidas entre tiendas según ficha, con artículos Nuevos y ...",
@@ -1368,7 +1340,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 130,
+   "temperature": 133,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2142,34 +2114,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-16T10:58:37.589658+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589",
-   "title": "Mango Outlet • Mer Än 70% Rabatt För Kvinnor! Fynda från 19kr",
-   "link": "https://www.pepperdeals.se/deals/mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mango-outlet-mer-an-70-rabatt-for-kvinnor-fynda-fran-19kr-22589",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Mango Outlet",
-   "image": "https://static.pepperdeals.se/threads/raw/nZWLT/22589_1/re/150x150/qt/55/22589_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 105,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-11T12:05:55+00:00",
-   "snippet": "Mango Outlet Upptäck utvalda damplagg till kraftigt nedsatta priser – från vardagsfavoriter till festligare alternativ som klänningar och skjortor. Ett smidigt tillfälle att...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-16T10:00:59.284115+00:00",
-   "alerted": false
   }
  ]
 }
