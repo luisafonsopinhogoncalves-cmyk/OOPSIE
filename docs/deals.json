@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:43:37.145823+00:00",
+ "updated": "2026-12-19T13:25:40.041158+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -245,7 +245,7 @@
    "category": "Services",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 110,
+   "temperature": 123,
    "discount": 98,
    "price_value": 2.5,
    "was_price": 165.24,
@@ -946,7 +946,7 @@
    "category": "Electrónica",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 205,
+   "temperature": 255,
    "discount": 83,
    "price_value": null,
    "was_price": null,
@@ -1003,7 +1003,7 @@
    "category": "Sport & Outdoor",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 113,
+   "temperature": 109,
    "discount": 80,
    "price_value": null,
    "was_price": null,
