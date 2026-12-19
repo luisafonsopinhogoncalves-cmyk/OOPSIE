@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:32:12.034712+00:00",
+ "updated": "2026-12-19T08:21:58.591086+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -878,6 +878,34 @@
    "saving": 224.91,
    "saving_eur": 50.47,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/sammelthread-nintendo-switch-switch-2-spiele-im-angebot-update-19122026-2898219",
+   "title": "[Sammelthread] Nintendo Switch & Switch 2 Spiele im Angebot [Update 19.12.2026]",
+   "link": "https://www.mydealz.de/deals/sammelthread-nintendo-switch-switch-2-spiele-im-angebot-update-19122026-2898219?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-nintendo-switch-switch-2-spiele-im-angebot-update-19122026-2898219",
+   "price": "",
+   "currency": "€",
+   "merchant": "Nintendo eShop",
+   "image": "https://static.mydealz.de/threads/raw/Y748J/2898219_1/re/150x150/qt/55/2898219_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 91,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "91% off"
+   ],
+   "posted": "2026-12-19T07:42:33+00:00",
+   "snippet": "Nintendo eShop Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 19.12.2026 - 08:28 Uhr Aktuell laufen im Nintendo eShop wieder starke Angebote für Nintendo Switch ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-19T08:21:58.591086+00:00",
    "alerted": false
   },
   {
