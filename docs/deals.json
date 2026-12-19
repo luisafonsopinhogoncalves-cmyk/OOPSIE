@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:52:50.264079+00:00",
+ "updated": "2026-12-19T06:37:09.025399+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -261,34 +261,6 @@
    "saving": 131.0,
    "saving_eur": 156.54,
    "first_seen": "2026-12-16T14:30:48.398292+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299",
-   "title": "Dartpfeile RED DRAGON Darts - Javelin Spectron - 85% Wolfram - 24g - Dart",
-   "link": "https://www.mydealz.de/deals/dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dartpfeile-red-dragon-darts-javelin-spectron-85-wolfram-24g-2896299",
-   "price": "21,24€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.mydealz.de/threads/raw/UYX3A/2896299_1/re/150x150/qt/55/2896299_1.jpg",
-   "category": "Sport & Outdoor",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 227,
-   "discount": 85,
-   "price_value": 21.24,
-   "was_price": 141.6,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-12-16T07:05:38+00:00",
-   "snippet": "21,24€ - Amazon Guten Morgen Zusammen, passend zum Start der Dart WM hier ein Deal für Dartpfeile. Die Pfeile sind aus 85% Wolfram und nicht mit Messingpfeilen zu vergl...",
-   "currency_code": "EUR",
-   "saving": 120.36,
-   "saving_eur": 120.36,
-   "first_seen": "2026-12-16T06:07:10.494039+00:00",
    "alerted": false
   },
   {
@@ -909,6 +881,62 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/sammelthread-epic-games-spiele-im-angebot-update-19122026-2898125",
+   "title": "[Sammelthread] Epic Games Spiele im Angebot [Update 19.12.2026]",
+   "link": "https://www.mydealz.de/deals/sammelthread-epic-games-spiele-im-angebot-update-19122026-2898125?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-epic-games-spiele-im-angebot-update-19122026-2898125",
+   "price": "",
+   "currency": "€",
+   "merchant": "Epic Games",
+   "image": "https://static.mydealz.de/threads/raw/NKNQM/2898125_1/re/150x150/qt/55/2898125_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 95,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "95% off"
+   ],
+   "posted": "2026-12-19T06:28:31+00:00",
+   "snippet": "Epic Games Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 19.12.2026 - 01:01 Uhr Aktuell laufen im Epic Games Store wieder starke Angebote mit bis zu -95% Rabatt",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-19T06:37:09.025399+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/sammelthread-steam-spiele-im-angebot-update-19122026-2898124",
+   "title": "[Sammelthread] Steam Spiele im Angebot [Update 19.12.2026]",
+   "link": "https://www.mydealz.de/deals/sammelthread-steam-spiele-im-angebot-update-19122026-2898124?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-steam-spiele-im-angebot-update-19122026-2898124",
+   "price": "",
+   "currency": "€",
+   "merchant": "Steam",
+   "image": "https://static.mydealz.de/threads/raw/i0PGj/2898124_1/re/150x150/qt/55/2898124_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 92,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "92% off"
+   ],
+   "posted": "2026-12-19T06:28:13+00:00",
+   "snippet": "Steam Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 19.12.2026 - 00:59 Uhr Aktuell laufen auf Steam wieder starke Angebote mit bis zu -92% Rabatt (sortiert nach",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-19T06:37:09.025399+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.mydealz.de/deals/sammelthread-ps5-spiele-horrorsimulationarcaderatsel-genres-im-angebot-update-18122026-2898086",
    "title": "[Sammelthread] PS5 Spiele (Horror/Simulation/Arcade/Rätsel Genres) im Angebot [Update 18.12.2026]",
    "link": "https://www.mydealz.de/deals/sammelthread-ps5-spiele-horrorsimulationarcaderatsel-genres-im-angebot-update-18122026-2898086?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-ps5-spiele-horrorsimulationarcaderatsel-genres-im-angebot-update-18122026-2898086",
@@ -1200,7 +1228,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 117,
+   "temperature": 118,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2001,34 +2029,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-16T10:00:59.284115+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/partykungen-x-mas-partydeals-med-upp-till-70-rabatt-22767",
-   "title": "Partykungen • X-Mas Partydeals - Med upp till 70% Rabatt!",
-   "link": "https://www.pepperdeals.se/deals/partykungen-x-mas-partydeals-med-upp-till-70-rabatt-22767?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=partykungen-x-mas-partydeals-med-upp-till-70-rabatt-22767",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Partykungen",
-   "image": "https://static.pepperdeals.se/threads/raw/d8oKe/22767_1/re/150x150/qt/55/22767_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-16T06:03:00+00:00",
-   "snippet": "Partykungen Letar du efter magiska priser på prylar till julfesten? Då har du kommit helt rätt! Här hos oss hittar du hundratals fantastiska erbjudanden som sprider julstämning och glädje utan att spräcka budgeten. Vi ha",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-16T06:07:10.494039+00:00",
    "alerted": false
   }
  ]
