@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:00:19.537224+00:00",
+ "updated": "2026-12-19T12:43:37.145823+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -64,6 +64,34 @@
    "saving": 1198.71,
    "saving_eur": 1433.04,
    "first_seen": "2026-12-19T09:46:21.983657+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/winmau-firestorm-flame-parallel-steeldarts-22g-2898410",
+   "title": "(WINMAU@Prime) Winmau Firestorm Flame Parallel - Steeldarts - 22g",
+   "link": "https://www.mydealz.de/deals/winmau-firestorm-flame-parallel-steeldarts-22g-2898410?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=winmau-firestorm-flame-parallel-steeldarts-22g-2898410",
+   "price": "46,99€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.mydealz.de/threads/raw/99ag8/2898410_1/re/150x150/qt/55/2898410_1.jpg",
+   "category": "Sport & Outdoor",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 46.99,
+   "was_price": 469.9,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-19T12:35:23+00:00",
+   "snippet": "46,99€ - Amazon Moin, Bestpreis für die 22g Variante mit sehr gutem Grip. Beschreibung von der Seite übernommen: Ein radikales, visuelles Design, das mit der neuesten Mill-Grip-Technologie über die gesamte Länge des Dart",
+   "currency_code": "EUR",
+   "saving": 422.91,
+   "saving_eur": 422.91,
+   "first_seen": "2026-12-19T12:43:37.145823+00:00",
    "alerted": false
   },
   {
@@ -209,7 +237,7 @@
   {
    "id": "https://www.dealabs.com/bons-plans/menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703",
    "title": "Menu Best Of Big Mac Secret Santa en Click-and-Collect - McDonald's Levallois Wilson (92)",
-   "link": "https://www.dealabs.com/bons-plans/menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703",
+   "link": "https://www.dealabs.com/bons-plans/menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703",
    "price": "2,50€",
    "currency": "€",
    "merchant": "McDonald's",
@@ -217,7 +245,7 @@
    "category": "Services",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 110,
    "discount": 98,
    "price_value": 2.5,
    "was_price": 165.24,
@@ -226,8 +254,8 @@
    "reasons": [
     "mentions \"erreur de prix\""
    ],
-   "posted": "2026-12-18T11:10:53+00:00",
-   "snippet": "2,50€ - McDonald's Erreur de prix au McDo Levallois qui fait passer le Menu Best Of Secret Santa Big Mac à 2,50€ en Click-and-Collect. Deal essayé et validé hier soir ! Encore en cours ce midi. Je ne sais pas si le bug e",
+   "posted": "2026-12-19T12:30:10+00:00",
+   "snippet": "2,50€ - McDonald's Erreur de prix au McDo Levallois qui fait passer le Menu Best Of Secret Santa Big Mac à 2,50€ en Click-and-Collect. Deal essayé et validé hier soir ! Encore en ...",
    "currency_code": "EUR",
    "saving": 162.74,
    "saving_eur": 162.74,
@@ -377,7 +405,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/kelfort-36-delige-decoupeerzaagbladenset-voor-slechts-eur1109-89-hout-metaal-laminaat-en-kunststof-at-toolsvoordelig-433000",
    "title": "Kelfort 36-delige decoupeerzaagbladenset voor slechts €11,09 (-89%) – Hout, metaal, laminaat en kunststof @ Toolsvoordelig",
-   "link": "https://nl.pepper.com/aanbiedingen/kelfort-36-delige-decoupeerzaagbladenset-voor-slechts-eur1109-89-hout-metaal-laminaat-en-kunststof-at-toolsvoordelig-433000?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kelfort-36-delige-decoupeerzaagbladenset-voor-slechts-eur1109-89-hout-metaal-laminaat-en-kunststof-at-toolsvoordelig-433000",
+   "link": "https://nl.pepper.com/aanbiedingen/kelfort-36-delige-decoupeerzaagbladenset-voor-slechts-eur1109-89-hout-metaal-laminaat-en-kunststof-at-toolsvoordelig-433000?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kelfort-36-delige-decoupeerzaagbladenset-voor-slechts-eur1109-89-hout-metaal-laminaat-en-kunststof-at-toolsvoordelig-433000",
    "price": "€11,09",
    "currency": "€",
    "merchant": "Toolsvoordelig",
@@ -385,7 +413,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 114,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -394,8 +422,8 @@
    "reasons": [
     "89% off"
    ],
-   "posted": "2026-12-19T10:40:07+00:00",
-   "snippet": "€11,09 - Toolsvoordelig Bij Toolsvoordelig is deze 36-delige Kelfort decoupeerzaagbladenset momenteel afgeprijsd van €100,96 naar slechts €11,09. Dat is maar liefst 89% korting op de oorspronkelijke winkelprijs en slecht",
+   "posted": "2026-12-19T12:32:47+00:00",
+   "snippet": "€11,09 - Toolsvoordelig Bij Toolsvoordelig is deze 36-delige Kelfort decoupeerzaagbladenset momenteel afgeprijsd van €100,96 naar slechts €11,09. Dat is maar liefst 89% korting op d...",
    "currency_code": "EUR",
    "saving": 89.87,
    "saving_eur": 89.87,
@@ -456,34 +484,6 @@
    "saving": 76.5,
    "saving_eur": 76.5,
    "first_seen": "2026-12-18T17:44:35.065779+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/gap-damen-hoodie-in-dunkelblau-bis-xxl-fur-1699-eur-versand-limango-family-exklusiv-2896505",
-   "title": "GAP Damen Hoodie in Dunkelblau (bis XXL) für 16,99 € + Versand | limango family exklusiv",
-   "link": "https://www.mydealz.de/deals/gap-damen-hoodie-in-dunkelblau-bis-xxl-fur-1699-eur-versand-limango-family-exklusiv-2896505?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gap-damen-hoodie-in-dunkelblau-bis-xxl-fur-1699-eur-versand-limango-family-exklusiv-2896505",
-   "price": "21,94€",
-   "currency": "€",
-   "merchant": "limango",
-   "image": "https://static.mydealz.de/threads/raw/RsQui/2896505_1/re/150x150/qt/55/2896505_1.jpg",
-   "category": "Fashion & Accessoires",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 77,
-   "price_value": 21.94,
-   "was_price": 95.39,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "77% off"
-   ],
-   "posted": "2026-12-16T11:45:54+00:00",
-   "snippet": "21,94€ - limango Nächstes Jahr gap year oder was?? Über limango könnt ihr euch diesen family exklusiv (also anmelden, um shoppen zu können) Deal mal anschauen. :) Der marineblaue GAP Hoodie mit Kapuze ist in den Größen X",
-   "currency_code": "EUR",
-   "saving": 73.45,
-   "saving_eur": 73.45,
-   "first_seen": "2026-12-16T12:28:12.140964+00:00",
    "alerted": false
   },
   {
@@ -938,7 +938,7 @@
   {
    "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-44-descuentos-del-83-al-51-como-nuevo-y-muy-bueno-2123182",
    "title": "Selección Cazachollos Amazon Segunda Mano 44 (Descuentos del 83% al 51% · Como Nuevo y Muy Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-44-descuentos-del-83-al-51-como-nuevo-y-muy-bueno-2123182?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seleccion-cazachollos-amazon-segunda-mano-44-descuentos-del-83-al-51-como-nuevo-y-muy-bueno-2123182",
+   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-44-descuentos-del-83-al-51-como-nuevo-y-muy-bueno-2123182?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=seleccion-cazachollos-amazon-segunda-mano-44-descuentos-del-83-al-51-como-nuevo-y-muy-bueno-2123182",
    "price": "",
    "currency": "€",
    "merchant": "Amazon",
@@ -946,7 +946,7 @@
    "category": "Electrónica",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": null,
+   "temperature": 205,
    "discount": 83,
    "price_value": null,
    "was_price": null,
@@ -955,8 +955,8 @@
    "reasons": [
     "83% off"
    ],
-   "posted": "2026-12-19T11:48:56+00:00",
-   "snippet": "Amazon ¡Nueva entrega #44 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -83% hasta el -51%! Guía rápida de compra: - Leyenda de estado: CN (Como Nuevo), MB (Muy Bueno) y B (Bu",
+   "posted": "2026-12-19T12:36:14+00:00",
+   "snippet": "Amazon ¡Nueva entrega #44 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -83% hasta el -51%! Guía rápida de comp...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1003,7 +1003,7 @@
    "category": "Sport & Outdoor",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 108,
+   "temperature": 113,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -1424,7 +1424,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 137,
+   "temperature": 142,
    "discount": 70,
    "price_value": null,
    "was_price": null,
