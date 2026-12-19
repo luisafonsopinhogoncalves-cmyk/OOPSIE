@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:58:34.939644+00:00",
+ "updated": "2026-12-19T11:29:20.466570+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1368,7 +1368,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 135,
+   "temperature": 136,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2114,34 +2114,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-16T11:43:55.322221+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/zelesta-special-teddy-2-fur-1-preisfehler-2896447",
-   "title": "Zelesta Special Teddy Decke 2 für 1 Preisfehler / Größen Fehler",
-   "link": "https://www.mydealz.de/deals/zelesta-special-teddy-2-fur-1-preisfehler-2896447?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zelesta-special-teddy-2-fur-1-preisfehler-2896447",
-   "price": "79,95€",
-   "currency": "€",
-   "merchant": "Zelesta.de",
-   "image": "https://static.mydealz.de/threads/raw/szegm/2896447_1/re/150x150/qt/55/2896447_1.jpg",
-   "category": "Home & Living",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": null,
-   "price_value": 79.95,
-   "was_price": null,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-12-16T10:15:28+00:00",
-   "snippet": "79,95€ - Zelesta.de Der Preisfehler bezieht sich auf die verschiedenen Größen der Decken. Hier kostet die Größe 135 x 200 cm genauso viel wie die Größe 240 x 200 cm. Ansonsten handelt es sich hier um Decken mit integrier",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-16T10:58:37.589658+00:00",
-   "alerted": true
   }
  ]
 }
