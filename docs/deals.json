@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:37:09.025399+00:00",
+ "updated": "2026-12-19T07:32:12.034712+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -881,6 +881,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepper.pl/kupony/wyprzedaz-artykulow-swiatecznych-w-sklepach-netto-wszystkie-akcesoria-dekoracje-do-75-tekstylia-z-motywami-swiatecznymi-do-50-netto-1418291",
+   "title": "Wyprzedaż artykułów świątecznych w sklepach Netto. Wszystkie akcesoria, dekoracje do -75%, tekstylia z motywami świątecznymi do ~50%. NETTO",
+   "link": "https://www.pepper.pl/kupony/wyprzedaz-artykulow-swiatecznych-w-sklepach-netto-wszystkie-akcesoria-dekoracje-do-75-tekstylia-z-motywami-swiatecznymi-do-50-netto-1418291?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wyprzedaz-artykulow-swiatecznych-w-sklepach-netto-wszystkie-akcesoria-dekoracje-do-75-tekstylia-z-motywami-swiatecznymi-do-50-netto-1418291",
+   "price": "",
+   "currency": "zł",
+   "merchant": "Netto",
+   "image": "https://static.pepper.pl/merchants/raw/avatar/127_2/re/352x352/qt/60/127_2.jpg",
+   "category": "Dom i mieszkanie",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-19T07:06:00+00:00",
+   "snippet": "Netto W sklepach sieci Netto trwa obecnie wyprzedaż artykułów świątecznych Wszystkie ozdoby i dekoracje zredukowane w cenie do -75%, a tekstylia z motywami świątecznymi do -50%",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-19T07:32:12.034712+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.mydealz.de/deals/sammelthread-epic-games-spiele-im-angebot-update-19122026-2898125",
    "title": "[Sammelthread] Epic Games Spiele im Angebot [Update 19.12.2026]",
    "link": "https://www.mydealz.de/deals/sammelthread-epic-games-spiele-im-angebot-update-19122026-2898125?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-epic-games-spiele-im-angebot-update-19122026-2898125",
@@ -1228,7 +1256,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 118,
+   "temperature": 129,
    "discount": 70,
    "price_value": null,
    "was_price": null,
