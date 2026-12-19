@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:11:42.556390+00:00",
+ "updated": "2026-12-19T22:43:42.258205+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -121,34 +121,6 @@
    "saving_eur": 320.0,
    "first_seen": "2026-12-19T17:39:51.696039+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/blad-cenowy-asus-karta-graficzna-amd-radeon-rx9070xt-pcie-50-16-gb-gddr6-prime-rx9070xt-o16g-1416855",
-   "title": "Błąd cenowy ASUS Karta graficzna AMD Radeon RX9070XT PCIe 5.0 16 GB GDDR6 PRIME-RX9070XT-O16G",
-   "link": "https://www.pepper.pl/promocje/blad-cenowy-asus-karta-graficzna-amd-radeon-rx9070xt-pcie-50-16-gb-gddr6-prime-rx9070xt-o16g-1416855?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=blad-cenowy-asus-karta-graficzna-amd-radeon-rx9070xt-pcie-50-16-gb-gddr6-prime-rx9070xt-o16g-1416855",
-   "price": "107,93zł",
-   "currency": "zł",
-   "merchant": "Amazon.pl",
-   "image": "https://static.pepper.pl/threads/raw/a06Jw/1416855_1/re/150x150/qt/55/1416855_1.jpg",
-   "category": "Elektronika",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 93,
-   "price_value": 107.93,
-   "was_price": 1449.0,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"błąd cenowy\""
-   ],
-   "posted": "2026-12-16T21:50:35+00:00",
-   "snippet": "107,93zł - Amazon.pl Błąd cenowy ASUS oferuje kartę graficzną AMD Radeon RX 9070 XT, dostępną na Amazon za 107,93. Ta karta graficzna jest wyposażona w 16 GB pamięci GDDR6 , co zapewnia płynne działanie nawet przy najbar",
-   "currency_code": "PLN",
-   "saving": 1341.07,
-   "saving_eur": 300.13,
-   "first_seen": "2026-12-16T22:17:13.816071+00:00",
-   "alerted": true
   },
   {
    "id": "https://www.pepper.pl/promocje/rekord-cenowy-lego-ideas-21318-domek-na-drzewie-zestaw-wycofany-1417602",
@@ -1257,7 +1229,7 @@
    "category": "Sport & Outdoor",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 157,
+   "temperature": 164,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -1453,7 +1425,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 120,
+   "temperature": 123,
    "discount": 70,
    "price_value": null,
    "was_price": null,
