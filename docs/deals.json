@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:25:31.948522+00:00",
+ "updated": "2026-12-19T10:58:34.939644+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -372,6 +372,34 @@
    "saving": 78.63,
    "saving_eur": 93.78,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/kelfort-36-delige-decoupeerzaagbladenset-voor-slechts-eur1109-89-hout-metaal-laminaat-en-kunststof-at-toolsvoordelig-433000",
+   "title": "Kelfort 36-delige decoupeerzaagbladenset voor slechts €11,09 (-89%) – Hout, metaal, laminaat en kunststof @ Toolsvoordelig",
+   "link": "https://nl.pepper.com/aanbiedingen/kelfort-36-delige-decoupeerzaagbladenset-voor-slechts-eur1109-89-hout-metaal-laminaat-en-kunststof-at-toolsvoordelig-433000?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kelfort-36-delige-decoupeerzaagbladenset-voor-slechts-eur1109-89-hout-metaal-laminaat-en-kunststof-at-toolsvoordelig-433000",
+   "price": "€11,09",
+   "currency": "€",
+   "merchant": "Toolsvoordelig",
+   "image": "https://static.pepper.com/threads/raw/RkZ80/433000_1/re/150x150/qt/55/433000_1.jpg",
+   "category": "Tuin & Doe-het-zelf",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 89,
+   "price_value": 11.09,
+   "was_price": 100.96,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "89% off"
+   ],
+   "posted": "2026-12-19T10:40:07+00:00",
+   "snippet": "€11,09 - Toolsvoordelig Bij Toolsvoordelig is deze 36-delige Kelfort decoupeerzaagbladenset momenteel afgeprijsd van €100,96 naar slechts €11,09. Dat is maar liefst 89% korting op de oorspronkelijke winkelprijs en slecht",
+   "currency_code": "EUR",
+   "saving": 89.87,
+   "saving_eur": 89.87,
+   "first_seen": "2026-12-19T10:58:34.939644+00:00",
    "alerted": false
   },
   {
@@ -890,7 +918,7 @@
    "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 415,
+   "temperature": 457,
    "discount": 71,
    "price_value": null,
    "was_price": null,
@@ -898,7 +926,7 @@
    "watchlist": false,
    "reasons": [
     "71% off",
-    "415° hot"
+    "457° hot"
    ],
    "posted": "2026-12-19T09:23:45+00:00",
    "snippet": "Selección de oportunidades del Mercado Circular de IKEA (unidades repartidas entre tiendas según ficha, con artículos Nuevos y ...",
@@ -1340,7 +1368,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 133,
+   "temperature": 135,
    "discount": 70,
    "price_value": null,
    "was_price": null,
