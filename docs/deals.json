@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:59:33.058519+00:00",
+ "updated": "2026-12-19T20:32:09.734100+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -459,6 +459,34 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/anti-diefstal-staalkabelslot-eur1-prijsfout-433026",
+   "title": "Anti-diefstal staalkabelslot – €1 Prijsfout?",
+   "link": "https://nl.pepper.com/aanbiedingen/anti-diefstal-staalkabelslot-eur1-prijsfout-433026?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=anti-diefstal-staalkabelslot-eur1-prijsfout-433026",
+   "price": "€1",
+   "currency": "€",
+   "merchant": "Bol",
+   "image": "https://static.pepper.com/threads/raw/jMLXP/433026_1/re/150x150/qt/55/433026_1.jpg",
+   "category": "Sport & Outdoor",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 99,
+   "price_value": 1.0,
+   "was_price": 100.98,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"prijsfout\""
+   ],
+   "posted": "2026-12-19T20:25:38+00:00",
+   "snippet": "€1 - Bol Dit is wel héél goedkoop! Een JOOBIKE anti-diefstal staalkabelslot voor je fiets, scooter of e-bike staat bij bol.com momenteel voor slechts €1,00 . Inclusief 2 sleutels en een beschermende hoes. Handig als extr",
+   "currency_code": "EUR",
+   "saving": 99.98,
+   "saving_eur": 99.98,
+   "first_seen": "2026-12-19T20:32:09.734100+00:00",
+   "alerted": true
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/trine-ultimate-collection-87-off-on-steam-ps1175-5067896",
    "title": "Trine: Ultimate Collection - PC/Steam",
    "link": "https://www.hotukdeals.com/deals/trine-ultimate-collection-87-off-on-steam-ps1175-5067896?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=trine-ultimate-collection-87-off-on-steam-ps1175-5067896",
@@ -525,7 +553,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 156,
+   "temperature": 161,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -624,6 +652,34 @@
    "saving": 71.13,
    "saving_eur": 71.13,
    "first_seen": "2026-12-18T22:44:32.878662+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/camiseta-adidas-segunda-equipacion-seleccion-femenina-alemania-25-jf2607-70-30eur-vs-100eur-enviorecogida-gratis-adiclub-2123712",
+   "title": "Camiseta adidas segunda equipación selección femenina Alemania 25 (JF2607) -70% 30€ vs 100€ envío/recogida gratis adiClub",
+   "link": "https://www.chollometro.com/ofertas/camiseta-adidas-segunda-equipacion-seleccion-femenina-alemania-25-jf2607-70-30eur-vs-100eur-enviorecogida-gratis-adiclub-2123712?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=camiseta-adidas-segunda-equipacion-seleccion-femenina-alemania-25-jf2607-70-30eur-vs-100eur-enviorecogida-gratis-adiclub-2123712",
+   "price": "30€",
+   "currency": "€",
+   "merchant": "adidas",
+   "image": "https://static.chollometro.com/threads/raw/1U0RJ/2123712_1/re/150x150/qt/55/2123712_1.jpg",
+   "category": "Deportes y aire libre",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 30.0,
+   "was_price": 100.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-19T20:06:06+00:00",
+   "snippet": "30€ - adidas Camiseta oficial adidas de la segunda equipación de la selección femenina de Alemania 25, color Burgundy (JF2607), a 30€ frente a 100€ de precio original en la ficha (-70%). Tallas disponibles al publicar: X",
+   "currency_code": "EUR",
+   "saving": 70.0,
+   "saving_eur": 70.0,
+   "first_seen": "2026-12-19T20:32:09.734100+00:00",
    "alerted": false
   },
   {
@@ -1201,7 +1257,7 @@
    "category": "Sport & Outdoor",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 132,
+   "temperature": 138,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -1397,7 +1453,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 113,
+   "temperature": 121,
    "discount": 70,
    "price_value": null,
    "was_price": null,
