@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:46:08.608078+00:00",
+ "updated": "2026-12-19T16:27:36.041841+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -497,7 +497,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 119,
+   "temperature": 121,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -1565,7 +1565,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 142,
+   "temperature": 148,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2169,34 +2169,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-16T18:04:17.641540+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/up-to-50-off-nike-extra-15-off-with-code-includes-tracksuits-joggers-hoodies-t-shirts-5066735",
-   "title": "Up to 50% off Nike + Extra 15% off with Code Includes Tracksuits, Joggers. Hoodies & T-shirts",
-   "link": "https://www.hotukdeals.com/deals/up-to-50-off-nike-extra-15-off-with-code-includes-tracksuits-joggers-hoodies-t-shirts-5066735?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=up-to-50-off-nike-extra-15-off-with-code-includes-tracksuits-joggers-hoodies-t-shirts-5066735",
-   "price": "",
-   "currency": "£",
-   "merchant": "Secret Sales",
-   "image": "https://images.hotukdeals.com/threads/raw/Tnodu/5066735_1/re/150x150/qt/55/5066735_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 71,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "71% off"
-   ],
-   "posted": "2026-12-16T15:31:37+00:00",
-   "snippet": "Secret Sales Use the Code SAVE15 to get the Extra Discount Examples amples Nike Mens Crew Neck Tracksuit Grey £112.00 £69.00 Now £58.65 -38% Nike Womens Phoenix Fleece Wide Leg Joggers in Black £55.00 £38.00 Now £32.30 -",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-16T16:06:58.425716+00:00",
    "alerted": false
   }
  ]
