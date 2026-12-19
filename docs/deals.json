@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:39:51.696039+00:00",
+ "updated": "2026-12-19T18:07:54.643341+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -525,7 +525,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 128,
+   "temperature": 145,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -684,8 +684,8 @@
   },
   {
    "id": "https://www.dealabs.com/bons-plans/ps-selection-de-jeux-ps5-en-promotion-jusqua-75-battlefield-6-forza-horizon-5-ufc-6-split-fiction-dematerialise-3489467",
-   "title": "[PS+] Sélection de jeux PS5 en promotion : Forza Horizon 5, UFC 6, Split Fiction... ex: Battlefield 6 (Dématérialisé)",
-   "link": "https://www.dealabs.com/bons-plans/ps-selection-de-jeux-ps5-en-promotion-jusqua-75-battlefield-6-forza-horizon-5-ufc-6-split-fiction-dematerialise-3489467?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps-selection-de-jeux-ps5-en-promotion-jusqua-75-battlefield-6-forza-horizon-5-ufc-6-split-fiction-dematerialise-3489467",
+   "title": "[PS+] Sélection de jeux PS5 en promotion. Ex: Battlefield 6 (Dématérialisé)",
+   "link": "https://www.dealabs.com/bons-plans/ps-selection-de-jeux-ps5-en-promotion-jusqua-75-battlefield-6-forza-horizon-5-ufc-6-split-fiction-dematerialise-3489467?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps-selection-de-jeux-ps5-en-promotion-jusqua-75-battlefield-6-forza-horizon-5-ufc-6-split-fiction-dematerialise-3489467",
    "price": "19,99€",
    "currency": "€",
    "merchant": "PlayStation Store",
@@ -693,7 +693,7 @@
    "category": "Consoles & Jeux vidéo",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 134,
    "discount": 75,
    "price_value": 19.99,
    "was_price": 79.96,
@@ -702,8 +702,8 @@
    "reasons": [
     "75% off"
    ],
-   "posted": "2026-12-19T14:14:10+00:00",
-   "snippet": "19,99€ - PlayStation Store [PS+] Sélection de jeux PS5 en promotion sur le PlayStation Store – Jusqu'à -75% : Battlefield 6 (Dématérialisé) Les super promotions de janvier débutent sur le PlayStation Store avec 457 référ",
+   "posted": "2026-12-19T17:43:01+00:00",
+   "snippet": "19,99€ - PlayStation Store [PS+] Sélection de jeux PS5 en promotion sur le PlayStation Store – Jusqu'à -75% : Battlefield 6 (Dématérialisé) Les super promotions ...",
    "currency_code": "EUR",
    "saving": 59.97,
    "saving_eur": 59.97,
@@ -2169,34 +2169,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-16T22:59:40.945718+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628",
-   "title": "Tot 80% korting op herenjassen, colberts en broeken @ Mango Outlet",
-   "link": "https://nl.pepper.com/aanbiedingen/tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tot-80-korting-op-herenjassen-colberts-en-broeken-at-mango-outlet-432628",
-   "price": "",
-   "currency": "€",
-   "merchant": "Mango Outlet",
-   "image": "https://static.pepper.com/threads/raw/9T24C/432628_1/re/150x150/qt/55/432628_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 109,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-17T22:26:29+00:00",
-   "snippet": "Mango Outlet Bij Mango Outlet krijg je nu tot 80% korting op herenkleding, met o.a. jassen, colberts en broeken in een ruim aanbod aan maten. Je vindt er corduroy broeken...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-16T18:04:17.641540+00:00",
    "alerted": false
   }
  ]
