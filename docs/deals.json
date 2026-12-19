@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:03:03.128824+00:00",
+ "updated": "2026-12-19T17:39:51.696039+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -13,7 +13,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/alan-wake-origins-bundle-pc-steam-5069216",
    "title": "Alan Wake Origins Bundle (PC / Steam)",
-   "link": "https://www.hotukdeals.com/deals/alan-wake-origins-bundle-pc-steam-5069216?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=alan-wake-origins-bundle-pc-steam-5069216",
+   "link": "https://www.hotukdeals.com/deals/alan-wake-origins-bundle-pc-steam-5069216?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=alan-wake-origins-bundle-pc-steam-5069216",
    "price": "£2.09",
    "currency": "£",
    "merchant": "Steam",
@@ -21,7 +21,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 118,
    "discount": 90,
    "price_value": 2.09,
    "was_price": 2099.9,
@@ -30,8 +30,8 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-12-19T09:25:58+00:00",
-   "snippet": "£2.09 - Steam £2.09, was £20.99, 90% off Includes: Alan Wake Alan Wake's American Nightmare Alan Wake Collector's Edition Extras About the Package Alan Wake Origins Bundle brings together the complete foundation of Remed",
+   "posted": "2026-12-19T17:11:13+00:00",
+   "snippet": "£2.09 - Steam £2.09, was £20.99, 90% off Includes: Alan Wake Alan Wake's American Nightmare Alan Wake Collector's Edition ...",
    "currency_code": "GBP",
    "saving": 2097.81,
    "saving_eur": 2507.9,
@@ -92,6 +92,34 @@
    "saving": 422.91,
    "saving_eur": 422.91,
    "first_seen": "2026-12-19T12:43:37.145823+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.preisjaeger.at/deals/ikea-knut-mariedamm-esstisch-um-nur-79-eur-statt-399-eur-80-374665",
+   "title": "IKEA KNUT: MARIEDAMM Esstisch um nur 79 € statt 399 € (-80 %)",
+   "link": "https://www.preisjaeger.at/deals/ikea-knut-mariedamm-esstisch-um-nur-79-eur-statt-399-eur-80-374665?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ikea-knut-mariedamm-esstisch-um-nur-79-eur-statt-399-eur-80-374665",
+   "price": "79€",
+   "currency": "€",
+   "merchant": "IKEA",
+   "image": "https://static.preisjaeger.at/threads/raw/M4rMI/374665_1/re/150x150/qt/55/374665_1.jpg",
+   "category": "Home & Living",
+   "source": "Preisjaeger",
+   "country": "Austria",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 79.0,
+   "was_price": 399.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-19T17:36:56+00:00",
+   "snippet": "79€ - IKEA Bei IKEA gibt es im Rahmen der KNUT-Aktion aktuell einen richtig guten Preis für den MARIEDAMM Esstisch. Details: Modell: MARIEDAMM Maße: 180 × 100 cm Farbe: Schwarz marmoriert Matte, wasserabweisende und fing",
+   "currency_code": "EUR",
+   "saving": 320.0,
+   "saving_eur": 320.0,
+   "first_seen": "2026-12-19T17:39:51.696039+00:00",
    "alerted": false
   },
   {
@@ -1144,7 +1172,7 @@
    "category": "Sport & Outdoor",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 132,
+   "temperature": 139,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -1332,7 +1360,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877",
    "title": "Tot 70% korting op dames, heren en kidskleding bij Sissy-Boy (o.a. trenchcoats en jacks)",
-   "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877",
    "price": "",
    "currency": "€",
    "merchant": "Sissy-Boy",
@@ -1340,7 +1368,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 103,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1349,8 +1377,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-18T14:30:00+00:00",
-   "snippet": "Sissy-Boy Bij Sissy-Boy loopt een flinke sale met ruim 1.300 artikelen voor dames, heren en kids, en ook items voor in huis van Homeland. Veel kleding is 40 tot 60% afgeprijsd en een deel zelfs 70%, zoals jassen, jacks, ",
+   "posted": "2026-12-19T17:36:46+00:00",
+   "snippet": "Sissy-Boy Bij Sissy-Boy loopt een flinke sale met ruim 1.300 artikelen voor dames, heren en kids, en ook items voor in huis van Homeland. Veel kleding is 40 tot...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
