@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:27:36.041841+00:00",
+ "updated": "2026-12-19T17:03:03.128824+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -497,7 +497,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 121,
+   "temperature": 128,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -1144,7 +1144,7 @@
    "category": "Sport & Outdoor",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 118,
+   "temperature": 132,
    "discount": 80,
    "price_value": null,
    "was_price": null,
