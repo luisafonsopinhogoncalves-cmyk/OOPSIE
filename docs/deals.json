@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:59:50.425257+00:00",
+ "updated": "2026-12-20T10:32:36.840881+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -162,7 +162,7 @@
    "category": "Home & Living",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 145,
+   "temperature": 142,
    "discount": 80,
    "price_value": 79.0,
    "was_price": 399.0,
@@ -741,6 +741,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-froset-fatolj-hos-ikea-22944",
+   "title": "70% rabatt på FRÖSET fåtölj hos IKEA",
+   "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-froset-fatolj-hos-ikea-22944?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-rabatt-pa-froset-fatolj-hos-ikea-22944",
+   "price": "299kr",
+   "currency": "kr",
+   "merchant": "IKEA",
+   "image": "https://static.pepperdeals.se/threads/raw/IVPAS/22944_1/re/150x150/qt/55/22944_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 299.0,
+   "was_price": 996.67,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-20T10:28:44+00:00",
+   "snippet": "299kr - IKEA IKEA har sänkt priset på fåtöljen FRÖSET i vitlaserad ekfaner från 995kr till 299kr, vilket är cirka 70% rabatt. Den har en lätt svängd sits och en avskalad design i ljus träton. Ett bra pris om man behöver ",
+   "currency_code": "SEK",
+   "saving": 697.67,
+   "saving_eur": 61.83,
+   "first_seen": "2026-12-20T10:32:36.840881+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepper.pl/promocje/psn-mass-effect-edycja-legendarna-cala-trylogia-sheparda-na-ps4-90-1417644",
    "title": "[PSN] Mass Effect Edycja legendarna – cała trylogia Sheparda na PS4 -90%",
    "link": "https://www.pepper.pl/promocje/psn-mass-effect-edycja-legendarna-cala-trylogia-sheparda-na-ps4-90-1417644?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=psn-mass-effect-edycja-legendarna-cala-trylogia-sheparda-na-ps4-90-1417644",
@@ -1088,7 +1116,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 113,
+   "temperature": 119,
    "discount": 72,
    "price_value": 17.09,
    "was_price": 61.04,
@@ -1276,7 +1304,7 @@
   },
   {
    "id": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
-   "title": "Komplett • JulRea Upp till 75% Rabatt på Elektronik, Gaming Prylar! (Tips i deal)",
+   "title": "Komplett - Upp till 75% Rabatt på Elektronik, Gaming Prylar! (Tips i deal)",
    "link": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
    "price": "",
    "currency": "kr",
