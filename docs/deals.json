@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:10:46.834179+00:00",
+ "updated": "2026-12-20T15:47:00.055945+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -78,7 +78,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 105,
+   "temperature": 113,
    "discount": 90,
    "price_value": 1.19,
    "was_price": 1199.9,
@@ -162,7 +162,7 @@
    "category": "Home & Living",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 171,
+   "temperature": 185,
    "discount": 80,
    "price_value": 79.0,
    "was_price": 399.0,
@@ -274,7 +274,7 @@
    "category": "High-Tech",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 143,
+   "temperature": 164,
    "discount": 82,
    "price_value": 41.82,
    "was_price": 232.33,
@@ -1165,7 +1165,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061",
    "title": "Leen Bakker – 70% korting op alle kerstartikelen vanaf 21 december (20 december 50%) – alleen in de winkel",
-   "link": "https://nl.pepper.com/aanbiedingen/50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061",
+   "link": "https://nl.pepper.com/aanbiedingen/50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061",
    "price": "",
    "currency": "€",
    "merchant": "Leen Bakker",
@@ -1173,7 +1173,7 @@
    "category": "Home & Living",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 102,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1182,8 +1182,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-20T12:36:26+00:00",
-   "snippet": "Leen Bakker Vanaf maandag 21 december krijg je bij Leen Bakker 70% korting op alle kerstartikelen. De nieuwe folder noemt een vanafprijs van €1,19. Alleen in de winkel en op=op. Bedankt voor de tip, xdaffy! Op zondag 20 ",
+   "posted": "2026-12-20T15:37:56+00:00",
+   "snippet": "Leen Bakker Vanaf maandag 21 december krijg je bij Leen Bakker 70% korting op alle kerstartikelen. De nieuwe folder noemt een vanafprijs van €1,19. Alleen in de winkel e...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1229,7 +1229,7 @@
    "category": "Hogar, vivienda y oficina",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 380,
+   "temperature": 381,
    "discount": 88,
    "price_value": null,
    "was_price": null,
@@ -1237,7 +1237,7 @@
    "watchlist": false,
    "reasons": [
     "88% off",
-    "380° hot"
+    "381° hot"
    ],
    "posted": "2026-12-20T13:43:30+00:00",
    "snippet": "Amazon ¡Nueva entrega #45 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -88% hasta el -50%! Guía rápida de comp...",
@@ -2258,34 +2258,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/ordinateur-portable-alienware-18-area-51-intel-ultra-9-275hx-rtx-5080-gddr7-18-25k-qhd-300hz-vendeur-tiers-3488104",
-   "title": "PC portable 18\" Alienware 18 Area-51 - Ultra 9 275HX, RTX 5080 GDDR7, 2,5K QHD+ 300Hz (vendeur Tiers)",
-   "link": "https://www.dealabs.com/bons-plans/ordinateur-portable-alienware-18-area-51-intel-ultra-9-275hx-rtx-5080-gddr7-18-25k-qhd-300hz-vendeur-tiers-3488104?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ordinateur-portable-alienware-18-area-51-intel-ultra-9-275hx-rtx-5080-gddr7-18-25k-qhd-300hz-vendeur-tiers-3488104",
-   "price": "1 735,14€",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/OkJBq/3488104_1/re/150x150/qt/55/3488104_1.jpg",
-   "category": "High-Tech",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 116,
-   "discount": null,
-   "price_value": 1735.14,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"erreur de prix\""
-   ],
-   "posted": "2026-12-17T15:06:45+00:00",
-   "snippet": "1 735,14€ - Amazon Ça ressemble à une erreur de prix mais je le poste quand même... Expédié et vendu par Icoza (vendeur Tiers) mais là protection Amazon est toujours l...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-17T15:18:17.634266+00:00",
-   "alerted": false
   }
  ]
 }
