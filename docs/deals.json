@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:23:41.166441+00:00",
+ "updated": "2026-12-20T23:08:15.224017+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1060,7 +1060,7 @@
    "category": "Home & Living",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 272,
+   "temperature": 291,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1919,34 +1919,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-18T06:07:15.615384+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/steampc-banishers-ghosts-of-new-eden-complete-edition-5067969",
-   "title": "[Steam/PC] Banishers: Ghosts of New Eden - Complete Edition",
-   "link": "https://www.hotukdeals.com/deals/steampc-banishers-ghosts-of-new-eden-complete-edition-5067969?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=steampc-banishers-ghosts-of-new-eden-complete-edition-5067969",
-   "price": "£3.77",
-   "currency": "£",
-   "merchant": "Steam",
-   "image": "https://images.hotukdeals.com/threads/raw/3tSZj/5067969_1/re/150x150/qt/55/5067969_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 130,
-   "discount": null,
-   "price_value": 3.77,
-   "was_price": null,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"price error\""
-   ],
-   "posted": "2026-12-17T22:42:31+00:00",
-   "snippet": "£3.77 - Steam Double stacked discount on base game + some minor DLC (might be a price error?): Defend yourself from the supernatural and slash bac...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-17T23:00:03.725900+00:00",
    "alerted": false
   }
  ]
