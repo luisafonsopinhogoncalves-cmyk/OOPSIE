@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:06:08.976467+00:00",
+ "updated": "2026-12-20T01:53:55.889302+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -301,7 +301,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 241,
+   "temperature": 242,
    "discount": 77,
    "price_value": 191.0,
    "was_price": 830.43,
@@ -1074,6 +1074,34 @@
    "saving": 224.91,
    "saving_eur": 50.47,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
+   "title": "Komplett • JulRea Upp till 75% Rabatt på Elektronik, Gaming Prylar! (Tips i deal)",
+   "link": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Komplett",
+   "image": "https://static.pepperdeals.se/threads/raw/63T60/22931_1/re/150x150/qt/55/22931_1.jpg",
+   "category": "Elektronik",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-20T01:14:59+00:00",
+   "snippet": "Komplett Komplett har laddat upp sin kampanjsida Julrea med nedsatta priser inom TV & bild, gamingtillbehör, kök & kaffe, städ & personvård samt vitvaror. Med upp till 75% Rabatt! Wilfa Volo Automatisk espressomaskin Nu ",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-20T01:53:55.889302+00:00",
    "alerted": false
   },
   {
