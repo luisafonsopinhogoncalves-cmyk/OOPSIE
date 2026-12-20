@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:00:52.195599+00:00",
+ "updated": "2026-12-20T07:56:22.637708+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -125,7 +125,7 @@
   {
    "id": "https://www.preisjaeger.at/deals/ikea-knut-mariedamm-esstisch-um-nur-79-eur-statt-399-eur-80-374665",
    "title": "IKEA KNUT: MARIEDAMM Esstisch um nur 79 € statt 399 € (-80 %)",
-   "link": "https://www.preisjaeger.at/deals/ikea-knut-mariedamm-esstisch-um-nur-79-eur-statt-399-eur-80-374665?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ikea-knut-mariedamm-esstisch-um-nur-79-eur-statt-399-eur-80-374665",
+   "link": "https://www.preisjaeger.at/deals/ikea-knut-mariedamm-esstisch-um-nur-79-eur-statt-399-eur-80-374665?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ikea-knut-mariedamm-esstisch-um-nur-79-eur-statt-399-eur-80-374665",
    "price": "79€",
    "currency": "€",
    "merchant": "IKEA",
@@ -133,7 +133,7 @@
    "category": "Home & Living",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": null,
+   "temperature": 122,
    "discount": 80,
    "price_value": 79.0,
    "was_price": 399.0,
@@ -142,8 +142,8 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-19T17:36:56+00:00",
-   "snippet": "79€ - IKEA Bei IKEA gibt es im Rahmen der KNUT-Aktion aktuell einen richtig guten Preis für den MARIEDAMM Esstisch. Details: Modell: MARIEDAMM Maße: 180 × 100 cm Farbe: Schwarz marmoriert Matte, wasserabweisende und fing",
+   "posted": "2026-12-20T07:00:38+00:00",
+   "snippet": "79€ - IKEA Bei IKEA gibt es im Rahmen der KNUT-Aktion aktuell einen richtig guten Preis für den MARIEDAMM Esstisch. Details: Model...",
    "currency_code": "EUR",
    "saving": 320.0,
    "saving_eur": 320.0,
@@ -301,14 +301,15 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 297,
+   "temperature": 319,
    "discount": 77,
    "price_value": 191.0,
    "was_price": 830.43,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "77% off"
+    "77% off",
+    "319° hot"
    ],
    "posted": "2026-12-19T23:13:59+00:00",
    "snippet": "191zł - BestSecret Klasyczny, jednorzędowy płaszcz męski z domieszką wełny duńskiej marki Selected Homme , model Jamie w kolorze szarym...",
@@ -357,7 +358,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 101,
+   "temperature": 103,
    "discount": 85,
    "price_value": 17.69,
    "was_price": 117.93,
@@ -824,34 +825,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepper.pl/promocje/epic-games-dead-space-pc-2699-zl-zamiast-26990-zl-90-do-7-stycznia-1416988",
-   "title": "[Epic Games] Dead Space (PC) 26,99 zł zamiast 269,90 zł | -90% do 7 stycznia",
-   "link": "https://www.pepper.pl/promocje/epic-games-dead-space-pc-2699-zl-zamiast-26990-zl-90-do-7-stycznia-1416988?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=epic-games-dead-space-pc-2699-zl-zamiast-26990-zl-90-do-7-stycznia-1416988",
-   "price": "26,99zł",
-   "currency": "zł",
-   "merchant": "Epic Games",
-   "image": "https://static.pepper.pl/threads/raw/a6IQQ/1416988_1/re/150x150/qt/55/1416988_1.jpg",
-   "category": "Gaming",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 90,
-   "price_value": 26.99,
-   "was_price": 269.9,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-17T07:03:25+00:00",
-   "snippet": "26,99zł - Epic Games Remake kultowego horroru Dead Space na PC za 26,99 zł w Epic Games Store, przeceniony o 90% z 269,90 zł. Promocja trwa do 7 stycznia 2027. Gra z polskimi napisami, aktywacja i pobranie przez Epic Gam",
-   "currency_code": "PLN",
-   "saving": 242.91,
-   "saving_eur": 54.36,
-   "first_seen": "2026-12-17T07:51:38.772937+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.mydealz.de/deals/steam-mass-effect-legendary-edition-fur-599eur-90-ea-konto-notig-2897915",
    "title": "[Steam] Mass Effect Legendary Edition für 5,99€ (EA-Konto nötig)",
    "link": "https://www.mydealz.de/deals/steam-mass-effect-legendary-edition-fur-599eur-90-ea-konto-notig-2897915?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-mass-effect-legendary-edition-fur-599eur-90-ea-konto-notig-2897915",
@@ -1074,6 +1047,34 @@
    "saving": 224.91,
    "saving_eur": 50.47,
    "first_seen": "2026-12-17T18:55:44.285717+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.preispirat.ch/?p=797569",
+   "title": "85 % Rabatt auf Audible Premium pro Monat + 13.93 Franken Audible Guthaben",
+   "link": "https://www.preispirat.ch/85-rabatt-auf-audible-premium-pro-monat-13-93-franken-audible-guthaben/",
+   "price": "",
+   "currency": "CHF",
+   "merchant": "",
+   "image": "https://www.preispirat.ch/wp-content/uploads/2026/12/audible-icon.png",
+   "category": "Bücher, eBooks und Filme",
+   "source": "Preispirat",
+   "country": "Switzerland",
+   "temperature": null,
+   "discount": 85,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-20T07:18:30+00:00",
+   "snippet": "Geniesse Audible Premium jetzt mit 85 % Rabatt pro Monat! Entdecke eine riesige Auswahl an Hörbüchern, Podcasts und exklusiven Audio-Inhalten und lass dich jederzeit und überall inspirieren und unterhalten. Sichere dir d",
+   "currency_code": "CHF",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-20T07:56:22.637708+00:00",
    "alerted": false
   },
   {
@@ -1453,7 +1454,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 136,
+   "temperature": 137,
    "discount": 70,
    "price_value": null,
    "was_price": null,
