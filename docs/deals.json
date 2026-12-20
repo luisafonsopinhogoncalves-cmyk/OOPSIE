@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:51:00.760498+00:00",
+ "updated": "2026-12-20T21:37:35.518362+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -162,7 +162,7 @@
    "category": "Home & Living",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 229,
+   "temperature": 243,
    "discount": 80,
    "price_value": 79.0,
    "was_price": 399.0,
@@ -374,34 +374,6 @@
    "saving": 100.24,
    "saving_eur": 119.84,
    "first_seen": "2026-12-19T15:46:08.608078+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/x-universe-soundtrack-collection-pc-steam-lote-flac-y-mp3-por-1267eur-90-sobre-12987eur-2121332",
-   "title": "X Universe - Soundtrack Collection (PC Steam, Lote FLAC y MP3) por 12,67€ (-90% sobre 129,87€)",
-   "link": "https://www.chollometro.com/ofertas/x-universe-soundtrack-collection-pc-steam-lote-flac-y-mp3-por-1267eur-90-sobre-12987eur-2121332?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=x-universe-soundtrack-collection-pc-steam-lote-flac-y-mp3-por-1267eur-90-sobre-12987eur-2121332",
-   "price": "12,67€",
-   "currency": "€",
-   "merchant": "Steam",
-   "image": "https://static.chollometro.com/threads/raw/xCc9C/2121332_1/re/150x150/qt/55/2121332_1.jpg",
-   "category": "Gaming",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 90,
-   "price_value": 12.67,
-   "was_price": 126.7,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-17T20:51:52+00:00",
-   "snippet": "12,67€ - Steam Oferta en tienda oficial Steam para PC (activación directa en tu cuenta, sin clave externa): el lote digital X Universe - Soundtrack Collection baja hasta los 12,67€ frente a su valor habitual conjunto de ",
-   "currency_code": "EUR",
-   "saving": 114.03,
-   "saving_eur": 114.03,
-   "first_seen": "2026-12-17T21:06:29.147596+00:00",
    "alerted": false
   },
   {
@@ -1088,7 +1060,7 @@
    "category": "Home & Living",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 224,
+   "temperature": 258,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1975,34 +1947,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-17T23:00:03.725900+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/rebajas-de-invierno-steam-macro-recopilacion-con-las-200-mejores-ofertas-elden-ring-baldurs-gate-3-rdr2-cyberpunk-hasta-90-2121296",
-   "title": "Rebajas de Invierno Steam: MACRO recopilación con las 200 mejores ofertas (ELDEN RING, Baldur's Gate 3, RDR2, Cyberpunk...) hasta -90%",
-   "link": "https://www.chollometro.com/ofertas/rebajas-de-invierno-steam-macro-recopilacion-con-las-200-mejores-ofertas-elden-ring-baldurs-gate-3-rdr2-cyberpunk-hasta-90-2121296?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=rebajas-de-invierno-steam-macro-recopilacion-con-las-200-mejores-ofertas-elden-ring-baldurs-gate-3-rdr2-cyberpunk-hasta-90-2121296",
-   "price": "",
-   "currency": "€",
-   "merchant": "Steam",
-   "image": "https://static.chollometro.com/threads/raw/IsLVn/2121296_1/re/150x150/qt/55/2121296_1.jpg",
-   "category": "Gaming",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-18T00:29:25+00:00",
-   "snippet": "Steam Las Rebajas de Invierno de Steam ya están en marcha y duran hasta el 4 de enero de 2027 a las 19:00 . Me he pasado por las más vendidas en oferta y he filtrado las 200 que más merecen la pena: juegos con buenas val",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-17T21:06:29.147596+00:00",
    "alerted": false
   }
  ]
