@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:40:32.074805+00:00",
+ "updated": "2026-12-20T00:02:54.892813+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -92,6 +92,34 @@
    "saving": 422.91,
    "saving_eur": 422.91,
    "first_seen": "2026-12-19T12:43:37.145823+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/ps20-bonus-on-ps80-spend-at-red-letter-days-first-2500-opt-ins-5069726",
+   "title": "£20 Bonus on £80+ Spend at Red Letter Days - First 2,500 Opt Ins",
+   "link": "https://www.hotukdeals.com/deals/ps20-bonus-on-ps80-spend-at-red-letter-days-first-2500-opt-ins-5069726?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps20-bonus-on-ps80-spend-at-red-letter-days-first-2500-opt-ins-5069726",
+   "price": "£80",
+   "currency": "£",
+   "merchant": "Quidco",
+   "image": "https://www.hotukdeals.com/assets/img/default-deal_ce491.svg",
+   "category": "Services & Contracts",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 80.0,
+   "was_price": 400.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-20T00:00:12+00:00",
+   "snippet": "£80 - Quidco Christmas Gifting - Up to 80% Off. Find The Perfect Gift For Less Today, plus get a £20 Bonus when you opt in and spend £80 or more. Available for the first 2,500 opt ins. Ends 20/12/2026 at 23:59. Bonuses a",
+   "currency_code": "GBP",
+   "saving": 320.0,
+   "saving_eur": 382.56,
+   "first_seen": "2026-12-20T00:02:54.892813+00:00",
    "alerted": false
   },
   {
@@ -273,7 +301,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 227,
+   "temperature": 235,
    "discount": 77,
    "price_value": 191.0,
    "was_price": 830.43,
@@ -497,7 +525,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 166,
+   "temperature": 167,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -1397,7 +1425,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 123,
+   "temperature": 126,
    "discount": 70,
    "price_value": null,
    "was_price": null,
