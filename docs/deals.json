@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:02:33.053009+00:00",
+ "updated": "2026-12-20T07:00:52.195599+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -301,7 +301,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 280,
+   "temperature": 297,
    "discount": 77,
    "price_value": 191.0,
    "was_price": 830.43,
@@ -349,7 +349,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/assassins-creed-valhalla-complete-edition-ps5-ps4-ps-price-5069444",
    "title": "Assassin's Creed Valhalla - Complete Edition – PS5 & PS4 (PS+ Price)",
-   "link": "https://www.hotukdeals.com/deals/assassins-creed-valhalla-complete-edition-ps5-ps4-ps-price-5069444?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=assassins-creed-valhalla-complete-edition-ps5-ps4-ps-price-5069444",
+   "link": "https://www.hotukdeals.com/deals/assassins-creed-valhalla-complete-edition-ps5-ps4-ps-price-5069444?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=assassins-creed-valhalla-complete-edition-ps5-ps4-ps-price-5069444",
    "price": "£17.69",
    "currency": "£",
    "merchant": "Playstation Store",
@@ -357,7 +357,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 101,
    "discount": 85,
    "price_value": 17.69,
    "was_price": 117.93,
@@ -366,8 +366,8 @@
    "reasons": [
     "85% off"
    ],
-   "posted": "2026-12-19T15:21:22+00:00",
-   "snippet": "£17.69 - Playstation Store Lowest PS Store price ever (-85%) The last time it went down to this price was in 22 Dec 2025. There's a possibility this offer may be available for people without PS+ after 20/12/2026 for a sh",
+   "posted": "2026-12-20T06:57:38+00:00",
+   "snippet": "£17.69 - Playstation Store Lowest PS Store price ever (-85%) The last time it went down to this price was in 22 Dec 2025. There's a possibility this offer may be available f...",
    "currency_code": "GBP",
    "saving": 100.24,
    "saving_eur": 119.84,
@@ -525,7 +525,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 174,
+   "temperature": 187,
    "discount": 89,
    "price_value": 11.09,
    "was_price": 100.96,
@@ -1453,7 +1453,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 126,
+   "temperature": 136,
    "discount": 70,
    "price_value": null,
    "was_price": null,
