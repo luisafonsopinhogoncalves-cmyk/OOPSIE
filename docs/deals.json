@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:32:36.840881+00:00",
+ "updated": "2026-12-20T11:11:37.826634+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -2368,34 +2368,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-17T13:42:07.243680+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/recopilacion-fila-y-reebok-en-prive-by-zalando-sudaderas-pantalones-chaquetas-y-zapatillas-hasta-79-2120633",
-   "title": "Recopilación Fila y Reebok en Privé by Zalando: sudaderas, pantalones, chaquetas y zapatillas (hasta -79 %)",
-   "link": "https://www.chollometro.com/ofertas/recopilacion-fila-y-reebok-en-prive-by-zalando-sudaderas-pantalones-chaquetas-y-zapatillas-hasta-79-2120633?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=recopilacion-fila-y-reebok-en-prive-by-zalando-sudaderas-pantalones-chaquetas-y-zapatillas-hasta-79-2120633",
-   "price": "",
-   "currency": "€",
-   "merchant": "Privé by Zalando",
-   "image": "https://static.chollometro.com/threads/raw/ZV1eX/2120633_1/re/150x150/qt/55/2120633_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 79,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "79% off"
-   ],
-   "posted": "2026-12-17T11:05:19+00:00",
-   "snippet": "Privé by Zalando Campaña de Fila y Reebok en Privé by Zalando con ropa y calzado deportivo, ordenada del artículo más barato al más caro. Cada enlace lleva a la ficha del producto; para comprar hay que iniciar sesión en ",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-17T11:09:55.215912+00:00",
    "alerted": false
   }
  ]
