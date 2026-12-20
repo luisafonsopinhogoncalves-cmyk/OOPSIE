@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:28:14.170138+00:00",
+ "updated": "2026-12-20T06:02:33.053009+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -301,7 +301,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 268,
+   "temperature": 280,
    "discount": 77,
    "price_value": 191.0,
    "was_price": 830.43,
@@ -2198,34 +2198,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-17T09:30:31.096114+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/des-25eur-dachats-80-deconomies-sur-toute-la-lessive-ariel-toute-la-lessive-liquide-dash-et-tout-ladoucissant-liquide-lenor-3487752",
-   "title": "[Dès 25€ d’achats] 80% d'économies sur la lessive liquide & pods Ariel, la lessive liquide Dash & tout l'adoucissant liquide Lenor",
-   "link": "https://www.dealabs.com/bons-plans/des-25eur-dachats-80-deconomies-sur-toute-la-lessive-ariel-toute-la-lessive-liquide-dash-et-tout-ladoucissant-liquide-lenor-3487752?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=des-25eur-dachats-80-deconomies-sur-toute-la-lessive-ariel-toute-la-lessive-liquide-dash-et-tout-ladoucissant-liquide-lenor-3487752",
-   "price": "",
-   "currency": "€",
-   "merchant": "Carrefour",
-   "image": "https://static-pepper.dealabs.com/threads/raw/48OeC/3487752_1/re/150x150/qt/55/3487752_1.jpg",
-   "category": "Famille & Enfants",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 206,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-17T07:04:09+00:00",
-   "snippet": "Carrefour Encore du -80% (cheeky) Offre disponible du 26 décembre au 18 janvier <a href=\"https://www.carrefour.fr/catalogue/carrefour/hypermarche-5...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-17T05:57:13.061557+00:00",
    "alerted": false
   }
  ]
