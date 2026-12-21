@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:15:56.485670+00:00",
+ "updated": "2026-12-21T17:13:05.691008+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -835,7 +835,7 @@
    "category": "Gaming",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 209,
+   "temperature": 252,
    "discount": 90,
    "price_value": 31.9,
    "was_price": 319.0,
@@ -939,7 +939,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854",
    "title": "Dying Light 2 Stay Human: Reloaded Edition (PS4/PS5)",
-   "link": "https://www.hotukdeals.com/deals/dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854",
+   "link": "https://www.hotukdeals.com/deals/dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854",
    "price": "£5.49",
    "currency": "£",
    "merchant": "Playstation Store",
@@ -947,7 +947,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 105,
    "discount": 90,
    "price_value": 5.49,
    "was_price": 54.9,
@@ -956,11 +956,11 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-12-21T13:07:48+00:00",
-   "snippet": "£5.49 - Playstation Store Dying Light 2 Stay Human: Reloaded Edition is down to £5.49 on the PlayStation Store for PS4 and PS5 — that's 90% off the usual £54.99, and well below the £10.99 lowest price shown for the last ",
+   "posted": "2026-12-21T16:34:33+00:00",
+   "snippet": "£5.49 - Playstation Store Dying Light 2 Stay Human: Reloaded Edition is down to £5.49 on the PlayStation Store for PS4 and PS5 — that's 90% off the usual £54.99, and well below the £1...",
    "currency_code": "GBP",
    "saving": 49.41,
-   "saving_eur": 59.07,
+   "saving_eur": 59.0,
    "first_seen": "2026-12-21T13:37:20.390938+00:00",
    "alerted": false
   },
@@ -1106,34 +1106,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.mydealz.de/deals/steam-mass-effect-legendary-edition-fur-599eur-90-ea-konto-notig-2897915",
-   "title": "[Steam] Mass Effect Legendary Edition für 5,99€ (EA-Konto nötig)",
-   "link": "https://www.mydealz.de/deals/steam-mass-effect-legendary-edition-fur-599eur-90-ea-konto-notig-2897915?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-mass-effect-legendary-edition-fur-599eur-90-ea-konto-notig-2897915",
-   "price": "5,99€",
-   "currency": "€",
-   "merchant": "Steam",
-   "image": "https://static.mydealz.de/threads/raw/n36qA/2897915_1/re/150x150/qt/55/2897915_1.jpg",
-   "category": "Gaming",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 90,
-   "price_value": 5.99,
-   "was_price": 59.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-18T16:21:26+00:00",
-   "snippet": "5,99€ - Steam Die Mass Effect Legendary Edition gibt es bei Steam aktuell für 5,99€ statt 59,99€ (-90%). PC-Version direkt bei Steam. Achtung: Ein EA-Konto ist erforderlich. Die Aktion endet am 4. Januar 2027.",
-   "currency_code": "EUR",
-   "saving": 54.0,
-   "saving_eur": 54.0,
-   "first_seen": "2026-12-18T16:29:05.819189+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/boohoo-winter-edit-40-70-off-extra-10-off-with-code-extra-cardigan-ps1080-puffer-jacket-ps18-more-at-boohoo-5070804",
    "title": "Boohoo Winter Edit 40-70% Off + Extra 10% Off With Code EXTRA - Cardigan £10.80 / Puffer Jacket £18 & More",
    "link": "https://www.hotukdeals.com/deals/boohoo-winter-edit-40-70-off-extra-10-off-with-code-extra-cardigan-ps1080-puffer-jacket-ps18-more-at-boohoo-5070804?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=boohoo-winter-edit-40-70-off-extra-10-off-with-code-extra-cardigan-ps1080-puffer-jacket-ps18-more-at-boohoo-5070804",
@@ -1243,6 +1215,34 @@
    "saving": 233.0,
    "saving_eur": 52.5,
    "first_seen": "2026-12-19T15:46:08.608078+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/gents-upp-till-70-rabatt-pa-parfym-rakning-och-hudvard-23036",
+   "title": "Gents - Upp till 70% rabatt på parfym, rakning och hudvård",
+   "link": "https://www.pepperdeals.se/deals/gents-upp-till-70-rabatt-pa-parfym-rakning-och-hudvard-23036?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gents-upp-till-70-rabatt-pa-parfym-rakning-och-hudvard-23036",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Gents",
+   "image": "https://static.pepperdeals.se/threads/raw/Uw4z3/23036_1/re/150x150/qt/55/23036_1.jpg",
+   "category": "Hälsa & Skönhet",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-21T16:23:13+00:00",
+   "snippet": "Gents Hos Gents hittar du just nu upp till 70% rabatt på över 100 utvalda produkter! Bland erbjudandena finns parfymer, parfymprover, rakset, rakhyvlar, hudvårdsprodukter och tillbehör från varumärken som Benjamin Barber",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-21T17:13:05.691008+00:00",
    "alerted": false
   },
   {
