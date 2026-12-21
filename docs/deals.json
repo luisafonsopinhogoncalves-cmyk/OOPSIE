@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:52:17.838749+00:00",
+ "updated": "2026-12-21T09:50:34.914713+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -13,15 +13,15 @@
   {
    "id": "https://www.hotukdeals.com/deals/silent-hill-2-remake-pc-steam-key-5070470",
    "title": "SILENT HILL 2 Remake (PC / Steam Key)",
-   "link": "https://www.hotukdeals.com/deals/silent-hill-2-remake-pc-steam-key-5070470?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=silent-hill-2-remake-pc-steam-key-5070470",
+   "link": "https://www.hotukdeals.com/deals/silent-hill-2-remake-pc-steam-key-5070470?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=silent-hill-2-remake-pc-steam-key-5070470",
    "price": "£13.99",
    "currency": "£",
    "merchant": "Loaded",
-   "image": "https://images.hotukdeals.com/threads/raw/YEig9/5070470_1/re/150x150/qt/55/5070470_1.jpg",
+   "image": "https://images.hotukdeals.com/threads/raw/h3f5Z/5070470_1/re/150x150/qt/55/5070470_1.jpg",
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 147,
    "discount": 77,
    "price_value": 13.99,
    "was_price": 5999.77,
@@ -30,8 +30,8 @@
    "reasons": [
     "77% off"
    ],
-   "posted": "2026-12-21T01:52:58+00:00",
-   "snippet": "£13.99 - Loaded £13.99, was £59.99, 77% OFF Having received a letter from his deceased wife, James heads to where they shared so many memories, in the hope of seeing her one more time: Silent Hill. There, by the lake, he",
+   "posted": "2026-12-21T09:03:41+00:00",
+   "snippet": "£13.99 - Loaded £13.99, was £59.99, 77% OFF Having received a letter from his deceased wife, James heads to where they shared so many m...",
    "currency_code": "GBP",
    "saving": 5985.78,
    "saving_eur": 7155.92,
@@ -218,7 +218,7 @@
    "category": "Home & Living",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 281,
+   "temperature": 294,
    "discount": 80,
    "price_value": 79.0,
    "was_price": 399.0,
@@ -289,6 +289,34 @@
    "saving": 190.51,
    "saving_eur": 190.51,
    "first_seen": "2026-12-19T15:46:08.608078+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/selection-de-375-jeux-xbox-one-series-xs-en-promotion-ex-hogwarts-legacy-champions-de-quidditch-deluxe-a-999eur-dematerialise-3490489",
+   "title": "Sélection de 375 Jeux Xbox One & Series X|S en promotion - Ex : Pack Hogwarts Legacy & Champions de Quidditch Deluxe (Dématérialisé)",
+   "link": "https://www.dealabs.com/bons-plans/selection-de-375-jeux-xbox-one-series-xs-en-promotion-ex-hogwarts-legacy-champions-de-quidditch-deluxe-a-999eur-dematerialise-3490489?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=selection-de-375-jeux-xbox-one-series-xs-en-promotion-ex-hogwarts-legacy-champions-de-quidditch-deluxe-a-999eur-dematerialise-3490489",
+   "price": "9,99€",
+   "currency": "€",
+   "merchant": "Xbox Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/0nBeN/3490489_1/re/150x150/qt/55/3490489_1.jpg",
+   "category": "Consoles & Jeux vidéo",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 95,
+   "price_value": 9.99,
+   "was_price": 199.8,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "95% off"
+   ],
+   "posted": "2026-12-21T09:23:01+00:00",
+   "snippet": "9,99€ - Xbox Store Les soldes de fin d'année du Xbox Store se terminent le 7 janvier 2027 à 10h59 , sauf date indiquée sur la ligne. Plus de 4 000 références sont en baisse : j'en ai retenu 375 , en privilégiant les jeux",
+   "currency_code": "EUR",
+   "saving": 189.81,
+   "saving_eur": 189.81,
+   "first_seen": "2026-12-21T09:50:34.914713+00:00",
    "alerted": false
   },
   {
@@ -433,6 +461,34 @@
    "alerted": true
   },
   {
+   "id": "https://www.pepperdeals.se/deals/outletdeal-pa-ellos-home-balie-taklampa-70-rabatt-22999",
+   "title": "Outletdeal på Ellos Home Balie taklampa – 70% rabatt",
+   "link": "https://www.pepperdeals.se/deals/outletdeal-pa-ellos-home-balie-taklampa-70-rabatt-22999?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=outletdeal-pa-ellos-home-balie-taklampa-70-rabatt-22999",
+   "price": "480kr",
+   "currency": "kr",
+   "merchant": "ellos",
+   "image": "https://static.pepperdeals.se/threads/raw/uxQgi/22999_1/re/150x150/qt/55/22999_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 480.0,
+   "was_price": 1600.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-21T09:45:16+00:00",
+   "snippet": "480kr - ellos Hittade den svarta taklampan Balie från Ellos Home i deras outlet. Den kostar nu 480kr i stället för 1 599kr, vilket är ungefär 70% rabatt. Skärmen är handgjord i färgad rotting och är 56cm i diameter. Lamp",
+   "currency_code": "SEK",
+   "saving": 1120.0,
+   "saving_eur": 99.26,
+   "first_seen": "2026-12-21T09:50:34.914713+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-paslakanset-constance-hos-ellos-22899",
    "title": "70% rabatt på påslakanset Constance hos Ellos",
    "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-paslakanset-constance-hos-ellos-22899?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-rabatt-pa-paslakanset-constance-hos-ellos-22899",
@@ -514,6 +570,34 @@
    "saving": 89.87,
    "saving_eur": 89.87,
    "first_seen": "2026-12-19T10:58:34.939644+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-dematerialise-sur-playstation-store-3490479",
+   "title": "Ni no Kuni II: Revenant Kingdom The Prince's Edition sur PS4 (Dématérialisé)",
+   "link": "https://www.dealabs.com/bons-plans/ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-dematerialise-sur-playstation-store-3490479?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-dematerialise-sur-playstation-store-3490479",
+   "price": "6,29€",
+   "currency": "€",
+   "merchant": "PlayStation Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/YfX1Y/3490479_1/re/150x150/qt/55/3490479_1.jpg",
+   "category": "Consoles & Jeux vidéo",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 93,
+   "price_value": 6.29,
+   "was_price": 89.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "93% off"
+   ],
+   "posted": "2026-12-21T09:12:55+00:00",
+   "snippet": "6,29€ - PlayStation Store Pour 6,29 € au lieu de 89,99 € (-93 %), l'édition Prince de Ni no Kuni II est en promotion sur le PlayStation Store en version numérique PS4, jusqu'au 9 janvier 2027 à 00h59. Cette édition réuni",
+   "currency_code": "EUR",
+   "saving": 83.7,
+   "saving_eur": 83.7,
+   "first_seen": "2026-12-21T09:50:34.914713+00:00",
    "alerted": false
   },
   {
@@ -654,6 +738,34 @@
    "saving": 70.0,
    "saving_eur": 70.0,
    "first_seen": "2026-12-19T20:32:09.734100+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/pack-2-sartenes-bergner-20-y-24-cm-antiadherentes-77-en-showroomprive-2125458",
+   "title": "Pack 2 sartenes Bergner 20 y 24 cm antiadherentes -77% en Showroomprivé",
+   "link": "https://www.chollometro.com/ofertas/pack-2-sartenes-bergner-20-y-24-cm-antiadherentes-77-en-showroomprive-2125458?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pack-2-sartenes-bergner-20-y-24-cm-antiadherentes-77-en-showroomprive-2125458",
+   "price": "19,90€",
+   "currency": "€",
+   "merchant": "Showroomprivé",
+   "image": "https://static.chollometro.com/threads/raw/nFjzK/2125458_1/re/150x150/qt/55/2125458_1.jpg",
+   "category": "Hogar, vivienda y oficina",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 77,
+   "price_value": 19.9,
+   "was_price": 86.52,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-21T09:49:15+00:00",
+   "snippet": "19,90€ - Showroomprivé Pack de 2 sartenes Bergner de 20 y 24 cm con revestimiento antiadherente, a 19,90 € frente a su PVP recomendado de 85 € en Showroomprivé (-76,6%). Envío 6,95 €, así que el total queda en 26,85 €. V",
+   "currency_code": "EUR",
+   "saving": 66.62,
+   "saving_eur": 66.62,
+   "first_seen": "2026-12-21T09:50:34.914713+00:00",
    "alerted": false
   },
   {
@@ -823,6 +935,34 @@
    "saving": 56.0,
    "saving_eur": 56.0,
    "first_seen": "2026-12-20T09:16:25.860841+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.dealabs.com/bons-plans/jeu-pc-hogwarts-legacy-lheritage-de-poudlard-dematerialise-steam-soldes-dhiver-a-599-eur-au-lieu-de-5999-eur-90-3490464",
+   "title": "Hogwarts Legacy sur PC (Dématérialisé - Steam)",
+   "link": "https://www.dealabs.com/bons-plans/jeu-pc-hogwarts-legacy-lheritage-de-poudlard-dematerialise-steam-soldes-dhiver-a-599-eur-au-lieu-de-5999-eur-90-3490464?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=jeu-pc-hogwarts-legacy-lheritage-de-poudlard-dematerialise-steam-soldes-dhiver-a-599-eur-au-lieu-de-5999-eur-90-3490464",
+   "price": "5,04€",
+   "currency": "€",
+   "merchant": "Green Man Gaming",
+   "image": "https://static-pepper.dealabs.com/threads/raw/0b2il/3490464_1/re/150x150/qt/55/3490464_1.jpg",
+   "category": "Consoles & Jeux vidéo",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": null,
+   "discount": 92,
+   "price_value": 5.04,
+   "was_price": 59.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "92% off"
+   ],
+   "posted": "2026-12-21T08:56:51+00:00",
+   "snippet": "5,04€ - Green Man Gaming Dans le cadre de l'opération Holiday Sale 2026 sur Green Man Gaming, le jeu PC Hogwarts Legacy (édition Standard, clé d'activation Steam , sorti le 10/02/2023) est affiché à 5,04 € au lieu de 59,",
+   "currency_code": "EUR",
+   "saving": 54.95,
+   "saving_eur": 54.95,
+   "first_seen": "2026-12-21T09:50:34.914713+00:00",
    "alerted": false
   },
   {
