@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:31:48.276877+00:00",
+ "updated": "2026-12-21T22:20:49.857936+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -659,7 +659,7 @@
   {
    "id": "https://www.mydealz.de/deals/xbox-dead-space-digital-deluxe-edition-fur-xbox-series-xs-90-rabatt-2898815",
    "title": "[Xbox] Dead Space Digital Deluxe Edition für Xbox Series X|S – 90% Rabatt",
-   "link": "https://www.mydealz.de/deals/xbox-dead-space-digital-deluxe-edition-fur-xbox-series-xs-90-rabatt-2898815?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=xbox-dead-space-digital-deluxe-edition-fur-xbox-series-xs-90-rabatt-2898815",
+   "link": "https://www.mydealz.de/deals/xbox-dead-space-digital-deluxe-edition-fur-xbox-series-xs-90-rabatt-2898815?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=xbox-dead-space-digital-deluxe-edition-fur-xbox-series-xs-90-rabatt-2898815",
    "price": "8,99€",
    "currency": "€",
    "merchant": "Xbox",
@@ -667,7 +667,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 124,
    "discount": 90,
    "price_value": 8.99,
    "was_price": 89.99,
@@ -676,8 +676,8 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-12-20T09:03:58+00:00",
-   "snippet": "8,99€ - Xbox Im Xbox Store gibt es die Digital Deluxe Edition des Dead-Space-Remakes für Xbox Series X|S gerade für 8,99 € statt 89,99 € – also 90% günstiger. Die Deluxe Edition enthält neben dem Hauptspiel drei Deluxe-A",
+   "posted": "2026-12-21T22:01:38+00:00",
+   "snippet": "8,99€ - Xbox Im Xbox Store gibt es die Digital Deluxe Edition des Dead-Space-Remakes für Xbox Series X|S gerade für 8,99 € statt 89,99 € – also 90% günstiger. Die Deluxe ...",
    "currency_code": "EUR",
    "saving": 81.0,
    "saving_eur": 81.0,
@@ -1163,7 +1163,7 @@
   },
   {
    "id": "https://www.mydealz.de/deals/amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777",
-   "title": "[Amazon / PC] Battlefield 6 – Standard Edition (EA-App-Key) für 17,49 € statt 69,99 € (-75 %)",
+   "title": "[Amazon / PC] Battlefield 6 – Standard Edition (EA-App-Key)",
    "link": "https://www.mydealz.de/deals/amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777",
    "price": "17,49€",
    "currency": "€",
@@ -1172,7 +1172,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 102,
+   "temperature": 140,
    "discount": 75,
    "price_value": 17.49,
    "was_price": 69.99,
@@ -1453,7 +1453,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 335,
+   "temperature": 381,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1461,7 +1461,7 @@
    "watchlist": false,
    "reasons": [
     "75% off",
-    "335° hot"
+    "381° hot"
    ],
    "posted": "2026-12-21T17:53:09+00:00",
    "snippet": "Asics outlet De ASICS Outlet heeft een wintersale met ruim 400 artikelen, en bijna allemaal zijn ze 40% of meer afgeprijsd. Bij de sneakers zitten een paar modellen die e...",
