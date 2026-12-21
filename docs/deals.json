@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:50:34.914713+00:00",
+ "updated": "2026-12-21T10:45:34.743684+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -462,7 +462,7 @@
   },
   {
    "id": "https://www.pepperdeals.se/deals/outletdeal-pa-ellos-home-balie-taklampa-70-rabatt-22999",
-   "title": "Outletdeal på Ellos Home Balie taklampa – 70% rabatt",
+   "title": "Ellos Home Balie taklampa – 70% rabatt",
    "link": "https://www.pepperdeals.se/deals/outletdeal-pa-ellos-home-balie-taklampa-70-rabatt-22999?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=outletdeal-pa-ellos-home-balie-taklampa-70-rabatt-22999",
    "price": "480kr",
    "currency": "kr",
@@ -598,6 +598,34 @@
    "saving": 83.7,
    "saving_eur": 83.7,
    "first_seen": "2026-12-21T09:50:34.914713+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/american-eagle-sale-up-to-70-off-jeans-ps23-was-ps77-leggings-ps15-was-ps48-hoodie-ps21-was-ps67-ps10-delivery-free-ps85-at-american-eagle-5070739",
+   "title": "Sale Up To 70% Off - E.g. Jeans £23, Leggings £15, Hoodie £21",
+   "link": "https://www.hotukdeals.com/deals/american-eagle-sale-up-to-70-off-jeans-ps23-was-ps77-leggings-ps15-was-ps48-hoodie-ps21-was-ps67-ps10-delivery-free-ps85-at-american-eagle-5070739?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=american-eagle-sale-up-to-70-off-jeans-ps23-was-ps77-leggings-ps15-was-ps48-hoodie-ps21-was-ps67-ps10-delivery-free-ps85-at-american-eagle-5070739",
+   "price": "£9",
+   "currency": "£",
+   "merchant": "American Eagle",
+   "image": "https://images.hotukdeals.com/threads/raw/kgVV6/5070739_1/re/150x150/qt/55/5070739_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 9.0,
+   "was_price": 77.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-21T10:32:39+00:00",
+   "snippet": "£9 - American Eagle American Eagle UK sale is now live with up to 70% off men's and women's jeans, hoodies, leggings and tees, prices from £9. Delivery £10 or free over £85, returns £2.99 within 14 days. Popular sizes ma",
+   "currency_code": "GBP",
+   "saving": 68.0,
+   "saving_eur": 81.29,
+   "first_seen": "2026-12-21T10:45:34.743684+00:00",
    "alerted": false
   },
   {
@@ -1159,6 +1187,34 @@
    "saving": 233.0,
    "saving_eur": 52.5,
    "first_seen": "2026-12-19T15:46:08.608078+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/sammelthread-thalia-romane-sale-angebote-update-21122026-2899447",
+   "title": "[Sammelthread] Thalia (Romane) Sale-Angebote [Update 21.12.2026]",
+   "link": "https://www.mydealz.de/deals/sammelthread-thalia-romane-sale-angebote-update-21122026-2899447?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-thalia-romane-sale-angebote-update-21122026-2899447",
+   "price": "",
+   "currency": "€",
+   "merchant": "Thalia",
+   "image": "https://static.mydealz.de/threads/raw/2sDKe/2899447_1/re/150x150/qt/55/2899447_1.jpg",
+   "category": "Kultur & Freizeit",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 77,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-21T10:19:32+00:00",
+   "snippet": "Thalia Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 21.12.2026 - 10:⁠31 Uhr Aktuell laufen im Thalia.de Sale wieder starke Roman-Angebote mit bis zu -77% Rabat",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-21T10:45:34.743684+00:00",
    "alerted": false
   },
   {
@@ -2089,90 +2145,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-18T10:55:53.395166+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/consoles-et-accessoires-a-30-3488644",
-   "title": "[Carte de fidélité] 30% offerts en bons d'achat sur les consoles et leurs accessoires - Andrézieux-Bouthéon (42)",
-   "link": "https://www.dealabs.com/bons-plans/consoles-et-accessoires-a-30-3488644?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=consoles-et-accessoires-a-30-3488644",
-   "price": "",
-   "currency": "€",
-   "merchant": "E.Leclerc",
-   "image": "https://static-pepper.dealabs.com/threads/raw/pshI1/3488644_1/re/150x150/qt/55/3488644_1.jpg",
-   "category": "Consoles & Jeux vidéo",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-18T09:47:50+00:00",
-   "snippet": "E.Leclerc ✨ C’EST DÉJÀ NOËL DÈS DEMAIN DANS VOTRE E.LECLERC ANDRÉZIEUX ! Les fêtes approchent à grands pas… et pour vous aider à préparer Noël, on vous a réservé une avalanche de belles offres ! ❤️ Jouets, gourmandises, ",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-18T10:12:34.990556+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/tot-69-korting-op-dames-en-herenkleding-in-de-we-fashion-sale-oa-truien-overshirts-en-van-gils-432876",
-   "title": "Tot 70% korting op dames en herenkleding in de WE Fashion sale (o.a. truien, overshirts en Van Gils)",
-   "link": "https://nl.pepper.com/aanbiedingen/tot-69-korting-op-dames-en-herenkleding-in-de-we-fashion-sale-oa-truien-overshirts-en-van-gils-432876?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tot-69-korting-op-dames-en-herenkleding-in-de-we-fashion-sale-oa-truien-overshirts-en-van-gils-432876",
-   "price": "",
-   "currency": "€",
-   "merchant": "WE Fashion",
-   "image": "https://static.pepper.com/threads/raw/IqV89/432876_1/re/150x150/qt/55/432876_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 148,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-18T22:52:37+00:00",
-   "snippet": "WE Fashion Bij WE Fashion loopt de sale met ruim 1.600 artikelen voor dames en heren, en de kortingen lopen op tot 69%. Je vindt er o.a. truien, overshirts, overhemden,...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-18T10:12:34.990556+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/70-korting-op-alles-bij-karwei-beverwijk-432884",
-   "title": "[lokaal] 70% korting op alles bij Karwei Beverwijk",
-   "link": "https://nl.pepper.com/aanbiedingen/70-korting-op-alles-bij-karwei-beverwijk-432884?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=70-korting-op-alles-bij-karwei-beverwijk-432884",
-   "price": "",
-   "currency": "€",
-   "merchant": "Karwei",
-   "image": "https://static.pepper.com/threads/raw/qlnSY/432884_1/re/150x150/qt/55/432884_1.jpg",
-   "category": "Tuin & Doe-het-zelf",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 169,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-18T14:27:05+00:00",
-   "snippet": "Karwei Per direct ingegaan: 70% op alles bij de lokale Karwei in Beverwijk. Zolang de voorraad strekt zijn ze nog open.",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-18T10:12:34.990556+00:00",
    "alerted": false
   }
  ]
