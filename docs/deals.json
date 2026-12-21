@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:28:46.798061+00:00",
+ "updated": "2026-12-21T20:11:32.094766+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -611,7 +611,7 @@
    "category": "Consoles & Jeux vidéo",
    "source": "Dealabs",
    "country": "France",
-   "temperature": 121,
+   "temperature": 132,
    "discount": 93,
    "price_value": 6.29,
    "was_price": 89.99,
@@ -1134,6 +1134,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepper.pl/promocje/garnier-woda-micelarna-400-ml-maseczki-na-twarz-i-kremy-opakowanie-2-372-euro-blad-cenowy-1419906",
+   "title": "GARNIER Woda micelarna 400 Ml maseczki na twarz i kremy (opakowanie 2) 3,72 euro błąd cenowy?",
+   "link": "https://www.pepper.pl/promocje/garnier-woda-micelarna-400-ml-maseczki-na-twarz-i-kremy-opakowanie-2-372-euro-blad-cenowy-1419906?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=garnier-woda-micelarna-400-ml-maseczki-na-twarz-i-kremy-opakowanie-2-372-euro-blad-cenowy-1419906",
+   "price": "16,42zł",
+   "currency": "zł",
+   "merchant": "Amazon.de",
+   "image": "https://static.pepper.pl/threads/raw/UauRI/1419906_1/re/150x150/qt/55/1419906_1.jpg",
+   "category": "Zdrowie i uroda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 93,
+   "price_value": 16.42,
+   "was_price": 250.0,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-21T19:22:51+00:00",
+   "snippet": "16,42zł - Amazon.de Zapozyczone z mydealz https://www.mydealz.de/deals/preisfehler-2x-400ml-garnier-mizellenwasser-gunstiger-als-eine-packung-2899755",
+   "currency_code": "PLN",
+   "saving": 233.58,
+   "saving_eur": 52.78,
+   "first_seen": "2026-12-21T20:11:32.094766+00:00",
+   "alerted": true
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872",
    "title": "Assassin's Creed Odyssey (Xbox One/Series X|S)",
    "link": "https://www.hotukdeals.com/deals/xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872",
@@ -1159,6 +1187,34 @@
    "saving": 43.96,
    "saving_eur": 52.55,
    "first_seen": "2026-12-20T09:16:25.860841+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777",
+   "title": "[Amazon / PC] Battlefield 6 – Standard Edition (EA-App-Key) für 17,49 € statt 69,99 € (-75 %)",
+   "link": "https://www.mydealz.de/deals/amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777",
+   "price": "17,49€",
+   "currency": "€",
+   "merchant": "Amazon",
+   "image": "https://static.mydealz.de/threads/raw/aiNlr/2899777_1/re/150x150/qt/55/2899777_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 17.49,
+   "was_price": 69.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-21T19:53:27+00:00",
+   "snippet": "17,49€ - Amazon [Amazon / PC] Battlefield 6 – Standard Edition (EA-App-Key) für 17,49 € statt 69,99 € (-75 %) 17,49 € 69,99 € −75 % Windows-PC | EA App Zum Amazon-Deal Dealbeschreibung Hallo zusammen, bei Amazon gibt es ",
+   "currency_code": "EUR",
+   "saving": 52.5,
+   "saving_eur": 52.5,
+   "first_seen": "2026-12-21T20:11:32.094766+00:00",
    "alerted": false
   },
   {
@@ -1397,7 +1453,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 215,
+   "temperature": 285,
    "discount": 75,
    "price_value": null,
    "was_price": null,
