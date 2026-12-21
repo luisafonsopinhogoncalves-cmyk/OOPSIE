@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:37:20.390938+00:00",
+ "updated": "2026-12-21T14:30:39.410376+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -2060,34 +2060,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-18T15:12:10.559475+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/steam-winter-sale-2026-vinterrean-ar-igang-med-upp-over-90-rabatt-22865",
-   "title": "Steam Winter Sale 2026 - Vinterrean är igång med upp över 90% rabatt",
-   "link": "https://www.pepperdeals.se/deals/steam-winter-sale-2026-vinterrean-ar-igang-med-upp-over-90-rabatt-22865?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-winter-sale-2026-vinterrean-ar-igang-med-upp-over-90-rabatt-22865",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Steam",
-   "image": "https://static.pepperdeals.se/threads/raw/sk1x3/22865_1/re/150x150/qt/55/22865_1.jpg",
-   "category": "Spel & Gaming",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-18T13:32:46+00:00",
-   "snippet": "Steam Nu har Steam dragit igång sin stora årliga vinterrea, Steam Winter Sale , med rabatter på över 90% på vissa spel! Som vanligt finns det gott om fynd inom de flesta spelgenrer, från stora AAA-titlar till mindre indi",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-18T14:20:06.210904+00:00",
    "alerted": false
   }
  ]
