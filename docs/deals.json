@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:38:18.907977+00:00",
+ "updated": "2026-12-21T19:28:46.798061+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -603,7 +603,7 @@
   {
    "id": "https://www.dealabs.com/bons-plans/ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-dematerialise-sur-playstation-store-3490479",
    "title": "Ni no Kuni II: Revenant Kingdom The Prince's Edition sur PS4 (Dématérialisé)",
-   "link": "https://www.dealabs.com/bons-plans/ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-dematerialise-sur-playstation-store-3490479?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-dematerialise-sur-playstation-store-3490479",
+   "link": "https://www.dealabs.com/bons-plans/ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-dematerialise-sur-playstation-store-3490479?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps4-ni-no-kuni-ii-revenant-kingdom-the-princes-edition-dematerialise-sur-playstation-store-3490479",
    "price": "6,29€",
    "currency": "€",
    "merchant": "PlayStation Store",
@@ -611,7 +611,7 @@
    "category": "Consoles & Jeux vidéo",
    "source": "Dealabs",
    "country": "France",
-   "temperature": null,
+   "temperature": 121,
    "discount": 93,
    "price_value": 6.29,
    "was_price": 89.99,
@@ -620,8 +620,8 @@
    "reasons": [
     "93% off"
    ],
-   "posted": "2026-12-21T09:12:55+00:00",
-   "snippet": "6,29€ - PlayStation Store Pour 6,29 € au lieu de 89,99 € (-93 %), l'édition Prince de Ni no Kuni II est en promotion sur le PlayStation Store en version numérique PS4, jusqu'au 9 janvier 2027 à 00h59. Cette édition réuni",
+   "posted": "2026-12-21T18:53:20+00:00",
+   "snippet": "6,29€ - PlayStation Store Pour 6,29 € au lieu de 89,99 € (-93 %), l'édition Prince de Ni no Kuni II est en promotion sur le PlayStation Store en version numérique PS4, jusqu'au 9 janv...",
    "currency_code": "EUR",
    "saving": 83.7,
    "saving_eur": 83.7,
@@ -1190,6 +1190,62 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/tot-75-korting-op-damesjassen-bij-mango-outlet-oa-parka-trenchcoat-en-wollen-jas-433181",
+   "title": "Tot 75% korting op damesjassen bij Mango Outlet (o.a. parka, trenchcoat en wollen jas)",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-75-korting-op-damesjassen-bij-mango-outlet-oa-parka-trenchcoat-en-wollen-jas-433181?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tot-75-korting-op-damesjassen-bij-mango-outlet-oa-parka-trenchcoat-en-wollen-jas-433181",
+   "price": "",
+   "currency": "€",
+   "merchant": "Mango Outlet",
+   "image": "https://static.pepper.com/threads/raw/Bel6D/433181_1/re/150x150/qt/55/433181_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-21T19:02:00+00:00",
+   "snippet": "Mango Outlet Bij Mango Outlet loopt nu de actie \"Laatste aankopen\" met tot 75% korting op jassen en jasjes voor dames. Je vindt er o.a. parka's, trenchcoats, wollen jassen, tweedjasjes en spijkerjassen. Verzending kost €",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-21T19:28:46.798061+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.preisjaeger.at/deals/70-auf-hasslichste-weihnachtspullis-374762",
+   "title": "-70% auf hässlichste Weihnachtspullis",
+   "link": "https://www.preisjaeger.at/deals/70-auf-hasslichste-weihnachtspullis-374762?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-auf-hasslichste-weihnachtspullis-374762",
+   "price": "",
+   "currency": "€",
+   "merchant": "EMP",
+   "image": "https://static.preisjaeger.at/threads/raw/3cUOj/374762_1/re/150x150/qt/55/374762_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "Preisjaeger",
+   "country": "Austria",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-21T19:10:52+00:00",
+   "snippet": "EMP Wer heuer bei der Weihnachtsfeier den hässlichsten Pulli tragen will, wird bei EMP fündig. Bestes Beispiel: Jesus, der mit Sonnenbrille und Schlapfen auf einem Rentier reitet. Aktuell laufen auf emp.at die X-Mas Deal",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-21T19:28:46.798061+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/tot-80-korting-15-extra-met-code-op-jassen-in-de-g-star-outlet-oa-expedition-pufferjas-clean-vodan-parka-en-rovic-parka-433180",
    "title": "Tot 80% korting + 15% extra met code op jassen in de G-Star Outlet (o.a. Expedition Pufferjas, Clean Vodan Parka en Rovic Parka)",
    "link": "https://nl.pepper.com/aanbiedingen/tot-80-korting-15-extra-met-code-op-jassen-in-de-g-star-outlet-oa-expedition-pufferjas-clean-vodan-parka-en-rovic-parka-433180?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tot-80-korting-15-extra-met-code-op-jassen-in-de-g-star-outlet-oa-expedition-pufferjas-clean-vodan-parka-en-rovic-parka-433180",
@@ -1341,7 +1397,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 156,
+   "temperature": 215,
    "discount": 75,
    "price_value": null,
    "was_price": null,
