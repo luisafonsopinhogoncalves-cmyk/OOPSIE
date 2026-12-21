@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:26:35.675620+00:00",
+ "updated": "2026-12-21T05:29:10.028661+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1050,6 +1050,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/sammelthread-gogcom-spiele-im-angebot-update-21122026-2899268",
+   "title": "[Sammelthread] GOG.com Spiele im Angebot [Update 21.12.2026]",
+   "link": "https://www.mydealz.de/deals/sammelthread-gogcom-spiele-im-angebot-update-21122026-2899268?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-gogcom-spiele-im-angebot-update-21122026-2899268",
+   "price": "",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static.mydealz.de/threads/raw/XIrbc/2899268_1/re/150x150/qt/55/2899268_1.jpg",
+   "category": "Gaming",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 94,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "94% off"
+   ],
+   "posted": "2026-12-21T05:15:09+00:00",
+   "snippet": "Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 21.12.2026 - 05:12 Uhr Aktuell laufen auf GOG.com wieder starke PC-Angebote mit bis zu -94% Rabatt (sortiert nach ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-21T05:29:10.028661+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
    "title": "Kappahl • JulRea Upp till 70% Rabatt! Fynda från 20kr",
    "link": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
@@ -1088,7 +1116,7 @@
    "category": "Home & Living",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 319,
+   "temperature": 332,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1096,7 +1124,7 @@
    "watchlist": false,
    "reasons": [
     "70% off",
-    "319° hot"
+    "332° hot"
    ],
    "posted": "2026-12-20T15:37:56+00:00",
    "snippet": "Leen Bakker Vanaf maandag 21 december krijg je bij Leen Bakker 70% korting op alle kerstartikelen. De nieuwe folder noemt een vanafprijs van €1,19. Alleen in de winkel e...",
