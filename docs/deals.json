@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:54:32.937091+00:00",
+ "updated": "2026-12-21T08:52:17.838749+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -685,6 +685,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.hotukdeals.com/deals/need-for-speed-heat-ps4ps5-ps599-at-playstation-store-90-off-ends-2112-5064655",
+   "title": "Need for Speed Heat (PS4/PS5)",
+   "link": "https://www.hotukdeals.com/deals/need-for-speed-heat-ps4ps5-ps599-at-playstation-store-90-off-ends-2112-5064655?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=need-for-speed-heat-ps4ps5-ps599-at-playstation-store-90-off-ends-2112-5064655",
+   "price": "£5.99",
+   "currency": "£",
+   "merchant": "Playstation Store",
+   "image": "https://images.hotukdeals.com/threads/raw/BGUVZ/5064655_1/re/150x150/qt/55/5064655_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 114,
+   "discount": 90,
+   "price_value": 5.99,
+   "was_price": 59.9,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-21T07:59:51+00:00",
+   "snippet": "£5.99 - Playstation Store 90% off in the PlayStation End of Year Discounts - £5.99 instead of £59.99, offer ends 21/12. Still one of the better modern NFS games: sanctioned races by d...",
+   "currency_code": "GBP",
+   "saving": 53.91,
+   "saving_eur": 64.45,
+   "first_seen": "2026-12-21T08:52:17.838749+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-froset-fatolj-hos-ikea-22944",
    "title": "70% rabatt på FRÖSET fåtölj hos IKEA",
    "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-froset-fatolj-hos-ikea-22944?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-rabatt-pa-froset-fatolj-hos-ikea-22944",
@@ -910,34 +938,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/soulcalibur-vi-steam-90-off-ps499-5067873",
-   "title": "SOULCALIBUR VI - Steam",
-   "link": "https://www.hotukdeals.com/deals/soulcalibur-vi-steam-90-off-ps499-5067873?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=soulcalibur-vi-steam-90-off-ps499-5067873",
-   "price": "£4.99",
-   "currency": "£",
-   "merchant": "Steam",
-   "image": "https://images.hotukdeals.com/threads/raw/v6QSw/5067873_1/re/150x150/qt/55/5067873_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 108,
-   "discount": 90,
-   "price_value": 4.99,
-   "was_price": 49.9,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-18T07:32:30+00:00",
-   "snippet": "£4.99 - Steam SOULCALIBUR VI is 90% off on STEAM - £4.99 Amazing fighting game. Bring more than your fists to the fight! Featuring all-new battle mechanics and...",
-   "currency_code": "GBP",
-   "saving": 44.91,
-   "saving_eur": 53.56,
-   "first_seen": "2026-12-18T08:17:51.326356+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872",
    "title": "Assassin's Creed Odyssey (Xbox One/Series X|S)",
    "link": "https://www.hotukdeals.com/deals/xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872",
@@ -1019,6 +1019,34 @@
    "saving": 233.0,
    "saving_eur": 52.5,
    "first_seen": "2026-12-19T15:46:08.608078+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/playstation-store-january-sale-now-live-up-to-75-off-6108-ps4ps5-games-dlc-add-ons-ends-8-jan-5070560",
+   "title": "January Sale - 6,108 PS4/PS5 Games, DLC & Add-ons",
+   "link": "https://www.hotukdeals.com/deals/playstation-store-january-sale-now-live-up-to-75-off-6108-ps4ps5-games-dlc-add-ons-ends-8-jan-5070560?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=playstation-store-january-sale-now-live-up-to-75-off-6108-ps4ps5-games-dlc-add-ons-ends-8-jan-5070560",
+   "price": "",
+   "currency": "£",
+   "merchant": "Playstation Store",
+   "image": "https://images.hotukdeals.com/threads/raw/YBXl0/5070560_1/re/150x150/qt/55/5070560_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 149,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-21T08:21:07+00:00",
+   "snippet": "Playstation Store The full PlayStation Store January Sale is now live in the UK, with up to 75% off. The sale page is showing 6,108 results across PS4 and PS5 games, editions,...",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-21T08:52:17.838749+00:00",
    "alerted": false
   },
   {
