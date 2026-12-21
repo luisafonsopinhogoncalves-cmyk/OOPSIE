@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:45:34.743684+00:00",
+ "updated": "2026-12-21T11:31:59.412756+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -320,34 +320,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703",
-   "title": "Menu Best Of Big Mac Secret Santa en Click-and-Collect - McDonald's Levallois Wilson (92)",
-   "link": "https://www.dealabs.com/bons-plans/menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=menu-best-of-big-mac-secret-santa-en-click-and-collect-3488703",
-   "price": "2,50€",
-   "currency": "€",
-   "merchant": "McDonald's",
-   "image": "https://static-pepper.dealabs.com/threads/raw/8LSlc/3488703_1/re/150x150/qt/55/3488703_1.jpg",
-   "category": "Services",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 140,
-   "discount": 98,
-   "price_value": 2.5,
-   "was_price": 165.24,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"erreur de prix\""
-   ],
-   "posted": "2026-12-19T12:30:10+00:00",
-   "snippet": "2,50€ - McDonald's Erreur de prix au McDo Levallois qui fait passer le Menu Best Of Secret Santa Big Mac à 2,50€ en Click-and-Collect. Deal essayé et validé hier soir ! Encore en ...",
-   "currency_code": "EUR",
-   "saving": 162.74,
-   "saving_eur": 162.74,
-   "first_seen": "2026-12-18T11:31:01.943856+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509",
    "title": "Płaszcz męski z wełną (50%) Selected Homme Jamie, szary – 191 zł (-77%) rozmiary L i XL",
    "link": "https://www.pepper.pl/promocje/plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509",
@@ -430,6 +402,34 @@
    "saving": 100.24,
    "saving_eur": 119.84,
    "first_seen": "2026-12-19T15:46:08.608078+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/bestsecret-super-savings-zb-lawrence-grey-merinowolle-pullover-fur-2199eur-timberland-6-inch-lace-up-waterproof-schuh-fur-112eur-2899496",
+   "title": "[BestSecret] Super Savings - z.B. Lawrence Grey Merinowolle Pullover für 21,99€ || Timberland 6 Inch Lace Up Waterproof Schuh für 112€",
+   "link": "https://www.mydealz.de/deals/bestsecret-super-savings-zb-lawrence-grey-merinowolle-pullover-fur-2199eur-timberland-6-inch-lace-up-waterproof-schuh-fur-112eur-2899496?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bestsecret-super-savings-zb-lawrence-grey-merinowolle-pullover-fur-2199eur-timberland-6-inch-lace-up-waterproof-schuh-fur-112eur-2899496",
+   "price": "26,99€",
+   "currency": "€",
+   "merchant": "Best Secret",
+   "image": "https://static.mydealz.de/threads/raw/m70qk/2899496_1/re/150x150/qt/55/2899496_1.jpg",
+   "category": "Fashion & Accessoires",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 80,
+   "price_value": 26.99,
+   "was_price": 134.95,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-21T10:44:26+00:00",
+   "snippet": "26,99€ - Best Secret Servus, bei Best Secret gibt es gerade \" Super Savings \" mit bis zu 80% Rabatt (laut BS). Dort findet man zum Beispiel den Lawrence Grey Pullover mit V-Neck aus 100% Merinowolle . Verfügbar ist der P",
+   "currency_code": "EUR",
+   "saving": 107.96,
+   "saving_eur": 107.96,
+   "first_seen": "2026-12-21T11:31:59.412756+00:00",
    "alerted": false
   },
   {
@@ -1187,6 +1187,34 @@
    "saving": 233.0,
    "saving_eur": 52.5,
    "first_seen": "2026-12-19T15:46:08.608078+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-kingdom-come-deliverance-ii-hos-steam-23013",
+   "title": "70% rabatt på Kingdom Come: Deliverance II hos Steam",
+   "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-kingdom-come-deliverance-ii-hos-steam-23013?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-rabatt-pa-kingdom-come-deliverance-ii-hos-steam-23013",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Steam",
+   "image": "https://static.pepperdeals.se/threads/raw/Ahgpy/23013_1/re/150x150/qt/55/23013_1.jpg",
+   "category": "Spel & Gaming",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-21T11:24:31+00:00",
+   "snippet": "Steam Steam har sänkt priset på Kingdom Come: Deliverance II till 17,99 euro från ordinarie 59,99 euro, alltså 70% rabatt. Det är ett berättelsedrivet actionrollspel för PC i en öppen värld i 1400-talets Centraleuropa, d",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-21T11:31:59.412756+00:00",
    "alerted": false
   },
   {
@@ -2060,91 +2088,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-18T12:18:39.628073+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/steam-bug-preisfehler-gratis-the-train-simulator-classic-beim-kostenlosen-kauf-von-the-holiday-express-dlc-2897751",
-   "title": "Steam Bug (Preisfehler) Gratis The Train Simulator Classic beim kostenlosen Kauf von The Holiday Express DLC",
-   "link": "https://www.mydealz.de/deals/steam-bug-preisfehler-gratis-the-train-simulator-classic-beim-kostenlosen-kauf-von-the-holiday-express-dlc-2897751?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=steam-bug-preisfehler-gratis-the-train-simulator-classic-beim-kostenlosen-kauf-von-the-holiday-express-dlc-2897751",
-   "price": "",
-   "currency": "€",
-   "merchant": "Steam",
-   "image": "https://static.mydealz.de/threads/raw/XOZSd/2897751_1/re/150x150/qt/55/2897751_1.jpg",
-   "category": "Gaming",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 1155,
-   "discount": null,
-   "price_value": null,
-   "was_price": null,
-   "score": 80,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\"",
-    "1155° hot"
-   ],
-   "posted": "2026-12-18T11:29:24+00:00",
-   "snippet": "Steam Eigentlich sollte es nur die DLC beim Kauf geben, jetzt ist auch das Spiel mit enthalten beim Kauf der The Holiday Express DLC (auch kostenlos). Einfac...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-18T11:31:01.943856+00:00",
-   "alerted": true
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/90-chez-gemo-a-apt-84400-3488689",
-   "title": "Liquidation Total Gemo 90% dès 2 Articles - Gemo Apt (84)",
-   "link": "https://www.dealabs.com/bons-plans/90-chez-gemo-a-apt-84400-3488689?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=90-chez-gemo-a-apt-84400-3488689",
-   "price": "",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static-pepper.dealabs.com/threads/raw/uiVcy/3488689_1/re/150x150/qt/55/3488689_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-18T10:53:22+00:00",
-   "snippet": "-90% sur les chaussures chez GEMO directement en caisse",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-18T10:55:53.395166+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/lokaal-70-korting-op-alles-bij-hubo-rotterdam-432893",
-   "title": "[Lokaal] 70% korting op alles bij Hubo Rotterdam",
-   "link": "https://nl.pepper.com/aanbiedingen/lokaal-70-korting-op-alles-bij-hubo-rotterdam-432893?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lokaal-70-korting-op-alles-bij-hubo-rotterdam-432893",
-   "price": "",
-   "currency": "€",
-   "merchant": "Hubo",
-   "image": "https://static.pepper.com/threads/raw/gUpMg/432893_1/re/150x150/qt/55/432893_1.jpg",
-   "category": "Tuin & Doe-het-zelf",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 126,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-18T18:21:07+00:00",
-   "snippet": "Hubo In verband met het stoppen van deze winkel vanaf nu 70% op het hele assortiment. Filiaal meidoornhof 7 in Rotterdam",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-18T10:55:53.395166+00:00",
    "alerted": false
   }
  ]
