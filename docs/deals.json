@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:11:32.094766+00:00",
+ "updated": "2026-12-21T20:54:09.250736+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -685,34 +685,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-deluxe-edition-digitale-sur-xbox-one-xbox-series-xs-et-pc-dematerialise-3489061",
-   "title": "Hogwarts Legacy : L'Héritage de Poudlard : Deluxe Edition digitale sur Xbox One, Xbox Series X|S et PC (Dématérialisé)",
-   "link": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-deluxe-edition-digitale-sur-xbox-one-xbox-series-xs-et-pc-dematerialise-3489061?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=hogwarts-legacy-lheritage-de-poudlard-deluxe-edition-digitale-sur-xbox-one-xbox-series-xs-et-pc-dematerialise-3489061",
-   "price": "8,49€",
-   "currency": "€",
-   "merchant": "Xbox Store",
-   "image": "https://static-pepper.dealabs.com/threads/raw/kFnXR/3489061_1/re/150x150/qt/55/3489061_1.jpg",
-   "category": "Consoles & Jeux vidéo",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 90,
-   "price_value": 8.49,
-   "was_price": 84.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-18T20:08:27+00:00",
-   "snippet": "8,49€ - Xbox Store Prix : 8,49 € au lieu de 84,99 € (-90 %) Offre valable jusqu'au 07/01/2027 Présentation par Xbox Store : Hogwarts Legacy : L'Héritage de Poudlard est un RPG d'action-aventure en monde ouvert qui se dér",
-   "currency_code": "EUR",
-   "saving": 76.5,
-   "saving_eur": 76.5,
-   "first_seen": "2026-12-18T20:47:58.451664+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.dealabs.com/bons-plans/machine-multi-boissons-automatique-bosch-tassimo-happy-tas103e-07-l-1-400-w-technologie-intellibrew-3489111",
    "title": "Machine multi-boissons automatique Bosch Tassimo Happy TAS103E - 0,7 L, 1 400 W, Technologie INTELLIBREW",
    "link": "https://www.dealabs.com/bons-plans/machine-multi-boissons-automatique-bosch-tassimo-happy-tas103e-07-l-1-400-w-technologie-intellibrew-3489111?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=machine-multi-boissons-automatique-bosch-tassimo-happy-tas103e-07-l-1-400-w-technologie-intellibrew-3489111",
@@ -1162,34 +1134,6 @@
    "alerted": true
   },
   {
-   "id": "https://www.hotukdeals.com/deals/xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872",
-   "title": "Assassin's Creed Odyssey (Xbox One/Series X|S)",
-   "link": "https://www.hotukdeals.com/deals/xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872",
-   "price": "£10.99",
-   "currency": "£",
-   "merchant": "Xbox",
-   "image": "https://images.hotukdeals.com/threads/raw/pAY6M/5069872_1/re/150x150/qt/55/5069872_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 10.99,
-   "was_price": 54.95,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-20T09:13:18+00:00",
-   "snippet": "£10.99 - Xbox Assassin's Creed Odyssey for Xbox One and Series X|S is £10.99 on the Xbox Store, 80% off the usual £54.99. It's the base game set in ancient Greece. Digital purchase with no delivery cost; the store says t",
-   "currency_code": "GBP",
-   "saving": 43.96,
-   "saving_eur": 52.55,
-   "first_seen": "2026-12-20T09:16:25.860841+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.mydealz.de/deals/amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777",
    "title": "[Amazon / PC] Battlefield 6 – Standard Edition (EA-App-Key) für 17,49 € statt 69,99 € (-75 %)",
    "link": "https://www.mydealz.de/deals/amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-pc-battlefield-6-standard-edition-ea-app-key-fur-1749-eur-statt-6999-eur-75-2899777",
@@ -1243,6 +1187,34 @@
    "saving": 233.0,
    "saving_eur": 52.5,
    "first_seen": "2026-12-19T15:46:08.608078+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872",
+   "title": "Assassin's Creed Odyssey (Xbox One/Series X|S)",
+   "link": "https://www.hotukdeals.com/deals/xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=xbox-assassins-creed-odyssey-xbox-oneseries-xs-80-off-5069872",
+   "price": "£10.99",
+   "currency": "£",
+   "merchant": "Xbox",
+   "image": "https://images.hotukdeals.com/threads/raw/pAY6M/5069872_1/re/150x150/qt/55/5069872_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 100,
+   "discount": 80,
+   "price_value": 10.99,
+   "was_price": 54.95,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-21T20:38:28+00:00",
+   "snippet": "£10.99 - Xbox Assassin's Creed Odyssey for Xbox One and Series X|S is £10.99 on the Xbox Store, 80% off the usual £54.99. It's the base game set in ancient Greece. Digital...",
+   "currency_code": "GBP",
+   "saving": 43.96,
+   "saving_eur": 52.49,
+   "first_seen": "2026-12-20T09:16:25.860841+00:00",
    "alerted": false
   },
   {
@@ -1453,14 +1425,15 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 285,
+   "temperature": 305,
    "discount": 75,
    "price_value": null,
    "was_price": null,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "75% off"
+    "75% off",
+    "305° hot"
    ],
    "posted": "2026-12-21T17:53:09+00:00",
    "snippet": "Asics outlet De ASICS Outlet heeft een wintersale met ruim 400 artikelen, en bijna allemaal zijn ze 40% of meer afgeprijsd. Bij de sneakers zitten een paar modellen die e...",
