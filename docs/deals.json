@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:54:53.067977+00:00",
+ "updated": "2026-12-21T18:38:18.907977+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -261,6 +261,34 @@
    "saving": 1139.05,
    "saving_eur": 256.64,
    "first_seen": "2026-12-20T13:21:06.046152+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/6x-loreal-paris-serum-tegen-haaruitval-voor-eur8-normaal-eur120-433226",
+   "title": "6x L'Oréal Paris serum tegen haaruitval voor €8 (normaal €120)",
+   "link": "https://nl.pepper.com/aanbiedingen/6x-loreal-paris-serum-tegen-haaruitval-voor-eur8-normaal-eur120-433226?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=6x-loreal-paris-serum-tegen-haaruitval-voor-eur8-normaal-eur120-433226",
+   "price": "€8",
+   "currency": "€",
+   "merchant": "Amazon.nl",
+   "image": "https://static.pepper.com/threads/raw/bsBAo/433226_1/re/150x150/qt/55/433226_1.jpg",
+   "category": "Beauty & Gezondheid",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 97,
+   "price_value": 8.0,
+   "was_price": 249.0,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"prijsfout\""
+   ],
+   "posted": "2026-12-21T16:34:30+00:00",
+   "snippet": "€8 - Amazon.nl Een flinke prijsfout of supergoede aanbieding op Amazon! Scoor nu een 6-pack van de L'Oréal Paris Elvive Fiber Booster voor slechts €8. Normaal gesproken betaal je zo'n €20 per flesje , wat neerkomt op €12",
+   "currency_code": "EUR",
+   "saving": 241.0,
+   "saving_eur": 241.0,
+   "first_seen": "2026-12-21T18:38:18.907977+00:00",
    "alerted": false
   },
   {
@@ -1134,34 +1162,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/winter-sale-pc-games-up-to-72-off-plus-free-bonus-game-or-coupon-5068774",
-   "title": "Winter Sale - PC Games Up To 72% Off - eg. Borderlands 4",
-   "link": "https://www.hotukdeals.com/deals/winter-sale-pc-games-up-to-72-off-plus-free-bonus-game-or-coupon-5068774?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=winter-sale-pc-games-up-to-72-off-plus-free-bonus-game-or-coupon-5068774",
-   "price": "£17.09",
-   "currency": "£",
-   "merchant": "Fanatical",
-   "image": "https://images.hotukdeals.com/threads/raw/GtXJw/5068774_1/re/150x150/qt/55/5068774_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 119,
-   "discount": 72,
-   "price_value": 17.09,
-   "was_price": 61.04,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "72% off"
-   ],
-   "posted": "2026-12-20T08:43:28+00:00",
-   "snippet": "£17.09 - Fanatical Fanatical's Winter Sale is live, with big drops on PC games and a free bonus game or coupon when you spend £15 or more on qualifying sale items (one bonus pe...",
-   "currency_code": "GBP",
-   "saving": 43.95,
-   "saving_eur": 52.54,
-   "first_seen": "2026-12-18T18:18:09.801935+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepper.pl/promocje/torba-rowerowa-sakwa-na-bagaznik-vaude-silkroad-m-7-l-lub-plus-16-l-brak-litrazu-w-opisie-2-kolory-85-zl-1418526",
    "title": "Torba rowerowa / sakwa na bagażnik Vaude Silkroad (M 7 l lub Plus 16 l — brak litrażu w opisie), 2 kolory – 85 zł",
    "link": "https://www.pepper.pl/promocje/torba-rowerowa-sakwa-na-bagaznik-vaude-silkroad-m-7-l-lub-plus-16-l-brak-litrazu-w-opisie-2-kolory-85-zl-1418526?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=torba-rowerowa-sakwa-na-bagaznik-vaude-silkroad-m-7-l-lub-plus-16-l-brak-litrazu-w-opisie-2-kolory-85-zl-1418526",
@@ -1190,6 +1190,34 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/tot-80-korting-15-extra-met-code-op-jassen-in-de-g-star-outlet-oa-expedition-pufferjas-clean-vodan-parka-en-rovic-parka-433180",
+   "title": "Tot 80% korting + 15% extra met code op jassen in de G-Star Outlet (o.a. Expedition Pufferjas, Clean Vodan Parka en Rovic Parka)",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-80-korting-15-extra-met-code-op-jassen-in-de-g-star-outlet-oa-expedition-pufferjas-clean-vodan-parka-en-rovic-parka-433180?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tot-80-korting-15-extra-met-code-op-jassen-in-de-g-star-outlet-oa-expedition-pufferjas-clean-vodan-parka-en-rovic-parka-433180",
+   "price": "",
+   "currency": "€",
+   "merchant": "G-Star Outlet",
+   "image": "https://static.pepper.com/threads/raw/HLoxH/433180_1/re/150x150/qt/55/433180_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-21T18:02:01+00:00",
+   "snippet": "G-Star Outlet In de Winter Clearance van de G-Star Outlet zijn jassen voor heren en dames tot 80% afgeprijsd. Je vindt er o.a. pufferjassen, parka's, gewatteerde jacks en bomberjacks. Met de code AFF15-PEPPEROUTLET26 kri",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-21T18:38:18.907977+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/25-eur-de-regalo-al-hacer-un-pedido-de-80-eur-utilizables-en-otro-de-60-eur-recopilatorio-para-aprovechar-promo-hasta-84-2125977",
    "title": "25 € de regalo al hacer un pedido de 80 €, utilizables en otro de 60 € - Recopilatorio para aprovechar promo (hasta -84%).",
    "link": "https://www.chollometro.com/ofertas/25-eur-de-regalo-al-hacer-un-pedido-de-80-eur-utilizables-en-otro-de-60-eur-recopilatorio-para-aprovechar-promo-hasta-84-2125977?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=25-eur-de-regalo-al-hacer-un-pedido-de-80-eur-utilizables-en-otro-de-60-eur-recopilatorio-para-aprovechar-promo-hasta-84-2125977",
@@ -1200,7 +1228,7 @@
    "category": "Salud y belleza",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 216,
+   "temperature": 241,
    "discount": 84,
    "price_value": null,
    "was_price": null,
@@ -1228,14 +1256,15 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 253,
+   "temperature": 342,
    "discount": 70,
    "price_value": null,
    "was_price": null,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "70% off"
+    "70% off",
+    "342° hot"
    ],
    "posted": "2026-12-21T17:33:00+00:00",
    "snippet": "Lidl Darmowa dostawa od 199 zł, poniżej tej kwoty od 7,99 zł. 30 dni na darmowy zwrot. Link do wszystkich produktów w pr...",
@@ -1312,7 +1341,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 114,
+   "temperature": 156,
    "discount": 75,
    "price_value": null,
    "was_price": null,
