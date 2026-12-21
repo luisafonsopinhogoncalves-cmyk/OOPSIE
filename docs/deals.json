@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:48:29.185501+00:00",
+ "updated": "2026-12-21T01:00:47.261838+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -374,34 +374,6 @@
    "saving": 100.24,
    "saving_eur": 119.84,
    "first_seen": "2026-12-19T15:46:08.608078+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/ps10-bonus-on-ps40-spend-at-groupon-first-2000-opt-ins-5068135",
-   "title": "£10 Bonus on £40+ Spend at Groupon - First 2,000 Opt Ins",
-   "link": "https://www.hotukdeals.com/deals/ps10-bonus-on-ps40-spend-at-groupon-first-2000-opt-ins-5068135?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps10-bonus-on-ps40-spend-at-groupon-first-2000-opt-ins-5068135",
-   "price": "£40",
-   "currency": "£",
-   "merchant": "Quidco",
-   "image": "https://images.hotukdeals.com/threads/raw/34vhz/5068135_1/re/150x150/qt/55/5068135_1.jpg",
-   "category": "Services & Contracts",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 40.0,
-   "was_price": 133.33,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-18T00:01:14+00:00",
-   "snippet": "£40 - Quidco Up to 70% Off on Your Favourite Memories, plus get a £10 Bonus when you opt in and make a purchase of £40 or more. Available for the first 2,000 opt ins. Ends 18/12/2026 at 23:59. Bonuses are paid once the q",
-   "currency_code": "GBP",
-   "saving": 93.33,
-   "saving_eur": 111.31,
-   "first_seen": "2026-12-18T00:09:44.993402+00:00",
    "alerted": false
   },
   {
@@ -1050,6 +1022,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
+   "title": "Kappahl • JulRea Upp till 70% Rabatt! Fynda från 20kr",
+   "link": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Kappahl",
+   "image": "https://static.pepperdeals.se/threads/raw/ZQoJc/22981_1/re/150x150/qt/55/22981_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-20T23:53:55+00:00",
+   "snippet": "Kappahl Röda priser gäller. Kan ej kombineras med andra rabatter eller erbjudanden. Priser och produkter kan variera online och i butiker.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-21T01:00:47.261838+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061",
    "title": "Leen Bakker – 70% korting op alle kerstartikelen vanaf 21 december (20 december 50%) – alleen in de winkel",
    "link": "https://nl.pepper.com/aanbiedingen/50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061",
@@ -1060,7 +1060,7 @@
    "category": "Home & Living",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 309,
+   "temperature": 303,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1068,7 +1068,7 @@
    "watchlist": false,
    "reasons": [
     "70% off",
-    "309° hot"
+    "303° hot"
    ],
    "posted": "2026-12-20T15:37:56+00:00",
    "snippet": "Leen Bakker Vanaf maandag 21 december krijg je bij Leen Bakker 70% korting op alle kerstartikelen. De nieuwe folder noemt een vanafprijs van €1,19. Alleen in de winkel e...",
