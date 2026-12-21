@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:00:47.261838+00:00",
+ "updated": "2026-12-21T02:18:13.184286+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,6 +10,34 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
+  {
+   "id": "https://www.hotukdeals.com/deals/silent-hill-2-remake-pc-steam-key-5070470",
+   "title": "SILENT HILL 2 Remake (PC / Steam Key)",
+   "link": "https://www.hotukdeals.com/deals/silent-hill-2-remake-pc-steam-key-5070470?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=silent-hill-2-remake-pc-steam-key-5070470",
+   "price": "£13.99",
+   "currency": "£",
+   "merchant": "Loaded",
+   "image": "https://images.hotukdeals.com/threads/raw/YEig9/5070470_1/re/150x150/qt/55/5070470_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 77,
+   "price_value": 13.99,
+   "was_price": 5999.77,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-21T01:52:58+00:00",
+   "snippet": "£13.99 - Loaded £13.99, was £59.99, 77% OFF Having received a letter from his deceased wife, James heads to where they shared so many memories, in the hope of seeing her one more time: Silent Hill. There, by the lake, he",
+   "currency_code": "GBP",
+   "saving": 5985.78,
+   "saving_eur": 7155.92,
+   "first_seen": "2026-12-21T02:18:13.184286+00:00",
+   "alerted": false
+  },
   {
    "id": "https://www.mydealz.de/deals/dell-p2422h-24-monitor-ips-fhd-pivot-funktion-99-srgb-usb-hub-4x-32-gen-1-hdmi-displayport-vga-vesa-100x100-refurbished-2848500",
    "title": "Dell P2422H 24\" Monitor - IPS, FHD, Pivot-Funktion - 99% sRGB USB-Hub 4x 3.2 Gen 1, HDMI, DisplayPort, VGA, Vesa 100x100 - refurbished",
