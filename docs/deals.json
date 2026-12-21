@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:21:26.066933+00:00",
+ "updated": "2026-12-21T16:15:56.485670+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -769,6 +769,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.hotukdeals.com/deals/battlefield-2042-xbox-one-xbox-series-xs-5071001",
+   "title": "Battlefield 2042 Xbox One / Xbox Series X|S",
+   "link": "https://www.hotukdeals.com/deals/battlefield-2042-xbox-one-xbox-series-xs-5071001?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=battlefield-2042-xbox-one-xbox-series-xs-5071001",
+   "price": "£2.99",
+   "currency": "£",
+   "merchant": "Xbox",
+   "image": "https://images.hotukdeals.com/threads/raw/ZOr40/5071001_1/re/150x150/qt/55/5071001_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 95,
+   "price_value": 2.99,
+   "was_price": 59.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "95% off"
+   ],
+   "posted": "2026-12-21T16:05:01+00:00",
+   "snippet": "£2.99 - Xbox Digital Xbox One standard edition of Battlefield 2042, playable on Xbox One and Xbox Series X|S, in the Xbox Countdown Sale. Price is £2.99, was £59.99, so 95% off. The Xbox store page says the sale ends in ",
+   "currency_code": "GBP",
+   "saving": 57.0,
+   "saving_eur": 68.07,
+   "first_seen": "2026-12-21T16:15:56.485670+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/pack-2-sartenes-bergner-20-y-24-cm-antiadherentes-77-en-showroomprive-2125458",
    "title": "Pack 2 sartenes Bergner 20 y 24 cm antiadherentes -77% en Showroomprivé",
    "link": "https://www.chollometro.com/ofertas/pack-2-sartenes-bergner-20-y-24-cm-antiadherentes-77-en-showroomprive-2125458?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pack-2-sartenes-bergner-20-y-24-cm-antiadherentes-77-en-showroomprive-2125458",
@@ -799,7 +827,7 @@
   {
    "id": "https://www.pepper.pl/promocje/playstation-store-dziedzictwo-hogwartu-hogwarts-legacy-ps5-za-3190-zl-zamiast-319-zl-90-do-9-stycznia-1419416",
    "title": "[PlayStation Store] Dziedzictwo Hogwartu (Hogwarts Legacy) PS5 za 31,90 zł zamiast 319 zł (-90%) do 9 stycznia",
-   "link": "https://www.pepper.pl/promocje/playstation-store-dziedzictwo-hogwartu-hogwarts-legacy-ps5-za-3190-zl-zamiast-319-zl-90-do-9-stycznia-1419416?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=playstation-store-dziedzictwo-hogwartu-hogwarts-legacy-ps5-za-3190-zl-zamiast-319-zl-90-do-9-stycznia-1419416",
+   "link": "https://www.pepper.pl/promocje/playstation-store-dziedzictwo-hogwartu-hogwarts-legacy-ps5-za-3190-zl-zamiast-319-zl-90-do-9-stycznia-1419416?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=playstation-store-dziedzictwo-hogwartu-hogwarts-legacy-ps5-za-3190-zl-zamiast-319-zl-90-do-9-stycznia-1419416",
    "price": "31,90zł",
    "currency": "zł",
    "merchant": "PlayStation Store",
@@ -807,7 +835,7 @@
    "category": "Gaming",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": null,
+   "temperature": 209,
    "discount": 90,
    "price_value": 31.9,
    "was_price": 319.0,
@@ -816,11 +844,11 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-12-21T07:42:44+00:00",
-   "snippet": "31,90zł - PlayStation Store Dziedzictwo Hogwartu w wersji na PS5 za 31,90 zł zamiast 319,00 zł, czyli -90%. To RPG akcji w otwartym świecie, w którym jako uczeń Hogwartu zwiedzasz zamek i jego okolice, uczysz się zaklęć,",
+   "posted": "2026-12-21T16:13:23+00:00",
+   "snippet": "31,90zł - PlayStation Store Dziedzictwo Hogwartu w wersji na PS5 za 31,90 zł zamiast 319,00 zł, czyli -90%. To RPG akcji w otwartym świecie, w którym jako uczeń Hogwartu zwiedzasz zamek...",
    "currency_code": "PLN",
    "saving": 287.1,
-   "saving_eur": 64.69,
+   "saving_eur": 64.88,
    "first_seen": "2026-12-21T07:54:32.937091+00:00",
    "alerted": false
   },
@@ -1215,6 +1243,34 @@
    "saving": 233.0,
    "saving_eur": 52.5,
    "first_seen": "2026-12-19T15:46:08.608078+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/asics-outlet-wintersale-tot-75-korting-op-schoenen-en-sportkleding-433221",
+   "title": "ASICS Outlet Wintersale: tot 75% korting op schoenen en sportkleding",
+   "link": "https://nl.pepper.com/aanbiedingen/asics-outlet-wintersale-tot-75-korting-op-schoenen-en-sportkleding-433221?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=asics-outlet-wintersale-tot-75-korting-op-schoenen-en-sportkleding-433221",
+   "price": "",
+   "currency": "€",
+   "merchant": "Asics outlet",
+   "image": "https://static.pepper.com/threads/raw/7ZGqA/433221_1/re/150x150/qt/55/433221_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-21T16:08:21+00:00",
+   "snippet": "Asics outlet De ASICS Outlet heeft een wintersale met ruim 400 artikelen, en bijna allemaal zijn ze 40% of meer afgeprijsd. Bij de sneakers zitten een paar modellen die elders duidelijk meer kosten: de GEL-KINETIC FLUENT",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-21T16:15:56.485670+00:00",
    "alerted": false
   },
   {
