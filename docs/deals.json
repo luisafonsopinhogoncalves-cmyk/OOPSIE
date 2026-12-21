@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:05:30.395812+00:00",
+ "updated": "2026-12-21T23:45:10.456201+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -667,7 +667,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 143,
+   "temperature": 145,
    "discount": 90,
    "price_value": 8.99,
    "was_price": 89.99,
@@ -1425,7 +1425,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 382,
+   "temperature": 387,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1433,7 +1433,7 @@
    "watchlist": false,
    "reasons": [
     "75% off",
-    "382° hot"
+    "387° hot"
    ],
    "posted": "2026-12-21T17:53:09+00:00",
    "snippet": "Asics outlet De ASICS Outlet heeft een wintersale met ruim 400 artikelen, en bijna allemaal zijn ze 40% of meer afgeprijsd. Bij de sneakers zitten een paar modellen die e...",
@@ -2202,34 +2202,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-19T06:37:09.025399+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammelthread-ps5-spiele-horrorsimulationarcaderatsel-genres-im-angebot-update-18122026-2898086",
-   "title": "[Sammelthread] PS5 Spiele (Horror/Simulation/Arcade/Rätsel Genres) im Angebot [Update 18.12.2026]",
-   "link": "https://www.mydealz.de/deals/sammelthread-ps5-spiele-horrorsimulationarcaderatsel-genres-im-angebot-update-18122026-2898086?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-ps5-spiele-horrorsimulationarcaderatsel-genres-im-angebot-update-18122026-2898086",
-   "price": "",
-   "currency": "€",
-   "merchant": "PlayStation",
-   "image": "https://static.mydealz.de/threads/raw/Qo9rw/2898086_1/re/150x150/qt/55/2898086_1.jpg",
-   "category": "Gaming",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-18T22:45:56+00:00",
-   "snippet": "PlayStation Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 18.12.2026 - 23:44 Uhr Aktuell laufen im PlayStation Store wieder starke Angebote für PS5 (inkl. Cross",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-18T23:14:02.213580+00:00",
    "alerted": false
   }
  ]
