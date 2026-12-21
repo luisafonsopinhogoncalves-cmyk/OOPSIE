@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:18:13.184286+00:00",
+ "updated": "2026-12-21T03:17:39.638451+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1088,7 +1088,7 @@
    "category": "Home & Living",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 303,
+   "temperature": 319,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1096,7 +1096,7 @@
    "watchlist": false,
    "reasons": [
     "70% off",
-    "303° hot"
+    "319° hot"
    ],
    "posted": "2026-12-20T15:37:56+00:00",
    "snippet": "Leen Bakker Vanaf maandag 21 december krijg je bij Leen Bakker 70% korting op alle kerstartikelen. De nieuwe folder noemt een vanafprijs van €1,19. Alleen in de winkel e...",
