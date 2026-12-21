@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:30:39.410376+00:00",
+ "updated": "2026-12-21T15:21:26.066933+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1445,7 +1445,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
    "title": "Kappahl • JulRea Upp till 70% Rabatt! Fynda från 20kr",
-   "link": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
+   "link": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
    "price": "",
    "currency": "kr",
    "merchant": "Kappahl",
@@ -1453,7 +1453,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 105,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1462,7 +1462,7 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-20T23:53:55+00:00",
+   "posted": "2026-12-21T15:18:45+00:00",
    "snippet": "Kappahl Röda priser gäller. Kan ej kombineras med andra rabatter eller erbjudanden. Priser och produkter kan variera online och i butiker.",
    "currency_code": "SEK",
    "saving": null,
@@ -1671,7 +1671,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
    "title": "Komplett - Upp till 75% Rabatt på Elektronik, Gaming Prylar! (Tips i deal)",
-   "link": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
+   "link": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
    "price": "",
    "currency": "kr",
    "merchant": "Komplett",
@@ -1679,7 +1679,7 @@
    "category": "Elektronik",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 104,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1688,8 +1688,8 @@
    "reasons": [
     "75% off"
    ],
-   "posted": "2026-12-20T01:14:59+00:00",
-   "snippet": "Komplett Komplett har laddat upp sin kampanjsida Julrea med nedsatta priser inom TV & bild, gamingtillbehör, kök & kaffe, städ & personvård samt vitvaror. Med upp till 75% Rabatt! Wilfa Volo Automatisk espressomaskin Nu ",
+   "posted": "2026-12-21T15:18:36+00:00",
+   "snippet": "Komplett Komplett har laddat upp sin kampanjsida Julrea med nedsatta priser inom TV & bild, gamingtillbehör, kök & kaffe, städ & personvård samt vitvaror. Me...",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
@@ -2032,34 +2032,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-18T22:44:32.878662+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877",
-   "title": "Tot 70% korting op dames, heren en kidskleding bij Sissy-Boy (o.a. trenchcoats en jacks)",
-   "link": "https://nl.pepper.com/aanbiedingen/tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tot-70-korting-op-dames-heren-en-kidskleding-bij-sissy-boy-oa-trenchcoats-en-jacks-432877",
-   "price": "",
-   "currency": "€",
-   "merchant": "Sissy-Boy",
-   "image": "https://static.pepper.com/threads/raw/pNFL5/432877_1/re/150x150/qt/55/432877_1.jpg",
-   "category": "Mode & Accessoires",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 137,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-19T17:36:46+00:00",
-   "snippet": "Sissy-Boy Bij Sissy-Boy loopt een flinke sale met ruim 1.300 artikelen voor dames, heren en kids, en ook items voor in huis van Homeland. Veel kleding is 40 tot...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-18T15:12:10.559475+00:00",
    "alerted": false
   }
  ]
