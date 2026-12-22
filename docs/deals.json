@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:18:09.871655+00:00",
+ "updated": "2026-12-22T22:06:55.385162+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -989,6 +989,34 @@
    "saving": 43.96,
    "saving_eur": 52.49,
    "first_seen": "2026-12-20T09:16:25.860841+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/wielka-wyprzedaz-w-dealz-1420549",
+   "title": "Wielka wyprzedaż @Dealz Kraków ul.Śliwiaka",
+   "link": "https://www.pepper.pl/promocje/wielka-wyprzedaz-w-dealz-1420549?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wielka-wyprzedaz-w-dealz-1420549",
+   "price": "",
+   "currency": "zł",
+   "merchant": "Dealz",
+   "image": "https://static.pepper.pl/threads/raw/aDtuB/1420549_1/re/150x150/qt/55/1420549_1.jpg",
+   "category": "Artykuły spożywcze",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-22T21:11:37+00:00",
+   "snippet": "Dealz Wielka wyprzedaż w Dealz produktów z krótką datą ważności (głównie do końca roku) Promocje -20% -50% -70%. Lokalizacja Kraków ul. Śliwiaka, nie wiem czy akcja ogólnopolska.",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-22T22:06:55.385162+00:00",
    "alerted": false
   },
   {
