@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:20:40.950028+00:00",
+ "updated": "2026-12-22T01:38:25.895217+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -36,6 +36,34 @@
    "saving": 5985.78,
    "saving_eur": 7155.92,
    "first_seen": "2026-12-21T02:18:13.184286+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ps4-ps5-5071281",
+   "title": "Red Dead Redemption 2 (PS4 / PS5)",
+   "link": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ps4-ps5-5071281?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=red-dead-redemption-2-ps4-ps5-5071281",
+   "price": "£14.99",
+   "currency": "£",
+   "merchant": "Playstation Store",
+   "image": "https://images.hotukdeals.com/threads/raw/5gj5y/5071281_1/re/150x150/qt/55/5071281_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 14.99,
+   "was_price": 5999.75,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-22T00:40:38+00:00",
+   "snippet": "£14.99 - Playstation Store £14.99, was £59.99, 75% off Includes Red Dead Redemption 2: Story Mode and Red Dead Online. Winner of over 175 Game of the Year Awards and recipient of over 250 perfect scores, Red Dead Redempt",
+   "currency_code": "GBP",
+   "saving": 5984.76,
+   "saving_eur": 7146.58,
+   "first_seen": "2026-12-22T01:38:25.895217+00:00",
    "alerted": false
   },
   {
@@ -667,7 +695,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 146,
+   "temperature": 147,
    "discount": 90,
    "price_value": 8.99,
    "was_price": 89.99,
