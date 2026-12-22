@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:57:10.077269+00:00",
+ "updated": "2026-12-22T20:39:07.508310+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -348,34 +348,6 @@
    "alerted": false
   },
   {
-   "id": "https://nl.pepper.com/aanbiedingen/anti-diefstal-staalkabelslot-eur1-prijsfout-433026",
-   "title": "Anti-diefstal staalkabelslot – €1 Prijsfout?",
-   "link": "https://nl.pepper.com/aanbiedingen/anti-diefstal-staalkabelslot-eur1-prijsfout-433026?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=anti-diefstal-staalkabelslot-eur1-prijsfout-433026",
-   "price": "€1",
-   "currency": "€",
-   "merchant": "Bol",
-   "image": "https://static.pepper.com/threads/raw/jMLXP/433026_1/re/150x150/qt/55/433026_1.jpg",
-   "category": "Sport & Outdoor",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 164,
-   "discount": 99,
-   "price_value": 1.0,
-   "was_price": 100.98,
-   "score": 70,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"prijsfout\""
-   ],
-   "posted": "2026-12-19T20:31:50+00:00",
-   "snippet": "€1 - Bol Dit is wel héél goedkoop! Een JOOBIKE anti-diefstal staalkabelslot voor je fiets, scooter of e-bike staat bij bol.com...",
-   "currency_code": "EUR",
-   "saving": 99.98,
-   "saving_eur": 99.98,
-   "first_seen": "2026-12-19T20:32:09.734100+00:00",
-   "alerted": true
-  },
-  {
    "id": "https://www.pepperdeals.se/deals/outletdeal-pa-ellos-home-balie-taklampa-70-rabatt-22999",
    "title": "Ellos Home Balie taklampa – 70% rabatt",
    "link": "https://www.pepperdeals.se/deals/outletdeal-pa-ellos-home-balie-taklampa-70-rabatt-22999?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=outletdeal-pa-ellos-home-balie-taklampa-70-rabatt-22999",
@@ -600,34 +572,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.chollometro.com/ofertas/camiseta-adidas-segunda-equipacion-seleccion-femenina-alemania-25-jf2607-70-30eur-vs-100eur-enviorecogida-gratis-adiclub-2123712",
-   "title": "Camiseta adidas segunda equipación selección femenina Alemania 25 (JF2607) -70% 30€ vs 100€ envío/recogida gratis adiClub",
-   "link": "https://www.chollometro.com/ofertas/camiseta-adidas-segunda-equipacion-seleccion-femenina-alemania-25-jf2607-70-30eur-vs-100eur-enviorecogida-gratis-adiclub-2123712?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=camiseta-adidas-segunda-equipacion-seleccion-femenina-alemania-25-jf2607-70-30eur-vs-100eur-enviorecogida-gratis-adiclub-2123712",
-   "price": "30€",
-   "currency": "€",
-   "merchant": "adidas",
-   "image": "https://static.chollometro.com/threads/raw/1U0RJ/2123712_1/re/150x150/qt/55/2123712_1.jpg",
-   "category": "Deportes y aire libre",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 30.0,
-   "was_price": 100.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-19T20:06:06+00:00",
-   "snippet": "30€ - adidas Camiseta oficial adidas de la segunda equipación de la selección femenina de Alemania 25, color Burgundy (JF2607), a 30€ frente a 100€ de precio original en la ficha (-70%). Tallas disponibles al publicar: X",
-   "currency_code": "EUR",
-   "saving": 70.0,
-   "saving_eur": 70.0,
-   "first_seen": "2026-12-19T20:32:09.734100+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/battlefield-2042-xbox-one-xbox-series-xs-5071001",
    "title": "Battlefield 2042 Xbox One / Xbox Series X|S",
    "link": "https://www.hotukdeals.com/deals/battlefield-2042-xbox-one-xbox-series-xs-5071001?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=battlefield-2042-xbox-one-xbox-series-xs-5071001",
@@ -653,6 +597,34 @@
    "saving": 57.0,
    "saving_eur": 68.07,
    "first_seen": "2026-12-21T16:15:56.485670+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/need-for-speed-heat-deluxe-edition-pc-steam-5071976",
+   "title": "Need for Speed Heat Deluxe Edition (PC, Steam)",
+   "link": "https://www.hotukdeals.com/deals/need-for-speed-heat-deluxe-edition-pc-steam-5071976?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=need-for-speed-heat-deluxe-edition-pc-steam-5071976",
+   "price": "£2.99",
+   "currency": "£",
+   "merchant": "Steam",
+   "image": "https://images.hotukdeals.com/threads/raw/kfFcv/5071976_1/re/150x150/qt/55/5071976_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 95,
+   "price_value": 2.99,
+   "was_price": 59.8,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "95% off"
+   ],
+   "posted": "2026-12-22T20:18:09+00:00",
+   "snippet": "£2.99 - Steam Need for Speed Heat Deluxe Edition is £2.99 on Steam in the Winter Sale. Steam lists the usual price as £59.99, so it is 95% off. The same Deluxe Edition is £6.99 on the Xbox Store tonight, also on sale. It",
+   "currency_code": "GBP",
+   "saving": 56.81,
+   "saving_eur": 67.95,
+   "first_seen": "2026-12-22T20:39:07.508310+00:00",
    "alerted": false
   },
   {
@@ -694,7 +666,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 129,
+   "temperature": 160,
    "discount": 85,
    "price_value": 9.74,
    "was_price": 64.93,
