@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:30:02.791059+00:00",
+ "updated": "2026-12-22T07:45:01.674371+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -7,7 +7,9 @@
  },
  "errors": [
   "Pepper Italia: https://www.pepper.it/rss/new -> mismatched tag: line 152, column 2",
-  "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
+  "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2",
+  "Pepper Sweden: https://www.pepperdeals.se/rss/new -> HTTPSConnectionPool(host='www.pepperdeals.se', port=443): Read timed out. (read timeout=20)",
+  "Pepper Sweden: https://www.pepperdeals.se/rss/hot -> HTTPSConnectionPool(host='www.pepperdeals.se', port=443): Read timed out. (read timeout=20)"
  ],
  "deals": [
   {
@@ -1246,6 +1248,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.hotukdeals.com/deals/george-sale-now-up-to-70-off-clothing-home-free-click-collect-5071367",
+   "title": "Sale - Now Up to 70% Off Clothing & Home - Free Click & Collect",
+   "link": "https://www.hotukdeals.com/deals/george-sale-now-up-to-70-off-clothing-home-free-click-collect-5071367?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=george-sale-now-up-to-70-off-clothing-home-free-click-collect-5071367",
+   "price": "",
+   "currency": "£",
+   "merchant": "George at ASDA",
+   "image": "https://images.hotukdeals.com/threads/raw/m4n5z/5071367_1/re/150x150/qt/55/5071367_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-22T07:00:31+00:00",
+   "snippet": "George at ASDA Further reductions - now up to 70% off clothing and home. Examples Burgundy Crew Neck Long Sleeve T-Shirt - £2 Chain Print V Neck Long Sleeve Mini Dress - £4 Little Bear Pancakes Long Sleeve T-shirts 3 Pac",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-22T07:45:01.674371+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/psn-digital-ps4-shadow-of-the-tomb-raider-defenitive-editin-gratis-433272",
    "title": "[Psn] [Digital] [Ps4] Shadow of the Tomb Raider Definitive Edition [Gratis????] [Prijsfout??]",
    "link": "https://nl.pepper.com/aanbiedingen/psn-digital-ps4-shadow-of-the-tomb-raider-defenitive-editin-gratis-433272?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=psn-digital-ps4-shadow-of-the-tomb-raider-defenitive-editin-gratis-433272",
@@ -2202,90 +2232,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-19T08:21:58.591086+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/kupony/wyprzedaz-artykulow-swiatecznych-w-sklepach-netto-wszystkie-akcesoria-dekoracje-do-75-tekstylia-z-motywami-swiatecznymi-do-50-netto-1418291",
-   "title": "Wyprzedaż artykułów świątecznych w sklepach Netto. Wszystkie akcesoria, dekoracje do -75%, tekstylia z motywami świątecznymi do ~50%. NETTO",
-   "link": "https://www.pepper.pl/kupony/wyprzedaz-artykulow-swiatecznych-w-sklepach-netto-wszystkie-akcesoria-dekoracje-do-75-tekstylia-z-motywami-swiatecznymi-do-50-netto-1418291?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wyprzedaz-artykulow-swiatecznych-w-sklepach-netto-wszystkie-akcesoria-dekoracje-do-75-tekstylia-z-motywami-swiatecznymi-do-50-netto-1418291",
-   "price": "",
-   "currency": "zł",
-   "merchant": "Netto",
-   "image": "https://static.pepper.pl/merchants/raw/avatar/127_2/re/352x352/qt/60/127_2.jpg",
-   "category": "Dom i mieszkanie",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-19T07:06:00+00:00",
-   "snippet": "Netto W sklepach sieci Netto trwa obecnie wyprzedaż artykułów świątecznych Wszystkie ozdoby i dekoracje zredukowane w cenie do -75%, a tekstylia z motywami świątecznymi do -50%",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-19T07:32:12.034712+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammelthread-epic-games-spiele-im-angebot-update-19122026-2898125",
-   "title": "[Sammelthread] Epic Games Spiele im Angebot [Update 19.12.2026]",
-   "link": "https://www.mydealz.de/deals/sammelthread-epic-games-spiele-im-angebot-update-19122026-2898125?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-epic-games-spiele-im-angebot-update-19122026-2898125",
-   "price": "",
-   "currency": "€",
-   "merchant": "Epic Games",
-   "image": "https://static.mydealz.de/threads/raw/NKNQM/2898125_1/re/150x150/qt/55/2898125_1.jpg",
-   "category": "Gaming",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 95,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "95% off"
-   ],
-   "posted": "2026-12-19T06:28:31+00:00",
-   "snippet": "Epic Games Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 19.12.2026 - 01:01 Uhr Aktuell laufen im Epic Games Store wieder starke Angebote mit bis zu -95% Rabatt",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-19T06:37:09.025399+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammelthread-steam-spiele-im-angebot-update-19122026-2898124",
-   "title": "[Sammelthread] Steam Spiele im Angebot [Update 19.12.2026]",
-   "link": "https://www.mydealz.de/deals/sammelthread-steam-spiele-im-angebot-update-19122026-2898124?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-steam-spiele-im-angebot-update-19122026-2898124",
-   "price": "",
-   "currency": "€",
-   "merchant": "Steam",
-   "image": "https://static.mydealz.de/threads/raw/i0PGj/2898124_1/re/150x150/qt/55/2898124_1.jpg",
-   "category": "Gaming",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 92,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "92% off"
-   ],
-   "posted": "2026-12-19T06:28:13+00:00",
-   "snippet": "Steam Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 19.12.2026 - 00:59 Uhr Aktuell laufen auf Steam wieder starke Angebote mit bis zu -92% Rabatt (sortiert nach",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-19T06:37:09.025399+00:00",
    "alerted": false
   }
  ]
