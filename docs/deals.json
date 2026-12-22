@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:15:07.998688+00:00",
+ "updated": "2026-12-22T11:58:51.584354+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -687,7 +687,7 @@
   {
    "id": "https://www.pepper.pl/promocje/ekoi-okulary-fotochromowe-cat-1-3-rower-bieganie-1419963",
    "title": "Ekoi Okulary fotochromowe cat 1-3, rower, bieganie",
-   "link": "https://www.pepper.pl/promocje/ekoi-okulary-fotochromowe-cat-1-3-rower-bieganie-1419963?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ekoi-okulary-fotochromowe-cat-1-3-rower-bieganie-1419963",
+   "link": "https://www.pepper.pl/promocje/ekoi-okulary-fotochromowe-cat-1-3-rower-bieganie-1419963?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ekoi-okulary-fotochromowe-cat-1-3-rower-bieganie-1419963",
    "price": "149,93zł",
    "currency": "zł",
    "merchant": "EKOI",
@@ -695,7 +695,7 @@
    "category": "Sport i turystyka",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": null,
+   "temperature": 232,
    "discount": 70,
    "price_value": 149.93,
    "was_price": 499.77,
@@ -704,12 +704,40 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-21T21:10:17+00:00",
-   "snippet": "149,93zł - EKOI Powtarzająca się oferta -70%. Jakkolwiek by ceny wyjściowej nie traktować, to markowe okulary z dobrymi opiniami w fotochromie za 150 zł to ciekawa oferta. Osobiście doceniam brak górnej ramki, na szosie ",
+   "posted": "2026-12-22T11:33:30+00:00",
+   "snippet": "149,93zł - EKOI Powtarzająca się oferta -70%. Jakkolwiek by ceny wyjściowej nie traktować, to markowe okulary z dobrymi opiniami w fotochromie za 150 zł to ciekawa oferta. Osob...",
    "currency_code": "PLN",
    "saving": 349.84,
    "saving_eur": 79.05,
    "first_seen": "2026-12-21T21:31:48.276877+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/zapatillas-munich-massana-verde-y-kaki-por-2999eur-72-talla-37-2126905",
+   "title": "Zapatillas Munich Massana verde y kaki por 29,99€ (-72%) | Talla 37",
+   "link": "https://www.chollometro.com/ofertas/zapatillas-munich-massana-verde-y-kaki-por-2999eur-72-talla-37-2126905?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatillas-munich-massana-verde-y-kaki-por-2999eur-72-talla-37-2126905",
+   "price": "29,99€",
+   "currency": "€",
+   "merchant": "Outlet PC",
+   "image": "https://static.chollometro.com/threads/raw/fyMdj/2126905_1/re/150x150/qt/55/2126905_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 72,
+   "price_value": 29.99,
+   "was_price": 107.11,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "72% off"
+   ],
+   "posted": "2026-12-22T11:45:36+00:00",
+   "snippet": "29,99€ - Outlet PC ¡Tremenda rebaja para estas Munich Massana! Pasan de un precio de referencia de 109€ a solo 29,99€. Diseño urbano de estilo retro running. ✅ Material textil combinado con serraje. ✅ Mediasuela EVA con ",
+   "currency_code": "EUR",
+   "saving": 77.12,
+   "saving_eur": 77.12,
+   "first_seen": "2026-12-22T11:58:51.584354+00:00",
    "alerted": false
   },
   {
@@ -1480,7 +1508,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 110,
+   "temperature": 113,
    "discount": 80,
    "price_value": null,
    "was_price": null,
