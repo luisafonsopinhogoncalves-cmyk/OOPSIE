@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:02:00.880407+00:00",
+ "updated": "2026-12-22T19:57:10.077269+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -686,7 +686,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/final-fantasy-vii-rebirth-digital-deluxe-edition-ps5-digital-5071875",
    "title": "Final Fantasy VII Rebirth Digital Deluxe Edition (PS5 digital)",
-   "link": "https://www.hotukdeals.com/deals/final-fantasy-vii-rebirth-digital-deluxe-edition-ps5-digital-5071875?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=final-fantasy-vii-rebirth-digital-deluxe-edition-ps5-digital-5071875",
+   "link": "https://www.hotukdeals.com/deals/final-fantasy-vii-rebirth-digital-deluxe-edition-ps5-digital-5071875?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=final-fantasy-vii-rebirth-digital-deluxe-edition-ps5-digital-5071875",
    "price": "£9.74",
    "currency": "£",
    "merchant": "Playstation Store",
@@ -694,7 +694,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 129,
    "discount": 85,
    "price_value": 9.74,
    "was_price": 64.93,
@@ -703,8 +703,8 @@
    "reasons": [
     "85% off"
    ],
-   "posted": "2026-12-22T18:22:03+00:00",
-   "snippet": "£9.74 - Playstation Store Final Fantasy VII Rebirth Digital Deluxe Edition for PS5 is £9.74 on the PlayStation Store. That is 85% off the £64.99 list price. The Standard Edition's £7.49 offer was due to end on 21 Decembe",
+   "posted": "2026-12-22T19:38:38+00:00",
+   "snippet": "£9.74 - Playstation Store Final Fantasy VII Rebirth Digital Deluxe Edition for PS5 is £9.74 on the PlayStation Store. That is 85% off the £64.99 list price. The Standard Edition's £7....",
    "currency_code": "GBP",
    "saving": 55.19,
    "saving_eur": 66.01,
@@ -1017,6 +1017,34 @@
    "saving": 43.96,
    "saving_eur": 52.49,
    "first_seen": "2026-12-20T09:16:25.860841+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/tot-92-korting-op-feestjurken-en-jumpsuits-bij-mango-outlet-433318",
+   "title": "Tot 90% korting op feestjurken en jumpsuits bij Mango Outlet",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-92-korting-op-feestjurken-en-jumpsuits-bij-mango-outlet-433318?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tot-92-korting-op-feestjurken-en-jumpsuits-bij-mango-outlet-433318",
+   "price": "",
+   "currency": "€",
+   "merchant": "Mango Outlet",
+   "image": "https://static.pepper.com/threads/raw/7X5hx/433318_1/re/150x150/qt/55/433318_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 92,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "92% off"
+   ],
+   "posted": "2026-12-22T19:02:00+00:00",
+   "snippet": "Mango Outlet Nog geen outfit voor de feestdagen of oud en nieuw? Bij Mango Outlet krijg je nu tot 92% korting op feestjurken en jumpsuits voor dames. De meeste items zijn 30% afgeprijsd, met een paar uitschieters: zo gaa",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-22T19:57:10.077269+00:00",
    "alerted": false
   },
   {
