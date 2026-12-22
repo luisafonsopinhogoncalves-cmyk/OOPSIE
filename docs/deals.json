@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:53:19.387503+00:00",
+ "updated": "2026-12-22T14:43:22.952713+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -349,34 +349,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.chollometro.com/ofertas/chaleco-nike-sportswear-hombre-olive-aurasmoke-grey-tallas-xs-3xl-en-zalando-2123314",
-   "title": "Chaleco Nike Sportswear hombre olive aura/smoke grey tallas XS-3XL en Zalando",
-   "link": "https://www.chollometro.com/ofertas/chaleco-nike-sportswear-hombre-olive-aurasmoke-grey-tallas-xs-3xl-en-zalando-2123314?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=chaleco-nike-sportswear-hombre-olive-aurasmoke-grey-tallas-xs-3xl-en-zalando-2123314",
-   "price": "53,95€",
-   "currency": "€",
-   "merchant": "Zalando",
-   "image": "https://static.chollometro.com/threads/raw/9s4y7/2123314_1/re/150x150/qt/55/2123314_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 53.95,
-   "was_price": 179.83,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-19T14:04:10+00:00",
-   "snippet": "53,95€ - Zalando Chaleco Nike Sportswear para hombre en color olive aura/smoke grey, rebajado en Zalando de 179,95 € a 53,95 € (-70 %) con envío estándar gratis. En el momento de publicar quedan tallas XS, S, M, L, XL, X",
-   "currency_code": "EUR",
-   "saving": 125.88,
-   "saving_eur": 125.88,
-   "first_seen": "2026-12-19T14:31:49.756099+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/assassins-creed-valhalla-complete-edition-ps5-ps4-ps-price-5069444",
    "title": "Assassin's Creed Valhalla - Complete Edition – PS5 & PS4 (PS+ Price)",
    "link": "https://www.hotukdeals.com/deals/assassins-creed-valhalla-complete-edition-ps5-ps4-ps-price-5069444?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=assassins-creed-valhalla-complete-edition-ps5-ps4-ps-price-5069444",
@@ -517,34 +489,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-paslakanset-constance-hos-ellos-22899",
-   "title": "70% rabatt på påslakanset Constance hos Ellos",
-   "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-paslakanset-constance-hos-ellos-22899?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-rabatt-pa-paslakanset-constance-hos-ellos-22899",
-   "price": "450kr",
-   "currency": "kr",
-   "merchant": "ellos",
-   "image": "https://static.pepperdeals.se/threads/raw/v4axz/22899_1/re/150x150/qt/55/22899_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 450.0,
-   "was_price": 1500.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-19T14:27:23+00:00",
-   "snippet": "450kr - ellos Ellos har sänkt priset på det ljusa aprikosrosa påslakansetet Constance från Ellos Home till 450kr, jämfört med ursprungspriset på 1499kr. Setet är i 100% bomull med hålsömsbroderi och innehåller ett påslak",
-   "currency_code": "SEK",
-   "saving": 1050.0,
-   "saving_eur": 93.06,
-   "first_seen": "2026-12-19T14:31:49.756099+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/playstation-store-like-a-dragon-infinite-wealth-ultimate-edition-ps4ps5-5070267",
    "title": "Like a Dragon: Infinite Wealth Ultimate Edition - PS4 & PS5",
    "link": "https://www.hotukdeals.com/deals/playstation-store-like-a-dragon-infinite-wealth-ultimate-edition-ps4ps5-5070267?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=playstation-store-like-a-dragon-infinite-wealth-ultimate-edition-ps4ps5-5070267",
@@ -570,6 +514,34 @@
    "saving": 75.96,
    "saving_eur": 90.81,
    "first_seen": "2026-12-20T19:59:04.111163+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/marvel-midnight-suns-met-alle-dlc-433383",
+   "title": "Marvel Midnight Suns met alle DLC",
+   "link": "https://nl.pepper.com/aanbiedingen/marvel-midnight-suns-met-alle-dlc-433383?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=marvel-midnight-suns-met-alle-dlc-433383",
+   "price": "€9,99",
+   "currency": "€",
+   "merchant": "Steam",
+   "image": "https://static.pepper.com/threads/raw/6H0Zi/433383_1/re/150x150/qt/55/433383_1.jpg",
+   "category": "Gaming",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 90,
+   "price_value": 9.99,
+   "was_price": 99.9,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-22T14:28:08+00:00",
+   "snippet": "€9,99 - Steam Nu met alle DLC 90% korting",
+   "currency_code": "EUR",
+   "saving": 89.91,
+   "saving_eur": 89.91,
+   "first_seen": "2026-12-22T14:43:22.952713+00:00",
    "alerted": false
   },
   {
@@ -881,34 +853,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/ps-selection-de-jeux-ps5-en-promotion-jusqua-75-battlefield-6-forza-horizon-5-ufc-6-split-fiction-dematerialise-3489467",
-   "title": "[PS+] Sélection de jeux PS5 en promotion. Ex: Battlefield 6 (Dématérialisé)",
-   "link": "https://www.dealabs.com/bons-plans/ps-selection-de-jeux-ps5-en-promotion-jusqua-75-battlefield-6-forza-horizon-5-ufc-6-split-fiction-dematerialise-3489467?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ps-selection-de-jeux-ps5-en-promotion-jusqua-75-battlefield-6-forza-horizon-5-ufc-6-split-fiction-dematerialise-3489467",
-   "price": "19,99€",
-   "currency": "€",
-   "merchant": "PlayStation Store",
-   "image": "https://static-pepper.dealabs.com/threads/raw/GTqFl/3489467_1/re/150x150/qt/55/3489467_1.jpg",
-   "category": "Consoles & Jeux vidéo",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 187,
-   "discount": 75,
-   "price_value": 19.99,
-   "was_price": 79.96,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-19T17:43:01+00:00",
-   "snippet": "19,99€ - PlayStation Store [PS+] Sélection de jeux PS5 en promotion sur le PlayStation Store – Jusqu'à -75% : Battlefield 6 (Dématérialisé) Les super promotions ...",
-   "currency_code": "EUR",
-   "saving": 59.97,
-   "saving_eur": 59.97,
-   "first_seen": "2026-12-19T14:31:49.756099+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854",
    "title": "Dying Light 2 Stay Human: Reloaded Edition (PS4/PS5)",
    "link": "https://www.hotukdeals.com/deals/dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854",
@@ -1190,6 +1134,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200",
+   "title": "Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)",
+   "link": "https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200",
+   "price": "189€",
+   "currency": "€",
+   "merchant": "MediaMarkt",
+   "image": "https://static.mydealz.de/threads/raw/G4uyv/2900200_1/re/150x150/qt/55/2900200_1.jpg",
+   "category": "Elektronik",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": null,
+   "price_value": 189.0,
+   "was_price": null,
+   "score": 45,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\""
+   ],
+   "posted": "2026-12-22T14:09:16+00:00",
+   "snippet": "189€ - MediaMarkt Im Mediamarkt in Bamberg/Hallstadt gibt es aktuell den Bose Quietcomfort der 2. Generation gerade zu einem sehr guten Preis – sieht beinahe nach einem Preisfehler aus. Ich habe noch drei Stück im Laden ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-22T14:43:22.952713+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/up-to-90-off-asos-an-extra-10-off-using-code-5071695",
    "title": "Up to 90% off Asos + an Extra 10% off using Code",
    "link": "https://www.hotukdeals.com/deals/up-to-90-off-asos-an-extra-10-off-using-code-5071695?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=up-to-90-off-asos-an-extra-10-off-using-code-5071695",
@@ -1256,7 +1228,7 @@
    "category": "Juguetes, familia e hijos",
    "source": "Chollometro",
    "country": "Spain",
-   "temperature": 214,
+   "temperature": 260,
    "discount": 85,
    "price_value": null,
    "was_price": null,
@@ -1304,7 +1276,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/now-up-to-80-off-get-the-label-winter-sale-now-live-extra-10-off-with-code-over-5000-lines-including-nike-adidas-new-balance-5071582",
    "title": "Up to 80% Off Get The Label Winter Sale Now Live + Extra 10% Off With Code (Over 5,000 Lines including Nike, adidas, New Balance,Fred Perry)",
-   "link": "https://www.hotukdeals.com/deals/now-up-to-80-off-get-the-label-winter-sale-now-live-extra-10-off-with-code-over-5000-lines-including-nike-adidas-new-balance-5071582?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=now-up-to-80-off-get-the-label-winter-sale-now-live-extra-10-off-with-code-over-5000-lines-including-nike-adidas-new-balance-5071582",
+   "link": "https://www.hotukdeals.com/deals/now-up-to-80-off-get-the-label-winter-sale-now-live-extra-10-off-with-code-over-5000-lines-including-nike-adidas-new-balance-5071582?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=now-up-to-80-off-get-the-label-winter-sale-now-live-extra-10-off-with-code-over-5000-lines-including-nike-adidas-new-balance-5071582",
    "price": "",
    "currency": "£",
    "merchant": "Get The Label",
@@ -1312,7 +1284,7 @@
    "category": "Fashion & Accessories",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 102,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -1321,8 +1293,8 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-22T11:00:19+00:00",
-   "snippet": "Get The Label Up to 80% Off Get The Label Winter Sale Now Live + Extra 10% Off With Code HUKD10DEC884P (Over 5,000 Lines) We have worked with Get The Label to get this exclusive code. Examples below Boss Armin Oblong Sca",
+   "posted": "2026-12-22T14:39:34+00:00",
+   "snippet": "Get The Label Up to 80% Off Get The Label Winter Sale Now Live + Extra 10% Off With Code HUKD10DEC884P (Over 5,000 Lines) We have worked with Get Th...",
    "currency_code": "GBP",
    "saving": null,
    "saving_eur": null,
@@ -1564,7 +1536,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 135,
+   "temperature": 140,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -2228,62 +2200,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-19T15:12:42.707889+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/vila-rea-upp-till-70-rabatt-over-1-400-produkter-fynda-fran-90kr-22881",
-   "title": "Vila • Rea Upp till 70 % rabatt Över 1 400 produkter! Fynda från 90kr",
-   "link": "https://www.pepperdeals.se/deals/vila-rea-upp-till-70-rabatt-over-1-400-produkter-fynda-fran-90kr-22881?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vila-rea-upp-till-70-rabatt-over-1-400-produkter-fynda-fran-90kr-22881",
-   "price": "",
-   "currency": "kr",
-   "merchant": "",
-   "image": "https://static.pepperdeals.se/threads/raw/b5flU/22881_1/re/150x150/qt/55/22881_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-19T14:20:13+00:00",
-   "snippet": "VILA har nu sänkt priset med upp till 70 % rabatt på 1 463 utvalda damplagg (även utvalda varor från NOISY MAY och ROUGE EDIT).",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-19T14:31:49.756099+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/selection-de-jeux-pc-en-promotion-sur-lepic-games-store-jusqua-90-3489465",
-   "title": "Sélection de jeux PC en promotion sur l'Epic Games Store - jusqu'à -90 %",
-   "link": "https://www.dealabs.com/bons-plans/selection-de-jeux-pc-en-promotion-sur-lepic-games-store-jusqua-90-3489465?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=selection-de-jeux-pc-en-promotion-sur-lepic-games-store-jusqua-90-3489465",
-   "price": "",
-   "currency": "€",
-   "merchant": "Epic Games Store",
-   "image": "https://static-pepper.dealabs.com/threads/raw/bog0E/3489465_1/re/150x150/qt/55/3489465_1.jpg",
-   "category": "Consoles & Jeux vidéo",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 181,
-   "discount": 90,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-20T16:04:44+00:00",
-   "snippet": "Epic Games Store Les soldes des fêtes de fin d'année sont lancées sur l'Epic Games Store, avec des remises affichées jusqu'à -90 % sur une large sélection de jeux PC, jusqu...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-19T13:59:58.018380+00:00",
    "alerted": false
   }
  ]
