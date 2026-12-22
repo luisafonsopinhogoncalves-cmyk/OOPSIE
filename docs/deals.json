@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:31:01.409965+00:00",
+ "updated": "2026-12-22T10:29:30.395564+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -41,7 +41,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ps4-ps5-5071281",
    "title": "Red Dead Redemption 2 (PS4 / PS5)",
-   "link": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ps4-ps5-5071281?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=red-dead-redemption-2-ps4-ps5-5071281",
+   "link": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ps4-ps5-5071281?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=red-dead-redemption-2-ps4-ps5-5071281",
    "price": "£14.99",
    "currency": "£",
    "merchant": "Playstation Store",
@@ -49,7 +49,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 140,
    "discount": 75,
    "price_value": 14.99,
    "was_price": 5999.75,
@@ -58,8 +58,8 @@
    "reasons": [
     "75% off"
    ],
-   "posted": "2026-12-22T00:40:38+00:00",
-   "snippet": "£14.99 - Playstation Store £14.99, was £59.99, 75% off Includes Red Dead Redemption 2: Story Mode and Red Dead Online. Winner of over 175 Game of the Year Awards and recipient of over 250 perfect scores, Red Dead Redempt",
+   "posted": "2026-12-22T09:47:16+00:00",
+   "snippet": "£14.99 - Playstation Store £14.99, was £59.99, 75% off Includes Red Dead Redemption 2: Story Mode and Red Dead Online. Winner of ove...",
    "currency_code": "GBP",
    "saving": 5984.76,
    "saving_eur": 7146.58,
@@ -149,62 +149,6 @@
    "saving": 2497.41,
    "saving_eur": 2985.62,
    "first_seen": "2026-12-21T07:54:32.937091+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/alan-wake-origins-bundle-pc-steam-5069216",
-   "title": "Alan Wake Origins Bundle (PC / Steam)",
-   "link": "https://www.hotukdeals.com/deals/alan-wake-origins-bundle-pc-steam-5069216?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=alan-wake-origins-bundle-pc-steam-5069216",
-   "price": "£2.09",
-   "currency": "£",
-   "merchant": "Steam",
-   "image": "https://images.hotukdeals.com/threads/raw/mHSlA/5069216_1/re/150x150/qt/55/5069216_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 123,
-   "discount": 90,
-   "price_value": 2.09,
-   "was_price": 2099.9,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-19T17:11:13+00:00",
-   "snippet": "£2.09 - Steam £2.09, was £20.99, 90% off Includes: Alan Wake Alan Wake's American Nightmare Alan Wake Collector's Edition ...",
-   "currency_code": "GBP",
-   "saving": 2097.81,
-   "saving_eur": 2507.9,
-   "first_seen": "2026-12-19T09:46:21.983657+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/alan-wake-pc-steam-steam-deck-verified-5069215",
-   "title": "Alan Wake (PC / Steam) (Steam Deck Verified)",
-   "link": "https://www.hotukdeals.com/deals/alan-wake-pc-steam-steam-deck-verified-5069215?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=alan-wake-pc-steam-steam-deck-verified-5069215",
-   "price": "£1.19",
-   "currency": "£",
-   "merchant": "Steam",
-   "image": "https://images.hotukdeals.com/threads/raw/O6qCy/5069215_1/re/150x150/qt/55/5069215_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 134,
-   "discount": 90,
-   "price_value": 1.19,
-   "was_price": 1199.9,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-20T14:53:32+00:00",
-   "snippet": "£1.19 - Steam £1.19, was £11.99, 90% off A Dark Presence stalks the small town of Bright Falls, pushing Alan Wake to the brink of san...",
-   "currency_code": "GBP",
-   "saving": 1198.71,
-   "saving_eur": 1433.04,
-   "first_seen": "2026-12-19T09:46:21.983657+00:00",
    "alerted": false
   },
   {
@@ -514,6 +458,34 @@
    "saving": 107.96,
    "saving_eur": 107.96,
    "first_seen": "2026-12-21T11:31:59.412756+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/winter-sale-extra-15-off-applied-at-checkout-tee-ps1062-polo-ps17-quilted-jacket-ps4250-more-5071562",
+   "title": "Winter Sale + Extra 15% Off (Applied at Checkout) - Tee £10.62 / Polo £17 / Quilted Jacket £42.50 & More",
+   "link": "https://www.hotukdeals.com/deals/winter-sale-extra-15-off-applied-at-checkout-tee-ps1062-polo-ps17-quilted-jacket-ps4250-more-5071562?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=winter-sale-extra-15-off-applied-at-checkout-tee-ps1062-polo-ps17-quilted-jacket-ps4250-more-5071562",
+   "price": "£10.62",
+   "currency": "£",
+   "merchant": "U.S. Polo Assn",
+   "image": "https://images.hotukdeals.com/threads/raw/jOiDD/5071562_1/re/150x150/qt/55/5071562_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 10.62,
+   "was_price": 100.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-22T10:27:02+00:00",
+   "snippet": "£10.62 - U.S. Polo Assn Winter sale - quite a few items 70% off, plus an extra 15% off automatically applied at the checkout. Examples Mens Cotton Funnel Neck 1/4 Zip Knit - Was £70 / Checkout Price £29.75 Mens Lightweig",
+   "currency_code": "GBP",
+   "saving": 89.38,
+   "saving_eur": 106.73,
+   "first_seen": "2026-12-22T10:29:30.395564+00:00",
    "alerted": false
   },
   {
@@ -2257,63 +2229,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-19T12:00:19.537224+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/recopilacion-mercado-circular-ikea-electrodomesticos-escritorios-y-taburetes-almacenaje-cocina-y-bano-y-fundas-de-sofa-hasta-71-6-2122964",
-   "title": "Recopilación Mercado Circular IKEA: Electrodomésticos, escritorios y taburetes, almacenaje, cocina y baño y fundas de sofá hasta -71%. [6]",
-   "link": "https://www.chollometro.com/ofertas/recopilacion-mercado-circular-ikea-electrodomesticos-escritorios-y-taburetes-almacenaje-cocina-y-bano-y-fundas-de-sofa-hasta-71-6-2122964?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=recopilacion-mercado-circular-ikea-electrodomesticos-escritorios-y-taburetes-almacenaje-cocina-y-bano-y-fundas-de-sofa-hasta-71-6-2122964",
-   "price": "",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.chollometro.com/threads/raw/nnVjl/2122964_1/re/150x150/qt/55/2122964_1.jpg",
-   "category": "Hogar, vivienda y oficina",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 457,
-   "discount": 71,
-   "price_value": null,
-   "was_price": null,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "71% off",
-    "457° hot"
-   ],
-   "posted": "2026-12-19T09:23:45+00:00",
-   "snippet": "Selección de oportunidades del Mercado Circular de IKEA (unidades repartidas entre tiendas según ficha, con artículos Nuevos y ...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-19T09:46:21.983657+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/oneill-wintersport-outlet-in-tilburg-minimaal-60-tot-80-korting-op-alle-skikleding-432994",
-   "title": "O’Neill Wintersport Outlet in Tilburg: minimaal 60% tot 80% korting op alle skikleding",
-   "link": "https://nl.pepper.com/aanbiedingen/oneill-wintersport-outlet-in-tilburg-minimaal-60-tot-80-korting-op-alle-skikleding-432994?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=oneill-wintersport-outlet-in-tilburg-minimaal-60-tot-80-korting-op-alle-skikleding-432994",
-   "price": "",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.pepper.com/threads/raw/gKv5M/432994_1/re/150x150/qt/55/432994_1.jpg",
-   "category": "Sport & Outdoor",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 166,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-19T11:48:30+00:00",
-   "snippet": "Ski jassen, skibroeken, pully’s en nog veel meer met minimaal 60% tot 80% korting op alles. Zeer ruim aanbod zowel heren, dames en kinderen. Echt super spul ...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-19T09:46:21.983657+00:00",
    "alerted": false
   }
  ]
