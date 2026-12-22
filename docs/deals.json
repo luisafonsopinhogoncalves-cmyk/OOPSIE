@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:43:22.952713+00:00",
+ "updated": "2026-12-22T15:30:37.409121+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -317,35 +317,6 @@
    "saving": 189.81,
    "saving_eur": 189.81,
    "first_seen": "2026-12-21T09:50:34.914713+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509",
-   "title": "Płaszcz męski z wełną (50%) Selected Homme Jamie, szary – 191 zł (-77%) rozmiary L i XL",
-   "link": "https://www.pepper.pl/promocje/plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=plaszcz-meski-z-welna-50-selected-homme-jamie-szary-191-zl-77-rozmiary-l-i-xl-1418509",
-   "price": "191zł",
-   "currency": "zł",
-   "merchant": "BestSecret",
-   "image": "https://static.pepper.pl/threads/raw/fj5mh/1418509_1/re/150x150/qt/55/1418509_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 319,
-   "discount": 77,
-   "price_value": 191.0,
-   "was_price": 830.43,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "77% off",
-    "319° hot"
-   ],
-   "posted": "2026-12-19T23:13:59+00:00",
-   "snippet": "191zł - BestSecret Klasyczny, jednorzędowy płaszcz męski z domieszką wełny duńskiej marki Selected Homme , model Jamie w kolorze szarym...",
-   "currency_code": "PLN",
-   "saving": 639.43,
-   "saving_eur": 144.07,
-   "first_seen": "2026-12-19T15:12:42.707889+00:00",
    "alerted": false
   },
   {
@@ -1284,7 +1255,7 @@
    "category": "Fashion & Accessories",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 102,
+   "temperature": 132,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -1536,7 +1507,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 140,
+   "temperature": 141,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -2172,34 +2143,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-20T01:53:55.889302+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/junkyard-upp-till-70-rabatt-pa-klader-skor-och-accessoarer-22803",
-   "title": "Junkyard - Upp till 70% rabatt på kläder, skor och accessoarer",
-   "link": "https://www.pepperdeals.se/deals/junkyard-upp-till-70-rabatt-pa-klader-skor-och-accessoarer-22803?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=junkyard-upp-till-70-rabatt-pa-klader-skor-och-accessoarer-22803",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Junkyard",
-   "image": "https://static.pepperdeals.se/threads/raw/cQUEv/22803_1/re/150x150/qt/55/22803_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 121,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-17T13:19:29+00:00",
-   "snippet": "Junkyard Junkyard har dragit igång en stor rea med nästan 1 500 produkter och rabatter på upp till 70%. I rean hittar man bland annat jeans, hoodies, stickade t...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-19T15:12:42.707889+00:00",
    "alerted": false
   }
  ]
