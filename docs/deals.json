@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:45:10.456201+00:00",
+ "updated": "2026-12-22T00:20:40.950028+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -667,7 +667,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 145,
+   "temperature": 146,
    "discount": 90,
    "price_value": 8.99,
    "was_price": 89.99,
@@ -1218,6 +1218,62 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/psn-digital-ps4-shadow-of-the-tomb-raider-defenitive-editin-gratis-433272",
+   "title": "[Psn] [Digital] [Ps4] Shadow of the Tomb Raider Definitive Edition [Gratis????] [Prijsfout??]",
+   "link": "https://nl.pepper.com/aanbiedingen/psn-digital-ps4-shadow-of-the-tomb-raider-defenitive-editin-gratis-433272?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=psn-digital-ps4-shadow-of-the-tomb-raider-defenitive-editin-gratis-433272",
+   "price": "",
+   "currency": "€",
+   "merchant": "Playstation Store",
+   "image": "https://static.pepper.com/threads/raw/CMBWl/433272_1/re/150x150/qt/55/433272_1.jpg",
+   "category": "Gaming",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": null,
+   "price_value": null,
+   "was_price": null,
+   "score": 70,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"prijsfout\""
+   ],
+   "posted": "2026-12-22T00:01:50+00:00",
+   "snippet": "Playstation Store • Bevat de basisgame en zeven uitdagingstombes als DLC • Bevat alle downloadbare wapens, outfits en vaardigheden • Teksttalen: Engels, Frans, Duits, Iberisch Spaans, Italiaans, Spaans, Pools, Portugees ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-22T00:20:40.950028+00:00",
+   "alerted": true
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/parfymse-mellandagsrea-upp-till-71-rabatt-over-1-160-skonhetsprodukter-23041",
+   "title": "Parfym.se • Mellandagsrea - Upp till 71 % rabatt över 1 160 skönhetsprodukter!",
+   "link": "https://www.pepperdeals.se/deals/parfymse-mellandagsrea-upp-till-71-rabatt-over-1-160-skonhetsprodukter-23041?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parfymse-mellandagsrea-upp-till-71-rabatt-over-1-160-skonhetsprodukter-23041",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Parfym.se",
+   "image": "https://static.pepperdeals.se/threads/raw/ZkeLo/23041_1/re/150x150/qt/55/23041_1.jpg",
+   "category": "Hälsa & Skönhet",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 71,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "71% off"
+   ],
+   "posted": "2026-12-22T00:11:02+00:00",
+   "snippet": "Parfym.se Parfym.se har startat sin Mellandagsrea med upp till 71 % rabatt på 1 171 produkter (medlemspriser) inom makeup, hudvård, hårvård och parfym.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-22T00:20:40.950028+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/tot-75-korting-op-damesjassen-bij-mango-outlet-oa-parka-trenchcoat-en-wollen-jas-433181",
    "title": "Tot 75% korting op damesjassen bij Mango Outlet (o.a. parka, trenchcoat en wollen jas)",
    "link": "https://nl.pepper.com/aanbiedingen/tot-75-korting-op-damesjassen-bij-mango-outlet-oa-parka-trenchcoat-en-wollen-jas-433181?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tot-75-korting-op-damesjassen-bij-mango-outlet-oa-parka-trenchcoat-en-wollen-jas-433181",
@@ -1425,7 +1481,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 387,
+   "temperature": 386,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1433,7 +1489,7 @@
    "watchlist": false,
    "reasons": [
     "75% off",
-    "387° hot"
+    "386° hot"
    ],
    "posted": "2026-12-21T17:53:09+00:00",
    "snippet": "Asics outlet De ASICS Outlet heeft een wintersale met ruim 400 artikelen, en bijna allemaal zijn ze 40% of meer afgeprijsd. Bij de sneakers zitten een paar modellen die e...",
