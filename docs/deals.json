@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:18:04.109306+00:00",
+ "updated": "2026-12-23T22:08:16.809128+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -176,6 +176,34 @@
    "saving": 1166.43,
    "saving_eur": 263.08,
    "first_seen": "2026-12-23T09:44:16.481346+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/sram-g2-r-front-rear-disc-brake-set-4-piston-ps6999-was-ps280-75-off-at-merlin-cycles-5072852",
+   "title": "SRAM G2 R Front & Rear Disc Brake Set (4-piston)",
+   "link": "https://www.hotukdeals.com/deals/sram-g2-r-front-rear-disc-brake-set-4-piston-ps6999-was-ps280-75-off-at-merlin-cycles-5072852?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sram-g2-r-front-rear-disc-brake-set-4-piston-ps6999-was-ps280-75-off-at-merlin-cycles-5072852",
+   "price": "£69.99",
+   "currency": "£",
+   "merchant": "Merlin Cycles",
+   "image": "https://images.hotukdeals.com/threads/raw/QuC8F/5072852_1/re/150x150/qt/55/5072852_1.jpg",
+   "category": "Sports & Outdoors",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 69.99,
+   "was_price": 279.96,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-23T21:49:29+00:00",
+   "snippet": "£69.99 - Merlin Cycles Merlin has the SRAM G2 R front and rear disc brake set for £69.99, down from £280 (75% off). 4-piston G2 R calipers with tool-free reach adjust. Front and rear set, in stock at time of posting. Fre",
+   "currency_code": "GBP",
+   "saving": 209.97,
+   "saving_eur": 250.95,
+   "first_seen": "2026-12-23T22:08:16.809128+00:00",
    "alerted": false
   },
   {
@@ -907,12 +935,40 @@
    "alerted": false
   },
   {
+   "id": "https://www.mydealz.de/deals/sammelthread-picksportde-damen-mode-sportswear-update-23122026-2900936",
+   "title": "[Sammelthread] PickSport.de – Damen Mode & Sportswear [Update 23.12.2026]",
+   "link": "https://www.mydealz.de/deals/sammelthread-picksportde-damen-mode-sportswear-update-23122026-2900936?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-picksportde-damen-mode-sportswear-update-23122026-2900936",
+   "price": "",
+   "currency": "€",
+   "merchant": "PickSport",
+   "image": "https://static.mydealz.de/threads/raw/DfSh4/2900936_1/re/150x150/qt/55/2900936_1.jpg",
+   "category": "Fashion & Accessoires",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 86,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "86% off"
+   ],
+   "posted": "2026-12-23T21:20:16+00:00",
+   "snippet": "PickSport Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 23.12.2026 - 22:09 Uhr Aktuell gibt es bei PickSport.de wieder starke Damen Mode- & Sportswear-Deals mit",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-23T22:08:16.809128+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.mydealz.de/deals/sammelthread-picksportde-herren-mode-sportswear-update-23122026-2900934",
    "title": "[Sammelthread] PickSport.de – Herren Mode & Sportswear [Update 23.12.2026]",
    "link": "https://www.mydealz.de/deals/sammelthread-picksportde-herren-mode-sportswear-update-23122026-2900934?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-picksportde-herren-mode-sportswear-update-23122026-2900934",
    "price": "",
    "currency": "€",
-   "merchant": "",
+   "merchant": "PickSport",
    "image": "https://static.mydealz.de/threads/raw/CItdz/2900934_1/re/150x150/qt/55/2900934_1.jpg",
    "category": "Fashion & Accessoires",
    "source": "mydealz",
@@ -927,7 +983,7 @@
     "92% off"
    ],
    "posted": "2026-12-23T21:11:56+00:00",
-   "snippet": "Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 23.12.2026 - 22:00 Uhr Aktuell gibt es bei PickSport.de wieder starke Herren Mode- & Sportswear-Deals mit bis zu -",
+   "snippet": "PickSport Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 23.12.2026 - 22:00 Uhr Aktuell gibt es bei PickSport.de wieder starke Herren Mode- & Sportswear-Deals mi",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
