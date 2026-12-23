@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:57:20.646328+00:00",
+ "updated": "2026-12-23T06:54:32.066783+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -386,7 +386,7 @@
    "category": "Gaming",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 121,
+   "temperature": 125,
    "discount": 90,
    "price_value": 9.99,
    "was_price": 99.9,
@@ -961,6 +961,34 @@
    "saving": 43.96,
    "saving_eur": 52.49,
    "first_seen": "2026-12-20T09:16:25.860841+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109",
+   "title": "NAME IT Rea: Upp till 50–70 % rabatt på 3 316 barnplagg",
+   "link": "https://www.pepperdeals.se/deals/name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109",
+   "price": "",
+   "currency": "kr",
+   "merchant": "",
+   "image": "https://static.pepperdeals.se/threads/raw/YlnsX/23109_1/re/150x150/qt/55/23109_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-23T06:15:18+00:00",
+   "snippet": "NAME IT har rea på 3 316 plagg för Baby, Mini, Kids och Teen (inkl. varumärkena Lil' Atelier och LMTD). Huvudbannern anger upp till 50 % rabatt, men i rabattsats-filtren på sidan finns även en egen kategori för 70 % raba",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-23T06:54:32.066783+00:00",
    "alerted": false
   },
   {
