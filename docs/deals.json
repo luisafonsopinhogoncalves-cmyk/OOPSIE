@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:01:12.090922+00:00",
+ "updated": "2026-12-23T05:57:20.646328+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -386,7 +386,7 @@
    "category": "Gaming",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 107,
+   "temperature": 121,
    "discount": 90,
    "price_value": 9.99,
    "was_price": 99.9,
@@ -582,7 +582,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 140,
+   "temperature": 145,
    "discount": 95,
    "price_value": 2.99,
    "was_price": 59.8,
@@ -1002,14 +1002,15 @@
    "category": "Home & Living",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 252,
+   "temperature": 427,
    "discount": null,
    "price_value": 599.0,
    "was_price": null,
-   "score": 45,
+   "score": 55,
    "watchlist": false,
    "reasons": [
-    "mentions \"price error\""
+    "mentions \"price error\"",
+    "427° hot"
    ],
    "posted": "2026-12-23T04:11:30+00:00",
    "snippet": "£599 - John Lewis & Partners Seems like a price error! 63 in stock at time of posting. Listed at over £1.6k everywhere else • InstaView glass panel lights up after tw...",
