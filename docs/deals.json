@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:54:32.066783+00:00",
+ "updated": "2026-12-23T07:58:03.071447+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -966,7 +966,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109",
    "title": "NAME IT Rea: Upp till 50–70 % rabatt på 3 316 barnplagg",
-   "link": "https://www.pepperdeals.se/deals/name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109",
+   "link": "https://www.pepperdeals.se/deals/name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109",
    "price": "",
    "currency": "kr",
    "merchant": "",
@@ -974,7 +974,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 112,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -983,8 +983,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-23T06:15:18+00:00",
-   "snippet": "NAME IT har rea på 3 316 plagg för Baby, Mini, Kids och Teen (inkl. varumärkena Lil' Atelier och LMTD). Huvudbannern anger upp till 50 % rabatt, men i rabattsats-filtren på sidan finns även en egen kategori för 70 % raba",
+   "posted": "2026-12-23T07:51:40+00:00",
+   "snippet": "NAME IT har rea på 3 316 plagg för Baby, Mini, Kids och Teen (inkl. varumärkena Lil' Atelier och LMTD). Huvudbannern anger upp till 50 % rabatt, men i rabattsat...",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
@@ -2087,34 +2087,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-20T08:36:57.097370+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.preispirat.ch/?p=797569",
-   "title": "4 Monate | 85 % Rabatt auf Audible Premium pro Monat + 13.93 Franken Audible Guthaben",
-   "link": "https://www.preispirat.ch/85-rabatt-auf-audible-premium-pro-monat-13-93-franken-audible-guthaben/",
-   "price": "",
-   "currency": "CHF",
-   "merchant": "",
-   "image": "https://www.preispirat.ch/wp-content/uploads/2026/12/audible-icon.png",
-   "category": "Bücher, eBooks und Filme",
-   "source": "Preispirat",
-   "country": "Switzerland",
-   "temperature": null,
-   "discount": 85,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-12-20T07:18:30+00:00",
-   "snippet": "Geniesse Audible Premium jetzt mit 85 % Rabatt pro Monat! Entdecke eine riesige Auswahl an Hörbüchern, Podcasts und exklusiven Audio-Inhalten und lass dich jederzeit und überall inspirieren und unterhalten. Sichere dir d",
-   "currency_code": "CHF",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-20T07:56:22.637708+00:00",
    "alerted": false
   }
  ]
