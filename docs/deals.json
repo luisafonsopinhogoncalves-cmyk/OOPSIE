@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:10:53.768508+00:00",
+ "updated": "2026-12-23T15:02:20.267055+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -876,6 +876,34 @@
    "saving": 52.5,
    "saving_eur": 52.5,
    "first_seen": "2026-12-21T20:11:32.094766+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/up-to-70-off-big-sports-brands-extra-20-off-wcode-5072617",
+   "title": "Up to 70% Off Big Sports Brands + Extra 20% Off W/Code",
+   "link": "https://www.hotukdeals.com/deals/up-to-70-off-big-sports-brands-extra-20-off-wcode-5072617?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=up-to-70-off-big-sports-brands-extra-20-off-wcode-5072617",
+   "price": "",
+   "currency": "£",
+   "merchant": "Secret Sales",
+   "image": "https://images.hotukdeals.com/threads/raw/7QlsZ/5072617_1/re/150x150/qt/55/5072617_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-23T14:24:23+00:00",
+   "snippet": "Secret Sales Secret Sales has up to 70% off big sports brands, now with an extra 20% off when using the code SAVE20 at the checkout. Some examples of savings listed below. Nike Jordan 23 Mens Red Cap - £6.40 W/Code Hunte",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-23T15:02:20.267055+00:00",
    "alerted": false
   },
   {
@@ -1916,35 +1944,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-21T01:00:47.261838+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://nl.pepper.com/aanbiedingen/50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061",
-   "title": "Leen Bakker – 70% korting op alle kerstartikelen vanaf 21 december (20 december 50%) – alleen in de winkel",
-   "link": "https://nl.pepper.com/aanbiedingen/50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=50-korting-op-alle-kerstartikelen-bij-leen-bakker-alleen-in-de-winkel-tm-20-december-433061",
-   "price": "",
-   "currency": "€",
-   "merchant": "Leen Bakker",
-   "image": "https://static.pepper.com/threads/raw/J07PK/433061_1/re/150x150/qt/55/433061_1.jpg",
-   "category": "Home & Living",
-   "source": "Pepper NL",
-   "country": "Netherlands",
-   "temperature": 350,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "70% off",
-    "350° hot"
-   ],
-   "posted": "2026-12-20T15:37:56+00:00",
-   "snippet": "Leen Bakker Vanaf maandag 21 december krijg je bij Leen Bakker 70% korting op alle kerstartikelen. De nieuwe folder noemt een vanafprijs van €1,19. Alleen in de winkel e...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-20T14:23:19.066733+00:00",
    "alerted": false
   }
  ]
