@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:35:50.756487+00:00",
+ "updated": "2026-12-23T21:18:04.109306+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -904,6 +904,34 @@
    "saving": 52.5,
    "saving_eur": 52.5,
    "first_seen": "2026-12-21T20:11:32.094766+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/sammelthread-picksportde-herren-mode-sportswear-update-23122026-2900934",
+   "title": "[Sammelthread] PickSport.de – Herren Mode & Sportswear [Update 23.12.2026]",
+   "link": "https://www.mydealz.de/deals/sammelthread-picksportde-herren-mode-sportswear-update-23122026-2900934?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-picksportde-herren-mode-sportswear-update-23122026-2900934",
+   "price": "",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static.mydealz.de/threads/raw/CItdz/2900934_1/re/150x150/qt/55/2900934_1.jpg",
+   "category": "Fashion & Accessoires",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 92,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "92% off"
+   ],
+   "posted": "2026-12-23T21:11:56+00:00",
+   "snippet": "Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 23.12.2026 - 22:00 Uhr Aktuell gibt es bei PickSport.de wieder starke Herren Mode- & Sportswear-Deals mit bis zu -",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-23T21:18:04.109306+00:00",
    "alerted": false
   },
   {
