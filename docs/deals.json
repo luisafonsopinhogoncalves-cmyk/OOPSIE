@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:02:20.267055+00:00",
+ "updated": "2026-12-23T15:57:28.363572+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -510,7 +510,7 @@
    "snippet": "350kr - Jysk Jysk har sänkt priset på den naturvita teddypuffen OREBO till 350kr från ordinarie 1199kr. Puffen är 84 cm bred, 40 cm hög och 45 cm djup, så den kan passa fint som extra sittplats i hallen eller vardagsrumm",
    "currency_code": "SEK",
    "saving": 856.9,
-   "saving_eur": 76.13,
+   "saving_eur": 76.35,
    "first_seen": "2026-12-23T13:10:49.682926+00:00",
    "alerted": false
   },
@@ -680,6 +680,34 @@
    "saving": 53.91,
    "saving_eur": 64.45,
    "first_seen": "2026-12-21T08:52:17.838749+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/chaqueta-champion-con-cremallera-completa-marron-topo-para-hombre-2128541",
+   "title": "Chaqueta Champion con cremallera completa marrón topo para hombre",
+   "link": "https://www.chollometro.com/ofertas/chaqueta-champion-con-cremallera-completa-marron-topo-para-hombre-2128541?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=chaqueta-champion-con-cremallera-completa-marron-topo-para-hombre-2128541",
+   "price": "26,99€",
+   "currency": "€",
+   "merchant": "Asos",
+   "image": "https://static.chollometro.com/threads/raw/RIgVN/2128541_1/re/150x150/qt/55/2128541_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 26.99,
+   "was_price": 89.97,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-23T15:39:34+00:00",
+   "snippet": "26,99€ - Asos Chaqueta Champion en color marrón topo por 26,99 € en ASOS. El precio anterior que marca la tienda es de 89,99 € (-70 %) y el mejor de los últimos 30 días, 49,49 € (-45 %). En la gráfica de PrecioReal sale ",
+   "currency_code": "EUR",
+   "saving": 62.98,
+   "saving_eur": 62.98,
+   "first_seen": "2026-12-23T15:57:28.363572+00:00",
    "alerted": false
   },
   {
