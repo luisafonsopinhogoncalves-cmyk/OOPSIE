@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:57:28.363572+00:00",
+ "updated": "2026-12-23T16:43:46.029436+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -904,6 +904,62 @@
    "saving": 52.5,
    "saving_eur": 52.5,
    "first_seen": "2026-12-21T20:11:32.094766+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/mens-jackets-sweaters-up-to-70-off-winter-days-sale-5072699",
+   "title": "Men's Jackets & Sweaters | Up To 70% Off | Winter Days Sale",
+   "link": "https://www.hotukdeals.com/deals/mens-jackets-sweaters-up-to-70-off-winter-days-sale-5072699?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mens-jackets-sweaters-up-to-70-off-winter-days-sale-5072699",
+   "price": "",
+   "currency": "£",
+   "merchant": "Mango Outlet",
+   "image": "https://images.hotukdeals.com/threads/raw/rAzlb/5072699_1/re/150x150/qt/55/5072699_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-23T16:13:37+00:00",
+   "snippet": "Mango Outlet The sale is ending on the 28th and here are some examples: Ribbed wool-blend sweater £23.99 Wool At least 30% A natural fibre that creates durable garments and stands out for its capacity to regulate the bod",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-23T16:43:46.029436+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/mango-outlet-tot-70-korting-op-jassen-truien-en-broeken-voor-heren-433559",
+   "title": "Mango Outlet | Tot 70% korting op jassen, truien en broeken voor heren",
+   "link": "https://nl.pepper.com/aanbiedingen/mango-outlet-tot-70-korting-op-jassen-truien-en-broeken-voor-heren-433559?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mango-outlet-tot-70-korting-op-jassen-truien-en-broeken-voor-heren-433559",
+   "price": "",
+   "currency": "€",
+   "merchant": "Mango Outlet",
+   "image": "https://static.pepper.com/threads/raw/Ft2ep/433559_1/re/150x150/qt/55/433559_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-23T16:04:54+00:00",
+   "snippet": "Mango Outlet Bij Mango Outlet krijg je tot 70% korting op jassen, truien en broeken voor heren. Goed moment om je kledingkast aan te vullen met nieuwe favorieten! Bekijk hier het aanbod. Voorbeelden: Middenbruin wollen o",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-23T16:43:46.029436+00:00",
    "alerted": false
   },
   {
