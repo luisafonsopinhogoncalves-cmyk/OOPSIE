@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:10:49.682926+00:00",
+ "updated": "2026-12-23T14:10:53.768508+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -148,34 +148,6 @@
    "saving": 1166.43,
    "saving_eur": 263.08,
    "first_seen": "2026-12-23T09:44:16.481346+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/tommy-hilfiger-damska-bluzka-z-dlugim-rekawem-i-odkrytymi-ramionami-mlxl-1415200",
-   "title": "Tommy Hilfiger - damska bluzka z długim rękawem i odkrytymi ramionami (M/L/XL)",
-   "link": "https://www.pepper.pl/promocje/tommy-hilfiger-damska-bluzka-z-dlugim-rekawem-i-odkrytymi-ramionami-mlxl-1415200?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tommy-hilfiger-damska-bluzka-z-dlugim-rekawem-i-odkrytymi-ramionami-mlxl-1415200",
-   "price": "59,95zł",
-   "currency": "zł",
-   "merchant": "Limango",
-   "image": "https://static.pepper.pl/threads/raw/cfFxV/1415200_1/re/150x150/qt/55/1415200_1.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 281,
-   "discount": 95,
-   "price_value": 59.95,
-   "was_price": 1199.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "95% off"
-   ],
-   "posted": "2026-12-20T12:13:27+00:00",
-   "snippet": "59,95zł - Limango materiał wierzchni: - 95% bawełna - 5% elastan Specyfikacja produktu: Dodatek b...",
-   "currency_code": "PLN",
-   "saving": 1139.05,
-   "saving_eur": 256.64,
-   "first_seen": "2026-12-20T13:21:06.046152+00:00",
    "alerted": false
   },
   {
@@ -1973,63 +1945,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-20T14:23:19.066733+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/selection-de-jeux-pc-cultes-gog-winter-sale-versions-sans-drm-exemples-a-petit-prix-gog-3489951",
-   "title": "Sélection de jeux PC cultes GOG Winter Sale - Versions sans DRM, Exemples à petit prix (Dématérialisé)",
-   "link": "https://www.dealabs.com/bons-plans/selection-de-jeux-pc-cultes-gog-winter-sale-versions-sans-drm-exemples-a-petit-prix-gog-3489951?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=selection-de-jeux-pc-cultes-gog-winter-sale-versions-sans-drm-exemples-a-petit-prix-gog-3489951",
-   "price": "",
-   "currency": "€",
-   "merchant": "GOG",
-   "image": "https://static-pepper.dealabs.com/threads/raw/bMAe4/3489951_1/re/150x150/qt/55/3489951_1.jpg",
-   "category": "Consoles & Jeux vidéo",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 80,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-20T12:27:49+00:00",
-   "snippet": "GOG La Winter Sale GOG, c'est un peu la boîte à trésors qu'on rouvre chaque hiver : de grands classiques PC en version dématérialisée et sans DRM, vendus directement par GOG, à installer et garder dans sa bibliothèque. V",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-20T13:21:06.046152+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-44-descuentos-del-88-al-50-como-nuevo-muy-bueno-y-bueno-2124359",
-   "title": "Selección Cazachollos Amazon Segunda Mano 44 (Descuentos del 88% al 50% · Como Nuevo, Muy Bueno y Bueno)",
-   "link": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-44-descuentos-del-88-al-50-como-nuevo-muy-bueno-y-bueno-2124359?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=seleccion-cazachollos-amazon-segunda-mano-44-descuentos-del-88-al-50-como-nuevo-muy-bueno-y-bueno-2124359",
-   "price": "",
-   "currency": "€",
-   "merchant": "Amazon",
-   "image": "https://static.chollometro.com/threads/raw/25tLh/2124359_1/re/150x150/qt/55/2124359_1.jpg",
-   "category": "Hogar, vivienda y oficina",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": 381,
-   "discount": 88,
-   "price_value": null,
-   "was_price": null,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "88% off",
-    "381° hot"
-   ],
-   "posted": "2026-12-20T13:43:30+00:00",
-   "snippet": "Amazon ¡Nueva entrega #45 de nuestra selección diaria de Amazon Segunda Mano (Reacondicionados) con rebajas desde el -88% hasta el -50%! Guía rápida de comp...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-20T13:21:06.046152+00:00",
    "alerted": false
   }
  ]
