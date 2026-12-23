@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:44:16.481346+00:00",
+ "updated": "2026-12-23T10:32:12.389156+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -385,7 +385,7 @@
    "category": "Gaming",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 133,
+   "temperature": 129,
    "discount": 90,
    "price_value": 9.99,
    "was_price": 99.9,
@@ -769,7 +769,7 @@
   {
    "id": "https://www.mydealz.de/deals/steam-wolfenstein-ii-the-new-colossus-digital-deluxe-edition-inkl-season-pass-fur-479-eur-statt-5999-eur-92-bis-41-2900568",
    "title": "[Steam] Wolfenstein II: The New Colossus Digital Deluxe Edition inkl. Season Pass für 4,79 € statt 59,99 € (-92 %, bis 4.1.)",
-   "link": "https://www.mydealz.de/deals/steam-wolfenstein-ii-the-new-colossus-digital-deluxe-edition-inkl-season-pass-fur-479-eur-statt-5999-eur-92-bis-41-2900568?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-wolfenstein-ii-the-new-colossus-digital-deluxe-edition-inkl-season-pass-fur-479-eur-statt-5999-eur-92-bis-41-2900568",
+   "link": "https://www.mydealz.de/deals/steam-wolfenstein-ii-the-new-colossus-digital-deluxe-edition-inkl-season-pass-fur-479-eur-statt-5999-eur-92-bis-41-2900568?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=steam-wolfenstein-ii-the-new-colossus-digital-deluxe-edition-inkl-season-pass-fur-479-eur-statt-5999-eur-92-bis-41-2900568",
    "price": "4,79€",
    "currency": "€",
    "merchant": "Steam",
@@ -777,7 +777,7 @@
    "category": "Gaming",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": null,
+   "temperature": 123,
    "discount": 92,
    "price_value": 4.79,
    "was_price": 59.99,
@@ -786,8 +786,8 @@
    "reasons": [
     "92% off"
    ],
-   "posted": "2026-12-23T09:26:05+00:00",
-   "snippet": "4,79€ - Steam Im Steam Winter Sale gibt es die Digital Deluxe Edition von Wolfenstein II: The New Colossus inkl. Season Pass (Freedom Chronicles) für 4,79 € statt 59,99 € (-92 %). Kurios: Die Deluxe ist damit sogar günst",
+   "posted": "2026-12-23T10:16:39+00:00",
+   "snippet": "4,79€ - Steam Im Steam Winter Sale gibt es die Digital Deluxe Edition von Wolfenstein II: The New Colossus inkl. Season Pass (Freedom Chronicles) für 4,79 € statt 59,99 € ...",
    "currency_code": "EUR",
    "saving": 55.2,
    "saving_eur": 55.2,
@@ -1386,7 +1386,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/parfymse-mellandagsrea-upp-till-71-rabatt-over-1-160-skonhetsprodukter-23041",
    "title": "Parfym.se • Mellandagsrea - Upp till 71 % rabatt över 1 160 skönhetsprodukter!",
-   "link": "https://www.pepperdeals.se/deals/parfymse-mellandagsrea-upp-till-71-rabatt-over-1-160-skonhetsprodukter-23041?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parfymse-mellandagsrea-upp-till-71-rabatt-over-1-160-skonhetsprodukter-23041",
+   "link": "https://www.pepperdeals.se/deals/parfymse-mellandagsrea-upp-till-71-rabatt-over-1-160-skonhetsprodukter-23041?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=parfymse-mellandagsrea-upp-till-71-rabatt-over-1-160-skonhetsprodukter-23041",
    "price": "",
    "currency": "kr",
    "merchant": "Parfym.se",
@@ -1394,7 +1394,7 @@
    "category": "Hälsa & Skönhet",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 141,
    "discount": 71,
    "price_value": null,
    "was_price": null,
@@ -1403,8 +1403,8 @@
    "reasons": [
     "71% off"
    ],
-   "posted": "2026-12-22T00:11:02+00:00",
-   "snippet": "Parfym.se Parfym.se har startat sin Mellandagsrea med upp till 71 % rabatt på 1 171 produkter (medlemspriser) inom makeup, hudvård, hårvård och parfym.",
+   "posted": "2026-12-23T10:03:21+00:00",
+   "snippet": "Parfym.se Parfym.se har startat sin Mellandagsrea med upp till 71 % rabatt på 1 171 produkter (medlemspriser) inom makeup, hudvård, hårvård och parfym. <...",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
