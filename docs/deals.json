@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:25:13.778137+00:00",
+ "updated": "2026-12-23T12:07:26.612385+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -876,6 +876,34 @@
    "saving": 52.5,
    "saving_eur": 52.5,
    "first_seen": "2026-12-21T20:11:32.094766+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/all-i-am-beauty-vinterrea-med-upp-till-70-rabatt-23150",
+   "title": "ALL I AM Beauty - Vinterrea med upp till 70% rabatt",
+   "link": "https://www.pepperdeals.se/deals/all-i-am-beauty-vinterrea-med-upp-till-70-rabatt-23150?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=all-i-am-beauty-vinterrea-med-upp-till-70-rabatt-23150",
+   "price": "",
+   "currency": "kr",
+   "merchant": "All I AM Beauty",
+   "image": "https://static.pepperdeals.se/threads/raw/63yRr/23150_1/re/150x150/qt/55/23150_1.jpg",
+   "category": "Hälsa & Skönhet",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-23T11:55:57+00:00",
+   "snippet": "All I AM Beauty ALL I AM Beauty har dragit igång sin vinterrea med upp till 70% rabatt på utvalda produkter! Rean omfattar 25 produkter inom smink, hudvård, kroppsvård, parfym och skönhetstillbehör. Majoriteten av produk",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-23T12:07:26.612385+00:00",
    "alerted": false
   },
   {
