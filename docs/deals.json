@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:14:24.925072+00:00",
+ "updated": "2026-12-23T19:57:42.206814+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1338,7 +1338,7 @@
    "category": "Kultur & Fritid",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 102,
+   "temperature": 101,
    "discount": 70,
    "price_value": null,
    "was_price": null,
