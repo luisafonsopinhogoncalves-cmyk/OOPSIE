@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:10:36.087756+00:00",
+ "updated": "2026-12-23T05:01:12.090922+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -378,7 +378,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/marvel-midnight-suns-met-alle-dlc-433383",
    "title": "Marvel Midnight Suns met alle DLC",
-   "link": "https://nl.pepper.com/aanbiedingen/marvel-midnight-suns-met-alle-dlc-433383?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=marvel-midnight-suns-met-alle-dlc-433383",
+   "link": "https://nl.pepper.com/aanbiedingen/marvel-midnight-suns-met-alle-dlc-433383?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=marvel-midnight-suns-met-alle-dlc-433383",
    "price": "€9,99",
    "currency": "€",
    "merchant": "Steam",
@@ -386,7 +386,7 @@
    "category": "Gaming",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 107,
    "discount": 90,
    "price_value": 9.99,
    "was_price": 99.9,
@@ -395,7 +395,7 @@
    "reasons": [
     "90% off"
    ],
-   "posted": "2026-12-22T14:28:08+00:00",
+   "posted": "2026-12-23T04:54:23+00:00",
    "snippet": "€9,99 - Steam Nu met alle DLC 90% korting",
    "currency_code": "EUR",
    "saving": 89.91,
@@ -582,7 +582,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 138,
+   "temperature": 140,
    "discount": 95,
    "price_value": 2.99,
    "was_price": 59.8,
@@ -994,7 +994,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
    "title": "LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer",
-   "link": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
+   "link": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
    "price": "£599",
    "currency": "£",
    "merchant": "John Lewis &amp; Partners",
@@ -1002,7 +1002,7 @@
    "category": "Home & Living",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 252,
    "discount": null,
    "price_value": 599.0,
    "was_price": null,
@@ -1011,8 +1011,8 @@
    "reasons": [
     "mentions \"price error\""
    ],
-   "posted": "2026-12-23T02:05:10+00:00",
-   "snippet": "£599 - John Lewis & Partners Seems like a price error! 63 in stock at time of posting. Listed at over £1.6k everywhere else • InstaView glass panel lights up after two knocks • Door-in-Door section provides access throug",
+   "posted": "2026-12-23T04:11:30+00:00",
+   "snippet": "£599 - John Lewis & Partners Seems like a price error! 63 in stock at time of posting. Listed at over £1.6k everywhere else • InstaView glass panel lights up after tw...",
    "currency_code": "GBP",
    "saving": null,
    "saving_eur": null,
