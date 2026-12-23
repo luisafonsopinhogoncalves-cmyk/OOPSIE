@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:49:37.757807+00:00",
+ "updated": "2026-12-23T23:29:30.063799+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -428,6 +428,34 @@
    "saving": 83.7,
    "saving_eur": 83.7,
    "first_seen": "2026-12-21T09:50:34.914713+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/chaleco-nike-club-con-estampado-integral-azul-para-hombre-2129036",
+   "title": "Chaleco Nike Club con estampado integral azul para hombre",
+   "link": "https://www.chollometro.com/ofertas/chaleco-nike-club-con-estampado-integral-azul-para-hombre-2129036?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=chaleco-nike-club-con-estampado-integral-azul-para-hombre-2129036",
+   "price": "26,99€",
+   "currency": "€",
+   "merchant": "Asos",
+   "image": "https://static.chollometro.com/threads/raw/Db75Z/2129036_1/re/150x150/qt/55/2129036_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 26.99,
+   "was_price": 109.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-23T23:00:34+00:00",
+   "snippet": "26,99€ - Asos Chaleco Nike Club con estampado integral en azul, para hombre, a 26,99 € en ASOS. Antes 109,99 € según la tienda (-75 %), y el mejor precio de los últimos 30 días era de 93,49 €. Tallas disponibles al publi",
+   "currency_code": "EUR",
+   "saving": 83.0,
+   "saving_eur": 83.0,
+   "first_seen": "2026-12-23T23:29:30.063799+00:00",
    "alerted": false
   },
   {
