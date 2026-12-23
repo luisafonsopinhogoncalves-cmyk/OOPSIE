@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:19:09.154277+00:00",
+ "updated": "2026-12-23T03:15:24.395233+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -582,7 +582,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 132,
+   "temperature": 138,
    "discount": 95,
    "price_value": 2.99,
    "was_price": 59.8,
@@ -961,6 +961,34 @@
    "saving": 43.96,
    "saving_eur": 52.49,
    "first_seen": "2026-12-20T09:16:25.860841+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
+   "title": "Komplett - Upp till 75% Rabatt på Elektronik, Gaming Prylar! (Tips i deal)",
+   "link": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Komplett",
+   "image": "https://static.pepperdeals.se/threads/raw/63T60/22931_1/re/150x150/qt/55/22931_1.jpg",
+   "category": "Elektronik",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 108,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-21T15:18:36+00:00",
+   "snippet": "Komplett Komplett har laddat upp sin kampanjsida Julrea med nedsatta priser inom TV & bild, gamingtillbehör, kök & kaffe, städ & personvård samt vitvaror. Me...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-23T03:15:24.395233+00:00",
    "alerted": false
   },
   {
