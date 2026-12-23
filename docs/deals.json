@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:04:21.432562+00:00",
+ "updated": "2026-12-23T01:16:48.399592+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -574,7 +574,7 @@
   {
    "id": "https://www.hotukdeals.com/deals/need-for-speed-heat-deluxe-edition-pc-steam-5071976",
    "title": "Need for Speed Heat Deluxe Edition (PC, Steam)",
-   "link": "https://www.hotukdeals.com/deals/need-for-speed-heat-deluxe-edition-pc-steam-5071976?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=need-for-speed-heat-deluxe-edition-pc-steam-5071976",
+   "link": "https://www.hotukdeals.com/deals/need-for-speed-heat-deluxe-edition-pc-steam-5071976?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=need-for-speed-heat-deluxe-edition-pc-steam-5071976",
    "price": "£2.99",
    "currency": "£",
    "merchant": "Steam",
@@ -582,7 +582,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 114,
    "discount": 95,
    "price_value": 2.99,
    "was_price": 59.8,
@@ -591,8 +591,8 @@
    "reasons": [
     "95% off"
    ],
-   "posted": "2026-12-22T20:18:09+00:00",
-   "snippet": "£2.99 - Steam Need for Speed Heat Deluxe Edition is £2.99 on Steam in the Winter Sale. Steam lists the usual price as £59.99, so it is 95% off. The same Deluxe Edition is £6.99 on the Xbox Store tonight, also on sale. It",
+   "posted": "2026-12-23T00:19:13+00:00",
+   "snippet": "£2.99 - Steam Need for Speed Heat Deluxe Edition is £2.99 on Steam in the Winter Sale. Steam lists the usual price as £59.99, so it is 95% off. The same Deluxe Edition is ...",
    "currency_code": "GBP",
    "saving": 56.81,
    "saving_eur": 67.95,
@@ -1134,7 +1134,7 @@
   {
    "id": "https://www.pepperdeals.se/deals/hobbii-vinterrea-upp-till-70-rabatt-pa-garn-och-sticktillbehor-23083",
    "title": "Hobbii vinterrea - Upp till 70% rabatt på garn och sticktillbehör",
-   "link": "https://www.pepperdeals.se/deals/hobbii-vinterrea-upp-till-70-rabatt-pa-garn-och-sticktillbehor-23083?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=hobbii-vinterrea-upp-till-70-rabatt-pa-garn-och-sticktillbehor-23083",
+   "link": "https://www.pepperdeals.se/deals/hobbii-vinterrea-upp-till-70-rabatt-pa-garn-och-sticktillbehor-23083?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=hobbii-vinterrea-upp-till-70-rabatt-pa-garn-och-sticktillbehor-23083",
    "price": "",
    "currency": "kr",
    "merchant": "",
@@ -1142,7 +1142,7 @@
    "category": "Kultur & Fritid",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": null,
+   "temperature": 102,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1151,8 +1151,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-22T12:00:08+00:00",
-   "snippet": "Hobbii har dragit igång sin vinterrea med upp till 70% rabatt! På erbjudandesidan hittar man just nu 147 produkter, däribland bomullsgarn, ullgarn, alpackagarn, stickor, virknålar och diverse tillbehör för stickning och ",
+   "posted": "2026-12-23T00:47:41+00:00",
+   "snippet": "Hobbii har dragit igång sin vinterrea med upp till 70% rabatt! På erbjudandesidan hittar man just nu 147 produkter, däribland bomullsg...",
    "currency_code": "SEK",
    "saving": null,
    "saving_eur": null,
