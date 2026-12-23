@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:07:26.612385+00:00",
+ "updated": "2026-12-23T13:10:49.682926+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -512,6 +512,34 @@
    "saving": 77.12,
    "saving_eur": 77.12,
    "first_seen": "2026-12-22T11:58:51.584354+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/71-rabatt-pa-orebo-teddypuff-hos-jysk-23166",
+   "title": "71% rabatt på OREBO teddypuff",
+   "link": "https://www.pepperdeals.se/deals/71-rabatt-pa-orebo-teddypuff-hos-jysk-23166?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=71-rabatt-pa-orebo-teddypuff-hos-jysk-23166",
+   "price": "350kr",
+   "currency": "kr",
+   "merchant": "Jysk",
+   "image": "https://static.pepperdeals.se/threads/raw/H8EFK/23166_1/re/150x150/qt/55/23166_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 71,
+   "price_value": 350.0,
+   "was_price": 1206.9,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "71% off"
+   ],
+   "posted": "2026-12-23T13:01:43+00:00",
+   "snippet": "350kr - Jysk Jysk har sänkt priset på den naturvita teddypuffen OREBO till 350kr från ordinarie 1199kr. Puffen är 84 cm bred, 40 cm hög och 45 cm djup, så den kan passa fint som extra sittplats i hallen eller vardagsrumm",
+   "currency_code": "SEK",
+   "saving": 856.9,
+   "saving_eur": 76.13,
+   "first_seen": "2026-12-23T13:10:49.682926+00:00",
    "alerted": false
   },
   {
