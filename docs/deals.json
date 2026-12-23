@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:32:12.389156+00:00",
+ "updated": "2026-12-23T11:25:13.778137+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -683,34 +683,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-froset-fatolj-hos-ikea-22944",
-   "title": "70% rabatt på FRÖSET fåtölj hos IKEA",
-   "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-froset-fatolj-hos-ikea-22944?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-rabatt-pa-froset-fatolj-hos-ikea-22944",
-   "price": "299kr",
-   "currency": "kr",
-   "merchant": "IKEA",
-   "image": "https://static.pepperdeals.se/threads/raw/IVPAS/22944_1/re/150x150/qt/55/22944_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 299.0,
-   "was_price": 996.67,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-20T10:28:44+00:00",
-   "snippet": "299kr - IKEA IKEA har sänkt priset på fåtöljen FRÖSET i vitlaserad ekfaner från 995kr till 299kr, vilket är cirka 70% rabatt. Den har en lätt svängd sits och en avskalad design i ljus träton. Ett bra pris om man behöver ",
-   "currency_code": "SEK",
-   "saving": 697.67,
-   "saving_eur": 61.83,
-   "first_seen": "2026-12-20T10:32:36.840881+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.hotukdeals.com/deals/dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854",
    "title": "Dying Light 2 Stay Human: Reloaded Edition (PS4/PS5)",
    "link": "https://www.hotukdeals.com/deals/dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=dying-light-2-stay-human-reloaded-edition-ps4ps5-5070854",
@@ -904,6 +876,34 @@
    "saving": 52.5,
    "saving_eur": 52.5,
    "first_seen": "2026-12-21T20:11:32.094766+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepper.pl/promocje/start-wyprzedazy-do-80-przyklady-w-opisie-at-house-1420827",
+   "title": "Start wyprzedaży: do -80% (przykłady w opisie) @ House",
+   "link": "https://www.pepper.pl/promocje/start-wyprzedazy-do-80-przyklady-w-opisie-at-house-1420827?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=start-wyprzedazy-do-80-przyklady-w-opisie-at-house-1420827",
+   "price": "",
+   "currency": "zł",
+   "merchant": "House",
+   "image": "https://static.pepper.pl/threads/raw/6f31h/1420827_1/re/150x150/qt/55/1420827_1.jpg",
+   "category": "Moda",
+   "source": "Pepper PL",
+   "country": "Poland",
+   "temperature": null,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-23T11:04:06+00:00",
+   "snippet": "House Darmowa dostawa od 140 zł. Darmowe odbiory i zwroty w sklepach stacjonarnych. Dla niej Akcesoria dla niej Dla niego Akcesoria dla niego Przykładowo: Snuddie Grinch zielone w rozmiarach S-XL za 59,99 zł z 149,99 zł ",
+   "currency_code": "PLN",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-23T11:25:13.778137+00:00",
    "alerted": false
   },
   {
