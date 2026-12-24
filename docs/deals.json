@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:14:10.190032+00:00",
+ "updated": "2026-12-24T02:15:21.727840+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,6 +10,62 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
+  {
+   "id": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ultimate-edition-pc-rockstar-games-launcher-key-5072985",
+   "title": "Red Dead Redemption 2 - Ultimate Edition (PC / Rockstar Games Launcher Key)",
+   "link": "https://www.hotukdeals.com/deals/red-dead-redemption-2-ultimate-edition-pc-rockstar-games-launcher-key-5072985?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=red-dead-redemption-2-ultimate-edition-pc-rockstar-games-launcher-key-5072985",
+   "price": "£12.99",
+   "currency": "£",
+   "merchant": "Loaded",
+   "image": "https://images.hotukdeals.com/threads/raw/uj7V3/5072985_1/re/150x150/qt/55/5072985_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 86,
+   "price_value": 12.99,
+   "was_price": 8999.86,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "86% off"
+   ],
+   "posted": "2026-12-24T02:03:12+00:00",
+   "snippet": "£12.99 - Loaded £12.99, was £89.99, 86% OFF Red Dead Redemption 2 - Ultimate Edition PC includes: Bank Robbery Mission & Gang Hideout Dappled Black Thoroughbred Talisman & Medallion Gameplay Bonuses Gameplay Boosts, Cash",
+   "currency_code": "GBP",
+   "saving": 8986.87,
+   "saving_eur": 10740.85,
+   "first_seen": "2026-12-24T02:15:21.727840+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/red-dead-redemption-2-pc-rockstar-games-launcher-key-5072984",
+   "title": "Red Dead Redemption 2 (PC / Rockstar Games Launcher Key)",
+   "link": "https://www.hotukdeals.com/deals/red-dead-redemption-2-pc-rockstar-games-launcher-key-5072984?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=red-dead-redemption-2-pc-rockstar-games-launcher-key-5072984",
+   "price": "£9.99",
+   "currency": "£",
+   "merchant": "Loaded",
+   "image": "https://images.hotukdeals.com/threads/raw/8PeOw/5072984_1/re/150x150/qt/55/5072984_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 83,
+   "price_value": 9.99,
+   "was_price": 5999.83,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "83% off"
+   ],
+   "posted": "2026-12-24T02:02:28+00:00",
+   "snippet": "£9.99 - Loaded £9.99, was £59.99, 83% OFF Red Dead Redemption 2 PC includes: Red Dead Redemption 2 Story Mode Red Dead Redemption 2 Online The top 3 reasons to play Red Dead Redemption 2 PC 1. This is America: 1899. Rock",
+   "currency_code": "GBP",
+   "saving": 5989.84,
+   "saving_eur": 7158.89,
+   "first_seen": "2026-12-24T02:15:21.727840+00:00",
+   "alerted": false
+  },
   {
    "id": "https://www.hotukdeals.com/deals/silent-hill-2-remake-pc-steam-key-5070470",
    "title": "SILENT HILL 2 Remake (PC / Steam Key)",
@@ -988,6 +1044,34 @@
    "saving": 52.5,
    "saving_eur": 52.5,
    "first_seen": "2026-12-21T20:11:32.094766+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
+   "title": "Kappahl • JulRea Upp till 70% Rabatt! Fynda från 20kr",
+   "link": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Kappahl",
+   "image": "https://static.pepperdeals.se/threads/raw/ZQoJc/22981_1/re/150x150/qt/55/22981_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 106,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-21T15:18:45+00:00",
+   "snippet": "Kappahl Röda priser gäller. Kan ej kombineras med andra rabatter eller erbjudanden. Priser och produkter kan variera online och i butiker.",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-24T02:15:21.727840+00:00",
    "alerted": false
   },
   {
