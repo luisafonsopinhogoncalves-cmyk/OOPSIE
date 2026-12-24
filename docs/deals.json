@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:50:52.005249+00:00",
+ "updated": "2026-12-24T08:50:31.101114+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -7,7 +7,11 @@
  },
  "errors": [
   "Pepper Italia: https://www.pepper.it/rss/new -> mismatched tag: line 152, column 2",
-  "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
+  "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2",
+  "Preisjaeger: https://www.preisjaeger.at/rss/new -> HTTPSConnectionPool(host='www.preisjaeger.at', port=443): Read timed out. (read timeout=20)",
+  "Preisjaeger: https://www.preisjaeger.at/rss/hot -> HTTPSConnectionPool(host='www.preisjaeger.at', port=443): Read timed out. (read timeout=20)",
+  "Pepper Sweden: https://www.pepperdeals.se/rss/new -> HTTPSConnectionPool(host='www.pepperdeals.se', port=443): Read timed out. (read timeout=20)",
+  "Pepper Sweden: https://www.pepperdeals.se/rss/hot -> HTTPSConnectionPool(host='www.pepperdeals.se', port=443): Read timed out. (read timeout=20)"
  ],
  "deals": [
   {
@@ -120,34 +124,6 @@
    "saving": 3030.2,
    "saving_eur": 3618.45,
    "first_seen": "2026-12-22T09:31:01.409965+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/tomb-raider-i-iii-remastered-starring-lara-croft-ps4-ps5-5070585",
-   "title": "Tomb Raider I-III Remastered Starring Lara Croft (PS4 / PS5)",
-   "link": "https://www.hotukdeals.com/deals/tomb-raider-i-iii-remastered-starring-lara-croft-ps4-ps5-5070585?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tomb-raider-i-iii-remastered-starring-lara-croft-ps4-ps5-5070585",
-   "price": "£2.49",
-   "currency": "£",
-   "merchant": "Playstation Store",
-   "image": "https://images.hotukdeals.com/threads/raw/19DNi/5070585_1/re/150x150/qt/55/5070585_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 90,
-   "price_value": 2.49,
-   "was_price": 2499.9,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-21T07:48:17+00:00",
-   "snippet": "£2.49 - Playstation Store £2.49, was £24.99, 90% off Lara Croft is back again Discover Lara Croft’s Original Adventures, Lovingly Restored – Now with New Challenge Mode Play the Original Three Tomb Raider Adventures: For",
-   "currency_code": "GBP",
-   "saving": 2497.41,
-   "saving_eur": 2985.62,
-   "first_seen": "2026-12-21T07:54:32.937091+00:00",
    "alerted": false
   },
   {
@@ -320,16 +296,16 @@
   },
   {
    "id": "https://www.hotukdeals.com/deals/crankbrothers-stamp-flat-bmxmtb-bike-pedal-platform-bicycle-pedal-minimal-profile-adjustable-grip-5071893",
-   "title": "Crankbrothers Stamp Flat BMX/MTB Bike Pedal - Platform Bicycle Pedal, Minimal Profile, Adjustable Grip",
-   "link": "https://www.hotukdeals.com/deals/crankbrothers-stamp-flat-bmxmtb-bike-pedal-platform-bicycle-pedal-minimal-profile-adjustable-grip-5071893?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=crankbrothers-stamp-flat-bmxmtb-bike-pedal-platform-bicycle-pedal-minimal-profile-adjustable-grip-5071893",
+   "title": "Crankbrothers Stamp Flat BMX/MTB Bike Pedal - Platform Bicycle Pedal, Minimal Profile, Adjustable Grip - Red - Size L",
+   "link": "https://www.hotukdeals.com/deals/crankbrothers-stamp-flat-bmxmtb-bike-pedal-platform-bicycle-pedal-minimal-profile-adjustable-grip-5071893?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=crankbrothers-stamp-flat-bmxmtb-bike-pedal-platform-bicycle-pedal-minimal-profile-adjustable-grip-5071893",
    "price": "£31.51",
    "currency": "£",
    "merchant": "Amazon",
-   "image": "https://images.hotukdeals.com/threads/raw/vFg9E/5071893_1/re/150x150/qt/55/5071893_1.jpg",
+   "image": "https://images.hotukdeals.com/threads/raw/XyRDD/5071893_1/re/150x150/qt/55/5071893_1.jpg",
    "category": "Sports & Outdoors",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 101,
    "discount": 82,
    "price_value": 31.51,
    "was_price": 175.06,
@@ -338,11 +314,11 @@
    "reasons": [
     "82% off"
    ],
-   "posted": "2026-12-22T18:46:58+00:00",
-   "snippet": "£31.51 - Amazon Crankbrothers Stamp Flat BMX/MTB Bike Pedal - Platform Bicycle Pedal, Minimal Profile, Adjustable Grip, down from £179.99 to £31.51 at Amazon (82% off by the camelcamelcamel price history). 2,874 ratings ",
+   "posted": "2026-12-24T08:42:40+00:00",
+   "snippet": "£31.51 - Amazon Crankbrothers Stamp Flat BMX/MTB Bike Pedal - Platform Bicycle Pedal, Minimal Profile, Adjustable Grip, down from £179.99 to £31.51 at Amazon (82% off by the...",
    "currency_code": "GBP",
    "saving": 143.55,
-   "saving_eur": 171.69,
+   "saving_eur": 171.57,
    "first_seen": "2026-12-22T19:02:00.880407+00:00",
    "alerted": false
   },
@@ -512,6 +488,34 @@
    "saving": 83.0,
    "saving_eur": 83.0,
    "first_seen": "2026-12-23T23:29:30.063799+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/polo-calvin-klein-jeans-negro-con-parche-para-hombre-2129333",
+   "title": "Polo Calvin Klein Jeans negro con parche para hombre",
+   "link": "https://www.chollometro.com/ofertas/polo-calvin-klein-jeans-negro-con-parche-para-hombre-2129333?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=polo-calvin-klein-jeans-negro-con-parche-para-hombre-2129333",
+   "price": "34,99€",
+   "currency": "€",
+   "merchant": "Asos",
+   "image": "https://static.chollometro.com/threads/raw/rOPU2/2129333_1/re/150x150/qt/55/2129333_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 34.99,
+   "was_price": 116.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-24T08:38:50+00:00",
+   "snippet": "34,99€ - Asos Polo negro de manga corta de Calvin Klein Jeans con parche del logo en la manga, a 34,99 € en ASOS. Antes 116,99 € (-70 %) y el mejor precio de los últimos 30 días, según la tienda, era 93,59 €. Tallas disp",
+   "currency_code": "EUR",
+   "saving": 82.0,
+   "saving_eur": 82.0,
+   "first_seen": "2026-12-24T08:50:31.101114+00:00",
    "alerted": false
   },
   {
@@ -736,34 +740,6 @@
    "saving": 55.19,
    "saving_eur": 66.01,
    "first_seen": "2026-12-22T19:02:00.880407+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/promocje/playstation-store-dziedzictwo-hogwartu-hogwarts-legacy-ps5-za-3190-zl-zamiast-319-zl-90-do-9-stycznia-1419416",
-   "title": "[PlayStation Store] Dziedzictwo Hogwartu (Hogwarts Legacy) PS5 za 31,90 zł zamiast 319 zł (-90%) do 9 stycznia",
-   "link": "https://www.pepper.pl/promocje/playstation-store-dziedzictwo-hogwartu-hogwarts-legacy-ps5-za-3190-zl-zamiast-319-zl-90-do-9-stycznia-1419416?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=playstation-store-dziedzictwo-hogwartu-hogwarts-legacy-ps5-za-3190-zl-zamiast-319-zl-90-do-9-stycznia-1419416",
-   "price": "31,90zł",
-   "currency": "zł",
-   "merchant": "PlayStation Store",
-   "image": "https://static.pepper.pl/threads/raw/omKZl/1419416_1/re/150x150/qt/55/1419416_1.jpg",
-   "category": "Gaming",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 252,
-   "discount": 90,
-   "price_value": 31.9,
-   "was_price": 319.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-21T16:13:23+00:00",
-   "snippet": "31,90zł - PlayStation Store Dziedzictwo Hogwartu w wersji na PS5 za 31,90 zł zamiast 319,00 zł, czyli -90%. To RPG akcji w otwartym świecie, w którym jako uczeń Hogwartu zwiedzasz zamek...",
-   "currency_code": "PLN",
-   "saving": 287.1,
-   "saving_eur": 64.88,
-   "first_seen": "2026-12-21T07:54:32.937091+00:00",
    "alerted": false
   },
   {
@@ -1253,7 +1229,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 131,
+   "temperature": 129,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2196,35 +2172,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-21T08:52:17.838749+00:00",
    "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-lidl-frische-ente-evtl-bundesweit-2899346",
-   "title": "Preisfehler, Lidl +, Frische Ente 2,3kg 3.99€, evtl Bundesweit",
-   "link": "https://www.mydealz.de/deals/preisfehler-lidl-frische-ente-evtl-bundesweit-2899346?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=preisfehler-lidl-frische-ente-evtl-bundesweit-2899346",
-   "price": "",
-   "currency": "€",
-   "merchant": "Lidl",
-   "image": "https://static.mydealz.de/threads/raw/BZTgq/2899346_1/re/150x150/qt/55/2899346_1.jpg",
-   "category": "Lebensmittel & Haushalt",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 612,
-   "discount": null,
-   "price_value": null,
-   "was_price": null,
-   "score": 80,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\"",
-    "612° hot"
-   ],
-   "posted": "2026-12-21T07:22:14+00:00",
-   "snippet": "Lidl Frische Ente, laut Werbung kg 3.99€ mit Lidl plus. An der Kasse geht die 2.3kg Ente mit 3.99€ durch. Also schnell sein und versuchen bevor es im System korrigie...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-21T07:54:32.937091+00:00",
-   "alerted": true
   }
  ]
 }
