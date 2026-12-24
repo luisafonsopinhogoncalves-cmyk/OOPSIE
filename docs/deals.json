@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:28:41.572619+00:00",
+ "updated": "2026-12-24T12:13:25.322943+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -151,6 +151,34 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/aanbiedingen/comfee-mddo-10den7-luchtontvochtiger-10-ldag-met-25-l-groot-waterreservoir-433654",
+   "title": "Comfee MDDO-10DEN7 luchtontvochtiger 10 L/dag met 2,5 L groot waterreservoir",
+   "link": "https://nl.pepper.com/aanbiedingen/comfee-mddo-10den7-luchtontvochtiger-10-ldag-met-25-l-groot-waterreservoir-433654?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=comfee-mddo-10den7-luchtontvochtiger-10-ldag-met-25-l-groot-waterreservoir-433654",
+   "price": "€99,90",
+   "currency": "€",
+   "merchant": "Joybuy NL",
+   "image": "https://static.pepper.com/threads/raw/nMY51/433654_1/re/150x150/qt/55/433654_1.jpg",
+   "category": "Home & Living",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 85,
+   "price_value": 99.9,
+   "was_price": 666.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-24T11:35:33+00:00",
+   "snippet": "€99,90 - Joybuy NL Belangrijkste kenmerken: • Capaciteit & Bereik: Tot 10 liter per dag, instelbare luchtvochtigheid (35% - 85%). • 3 Handige standen: Automatische modus (houdt vochtgehalte op 45-55%), continue modus en ",
+   "currency_code": "EUR",
+   "saving": 566.1,
+   "saving_eur": 566.1,
+   "first_seen": "2026-12-24T12:13:25.322943+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.dealabs.com/bons-plans/scie-circulaire-dewalt-80-3492105",
    "title": "Scie circulaire DEWALT -80%",
    "link": "https://www.dealabs.com/bons-plans/scie-circulaire-dewalt-80-3492105?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=scie-circulaire-dewalt-80-3492105",
@@ -288,34 +316,6 @@
    "saving": 143.55,
    "saving_eur": 171.57,
    "first_seen": "2026-12-22T19:02:00.880407+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/bestsecret-super-savings-zb-lawrence-grey-merinowolle-pullover-fur-2199eur-timberland-6-inch-lace-up-waterproof-schuh-fur-112eur-2899496",
-   "title": "[BestSecret] Super Savings - z.B. Lawrence Grey Merinowolle Pullover für 21,99€ || Timberland 6 Inch Lace Up Waterproof Schuh für 112€",
-   "link": "https://www.mydealz.de/deals/bestsecret-super-savings-zb-lawrence-grey-merinowolle-pullover-fur-2199eur-timberland-6-inch-lace-up-waterproof-schuh-fur-112eur-2899496?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bestsecret-super-savings-zb-lawrence-grey-merinowolle-pullover-fur-2199eur-timberland-6-inch-lace-up-waterproof-schuh-fur-112eur-2899496",
-   "price": "26,99€",
-   "currency": "€",
-   "merchant": "Best Secret",
-   "image": "https://static.mydealz.de/threads/raw/m70qk/2899496_1/re/150x150/qt/55/2899496_1.jpg",
-   "category": "Fashion & Accessoires",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 26.99,
-   "was_price": 134.95,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-21T10:44:26+00:00",
-   "snippet": "26,99€ - Best Secret Servus, bei Best Secret gibt es gerade \" Super Savings \" mit bis zu 80% Rabatt (laut BS). Dort findet man zum Beispiel den Lawrence Grey Pullover mit V-Neck aus 100% Merinowolle . Verfügbar ist der P",
-   "currency_code": "EUR",
-   "saving": 107.96,
-   "saving_eur": 107.96,
-   "first_seen": "2026-12-21T11:31:59.412756+00:00",
    "alerted": false
   },
   {
@@ -665,7 +665,7 @@
    "category": "Fashion & Accessoires",
    "source": "mydealz",
    "country": "Germany",
-   "temperature": 125,
+   "temperature": 150,
    "discount": 70,
    "price_value": 27.94,
    "was_price": 93.13,
@@ -764,6 +764,34 @@
    "saving": 57.6,
    "saving_eur": 57.6,
    "first_seen": "2026-12-21T12:27:58.248801+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/top-de-nailon-champion-main-street-marron-para-hombre-2129603",
+   "title": "Top de nailon Champion Main Street marrón para hombre",
+   "link": "https://www.chollometro.com/ofertas/top-de-nailon-champion-main-street-marron-para-hombre-2129603?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=top-de-nailon-champion-main-street-marron-para-hombre-2129603",
+   "price": "18,99€",
+   "currency": "€",
+   "merchant": "Asos",
+   "image": "https://static.chollometro.com/threads/raw/TRfTp/2129603_1/re/150x150/qt/55/2129603_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 75,
+   "price_value": 18.99,
+   "was_price": 75.96,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-24T11:39:02+00:00",
+   "snippet": "18,99€ - Asos Top de nailon Champion Main Street en marrón, con cuello de pico y logo grande en el pecho, por 18,99 € en ASOS. Antes costaba 74,99 € según la tienda (-75 %) y el mejor precio de los últimos 30 días era 44",
+   "currency_code": "EUR",
+   "saving": 56.97,
+   "saving_eur": 56.97,
+   "first_seen": "2026-12-24T12:13:25.322943+00:00",
    "alerted": false
   },
   {
@@ -973,7 +1001,7 @@
    "category": "Kultur & Freizeit",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": 135,
+   "temperature": 136,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -1169,7 +1197,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 134,
+   "temperature": 137,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1253,7 +1281,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": 229,
+   "temperature": 268,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -2027,34 +2055,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-21T12:27:58.248801+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-kingdom-come-deliverance-ii-hos-steam-23013",
-   "title": "70% rabatt på Kingdom Come: Deliverance II hos Steam",
-   "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-kingdom-come-deliverance-ii-hos-steam-23013?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-rabatt-pa-kingdom-come-deliverance-ii-hos-steam-23013",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Steam",
-   "image": "https://static.pepperdeals.se/threads/raw/Ahgpy/23013_1/re/150x150/qt/55/23013_1.jpg",
-   "category": "Spel & Gaming",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-21T11:24:31+00:00",
-   "snippet": "Steam Steam har sänkt priset på Kingdom Come: Deliverance II till 17,99 euro från ordinarie 59,99 euro, alltså 70% rabatt. Det är ett berättelsedrivet actionrollspel för PC i en öppen värld i 1400-talets Centraleuropa, d",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-21T11:31:59.412756+00:00",
    "alerted": false
   }
  ]
