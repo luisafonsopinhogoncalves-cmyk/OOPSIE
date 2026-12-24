@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:43:55.666026+00:00",
+ "updated": "2026-12-24T06:35:08.468794+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -879,6 +879,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.hotukdeals.com/deals/playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030",
+   "title": "[PlayStation] Marvel's Guardians of the Galaxy (PS4/PS5) -85% - £8.24",
+   "link": "https://www.hotukdeals.com/deals/playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030",
+   "price": "£8.24",
+   "currency": "£",
+   "merchant": "Playstation Store",
+   "image": "https://images.hotukdeals.com/threads/raw/V36NT/5073030_1/re/150x150/qt/55/5073030_1.jpg",
+   "category": "Gaming",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 85,
+   "price_value": 8.24,
+   "was_price": 54.99,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "85% off"
+   ],
+   "posted": "2026-12-24T06:12:43+00:00",
+   "snippet": "£8.24 - Playstation Store Marvel's Guardians of the Galaxy is down to £8.24 on the PlayStation Store (was £54.99, -85%). This is the PS4 & PS5 version, so one purchase covers both consoles, and it is a single-player stor",
+   "currency_code": "GBP",
+   "saving": 46.75,
+   "saving_eur": 55.87,
+   "first_seen": "2026-12-24T06:35:08.468794+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.mydealz.de/deals/steam-wolfenstein-ii-the-new-colossus-digital-deluxe-edition-inkl-season-pass-fur-479-eur-statt-5999-eur-92-bis-41-2900568",
    "title": "[Steam] Wolfenstein II: The New Colossus Digital Deluxe Edition inkl. Season Pass für 4,79 € statt 59,99 € (-92 %, bis 4.1.)",
    "link": "https://www.mydealz.de/deals/steam-wolfenstein-ii-the-new-colossus-digital-deluxe-edition-inkl-season-pass-fur-479-eur-statt-5999-eur-92-bis-41-2900568?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=steam-wolfenstein-ii-the-new-colossus-digital-deluxe-edition-inkl-season-pass-fur-479-eur-statt-5999-eur-92-bis-41-2900568",
@@ -1217,7 +1245,7 @@
   {
    "id": "https://nl.pepper.com/aanbiedingen/mango-outlet-tot-70-korting-op-jassen-truien-en-broeken-voor-heren-433559",
    "title": "Mango Outlet | Tot 70% korting op jassen, truien en broeken voor heren",
-   "link": "https://nl.pepper.com/aanbiedingen/mango-outlet-tot-70-korting-op-jassen-truien-en-broeken-voor-heren-433559?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mango-outlet-tot-70-korting-op-jassen-truien-en-broeken-voor-heren-433559",
+   "link": "https://nl.pepper.com/aanbiedingen/mango-outlet-tot-70-korting-op-jassen-truien-en-broeken-voor-heren-433559?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mango-outlet-tot-70-korting-op-jassen-truien-en-broeken-voor-heren-433559",
    "price": "",
    "currency": "€",
    "merchant": "Mango Outlet",
@@ -1225,7 +1253,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": null,
+   "temperature": 109,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1234,8 +1262,8 @@
    "reasons": [
     "70% off"
    ],
-   "posted": "2026-12-23T16:04:54+00:00",
-   "snippet": "Mango Outlet Bij Mango Outlet krijg je tot 70% korting op jassen, truien en broeken voor heren. Goed moment om je kledingkast aan te vullen met nieuwe favorieten! Bekijk hier het aanbod. Voorbeelden: Middenbruin wollen o",
+   "posted": "2026-12-23T23:18:32+00:00",
+   "snippet": "Mango Outlet Bij Mango Outlet krijg je tot 70% korting op jassen, truien en broeken voor heren. Goed moment om je kledingkast aan te vullen met nieuwe favorieten! Bekijk ...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -2197,62 +2225,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-21T07:54:32.937091+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammelthread-apple-tv-serien-komplette-staffeln-im-angebot-update-21122026-2899298",
-   "title": "[Sammelthread] Apple TV Serien & komplette Staffeln im Angebot [Update 21.12.2026]",
-   "link": "https://www.mydealz.de/deals/sammelthread-apple-tv-serien-komplette-staffeln-im-angebot-update-21122026-2899298?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-apple-tv-serien-komplette-staffeln-im-angebot-update-21122026-2899298",
-   "price": "",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.mydealz.de/threads/raw/XUvXl/2899298_1/re/150x150/qt/55/2899298_1.jpg",
-   "category": "Kultur & Freizeit",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 78,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "78% off"
-   ],
-   "posted": "2026-12-21T06:03:07+00:00",
-   "snippet": "Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 21.12.2026 - 06:55 Uhr Aktuell gibt es bei Apple TV wieder starke Serien & komplette Staffeln im Angebot mit bis z",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-21T06:27:49.463314+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammelthread-apple-tv-4k-filme-bundles-im-angebot-update-21122026-2899293",
-   "title": "[Sammelthread] Apple TV 4K-Filme & Bundles im Angebot [Update 21.12.2026]",
-   "link": "https://www.mydealz.de/deals/sammelthread-apple-tv-4k-filme-bundles-im-angebot-update-21122026-2899293?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-apple-tv-4k-filme-bundles-im-angebot-update-21122026-2899293",
-   "price": "",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.mydealz.de/threads/raw/6yTR3/2899293_1/re/150x150/qt/55/2899293_1.jpg",
-   "category": "Kultur & Freizeit",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-21T05:56:21+00:00",
-   "snippet": "Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 21.12.2026 - 06:47 Uhr Aktuell gibt es bei Apple TV wieder starke Filme & Bundles im Angebot mit bis zu -70% Rabat",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-21T06:27:49.463314+00:00",
-   "alerted": false
   }
  ]
 }
