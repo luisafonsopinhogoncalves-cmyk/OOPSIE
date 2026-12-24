@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:06:55.414364+00:00",
+ "updated": "2026-12-24T03:59:56.028039+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -148,6 +148,34 @@
    "saving": 2497.41,
    "saving_eur": 2985.62,
    "first_seen": "2026-12-21T07:54:32.937091+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-mutant-mayhem-2023-4k-dolby-vision-atmos-extras-to-buy-5072998",
+   "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem (2023) (4K, Dolby Vision, Atmos, Extras) - To Buy",
+   "link": "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-mutant-mayhem-2023-4k-dolby-vision-atmos-extras-to-buy-5072998?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=teenage-mutant-ninja-turtles-mutant-mayhem-2023-4k-dolby-vision-atmos-extras-to-buy-5072998",
+   "price": "£2.99",
+   "currency": "£",
+   "merchant": "Apple Store",
+   "image": "https://images.hotukdeals.com/threads/raw/CmOor/5072998_1/re/150x150/qt/55/5072998_1.jpg",
+   "category": "Culture & Leisure",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 79,
+   "price_value": 2.99,
+   "was_price": 1399.79,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "79% off"
+   ],
+   "posted": "2026-12-24T03:40:36+00:00",
+   "snippet": "£2.99 - Apple Store £2.99, was £13.99, 79% off The Turtle brothers take on a mysterious crime syndicate, but they soon get in over their heads when an army of mutants is unleashed upon them. Extras: TEENage Mutant Ninja ",
+   "currency_code": "GBP",
+   "saving": 1396.8,
+   "saving_eur": 1669.42,
+   "first_seen": "2026-12-24T03:59:56.028039+00:00",
    "alerted": false
   },
   {
@@ -1016,6 +1044,34 @@
    "saving": 52.5,
    "saving_eur": 52.5,
    "first_seen": "2026-12-21T20:11:32.094766+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.hotukdeals.com/deals/ocado-christmas-clearance-half-price-food-christmas-clothing-70-off-cards-decorations-5072996",
+   "title": "Ocado Christmas Clearance - Half price food & christmas clothing, 70% off cards & decorations",
+   "link": "https://www.hotukdeals.com/deals/ocado-christmas-clearance-half-price-food-christmas-clothing-70-off-cards-decorations-5072996?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ocado-christmas-clearance-half-price-food-christmas-clothing-70-off-cards-decorations-5072996",
+   "price": "",
+   "currency": "£",
+   "merchant": "Ocado",
+   "image": "https://images.hotukdeals.com/threads/raw/LCK1e/5072996_1/re/150x150/qt/55/5072996_1.jpg",
+   "category": "Groceries",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-24T03:14:33+00:00",
+   "snippet": "Ocado Ocado's Christmas Clearance is now live with most items now half price, delivery slots available from 27th December. Hundreds of items to choose from, some examples included below: https://www.ocado.com/products/ca",
+   "currency_code": "GBP",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-24T03:59:56.028039+00:00",
    "alerted": false
   },
   {
