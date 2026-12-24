@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:05:59.325689+00:00",
+ "updated": "2026-12-24T01:14:10.190032+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -876,6 +876,34 @@
    "saving": 54.95,
    "saving_eur": 54.95,
    "first_seen": "2026-12-21T09:50:34.914713+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.chollometro.com/ofertas/polo-de-manga-larga-nike-club-blanco-roto-para-hombre-2129097",
+   "title": "Polo de manga larga Nike Club blanco roto para hombre",
+   "link": "https://www.chollometro.com/ofertas/polo-de-manga-larga-nike-club-blanco-roto-para-hombre-2129097?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=polo-de-manga-larga-nike-club-blanco-roto-para-hombre-2129097",
+   "price": "16,99€",
+   "currency": "€",
+   "merchant": "Asos",
+   "image": "https://static.chollometro.com/threads/raw/R6RRb/2129097_1/re/150x150/qt/55/2129097_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 76,
+   "price_value": 16.99,
+   "was_price": 70.79,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "76% off"
+   ],
+   "posted": "2026-12-24T00:27:16+00:00",
+   "snippet": "16,99€ - Asos Polo Nike Club de manga larga en blanco roto, con el escudo bordado en el pecho. Está a 16,99 € y ASOS indica 69,99 € como precio anterior (-76 %). Ahora mismo hay tallas de la XS a la 2XL, con pocas existe",
+   "currency_code": "EUR",
+   "saving": 53.8,
+   "saving_eur": 53.8,
+   "first_seen": "2026-12-24T01:14:10.190032+00:00",
    "alerted": false
   },
   {
@@ -2112,34 +2140,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-21T05:29:10.028661+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
-   "title": "Kappahl • JulRea Upp till 70% Rabatt! Fynda från 20kr",
-   "link": "https://www.pepperdeals.se/deals/kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=kappahl-julrea-upp-till-70-rabatt-fynda-fran-20kr-22981",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Kappahl",
-   "image": "https://static.pepperdeals.se/threads/raw/ZQoJc/22981_1/re/150x150/qt/55/22981_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 106,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-21T15:18:45+00:00",
-   "snippet": "Kappahl Röda priser gäller. Kan ej kombineras med andra rabatter eller erbjudanden. Priser och produkter kan variera online och i butiker.",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-21T01:00:47.261838+00:00",
    "alerted": false
   }
  ]
