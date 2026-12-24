@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:37:48.148207+00:00",
+ "updated": "2026-12-24T11:28:41.572619+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -347,6 +347,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.chollometro.com/ofertas/zapatillas-lacoste-carnaby-set-blancas-con-suela-de-goma-para-hombre-tallas-405-43-y-445-2129573",
+   "title": "Zapatillas Lacoste Carnaby Set blancas con suela de goma para hombre (tallas 40,5, 43 y 44,5)",
+   "link": "https://www.chollometro.com/ofertas/zapatillas-lacoste-carnaby-set-blancas-con-suela-de-goma-para-hombre-tallas-405-43-y-445-2129573?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatillas-lacoste-carnaby-set-blancas-con-suela-de-goma-para-hombre-tallas-405-43-y-445-2129573",
+   "price": "42,99€",
+   "currency": "€",
+   "merchant": "Asos",
+   "image": "https://static.chollometro.com/threads/raw/AgVVx/2129573_1/re/150x150/qt/55/2129573_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 42.99,
+   "was_price": 143.3,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-24T11:16:15+00:00",
+   "snippet": "42,99€ - Asos Zapatillas Lacoste Carnaby Set para hombre, en blanco, con suela de goma marrón y detalle oscuro en el talón. En ASOS están a 42,99 €. El precio anterior que indica la tienda es 143,99 € (-70 %) y el mejor ",
+   "currency_code": "EUR",
+   "saving": 100.31,
+   "saving_eur": 100.31,
+   "first_seen": "2026-12-24T11:28:41.572619+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.chollometro.com/ofertas/camiseta-de-rugby-tommy-jeans-a-rayas-rojas-y-azul-marino-para-hombre-2129497",
    "title": "Camiseta de rugby Tommy Jeans a rayas rojas y azul marino para hombre",
    "link": "https://www.chollometro.com/ofertas/camiseta-de-rugby-tommy-jeans-a-rayas-rojas-y-azul-marino-para-hombre-2129497?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=camiseta-de-rugby-tommy-jeans-a-rayas-rojas-y-azul-marino-para-hombre-2129497",
@@ -456,34 +484,6 @@
    "saving": 82.0,
    "saving_eur": 82.0,
    "first_seen": "2026-12-24T08:50:31.101114+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/american-eagle-sale-up-to-70-off-jeans-ps23-was-ps77-leggings-ps15-was-ps48-hoodie-ps21-was-ps67-ps10-delivery-free-ps85-at-american-eagle-5070739",
-   "title": "Sale Up To 70% Off - E.g. Jeans £23, Leggings £15, Hoodie £21",
-   "link": "https://www.hotukdeals.com/deals/american-eagle-sale-up-to-70-off-jeans-ps23-was-ps77-leggings-ps15-was-ps48-hoodie-ps21-was-ps67-ps10-delivery-free-ps85-at-american-eagle-5070739?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=american-eagle-sale-up-to-70-off-jeans-ps23-was-ps77-leggings-ps15-was-ps48-hoodie-ps21-was-ps67-ps10-delivery-free-ps85-at-american-eagle-5070739",
-   "price": "£9",
-   "currency": "£",
-   "merchant": "American Eagle",
-   "image": "https://images.hotukdeals.com/threads/raw/kgVV6/5070739_1/re/150x150/qt/55/5070739_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 9.0,
-   "was_price": 77.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-21T10:32:39+00:00",
-   "snippet": "£9 - American Eagle American Eagle UK sale is now live with up to 70% off men's and women's jeans, hoodies, leggings and tees, prices from £9. Delivery £10 or free over £85, returns £2.99 within 14 days. Popular sizes ma",
-   "currency_code": "GBP",
-   "saving": 68.0,
-   "saving_eur": 81.29,
-   "first_seen": "2026-12-21T10:45:34.743684+00:00",
    "alerted": false
   },
   {
@@ -652,6 +652,34 @@
    "saving": 55.19,
    "saving_eur": 66.01,
    "first_seen": "2026-12-22T19:02:00.880407+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/mango-outlet-winter-days-sale-bis-70-herren-jacken-pullover-jeans-z-b-jacke-mit-reissverschluss-in-wolloptik-gr-xs-xxl-2901099",
+   "title": "[Mango Outlet] Winter Days bis -70 %: Herren Jacken, Pullover & Jeans | z. B. Jacke mit Reißverschluss in Wolloptik (Gr. XS–XXL)",
+   "link": "https://www.mydealz.de/deals/mango-outlet-winter-days-sale-bis-70-herren-jacken-pullover-jeans-z-b-jacke-mit-reissverschluss-in-wolloptik-gr-xs-xxl-2901099?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=mango-outlet-winter-days-sale-bis-70-herren-jacken-pullover-jeans-z-b-jacke-mit-reissverschluss-in-wolloptik-gr-xs-xxl-2901099",
+   "price": "27,94€",
+   "currency": "€",
+   "merchant": "Mango Outlet",
+   "image": "https://static.mydealz.de/threads/raw/ZNHmf/2901099_1/re/150x150/qt/55/2901099_1.jpg",
+   "category": "Fashion & Accessoires",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 125,
+   "discount": 70,
+   "price_value": 27.94,
+   "was_price": 93.13,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-24T11:02:44+00:00",
+   "snippet": "27,94€ - Mango Outlet Im Mango Outlet läuft gerade der Winter Days Sale, und bei den Herre...",
+   "currency_code": "EUR",
+   "saving": 65.19,
+   "saving_eur": 65.19,
+   "first_seen": "2026-12-24T11:28:41.572619+00:00",
    "alerted": false
   },
   {
@@ -937,7 +965,7 @@
   {
    "id": "https://www.preisjaeger.at/gutschein/thalia-20-rabatt-auf-alles-ausser-bucher-374872",
    "title": "Thalia: 20 + 8,75 = 28,75% Rabatt auf alles außer Bücher",
-   "link": "https://www.preisjaeger.at/gutschein/thalia-20-rabatt-auf-alles-ausser-bucher-374872?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=thalia-20-rabatt-auf-alles-ausser-bucher-374872",
+   "link": "https://www.preisjaeger.at/gutschein/thalia-20-rabatt-auf-alles-ausser-bucher-374872?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=thalia-20-rabatt-auf-alles-ausser-bucher-374872",
    "price": "",
    "currency": "€",
    "merchant": "Thalia",
@@ -945,7 +973,7 @@
    "category": "Kultur & Freizeit",
    "source": "Preisjaeger",
    "country": "Austria",
-   "temperature": null,
+   "temperature": 135,
    "discount": 75,
    "price_value": null,
    "was_price": null,
@@ -954,8 +982,8 @@
    "reasons": [
     "75% off"
    ],
-   "posted": "2026-12-24T08:56:53+00:00",
-   "snippet": "Thalia Mut dem Online Gutscheincode WEIHNACHTEN20 gibt es bei Thalia 20% Rabatt auf fast alles außer Bücher. Als Stammkunde gibt's ausserdem IMMER versandkostenfrei. ZUSÄTZLICH gibt es bei Payback bis 24.12 auch noch 17 ",
+   "posted": "2026-12-24T10:50:10+00:00",
+   "snippet": "Thalia Mut dem Online Gutscheincode WEIHNACHTEN20 gibt es bei Thalia 20% Rabatt auf fast alles außer Bücher. Als Stammkunde gibt's ausserdem IMMER versandko...",
    "currency_code": "EUR",
    "saving": null,
    "saving_eur": null,
@@ -1217,7 +1245,7 @@
   {
    "id": "https://www.pepper.pl/promocje/start-wyprzedazy-do-80-przyklady-w-opisie-at-house-1420827",
    "title": "Start wyprzedaży: do -80% (przykłady w opisie) @ House",
-   "link": "https://www.pepper.pl/promocje/start-wyprzedazy-do-80-przyklady-w-opisie-at-house-1420827?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=start-wyprzedazy-do-80-przyklady-w-opisie-at-house-1420827",
+   "link": "https://www.pepper.pl/promocje/start-wyprzedazy-do-80-przyklady-w-opisie-at-house-1420827?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=start-wyprzedazy-do-80-przyklady-w-opisie-at-house-1420827",
    "price": "",
    "currency": "zł",
    "merchant": "House",
@@ -1225,7 +1253,7 @@
    "category": "Moda",
    "source": "Pepper PL",
    "country": "Poland",
-   "temperature": null,
+   "temperature": 229,
    "discount": 80,
    "price_value": null,
    "was_price": null,
@@ -1234,8 +1262,8 @@
    "reasons": [
     "80% off"
    ],
-   "posted": "2026-12-23T11:04:06+00:00",
-   "snippet": "House Darmowa dostawa od 140 zł. Darmowe odbiory i zwroty w sklepach stacjonarnych. Dla niej Akcesoria dla niej Dla niego Akcesoria dla niego Przykładowo: Snuddie Grinch zielone w rozmiarach S-XL za 59,99 zł z 149,99 zł ",
+   "posted": "2026-12-24T11:08:03+00:00",
+   "snippet": "House Darmowa dostawa od 140 zł. Darmowe odbiory i zwroty w sklepach stacjonarnych. <a href=\"https://www.housebrand.com/p...",
    "currency_code": "PLN",
    "saving": null,
    "saving_eur": null,
@@ -2027,34 +2055,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-21T11:31:59.412756+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammelthread-thalia-romane-sale-angebote-update-21122026-2899447",
-   "title": "[Sammelthread] Thalia (Romane) Sale-Angebote [Update 21.12.2026]",
-   "link": "https://www.mydealz.de/deals/sammelthread-thalia-romane-sale-angebote-update-21122026-2899447?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-thalia-romane-sale-angebote-update-21122026-2899447",
-   "price": "",
-   "currency": "€",
-   "merchant": "Thalia",
-   "image": "https://static.mydealz.de/threads/raw/2sDKe/2899447_1/re/150x150/qt/55/2899447_1.jpg",
-   "category": "Kultur & Freizeit",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 77,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "77% off"
-   ],
-   "posted": "2026-12-21T10:19:32+00:00",
-   "snippet": "Thalia Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 21.12.2026 - 10:⁠31 Uhr Aktuell laufen im Thalia.de Sale wieder starke Roman-Angebote mit bis zu -77% Rabat",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-21T10:45:34.743684+00:00",
    "alerted": false
   }
  ]
