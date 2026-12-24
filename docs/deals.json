@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:52:45.796672+00:00",
+ "updated": "2026-12-24T05:43:55.666026+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1044,6 +1044,34 @@
    "saving": 52.5,
    "saving_eur": 52.5,
    "first_seen": "2026-12-21T20:11:32.094766+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/contorion-70-rabatt-auf-297-ausgewahlte-stier-artikel-werkzeugsets-arbeitshosen-softshelljacken-sicherheitsschuhe-mehr-2901023",
+   "title": "[Contorion] 70 % Rabatt auf 297 ausgewählte STIER-Artikel – Werkzeugsets, Arbeitshosen, Softshelljacken, Sicherheitsschuhe & mehr",
+   "link": "https://www.mydealz.de/deals/contorion-70-rabatt-auf-297-ausgewahlte-stier-artikel-werkzeugsets-arbeitshosen-softshelljacken-sicherheitsschuhe-mehr-2901023?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=contorion-70-rabatt-auf-297-ausgewahlte-stier-artikel-werkzeugsets-arbeitshosen-softshelljacken-sicherheitsschuhe-mehr-2901023",
+   "price": "",
+   "currency": "€",
+   "merchant": "Contorion",
+   "image": "https://static.mydealz.de/threads/raw/GHLji/2901023_1/re/150x150/qt/55/2901023_1.jpg",
+   "category": "Sport & Outdoor",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": null,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-24T05:16:38+00:00",
+   "snippet": "Contorion Moin zusammen, Contorion hat die STIER-Rabattaktion aus dem Adventskalender bis zum 31.12.2026 verlängert. Ihr bekommt 70 % Rabatt auf ausgewählte Arbeitskleidung, Werkzeuge, Jacken, Hosen, Schuhe und Zubehör. ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-24T05:43:55.666026+00:00",
    "alerted": false
   },
   {
@@ -2224,34 +2252,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-21T06:27:49.463314+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammelthread-gogcom-spiele-im-angebot-update-21122026-2899268",
-   "title": "[Sammelthread] GOG.com Spiele im Angebot [Update 21.12.2026]",
-   "link": "https://www.mydealz.de/deals/sammelthread-gogcom-spiele-im-angebot-update-21122026-2899268?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-gogcom-spiele-im-angebot-update-21122026-2899268",
-   "price": "",
-   "currency": "€",
-   "merchant": "",
-   "image": "https://static.mydealz.de/threads/raw/XIrbc/2899268_1/re/150x150/qt/55/2899268_1.jpg",
-   "category": "Gaming",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 94,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "94% off"
-   ],
-   "posted": "2026-12-21T05:15:09+00:00",
-   "snippet": "Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 21.12.2026 - 05:12 Uhr Aktuell laufen auf GOG.com wieder starke PC-Angebote mit bis zu -94% Rabatt (sortiert nach ",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-21T05:29:10.028661+00:00",
    "alerted": false
   }
  ]
