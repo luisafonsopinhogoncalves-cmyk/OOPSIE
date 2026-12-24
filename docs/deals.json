@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:50:31.101114+00:00",
+ "updated": "2026-12-24T09:44:45.681173+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -7,11 +7,7 @@
  },
  "errors": [
   "Pepper Italia: https://www.pepper.it/rss/new -> mismatched tag: line 152, column 2",
-  "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2",
-  "Preisjaeger: https://www.preisjaeger.at/rss/new -> HTTPSConnectionPool(host='www.preisjaeger.at', port=443): Read timed out. (read timeout=20)",
-  "Preisjaeger: https://www.preisjaeger.at/rss/hot -> HTTPSConnectionPool(host='www.preisjaeger.at', port=443): Read timed out. (read timeout=20)",
-  "Pepper Sweden: https://www.pepperdeals.se/rss/new -> HTTPSConnectionPool(host='www.pepperdeals.se', port=443): Read timed out. (read timeout=20)",
-  "Pepper Sweden: https://www.pepperdeals.se/rss/hot -> HTTPSConnectionPool(host='www.pepperdeals.se', port=443): Read timed out. (read timeout=20)"
+  "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
   {
@@ -305,7 +301,7 @@
    "category": "Sports & Outdoors",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": 101,
+   "temperature": 120,
    "discount": 82,
    "price_value": 31.51,
    "was_price": 175.06,
@@ -743,34 +739,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/need-for-speed-heat-ps4ps5-ps599-at-playstation-store-90-off-ends-2112-5064655",
-   "title": "Need for Speed Heat (PS4/PS5)",
-   "link": "https://www.hotukdeals.com/deals/need-for-speed-heat-ps4ps5-ps599-at-playstation-store-90-off-ends-2112-5064655?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=need-for-speed-heat-ps4ps5-ps599-at-playstation-store-90-off-ends-2112-5064655",
-   "price": "£5.99",
-   "currency": "£",
-   "merchant": "Playstation Store",
-   "image": "https://images.hotukdeals.com/threads/raw/BGUVZ/5064655_1/re/150x150/qt/55/5064655_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 114,
-   "discount": 90,
-   "price_value": 5.99,
-   "was_price": 59.9,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-21T07:59:51+00:00",
-   "snippet": "£5.99 - Playstation Store 90% off in the PlayStation End of Year Discounts - £5.99 instead of £59.99, offer ends 21/12. Still one of the better modern NFS games: sanctioned races by d...",
-   "currency_code": "GBP",
-   "saving": 53.91,
-   "saving_eur": 64.45,
-   "first_seen": "2026-12-21T08:52:17.838749+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.chollometro.com/ofertas/chaqueta-champion-con-cremallera-completa-marron-topo-para-hombre-2128541",
    "title": "Chaqueta Champion con cremallera completa marrón topo para hombre",
    "link": "https://www.chollometro.com/ofertas/chaqueta-champion-con-cremallera-completa-marron-topo-para-hombre-2128541?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=chaqueta-champion-con-cremallera-completa-marron-topo-para-hombre-2128541",
@@ -856,8 +824,8 @@
   },
   {
    "id": "https://www.hotukdeals.com/deals/playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030",
-   "title": "[PlayStation] Marvel's Guardians of the Galaxy (PS4/PS5) -85% - £8.24",
-   "link": "https://www.hotukdeals.com/deals/playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030",
+   "title": "[PlayStation] Marvel's Guardians of the Galaxy (PS4/PS5)",
+   "link": "https://www.hotukdeals.com/deals/playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030",
    "price": "£8.24",
    "currency": "£",
    "merchant": "Playstation Store",
@@ -865,7 +833,7 @@
    "category": "Gaming",
    "source": "HotUKDeals",
    "country": "UK",
-   "temperature": null,
+   "temperature": 106,
    "discount": 85,
    "price_value": 8.24,
    "was_price": 54.99,
@@ -874,8 +842,8 @@
    "reasons": [
     "85% off"
    ],
-   "posted": "2026-12-24T06:12:43+00:00",
-   "snippet": "£8.24 - Playstation Store Marvel's Guardians of the Galaxy is down to £8.24 on the PlayStation Store (was £54.99, -85%). This is the PS4 & PS5 version, so one purchase covers both consoles, and it is a single-player stor",
+   "posted": "2026-12-24T09:33:02+00:00",
+   "snippet": "£8.24 - Playstation Store Marvel's Guardians of the Galaxy is down to £8.24 on the PlayStation Store (was £54.99, -85%). This is the PS4 & PS5 version, so one purchase covers both...",
    "currency_code": "GBP",
    "saving": 46.75,
    "saving_eur": 55.87,
@@ -1048,6 +1016,34 @@
    "saving": 52.5,
    "saving_eur": 52.5,
    "first_seen": "2026-12-21T20:11:32.094766+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.preisjaeger.at/gutschein/thalia-20-rabatt-auf-alles-ausser-bucher-374872",
+   "title": "Thalia: 20 + 8,75 = 28,75% Rabatt auf alles außer Bücher",
+   "link": "https://www.preisjaeger.at/gutschein/thalia-20-rabatt-auf-alles-ausser-bucher-374872?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=thalia-20-rabatt-auf-alles-ausser-bucher-374872",
+   "price": "",
+   "currency": "€",
+   "merchant": "Thalia",
+   "image": "https://static.preisjaeger.at/merchants/raw/avatar/35_4/re/352x352/qt/60/35_4.jpg",
+   "category": "Kultur & Freizeit",
+   "source": "Preisjaeger",
+   "country": "Austria",
+   "temperature": null,
+   "discount": 75,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "75% off"
+   ],
+   "posted": "2026-12-24T08:56:53+00:00",
+   "snippet": "Thalia Mut dem Online Gutscheincode WEIHNACHTEN20 gibt es bei Thalia 20% Rabatt auf fast alles außer Bücher. Als Stammkunde gibt's ausserdem IMMER versandkostenfrei. ZUSÄTZLICH gibt es bei Payback bis 24.12 auch noch 17 ",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-24T09:44:45.681173+00:00",
    "alerted": false
   },
   {
@@ -1229,7 +1225,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 129,
+   "temperature": 127,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -2143,34 +2139,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-21T10:45:34.743684+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/playstation-store-january-sale-now-live-up-to-75-off-6108-ps4ps5-games-dlc-add-ons-ends-8-jan-5070560",
-   "title": "January Sale - 6,108 PS4/PS5 Games, DLC & Add-ons",
-   "link": "https://www.hotukdeals.com/deals/playstation-store-january-sale-now-live-up-to-75-off-6108-ps4ps5-games-dlc-add-ons-ends-8-jan-5070560?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=playstation-store-january-sale-now-live-up-to-75-off-6108-ps4ps5-games-dlc-add-ons-ends-8-jan-5070560",
-   "price": "",
-   "currency": "£",
-   "merchant": "Playstation Store",
-   "image": "https://images.hotukdeals.com/threads/raw/YBXl0/5070560_1/re/150x150/qt/55/5070560_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 149,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-21T08:21:07+00:00",
-   "snippet": "Playstation Store The full PlayStation Store January Sale is now live in the UK, with up to 75% off. The sale page is showing 6,108 results across PS4 and PS5 games, editions,...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-21T08:52:17.838749+00:00",
    "alerted": false
   }
  ]
