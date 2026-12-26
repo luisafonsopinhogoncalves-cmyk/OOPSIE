@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:22:36.050558+00:00",
+ "updated": "2026-12-26T08:55:10.079386+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -1381,62 +1381,6 @@
    "saving_eur": null,
    "first_seen": "2026-12-23T09:44:16.481346+00:00",
    "alerted": true
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109",
-   "title": "NAME IT Rea: Upp till 50–70 % rabatt på 3 316 barnplagg",
-   "link": "https://www.pepperdeals.se/deals/name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109",
-   "price": "",
-   "currency": "kr",
-   "merchant": "",
-   "image": "https://static.pepperdeals.se/threads/raw/YlnsX/23109_1/re/150x150/qt/55/23109_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 143,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-23T07:51:40+00:00",
-   "snippet": "NAME IT har rea på 3 316 plagg för Baby, Mini, Kids och Teen (inkl. varumärkena Lil' Atelier och LMTD). Huvudbannern anger upp till 50 % rabatt, men i rabattsat...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-23T06:54:32.066783+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
-   "title": "Komplett - Upp till 75% Rabatt på Elektronik, Gaming Prylar! (Tips i deal)",
-   "link": "https://www.pepperdeals.se/deals/komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=komplett-julrea-upp-till-75-rabatt-pa-elektronik-gaming-prylar-tips-i-deal-22931",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Komplett",
-   "image": "https://static.pepperdeals.se/threads/raw/63T60/22931_1/re/150x150/qt/55/22931_1.jpg",
-   "category": "Elektronik",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 108,
-   "discount": 75,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-21T15:18:36+00:00",
-   "snippet": "Komplett Komplett har laddat upp sin kampanjsida Julrea med nedsatta priser inom TV & bild, gamingtillbehör, kök & kaffe, städ & personvård samt vitvaror. Me...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-23T03:15:24.395233+00:00",
-   "alerted": false
   }
  ]
 }
