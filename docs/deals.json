@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:12:43.941158+00:00",
+ "updated": "2026-12-26T02:22:36.050558+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -680,6 +680,62 @@
    "saving": 53.8,
    "saving_eur": 53.8,
    "first_seen": "2026-12-24T01:14:10.190032+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/intersport-mellandagsrea-upp-till-78-rabatt-23263",
+   "title": "Intersport • Mellandagsrea Upp till 78% Rabatt!",
+   "link": "https://www.pepperdeals.se/deals/intersport-mellandagsrea-upp-till-78-rabatt-23263?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=intersport-mellandagsrea-upp-till-78-rabatt-23263",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Intersport",
+   "image": "https://static.pepperdeals.se/threads/raw/gNRAs/23263_1/re/150x150/qt/55/23263_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 78,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "78% off"
+   ],
+   "posted": "2026-12-26T01:07:33+00:00",
+   "snippet": "Intersport INTERSPORT har en stor rea med upp till 78 % rabatt på över 3 100 produkter för dam, herr och barn Fynda allt från vinter- och dunjackor till träningskläder, sneakers, ryggsäckar och sportutrustning från välkä",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-26T02:22:36.050558+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/matsmart-mellandagsrea-ar-har-upp-till-90-rabatt-23260",
+   "title": "Matsmart • Mellandagsrea är här! Upp till 90% Rabatt",
+   "link": "https://www.pepperdeals.se/deals/matsmart-mellandagsrea-ar-har-upp-till-90-rabatt-23260?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=matsmart-mellandagsrea-ar-har-upp-till-90-rabatt-23260",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Matsmart",
+   "image": "https://static.pepperdeals.se/threads/raw/B1QbV/23260_1/re/150x150/qt/55/23260_1.jpg",
+   "category": "Mat & Livsmedel",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 90,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "90% off"
+   ],
+   "posted": "2026-12-25T23:22:54+00:00",
+   "snippet": "Matsmart Hurra, mellandagsrean är här! Upptäck över 200 produkter med upp till -90% rabatt. Klicka hem dina favoriter och passa på att fylla upp skafferi och hem med mat, snacks, dryck och mer.* Skynda fynda, lagret är b",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-26T02:22:36.050558+00:00",
    "alerted": false
   },
   {
@@ -1380,35 +1436,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-23T03:15:24.395233+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
-   "title": "LG InstaView GSXE81PYBE Freestanding 60/40 Non-Plumbed American Fridge Freezer",
-   "link": "https://www.hotukdeals.com/deals/lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=lg-instaview-gsxe81pybe-freestanding-6040-non-plumbed-american-fridge-freezer-5072160",
-   "price": "£599",
-   "currency": "£",
-   "merchant": "John Lewis &amp; Partners",
-   "image": "https://images.hotukdeals.com/threads/raw/3tU9U/5072160_1/re/150x150/qt/55/5072160_1.jpg",
-   "category": "Home & Living",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 427,
-   "discount": null,
-   "price_value": 599.0,
-   "was_price": null,
-   "score": 55,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"price error\"",
-    "427° hot"
-   ],
-   "posted": "2026-12-23T04:11:30+00:00",
-   "snippet": "£599 - John Lewis & Partners Seems like a price error! 63 in stock at time of posting. Listed at over £1.6k everywhere else • InstaView glass panel lights up after tw...",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-23T02:19:09.154277+00:00",
    "alerted": false
   }
  ]
