@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:43:39.582043+00:00",
+ "updated": "2026-12-26T23:05:43.176774+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -207,62 +207,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/scie-circulaire-dewalt-80-3492105",
-   "title": "Scie circulaire DEWALT -80%",
-   "link": "https://www.dealabs.com/bons-plans/scie-circulaire-dewalt-80-3492105?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=scie-circulaire-dewalt-80-3492105",
-   "price": "78,99€",
-   "currency": "€",
-   "merchant": "Brico Cash",
-   "image": "https://static-pepper.dealabs.com/threads/raw/6uOTG/3492105_1/re/150x150/qt/55/3492105_1.jpg",
-   "category": "Jardin & Bricolage",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 78.99,
-   "was_price": 394.95,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-23T20:32:04+00:00",
-   "snippet": "78,99€ - Brico Cash Scie circulaire 190 mm - DWE5615 - 1500W DEWALT filaire a -80%",
-   "currency_code": "EUR",
-   "saving": 315.96,
-   "saving_eur": 315.96,
-   "first_seen": "2026-12-23T20:35:50.756487+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/sram-g2-r-front-rear-disc-brake-set-4-piston-ps6999-was-ps280-75-off-at-merlin-cycles-5072852",
-   "title": "SRAM G2 R Front & Rear Disc Brake Set (4-piston)",
-   "link": "https://www.hotukdeals.com/deals/sram-g2-r-front-rear-disc-brake-set-4-piston-ps6999-was-ps280-75-off-at-merlin-cycles-5072852?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sram-g2-r-front-rear-disc-brake-set-4-piston-ps6999-was-ps280-75-off-at-merlin-cycles-5072852",
-   "price": "£69.99",
-   "currency": "£",
-   "merchant": "Merlin Cycles",
-   "image": "https://images.hotukdeals.com/threads/raw/QuC8F/5072852_1/re/150x150/qt/55/5072852_1.jpg",
-   "category": "Sports & Outdoors",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 75,
-   "price_value": 69.99,
-   "was_price": 279.96,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "75% off"
-   ],
-   "posted": "2026-12-23T21:49:29+00:00",
-   "snippet": "£69.99 - Merlin Cycles Merlin has the SRAM G2 R front and rear disc brake set for £69.99, down from £280 (75% off). 4-piston G2 R calipers with tool-free reach adjust. Front and rear set, in stock at time of posting. Fre",
-   "currency_code": "GBP",
-   "saving": 209.97,
-   "saving_eur": 250.95,
-   "first_seen": "2026-12-23T22:08:16.809128+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.chollometro.com/ofertas/zapatillas-lacoste-carnaby-set-blancas-con-suela-de-goma-para-hombre-tallas-405-43-y-445-2129573",
    "title": "Zapatillas Lacoste Carnaby Set blancas con suela de goma para hombre (tallas 40,5, 43 y 44,5)",
    "link": "https://www.chollometro.com/ofertas/zapatillas-lacoste-carnaby-set-blancas-con-suela-de-goma-para-hombre-tallas-405-43-y-445-2129573?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zapatillas-lacoste-carnaby-set-blancas-con-suela-de-goma-para-hombre-tallas-405-43-y-445-2129573",
@@ -372,6 +316,34 @@
    "saving": 82.0,
    "saving_eur": 82.0,
    "first_seen": "2026-12-24T08:50:31.101114+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/duo-lingo-70-korting-bij-jaarabonnement-433826",
+   "title": "Duo lingo 70% korting bij jaarabonnement",
+   "link": "https://nl.pepper.com/aanbiedingen/duo-lingo-70-korting-bij-jaarabonnement-433826?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=duo-lingo-70-korting-bij-jaarabonnement-433826",
+   "price": "€33",
+   "currency": "€",
+   "merchant": "",
+   "image": "https://static.pepper.com/threads/raw/2buwz/433826_1/re/150x150/qt/55/433826_1.jpg",
+   "category": "Cultuur & Vrije Tijd",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": null,
+   "discount": 70,
+   "price_value": 33.0,
+   "was_price": 110.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-26T19:54:18+00:00",
+   "snippet": "€33 Hij is er weer. De jaarlijkse korting bij een jaartje duo Lingo. Prijs is nu een beetje gegokt maar de 70% was bij mij beschikbaar",
+   "currency_code": "EUR",
+   "saving": 77.0,
+   "saving_eur": 77.0,
+   "first_seen": "2026-12-26T23:05:43.176774+00:00",
    "alerted": false
   },
   {
@@ -1184,62 +1156,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-24T02:15:21.727840+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammelthread-picksportde-damen-mode-sportswear-update-23122026-2900936",
-   "title": "[Sammelthread] PickSport.de – Damen Mode & Sportswear [Update 23.12.2026]",
-   "link": "https://www.mydealz.de/deals/sammelthread-picksportde-damen-mode-sportswear-update-23122026-2900936?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-picksportde-damen-mode-sportswear-update-23122026-2900936",
-   "price": "",
-   "currency": "€",
-   "merchant": "PickSport",
-   "image": "https://static.mydealz.de/threads/raw/DfSh4/2900936_1/re/150x150/qt/55/2900936_1.jpg",
-   "category": "Fashion & Accessoires",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 86,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "86% off"
-   ],
-   "posted": "2026-12-23T21:20:16+00:00",
-   "snippet": "PickSport Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 23.12.2026 - 22:09 Uhr Aktuell gibt es bei PickSport.de wieder starke Damen Mode- & Sportswear-Deals mit",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-23T22:08:16.809128+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/sammelthread-picksportde-herren-mode-sportswear-update-23122026-2900934",
-   "title": "[Sammelthread] PickSport.de – Herren Mode & Sportswear [Update 23.12.2026]",
-   "link": "https://www.mydealz.de/deals/sammelthread-picksportde-herren-mode-sportswear-update-23122026-2900934?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammelthread-picksportde-herren-mode-sportswear-update-23122026-2900934",
-   "price": "",
-   "currency": "€",
-   "merchant": "PickSport",
-   "image": "https://static.mydealz.de/threads/raw/CItdz/2900934_1/re/150x150/qt/55/2900934_1.jpg",
-   "category": "Fashion & Accessoires",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 92,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "92% off"
-   ],
-   "posted": "2026-12-23T21:11:56+00:00",
-   "snippet": "PickSport Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 23.12.2026 - 22:00 Uhr Aktuell gibt es bei PickSport.de wieder starke Herren Mode- & Sportswear-Deals mi",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-23T21:18:04.109306+00:00",
    "alerted": false
   }
  ]
