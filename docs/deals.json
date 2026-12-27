@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:34:54.217808+00:00",
+ "updated": "2026-12-27T09:28:17.776000+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,34 +10,6 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
-  {
-   "id": "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-mutant-mayhem-2023-4k-dolby-vision-atmos-extras-to-buy-5072998",
-   "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem (2023) (4K, Dolby Vision, Atmos, Extras) - To Buy",
-   "link": "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-mutant-mayhem-2023-4k-dolby-vision-atmos-extras-to-buy-5072998?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=teenage-mutant-ninja-turtles-mutant-mayhem-2023-4k-dolby-vision-atmos-extras-to-buy-5072998",
-   "price": "£2.99",
-   "currency": "£",
-   "merchant": "Apple Store",
-   "image": "https://images.hotukdeals.com/threads/raw/CmOor/5072998_1/re/150x150/qt/55/5072998_1.jpg",
-   "category": "Culture & Leisure",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 79,
-   "price_value": 2.99,
-   "was_price": 1399.79,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "79% off"
-   ],
-   "posted": "2026-12-24T03:40:36+00:00",
-   "snippet": "£2.99 - Apple Store £2.99, was £13.99, 79% off The Turtle brothers take on a mysterious crime syndicate, but they soon get in over their heads when an army of mutants is unleashed upon them. Extras: TEENage Mutant Ninja ",
-   "currency_code": "GBP",
-   "saving": 1396.8,
-   "saving_eur": 1669.42,
-   "first_seen": "2026-12-24T03:59:56.028039+00:00",
-   "alerted": false
-  },
   {
    "id": "https://nl.pepper.com/aanbiedingen/comfee-mddo-10den7-luchtontvochtiger-10-ldag-met-25-l-groot-waterreservoir-433654",
    "title": "Comfee MDDO-10DEN7 luchtontvochtiger 10 L/dag met 2,5 L groot waterreservoir",
@@ -207,34 +179,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.chollometro.com/ofertas/polo-calvin-klein-jeans-negro-con-parche-para-hombre-2129333",
-   "title": "Polo Calvin Klein Jeans negro con parche para hombre",
-   "link": "https://www.chollometro.com/ofertas/polo-calvin-klein-jeans-negro-con-parche-para-hombre-2129333?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=polo-calvin-klein-jeans-negro-con-parche-para-hombre-2129333",
-   "price": "34,99€",
-   "currency": "€",
-   "merchant": "Asos",
-   "image": "https://static.chollometro.com/threads/raw/rOPU2/2129333_1/re/150x150/qt/55/2129333_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 70,
-   "price_value": 34.99,
-   "was_price": 116.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-24T08:38:50+00:00",
-   "snippet": "34,99€ - Asos Polo negro de manga corta de Calvin Klein Jeans con parche del logo en la manga, a 34,99 € en ASOS. Antes 116,99 € (-70 %) y el mejor precio de los últimos 30 días, según la tienda, era 93,59 €. Tallas disp",
-   "currency_code": "EUR",
-   "saving": 82.0,
-   "saving_eur": 82.0,
-   "first_seen": "2026-12-24T08:50:31.101114+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://nl.pepper.com/aanbiedingen/duo-lingo-70-korting-bij-jaarabonnement-433826",
    "title": "Duo lingo 70% korting bij jaarabonnement",
    "link": "https://nl.pepper.com/aanbiedingen/duo-lingo-70-korting-bij-jaarabonnement-433826?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=duo-lingo-70-korting-bij-jaarabonnement-433826",
@@ -372,34 +316,6 @@
    "saving": 56.97,
    "saving_eur": 56.97,
    "first_seen": "2026-12-24T12:13:25.322943+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030",
-   "title": "[PlayStation] Marvel's Guardians of the Galaxy (PS4/PS5)",
-   "link": "https://www.hotukdeals.com/deals/playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=playstation-marvels-guardians-of-the-galaxy-ps4ps5-85-ps824-5073030",
-   "price": "£8.24",
-   "currency": "£",
-   "merchant": "Playstation Store",
-   "image": "https://images.hotukdeals.com/threads/raw/V36NT/5073030_1/re/150x150/qt/55/5073030_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 137,
-   "discount": 85,
-   "price_value": 8.24,
-   "was_price": 54.99,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-12-24T09:33:02+00:00",
-   "snippet": "£8.24 - Playstation Store Marvel's Guardians of the Galaxy is down to £8.24 on the PlayStation Store (was £54.99, -85%). This is the PS4 & PS5 version, so one purchase covers both...",
-   "currency_code": "GBP",
-   "saving": 46.75,
-   "saving_eur": 55.87,
-   "first_seen": "2026-12-24T06:35:08.468794+00:00",
    "alerted": false
   },
   {
@@ -637,7 +553,7 @@
    "category": "Mode & Accessoarer",
    "source": "Pepper Sweden",
    "country": "Sweden",
-   "temperature": 143,
+   "temperature": 142,
    "discount": 70,
    "price_value": null,
    "was_price": null,
@@ -1044,62 +960,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-24T09:44:45.681173+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/contorion-70-rabatt-auf-297-ausgewahlte-stier-artikel-werkzeugsets-arbeitshosen-softshelljacken-sicherheitsschuhe-mehr-2901023",
-   "title": "[Contorion] 70 % Rabatt auf 297 ausgewählte STIER-Artikel – Werkzeugsets, Arbeitshosen, Softshelljacken, Sicherheitsschuhe & mehr",
-   "link": "https://www.mydealz.de/deals/contorion-70-rabatt-auf-297-ausgewahlte-stier-artikel-werkzeugsets-arbeitshosen-softshelljacken-sicherheitsschuhe-mehr-2901023?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=contorion-70-rabatt-auf-297-ausgewahlte-stier-artikel-werkzeugsets-arbeitshosen-softshelljacken-sicherheitsschuhe-mehr-2901023",
-   "price": "",
-   "currency": "€",
-   "merchant": "Contorion",
-   "image": "https://static.mydealz.de/threads/raw/GHLji/2901023_1/re/150x150/qt/55/2901023_1.jpg",
-   "category": "Sport & Outdoor",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": 124,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-24T09:53:52+00:00",
-   "snippet": "Contorion Moin zusammen, Contorion hat die STIER-Rabattaktion aus dem Adventskalender bis zum 31.12.2026 verlängert. Ihr bekommt 70 % Rabatt auf ausgewählte Ar...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-24T05:43:55.666026+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/ocado-christmas-clearance-half-price-food-christmas-clothing-70-off-cards-decorations-5072996",
-   "title": "Ocado Christmas Clearance - Half price food & christmas clothing, 70% off cards & decorations",
-   "link": "https://www.hotukdeals.com/deals/ocado-christmas-clearance-half-price-food-christmas-clothing-70-off-cards-decorations-5072996?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ocado-christmas-clearance-half-price-food-christmas-clothing-70-off-cards-decorations-5072996",
-   "price": "",
-   "currency": "£",
-   "merchant": "Ocado",
-   "image": "https://images.hotukdeals.com/threads/raw/LCK1e/5072996_1/re/150x150/qt/55/5072996_1.jpg",
-   "category": "Groceries",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-24T03:14:33+00:00",
-   "snippet": "Ocado Ocado's Christmas Clearance is now live with most items now half price, delivery slots available from 27th December. Hundreds of items to choose from, some examples included below: https://www.ocado.com/products/ca",
-   "currency_code": "GBP",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-24T03:59:56.028039+00:00",
    "alerted": false
   }
  ]
