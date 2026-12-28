@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:02:50.253568+00:00",
+ "updated": "2026-12-28T01:05:36.663804+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -10,6 +10,34 @@
   "Pepper Italia: https://www.pepper.it/rss/hot -> mismatched tag: line 152, column 2"
  ],
  "deals": [
+  {
+   "id": "https://www.hotukdeals.com/deals/7nts-4-benidorm-b-b-hotel-voramar-benidorm-costa-blanca-from-manchester-30-jan-full-tui-package-50-tripadvisor-ps21526pp-5075219",
+   "title": "7 Nights 4 Star Benidorm B&B - Hotel Voramar Benidorm, Costa Blanca, from Manchester 30 Jan (Full Tui Package) 5.0 TripAdvisor £215.26pp",
+   "link": "https://www.hotukdeals.com/deals/7nts-4-benidorm-b-b-hotel-voramar-benidorm-costa-blanca-from-manchester-30-jan-full-tui-package-50-tripadvisor-ps21526pp-5075219?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=7nts-4-benidorm-b-b-hotel-voramar-benidorm-costa-blanca-from-manchester-30-jan-full-tui-package-50-tripadvisor-ps21526pp-5075219",
+   "price": "£430.52",
+   "currency": "£",
+   "merchant": "Holiday Hypermarket",
+   "image": "https://images.hotukdeals.com/threads/raw/MSZMW/5075219_1/re/150x150/qt/55/5075219_1.jpg",
+   "category": "Travel",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 122,
+   "discount": 70,
+   "price_value": 430.52,
+   "was_price": 1435.07,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-27T23:28:15+00:00",
+   "snippet": "£430.52 - Holiday Hypermarket Massive discount approx 70% off , Great reviews and transfers and cases included. One of the best deals for a while With a c...",
+   "currency_code": "GBP",
+   "saving": 1004.55,
+   "saving_eur": 1199.92,
+   "first_seen": "2026-12-28T01:05:36.663804+00:00",
+   "alerted": false
+  },
   {
    "id": "https://www.hotukdeals.com/deals/super-meat-boy-forever-epic-games-5075157",
    "title": "Super Meat Boy Forever (PC / Epic Games)",
@@ -39,31 +67,31 @@
    "alerted": false
   },
   {
-   "id": "https://www.dealabs.com/bons-plans/vpn-nordvpn-78-3-mois-offerts-3492647",
-   "title": "Abonnement de 2 ans + 3 mois à NordVPN Basique (Dématérialisé)",
-   "link": "https://www.dealabs.com/bons-plans/vpn-nordvpn-78-3-mois-offerts-3492647?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vpn-nordvpn-78-3-mois-offerts-3492647",
-   "price": "96,88€",
+   "id": "https://www.chollometro.com/ofertas/mochila-hugo-ethon-backpack-negra-72-6795eur-precio-medio-mes-24495eur-envio-gratis-en-zalando-2133324",
+   "title": "Mochila HUGO Ethon Backpack negra -72% (67,95€, precio medio mes 244,95€) envío gratis en Zalando",
+   "link": "https://www.chollometro.com/ofertas/mochila-hugo-ethon-backpack-negra-72-6795eur-precio-medio-mes-24495eur-envio-gratis-en-zalando-2133324?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mochila-hugo-ethon-backpack-negra-72-6795eur-precio-medio-mes-24495eur-envio-gratis-en-zalando-2133324",
+   "price": "67,95€",
    "currency": "€",
-   "merchant": "NordVPN",
-   "image": "https://static-pepper.dealabs.com/threads/raw/R78wR/3492647_1/re/150x150/qt/55/3492647_1.jpg",
-   "category": "Services",
-   "source": "Dealabs",
-   "country": "France",
+   "merchant": "Zalando",
+   "image": "https://static.chollometro.com/threads/raw/041aI/2133324_1/re/150x150/qt/55/2133324_1.jpg",
+   "category": "Moda y accesorios",
+   "source": "Chollometro",
+   "country": "Spain",
    "temperature": null,
-   "discount": 78,
-   "price_value": 96.88,
-   "was_price": 440.36,
+   "discount": 72,
+   "price_value": 67.95,
+   "was_price": 242.68,
    "score": 30,
    "watchlist": false,
    "reasons": [
-    "78% off"
+    "72% off"
    ],
-   "posted": "2026-12-24T20:37:28+00:00",
-   "snippet": "96,88€ - NordVPN VPN NordVPN – Jusqu’à -78 % + 3 mois offerts Profitez d'une offre spéciale sur NordVPN avec jusqu'à 78 % de réduction et 3 mois supplémentaires offerts. Une occasion intéressante pour protéger votre conn",
+   "posted": "2026-12-27T23:49:51+00:00",
+   "snippet": "67,95€ - Zalando Mochila HUGO Ethon Backpack en negro a 67,95€ en Zalando, vendido y enviado por Zalando con envío estándar gratis. La ficha marca precio medio del último mes (excl. promociones) de 244,95€, un -72% sobre",
    "currency_code": "EUR",
-   "saving": 343.48,
-   "saving_eur": 343.48,
-   "first_seen": "2026-12-24T23:21:57.299031+00:00",
+   "saving": 174.73,
+   "saving_eur": 174.73,
+   "first_seen": "2026-12-28T01:05:36.663804+00:00",
    "alerted": false
   },
   {
@@ -120,34 +148,6 @@
    "saving": 77.0,
    "saving_eur": 77.0,
    "first_seen": "2026-12-26T23:05:43.176774+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/regatta-mens-hillpack-iii-insulated-jacket-black-sizes-m-xl-ps16-at-studio-was-ps80-80-off-5073664",
-   "title": "Regatta Men's Hillpack III Insulated Jacket (Black, Sizes M-XL)",
-   "link": "https://www.hotukdeals.com/deals/regatta-mens-hillpack-iii-insulated-jacket-black-sizes-m-xl-ps16-at-studio-was-ps80-80-off-5073664?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=regatta-mens-hillpack-iii-insulated-jacket-black-sizes-m-xl-ps16-at-studio-was-ps80-80-off-5073664",
-   "price": "£16",
-   "currency": "£",
-   "merchant": "Studio",
-   "image": "https://images.hotukdeals.com/threads/raw/GfnWc/5073664_1/re/150x150/qt/55/5073664_1.jpg",
-   "category": "Fashion & Accessories",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": null,
-   "discount": 80,
-   "price_value": 16.0,
-   "was_price": 80.0,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "80% off"
-   ],
-   "posted": "2026-12-24T22:52:57+00:00",
-   "snippet": "£16 - Studio Cracking price on this Regatta men's Hillpack III insulated jacket at Studio – now £16, down from £80, which is a full 80% off. At the time of posting it's showing in stock in sizes M, L and XL in the black ",
-   "currency_code": "GBP",
-   "saving": 64.0,
-   "saving_eur": 76.45,
-   "first_seen": "2026-12-24T23:21:57.299031+00:00",
    "alerted": false
   },
   {
@@ -793,34 +793,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-25T03:18:19.756713+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/urpenn-fa-upp-till-70-rabatt-pa-klockor-23214",
-   "title": "Ur&Penn - Få upp till 70% rabatt på klockor",
-   "link": "https://www.pepperdeals.se/deals/urpenn-fa-upp-till-70-rabatt-pa-klockor-23214?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=urpenn-fa-upp-till-70-rabatt-pa-klockor-23214",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Ur&amp;Penn",
-   "image": "https://static.pepperdeals.se/threads/raw/PHkNq/23214_1/re/150x150/qt/55/23214_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-24T22:25:55+00:00",
-   "snippet": "Ur&Penn Få upp till 70% rabatt på klockor hos Ur&Penn! Erbjudandet gäller både i butik och på hemsidan till och med 25/12. Vid köp online gäller rabatten vid köp över 200 kr. I butik finns inget lägsta köpbelopp, men erb",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-24T23:21:57.299031+00:00",
    "alerted": false
   }
  ]
