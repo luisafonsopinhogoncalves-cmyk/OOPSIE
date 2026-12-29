@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:53:15.919708+00:00",
+ "updated": "2026-12-29T17:45:10.025538+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -92,6 +92,34 @@
    "saving": 399.51,
    "saving_eur": 477.21,
    "first_seen": "2026-12-27T21:02:50.253568+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/mattadirekt-76-rabatt-pa-graham-cream-ullmatta-med-kod-23407",
+   "title": "Mattadirekt – 76% rabatt på Graham Cream ullmatta med kod",
+   "link": "https://www.pepperdeals.se/deals/mattadirekt-76-rabatt-pa-graham-cream-ullmatta-med-kod-23407?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mattadirekt-76-rabatt-pa-graham-cream-ullmatta-med-kod-23407",
+   "price": "715,50kr",
+   "currency": "kr",
+   "merchant": "Mattadirekt.se",
+   "image": "https://static.pepperdeals.se/threads/raw/JRF9h/23407_1/re/150x150/qt/55/23407_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 76,
+   "price_value": 715.5,
+   "was_price": 2981.25,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "76% off"
+   ],
+   "posted": "2026-12-29T12:17:24+00:00",
+   "snippet": "715,50kr - Mattadirekt.se Mattadirekt har en riktigt bra rabatt på den handvävda ullmattan Graham Cream i storlek 160x230 cm. Den kostar 795kr jämfört med rekommenderat pris 2995kr. Med rabattkoden jul10 får man dessutom",
+   "currency_code": "SEK",
+   "saving": 2265.75,
+   "saving_eur": 201.62,
+   "first_seen": "2026-12-29T17:45:10.025538+00:00",
    "alerted": false
   },
   {
@@ -235,6 +263,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.hotukdeals.com/deals/clarks-mens-pace-move-trainers-4-colours-sizes-6-12-limited-time-free-delivery-5076848",
+   "title": "Clark’s Men’s Pace Move Trainers (4 Colours / Sizes 6-12) - Limited Time Free Delivery",
+   "link": "https://www.hotukdeals.com/deals/clarks-mens-pace-move-trainers-4-colours-sizes-6-12-limited-time-free-delivery-5076848?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=clarks-mens-pace-move-trainers-4-colours-sizes-6-12-limited-time-free-delivery-5076848",
+   "price": "£24",
+   "currency": "£",
+   "merchant": "Clarks Outlet",
+   "image": "https://images.hotukdeals.com/threads/raw/Vaiye/5076848_1/re/150x150/qt/55/5076848_1.jpg",
+   "category": "Fashion & Accessories",
+   "source": "HotUKDeals",
+   "country": "UK",
+   "temperature": 145,
+   "discount": 70,
+   "price_value": 24.0,
+   "was_price": 80.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-29T16:25:28+00:00",
+   "snippet": "£24 - Clarks Outlet New to sale - 70% off and free delivery for a limited time. Available in sizes 6 to 12. Details Introducing Pace Move, a s...",
+   "currency_code": "GBP",
+   "saving": 56.0,
+   "saving_eur": 67.13,
+   "first_seen": "2026-12-29T17:45:10.025538+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.pepperdeals.se/deals/70-rabatt-pa-kofta-i-ullmix-hos-kappahl-23386",
    "title": "70% rabatt på kofta i ullmix hos Kappahl",
    "link": "https://www.pepperdeals.se/deals/70-rabatt-pa-kofta-i-ullmix-hos-kappahl-23386?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=70-rabatt-pa-kofta-i-ullmix-hos-kappahl-23386",
@@ -316,6 +372,34 @@
    "saving": 50.94,
    "saving_eur": 50.94,
    "first_seen": "2026-12-26T19:43:39.582043+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/vinterrea-hos-flying-tiger-copenhagen-upp-till-83-rabatt-fynda-fran-250-kr-23404",
+   "title": "Vinterrea hos Flying Tiger Copenhagen – Upp till 83 % rabatt (fynda från 2,50 kr!)",
+   "link": "https://www.pepperdeals.se/deals/vinterrea-hos-flying-tiger-copenhagen-upp-till-83-rabatt-fynda-fran-250-kr-23404?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vinterrea-hos-flying-tiger-copenhagen-upp-till-83-rabatt-fynda-fran-250-kr-23404",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Flying Tiger Copenhagen",
+   "image": "https://static.pepperdeals.se/threads/raw/h61p5/23404_1/re/150x150/qt/55/23404_1.jpg",
+   "category": "Hem & Inredning",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 83,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "83% off"
+   ],
+   "posted": "2026-12-29T11:54:24+00:00",
+   "snippet": "Flying Tiger Copenhagen Stor vinterrea hos Flying Tiger Copenhagen online med upp till 83 % rabatt på över 580 utvalda produkter. Sorterar man på lägsta pris går det att fynda småprylar från 2,50 kr och gott om dekoratio",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-29T17:45:10.025538+00:00",
    "alerted": false
   },
   {
@@ -821,90 +905,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-26T19:43:39.582043+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/hemtex-70-rabatt-pa-alla-julvaror-23269",
-   "title": "Hemtex • 70% rabatt på alla julvaror",
-   "link": "https://www.pepperdeals.se/deals/hemtex-70-rabatt-pa-alla-julvaror-23269?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=hemtex-70-rabatt-pa-alla-julvaror-23269",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Hemtex",
-   "image": "https://static.pepperdeals.se/threads/raw/n0LFh/23269_1/re/150x150/qt/55/23269_1.jpg",
-   "category": "Hem & Inredning",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-26T11:26:34+00:00",
-   "snippet": "Hemtex När decembermörkret sveper in och stjärnorna börjar glimra är inget så glädjande och värmande som den ankommande julen. Hos Hemtex hittar du inredning och dekorationer för alla stunder i jul. Noga utvalda för att ",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-26T15:32:46.546521+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/kjell-company-mellandagsrea-med-upp-till-70-rabatt-23266",
-   "title": "Kjell & Company - Mellandagsrea med upp till 70% rabatt",
-   "link": "https://www.pepperdeals.se/deals/kjell-company-mellandagsrea-med-upp-till-70-rabatt-23266?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kjell-company-mellandagsrea-med-upp-till-70-rabatt-23266",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Kjell &amp; Company",
-   "image": "https://static.pepperdeals.se/threads/raw/1Jt0j/23266_1/re/150x150/qt/55/23266_1.jpg",
-   "category": "Elektronik",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-26T10:47:09+00:00",
-   "snippet": "Kjell & Company MELLANDAGSREA HOS KJELL & COMPANY UPP TILL 70% RABATT! Under mellandagsrean hittar du massor av erbjudanden på allt från smarta hem, wifi och nätverk till hörlurar, högtalare, belysning, övervakningskamer",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-26T15:32:46.546521+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109",
-   "title": "NAME IT Rea: Upp till 50–70 % rabatt på 3 316 barnplagg",
-   "link": "https://www.pepperdeals.se/deals/name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=name-it-rea-upp-till-50-70-rabatt-pa-3-316-barnplagg-23109",
-   "price": "",
-   "currency": "kr",
-   "merchant": "",
-   "image": "https://static.pepperdeals.se/threads/raw/YlnsX/23109_1/re/150x150/qt/55/23109_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": 142,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-23T07:51:40+00:00",
-   "snippet": "NAME IT har rea på 3 316 plagg för Baby, Mini, Kids och Teen (inkl. varumärkena Lil' Atelier och LMTD). Huvudbannern anger upp till 50 % rabatt, men i rabattsat...",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-26T15:32:46.546521+00:00",
    "alerted": false
   }
  ]
