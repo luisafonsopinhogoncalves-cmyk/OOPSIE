@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:27:35.909678+00:00",
+ "updated": "2026-12-30T23:55:09.730934+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -64,34 +64,6 @@
    "saving": 1004.55,
    "saving_eur": 1199.92,
    "first_seen": "2026-12-28T01:05:36.663804+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.hotukdeals.com/deals/super-meat-boy-forever-epic-games-5075157",
-   "title": "Super Meat Boy Forever (PC / Epic Games)",
-   "link": "https://www.hotukdeals.com/deals/super-meat-boy-forever-epic-games-5075157?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=super-meat-boy-forever-epic-games-5075157",
-   "price": "£0.39",
-   "currency": "£",
-   "merchant": "Epic Games",
-   "image": "https://images.hotukdeals.com/threads/raw/zAxu5/5075157_1/re/150x150/qt/55/5075157_1.jpg",
-   "category": "Gaming",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 115,
-   "discount": 90,
-   "price_value": 0.39,
-   "was_price": 399.9,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "90% off"
-   ],
-   "posted": "2026-12-27T20:27:06+00:00",
-   "snippet": "£0.39 - Epic Games £0.39, was £3.99, 90% off The challenge of Super Meat Boy returns in Super Meat Boy Forever! Levels are brutal and death is inevitable. Players wi...",
-   "currency_code": "GBP",
-   "saving": 399.51,
-   "saving_eur": 477.21,
-   "first_seen": "2026-12-27T21:02:50.253568+00:00",
    "alerted": false
   },
   {
@@ -288,6 +260,34 @@
    "saving": 45.68,
    "saving_eur": 54.68,
    "first_seen": "2026-12-28T19:01:04.707842+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://nl.pepper.com/aanbiedingen/tot-80-korting-10-extra-met-code-op-dames-en-herenkleding-bij-mango-outlet-434219",
+   "title": "Tot 80% korting + 10% extra met code op dames- en herenkleding bij Mango Outlet",
+   "link": "https://nl.pepper.com/aanbiedingen/tot-80-korting-10-extra-met-code-op-dames-en-herenkleding-bij-mango-outlet-434219?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tot-80-korting-10-extra-met-code-op-dames-en-herenkleding-bij-mango-outlet-434219",
+   "price": "",
+   "currency": "€",
+   "merchant": "Mango Outlet",
+   "image": "https://static.pepper.com/threads/raw/QrE7Q/434219_1/re/150x150/qt/55/434219_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": 133,
+   "discount": 80,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "80% off"
+   ],
+   "posted": "2026-12-30T18:59:42+00:00",
+   "snippet": "Mango Outlet Bij Mango Outlet krijg je nu tot 80% korting op dames- en herenkleding. Met de kortingscode gaat er nog eens 10% extra af bij een bestelling vanaf €40. Je ma...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-30T23:55:09.730934+00:00",
    "alerted": false
   },
   {
@@ -792,34 +792,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-28T08:07:10.466041+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/kupony/stylizacja-paznokci-70-1422444",
-   "title": "Stylizacja paznokci -70% Hessi",
-   "link": "https://www.pepper.pl/kupony/stylizacja-paznokci-70-1422444?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=stylizacja-paznokci-70-1422444",
-   "price": "",
-   "currency": "zł",
-   "merchant": "",
-   "image": "https://www.pepper.pl/assets/img/default-voucher_ee5e5.svg",
-   "category": "Zdrowie i uroda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": null,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-27T20:23:07+00:00",
-   "snippet": "• Produkty do stylizacji paznokci • Produkty do pielęgnacji stóp • Bazy • Żele • Produkty hybrydowe • Płyny • Akcesoria •Darmowa wysyłka powyżej 100 zł",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-27T21:02:50.253568+00:00",
    "alerted": false
   }
  ]
