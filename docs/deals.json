@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:06:06.163966+00:00",
+ "updated": "2026-12-30T18:27:35.909678+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -148,34 +148,6 @@
    "saving": 174.73,
    "saving_eur": 174.73,
    "first_seen": "2026-12-28T01:05:36.663804+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/braun-scherkopf-series-9-pro-und-pro-96m-2902554",
-   "title": "Braun Scherkopf Series 9 PRO+ und PRO, 96M",
-   "link": "https://www.mydealz.de/deals/braun-scherkopf-series-9-pro-und-pro-96m-2902554?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=braun-scherkopf-series-9-pro-und-pro-96m-2902554",
-   "price": "21,52€",
-   "currency": "€",
-   "merchant": "allesfuerzuhause",
-   "image": "https://static.mydealz.de/threads/raw/QL13M/2902554_1/re/150x150/qt/55/2902554_1.jpg",
-   "category": "Beauty & Gesundheit",
-   "source": "mydealz",
-   "country": "Germany",
-   "temperature": null,
-   "discount": 85,
-   "price_value": 21.52,
-   "was_price": 138.9,
-   "score": 45,
-   "watchlist": false,
-   "reasons": [
-    "mentions \"preisfehler\""
-   ],
-   "posted": "2026-12-27T15:47:45+00:00",
-   "snippet": "21,52€ - allesfuerzuhause Der Shop ist eigentlich seriös, könnte also ein Preisfehler sein. So günstig gab es das Original-Scherblatt noch nie. Die über eBay verkauften Modelle sind Nachbauten. Für alle Series 9 Modelle ",
-   "currency_code": "EUR",
-   "saving": 117.38,
-   "saving_eur": 117.38,
-   "first_seen": "2026-12-27T16:30:44.198571+00:00",
    "alerted": false
   },
   {
@@ -848,63 +820,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-27T21:02:50.253568+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepper.pl/kupony/esotiq-znizka-70-1422597",
-   "title": "Esotiq zniżka -70%",
-   "link": "https://www.pepper.pl/kupony/esotiq-znizka-70-1422597?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=esotiq-znizka-70-1422597",
-   "price": "",
-   "currency": "zł",
-   "merchant": "Esotiq",
-   "image": "https://static.pepper.pl/merchants/raw/avatar/202_3/re/352x352/qt/60/202_3.jpg",
-   "category": "Moda",
-   "source": "Pepper PL",
-   "country": "Poland",
-   "temperature": 437,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 40,
-   "watchlist": false,
-   "reasons": [
-    "70% off",
-    "437° hot"
-   ],
-   "posted": "2026-12-27T19:08:29+00:00",
-   "snippet": "Esotiq Zniżka -70% przy zakupach za minimum 499 zł. Dostępna online i stacjonarnie.",
-   "currency_code": "PLN",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-27T16:30:44.198571+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.pepperdeals.se/deals/afound-vinterrea-upp-till-85-10-extra-pa-allt-med-rabattkod-23296",
-   "title": "Afound - Vinterrea upp till 85% + 10% EXTRA på allt med rabattkod",
-   "link": "https://www.pepperdeals.se/deals/afound-vinterrea-upp-till-85-10-extra-pa-allt-med-rabattkod-23296?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=afound-vinterrea-upp-till-85-10-extra-pa-allt-med-rabattkod-23296",
-   "price": "",
-   "currency": "kr",
-   "merchant": "Afound",
-   "image": "https://static.pepperdeals.se/threads/raw/GmXQB/23296_1/re/150x150/qt/55/23296_1.jpg",
-   "category": "Mode & Accessoarer",
-   "source": "Pepper Sweden",
-   "country": "Sweden",
-   "temperature": null,
-   "discount": 85,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "85% off"
-   ],
-   "posted": "2026-12-27T10:08:07+00:00",
-   "snippet": "Afound Fynda dina vinterfavoriter till riktigt bra priser! Just nu får du upp till 85% rabatt på massor av produkter + 10% EXTRA rabatt på allt som redan är nedsatt och ordinarie pris med rabattkoden ATOLLS10 Testad:",
-   "currency_code": "SEK",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-27T16:30:44.198571+00:00",
    "alerted": false
   }
  ]
