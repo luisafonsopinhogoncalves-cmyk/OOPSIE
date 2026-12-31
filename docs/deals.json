@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:55:09.730934+00:00",
+ "updated": "2026-12-31T05:12:54.526070+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -39,34 +39,6 @@
    "alerted": false
   },
   {
-   "id": "https://www.hotukdeals.com/deals/7nts-4-benidorm-b-b-hotel-voramar-benidorm-costa-blanca-from-manchester-30-jan-full-tui-package-50-tripadvisor-ps21526pp-5075219",
-   "title": "7 Nights 4 Star Benidorm B&B - Hotel Voramar Benidorm, Costa Blanca, from Manchester 30 Jan (Full Tui Package) 5.0 TripAdvisor £215.26pp",
-   "link": "https://www.hotukdeals.com/deals/7nts-4-benidorm-b-b-hotel-voramar-benidorm-costa-blanca-from-manchester-30-jan-full-tui-package-50-tripadvisor-ps21526pp-5075219?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=7nts-4-benidorm-b-b-hotel-voramar-benidorm-costa-blanca-from-manchester-30-jan-full-tui-package-50-tripadvisor-ps21526pp-5075219",
-   "price": "£430.52",
-   "currency": "£",
-   "merchant": "Holiday Hypermarket",
-   "image": "https://images.hotukdeals.com/threads/raw/MSZMW/5075219_1/re/150x150/qt/55/5075219_1.jpg",
-   "category": "Travel",
-   "source": "HotUKDeals",
-   "country": "UK",
-   "temperature": 122,
-   "discount": 70,
-   "price_value": 430.52,
-   "was_price": 1435.07,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-27T23:28:15+00:00",
-   "snippet": "£430.52 - Holiday Hypermarket Massive discount approx 70% off , Great reviews and transfers and cases included. One of the best deals for a while With a c...",
-   "currency_code": "GBP",
-   "saving": 1004.55,
-   "saving_eur": 1199.92,
-   "first_seen": "2026-12-28T01:05:36.663804+00:00",
-   "alerted": false
-  },
-  {
    "id": "https://www.pepperdeals.se/deals/mattadirekt-76-rabatt-pa-graham-cream-ullmatta-med-kod-23407",
    "title": "Mattadirekt – 76% rabatt på Graham Cream ullmatta med kod",
    "link": "https://www.pepperdeals.se/deals/mattadirekt-76-rabatt-pa-graham-cream-ullmatta-med-kod-23407?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mattadirekt-76-rabatt-pa-graham-cream-ullmatta-med-kod-23407",
@@ -92,34 +64,6 @@
    "saving": 2265.75,
    "saving_eur": 201.62,
    "first_seen": "2026-12-29T17:45:10.025538+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.chollometro.com/ofertas/mochila-hugo-ethon-backpack-negra-72-6795eur-precio-medio-mes-24495eur-envio-gratis-en-zalando-2133324",
-   "title": "Mochila HUGO Ethon Backpack negra -72% (67,95€, precio medio mes 244,95€) envío gratis en Zalando",
-   "link": "https://www.chollometro.com/ofertas/mochila-hugo-ethon-backpack-negra-72-6795eur-precio-medio-mes-24495eur-envio-gratis-en-zalando-2133324?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mochila-hugo-ethon-backpack-negra-72-6795eur-precio-medio-mes-24495eur-envio-gratis-en-zalando-2133324",
-   "price": "67,95€",
-   "currency": "€",
-   "merchant": "Zalando",
-   "image": "https://static.chollometro.com/threads/raw/041aI/2133324_1/re/150x150/qt/55/2133324_1.jpg",
-   "category": "Moda y accesorios",
-   "source": "Chollometro",
-   "country": "Spain",
-   "temperature": null,
-   "discount": 72,
-   "price_value": 67.95,
-   "was_price": 242.68,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "72% off"
-   ],
-   "posted": "2026-12-27T23:49:51+00:00",
-   "snippet": "67,95€ - Zalando Mochila HUGO Ethon Backpack en negro a 67,95€ en Zalando, vendido y enviado por Zalando con envío estándar gratis. La ficha marca precio medio del último mes (excl. promociones) de 244,95€, un -72% sobre",
-   "currency_code": "EUR",
-   "saving": 174.73,
-   "saving_eur": 174.73,
-   "first_seen": "2026-12-28T01:05:36.663804+00:00",
    "alerted": false
   },
   {
@@ -263,6 +207,62 @@
    "alerted": false
   },
   {
+   "id": "https://nl.pepper.com/kortingscode/20-korting-op-artikel-naar-keuzez-onbeperkt-geldig-at-xenos-434263",
+   "title": "20% Korting op Artikel naar keuze (Meermaals Bruikbaar) @ Xenos",
+   "link": "https://nl.pepper.com/kortingscode/20-korting-op-artikel-naar-keuzez-onbeperkt-geldig-at-xenos-434263?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=20-korting-op-artikel-naar-keuzez-onbeperkt-geldig-at-xenos-434263",
+   "price": "",
+   "currency": "€",
+   "merchant": "Xenos",
+   "image": "https://static.pepper.com/merchants/raw/avatar/70_3/re/352x352/qt/60/70_3.jpg",
+   "category": "Geldzaken & Verzekeringen",
+   "source": "Pepper NL",
+   "country": "Netherlands",
+   "temperature": 236,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-30T19:02:04+00:00",
+   "snippet": "Xenos ⤴️ Klik hierboven op “Naar Deal” om te alle aanbiedingen te zien : Sale tot 70% korting! ⁉️ 20% korting op artikel naar keuze! Zelf al meermaals gebr...",
+   "currency_code": "EUR",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-31T05:12:54.526070+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/carlings-vinterrea-upp-till-77-rabatt-fynda-fran-1-740-produkter-23477",
+   "title": "Carlings • Vinterrea - Upp till 77% Rabatt! På 1 740+ Produkter",
+   "link": "https://www.pepperdeals.se/deals/carlings-vinterrea-upp-till-77-rabatt-fynda-fran-1-740-produkter-23477?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=carlings-vinterrea-upp-till-77-rabatt-fynda-fran-1-740-produkter-23477",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Carlings",
+   "image": "https://static.pepperdeals.se/threads/raw/HQh7S/23477_1/re/150x150/qt/55/23477_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": null,
+   "discount": 77,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "77% off"
+   ],
+   "posted": "2026-12-31T01:57:35+00:00",
+   "snippet": "Carlings Är du sugen på att göra ett reafynd? Hur härligt är det inte att hitta snygga kvalitetsplagg till ett lägre pris? Shoppa rea på kläder!",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2026-12-31T05:12:54.526070+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://nl.pepper.com/aanbiedingen/tot-80-korting-10-extra-met-code-op-dames-en-herenkleding-bij-mango-outlet-434219",
    "title": "Tot 80% korting + 10% extra met code op dames- en herenkleding bij Mango Outlet",
    "link": "https://nl.pepper.com/aanbiedingen/tot-80-korting-10-extra-met-code-op-dames-en-herenkleding-bij-mango-outlet-434219?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=tot-80-korting-10-extra-met-code-op-dames-en-herenkleding-bij-mango-outlet-434219",
@@ -273,7 +273,7 @@
    "category": "Mode & Accessoires",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 133,
+   "temperature": 135,
    "discount": 80,
    "price_value": null,
    "was_price": null,
