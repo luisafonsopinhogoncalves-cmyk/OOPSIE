@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:32:44.519741+00:00",
+ "updated": "2027-01-01T01:41:05.415314+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -65,6 +65,35 @@
    "saving_eur": 201.62,
    "first_seen": "2026-12-29T17:45:10.025538+00:00",
    "alerted": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752",
+   "title": "[ Preisfehler ] Lenco Beamer LPJ-960SI LCD 300 ANSI-Lumen 1920 x 1080 Full HD",
+   "link": "https://www.mydealz.de/deals/preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752",
+   "price": "58,62€",
+   "currency": "€",
+   "merchant": "voelkner",
+   "image": "https://static.mydealz.de/threads/raw/vGKii/2904752_1/re/150x150/qt/55/2904752_1.jpg",
+   "category": "Elektronik",
+   "source": "mydealz",
+   "country": "Germany",
+   "temperature": 670,
+   "discount": 77,
+   "price_value": 58.62,
+   "was_price": 249.99,
+   "score": 80,
+   "watchlist": false,
+   "reasons": [
+    "mentions \"preisfehler\"",
+    "670° hot"
+   ],
+   "posted": "2026-12-31T23:32:19+00:00",
+   "snippet": "58,62€ - voelkner [Preisfehler]Lenco Beamer LPJ-960SI LCD 300 ANSI-Lumen 1920 x 1080 Full HD Aktuell bekommt ihr den Lenco LPJ-960SI Beamer für ...",
+   "currency_code": "EUR",
+   "saving": 191.37,
+   "saving_eur": 191.37,
+   "first_seen": "2027-01-01T01:41:05.415314+00:00",
+   "alerted": true
   },
   {
    "id": "https://www.pepperdeals.se/deals/75-rabatt-pa-webbhotell-forsta-aret-hos-miss-hosting-23496",
@@ -179,6 +208,34 @@
    "alerted": false
   },
   {
+   "id": "https://www.dealabs.com/bons-plans/collier-pandora-3496696",
+   "title": "Collier Pandora Pendentif Halo Scintillant Argent Massif - 45 cm",
+   "link": "https://www.dealabs.com/bons-plans/collier-pandora-3496696?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=collier-pandora-3496696",
+   "price": "30€",
+   "currency": "€",
+   "merchant": "Pandora",
+   "image": "https://static-pepper.dealabs.com/threads/raw/RmfqM/3496696_1/re/150x150/qt/55/3496696_1.jpg",
+   "category": "Mode & Accessoires",
+   "source": "Dealabs",
+   "country": "France",
+   "temperature": 115,
+   "discount": 70,
+   "price_value": 30.0,
+   "was_price": 100.0,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2027-01-01T01:05:55+00:00",
+   "snippet": "30€ - Pandora Collier avec pendentif Argent 925/1000ᵉ Pierre centrale carrée Halo surélevé autour de la pierre -70 % de réducti...",
+   "currency_code": "EUR",
+   "saving": 70.0,
+   "saving_eur": 70.0,
+   "first_seen": "2027-01-01T01:41:05.415314+00:00",
+   "alerted": false
+  },
+  {
    "id": "https://www.hotukdeals.com/deals/clarks-mens-pace-move-trainers-4-colours-sizes-6-12-limited-time-free-delivery-5076848",
    "title": "Clark’s Men’s Pace Move Trainers (4 Colours / Sizes 6-12) - Limited Time Free Delivery",
    "link": "https://www.hotukdeals.com/deals/clarks-mens-pace-move-trainers-4-colours-sizes-6-12-limited-time-free-delivery-5076848?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=clarks-mens-pace-move-trainers-4-colours-sizes-6-12-limited-time-free-delivery-5076848",
@@ -232,6 +289,34 @@
    "saving": 629.3,
    "saving_eur": 56.02,
    "first_seen": "2026-12-29T09:53:15.919708+00:00",
+   "alerted": false
+  },
+  {
+   "id": "https://www.pepperdeals.se/deals/ahlens-superrea-upp-till-70-rabatt-23219",
+   "title": "Åhlens • SUPERREA - Upp Till 70% Rabatt",
+   "link": "https://www.pepperdeals.se/deals/ahlens-superrea-upp-till-70-rabatt-23219?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=ahlens-superrea-upp-till-70-rabatt-23219",
+   "price": "",
+   "currency": "kr",
+   "merchant": "Åhléns",
+   "image": "https://static.pepperdeals.se/threads/raw/DiKLK/23219_1/re/150x150/qt/55/23219_1.jpg",
+   "category": "Mode & Accessoarer",
+   "source": "Pepper Sweden",
+   "country": "Sweden",
+   "temperature": 104,
+   "discount": 70,
+   "price_value": null,
+   "was_price": null,
+   "score": 30,
+   "watchlist": false,
+   "reasons": [
+    "70% off"
+   ],
+   "posted": "2026-12-25T21:09:17+00:00",
+   "snippet": "Åhléns Åhléns har dragit igång sin stora Superrea med upp till 70 % rabatt på över 6 500 produkter. Fynda bland kläder, skor, skönhet, leksaker och he...",
+   "currency_code": "SEK",
+   "saving": null,
+   "saving_eur": null,
+   "first_seen": "2027-01-01T01:41:05.415314+00:00",
    "alerted": false
   },
   {
