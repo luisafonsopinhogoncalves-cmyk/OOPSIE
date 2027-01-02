@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:57:30.767769+00:00",
+ "updated": "2027-01-02T10:02:16.841385+00:00",
  "settings": {
   "app_name": "Oopsie",
   "language": "en",
@@ -78,7 +78,7 @@
    "category": "Tuin & Doe-het-zelf",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 142,
+   "temperature": 268,
    "discount": 73,
    "price_value": 97.7,
    "was_price": 361.85,
@@ -388,14 +388,15 @@
    "category": "Home & Living",
    "source": "Pepper NL",
    "country": "Netherlands",
-   "temperature": 265,
+   "temperature": 455,
    "discount": 70,
    "price_value": 29.7,
    "was_price": 99.0,
-   "score": 30,
+   "score": 40,
    "watchlist": false,
    "reasons": [
-    "70% off"
+    "70% off",
+    "455° hot"
    ],
    "posted": "2027-01-01T21:46:08+00:00",
    "snippet": "€29,70 - Xenos 70% korting",
@@ -823,34 +824,6 @@
    "saving": null,
    "saving_eur": null,
    "first_seen": "2026-12-30T11:06:06.163966+00:00",
-   "alerted": false
-  },
-  {
-   "id": "https://www.dealabs.com/bons-plans/des-25eur-dachats-70-deconomies-sur-les-marques-always-head-shoulders-et-herbal-essence-3495118",
-   "title": "[Dès 25€ d’achats] 70% offerts sur la carte sur les marques Always, Head & Shoulders, Herbal Essence",
-   "link": "https://www.dealabs.com/bons-plans/des-25eur-dachats-70-deconomies-sur-les-marques-always-head-shoulders-et-herbal-essence-3495118?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=des-25eur-dachats-70-deconomies-sur-les-marques-always-head-shoulders-et-herbal-essence-3495118",
-   "price": "",
-   "currency": "€",
-   "merchant": "Carrefour",
-   "image": "https://static-pepper.dealabs.com/threads/raw/7Lap4/3495118_1/re/150x150/qt/55/3495118_1.jpg",
-   "category": "Épicerie & Courses",
-   "source": "Dealabs",
-   "country": "France",
-   "temperature": 113,
-   "discount": 70,
-   "price_value": null,
-   "was_price": null,
-   "score": 30,
-   "watchlist": false,
-   "reasons": [
-    "70% off"
-   ],
-   "posted": "2026-12-30T01:08:45+00:00",
-   "snippet": "Carrefour 70% Offre disponible du 29 décembre au 18 janvier <a href=\"http://carrefour.fr/catalogue/carrefour/hypermarche-5661_000_2027-IcqAvmky?pag...",
-   "currency_code": "EUR",
-   "saving": null,
-   "saving_eur": null,
-   "first_seen": "2026-12-30T03:16:19.581397+00:00",
    "alerted": false
   }
  ]
